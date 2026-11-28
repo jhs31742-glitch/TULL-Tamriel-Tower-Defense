@@ -1,0 +1,100 @@
+{
+  "record_count": 39,
+  "changes": [
+    {
+      "formid": "000805:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlashDuration",
+      "before": "0.07",
+      "after": "0"
+    },
+    {
+      "formid": "000805:TULL Tamriel Tower Defense.esp",
+      "field": "Flags",
+      "before": "MuzzleFlash, Supersonic, DisableCombatAimCorrection",
+      "after": "Supersonic, DisableCombatAimCorrection"
+    },
+    {
+      "formid": "000805:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlashModel",
+      "before": "TTTD\\MagMuzzle.nif",
+      "after": ""
+    },
+    {
+      "formid": "000805:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlash",
+      "before": "01CBB3:Skyrim.esm",
+      "after": "(null link)"
+    },
+    {
+      "formid": "00080B:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlashDuration",
+      "before": "0.07",
+      "after": "0"
+    },
+    {
+      "formid": "00080B:TULL Tamriel Tower Defense.esp",
+      "field": "Flags",
+      "before": "MuzzleFlash, Supersonic, DisableCombatAimCorrection",
+      "after": "Supersonic, DisableCombatAimCorrection"
+    },
+    {
+      "formid": "00080B:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlashModel",
+      "before": "TTTD\\MagMuzzle.nif",
+      "after": ""
+    },
+    {
+      "formid": "00080B:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlash",
+      "before": "01CBB3:Skyrim.esm",
+      "after": "(null link)"
+    },
+    {
+      "formid": "00080C:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlashDuration",
+      "before": "0.07",
+      "after": "0"
+    },
+    {
+      "formid": "00080C:TULL Tamriel Tower Defense.esp",
+      "field": "Flags",
+      "before": "MuzzleFlash, Supersonic, DisableCombatAimCorrection",
+      "after": "Supersonic, DisableCombatAimCorrection"
+    },
+    {
+      "formid": "00080C:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlashModel",
+      "before": "TTTD\\MagMuzzle.nif",
+      "after": ""
+    },
+    {
+      "formid": "00080C:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlash",
+      "before": "01CBB3:Skyrim.esm",
+      "after": "(null link)"
+    },
+    {
+      "formid": "00080D:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlashDuration",
+      "before": "0.07",
+      "after": "0"
+    },
+    {
+      "formid": "00080D:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlashModel",
+      "before": "TTTD\\MagMuzzle.nif",
+      "after": ""
+    },
+    {
+      "formid": "00080D:TULL Tamriel Tower Defense.esp",
+      "field": "MuzzleFlash",
+      "before": "01CBB3:Skyrim.esm",
+      "after": "(null link)"
+    }
+  ],
+  "non_target_records": "35 getter equality checked by ProjectileRepair",
+  "wrench_geometry_uv_normals": "unchanged",
+  "wrench_Prn": "WeaponMace",
+  "material_lookup_regression": "old generic form-type bug detected; current lookup is concrete MISC",
+  "runtime": "NOT_RETESTED"
+}

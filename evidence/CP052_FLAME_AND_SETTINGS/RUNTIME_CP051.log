@@ -1,0 +1,1169 @@
+[2026-11-28 18:33:35.700] [TTTD] [info] [plugin.cpp:556] PANEL_SETTINGS file=H:\Modding 2\File Mod Skyrim SE\mods\TULL Tamriel Tower Defense - DEV\SKSE\Plugins\TTTDSettings.ini
+[2026-11-28 18:33:35.700] [TTTD] [info] [plugin.cpp:558] TTTDNative 0.6.17-cp051 runtime=1-5-97-0
+[2026-11-28 18:37:44.474] [TTTD] [info] [plugin.cpp:520] AURA_ART_FORMS ready=true
+[2026-11-28 18:37:44.475] [TTTD] [info] [engine_art_vfx.inl:139] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Beam.nif bytes=174873 fnv64=65BE9C4481A56759 streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-28 18:37:44.479] [TTTD] [info] [engine_art_vfx.inl:139] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Meteor.nif bytes=17770 fnv64=2C1BF871E40CCF84 streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-28 18:37:44.480] [TTTD] [info] [engine_art_vfx.inl:139] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Flame.nif bytes=16908 fnv64=6004B1143AD83180 streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-28 18:37:44.480] [TTTD] [info] [engine_art_vfx.inl:141] ART_FORMS_CP046 forms=true charge=PROVEN_PATH_INSTANCE_RING meteor=NATIVE_PROJECTILE probeBlocking=false runtime=UNVERIFIED
+[2026-11-28 18:37:44.480] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=0 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-28 18:37:44.480] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=1 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-28 18:37:44.480] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=2 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-28 18:37:44.480] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=3 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-28 18:37:44.481] [TTTD] [info] [hologram_runtime.inl:11] HOLO_LAYOUT_ACCEPT first=-28,45,105 third=-19,26,109 width=44 height=62
+[2026-11-28 18:37:44.481] [TTTD] [info] [plugin.cpp:529] DATA_PROFILE kind=0 shot=true base=true deployProjectile=true
+[2026-11-28 18:37:44.481] [TTTD] [info] [plugin.cpp:529] DATA_PROFILE kind=1 shot=true base=true deployProjectile=true
+[2026-11-28 18:37:44.481] [TTTD] [info] [plugin.cpp:529] DATA_PROFILE kind=2 shot=true base=true deployProjectile=true
+[2026-11-28 18:37:44.481] [TTTD] [info] [plugin.cpp:529] DATA_PROFILE kind=3 shot=true base=true deployProjectile=true
+[2026-11-28 18:37:44.481] [TTTD] [info] [placement_hook.hpp:37] ARROW_SAFETY AddImpact slot=BD ABI=ImpactData*; prior=true
+[2026-11-28 18:37:44.481] [TTTD] [info] [wrench_runtime.inl:86] WRENCH_DAMAGE_GUARD Character slot=104 ABI=void(actor,attacker,float) SE/AE prior=true
+[2026-11-28 18:37:44.481] [TTTD] [info] [wrench_hit_scope.inl:37] WRENCH_HIT_SCOPE SE37633+16A/AE38586+FA runtimeAE=false predecessor=7FF7811650FA
+[2026-11-28 18:37:44.482] [TTTD] [info] [collision_runtime.hpp:57] COLLISION_HOOK ABI=result-buffer/4-registers; loading=pass-through; SE/AE prior=true
+[2026-11-28 18:37:44.482] [TTTD] [info] [placement_hook.hpp:129] DEPLOY_HOOK installed missile AddImpact slot=BD; chained previous=true
+[2026-11-28 18:37:44.482] [TTTD] [info] [placement_hook.hpp:68] CONTACT_SAFETY slot=BE ABI=bool(projectile,collector*); scoped all own shots/deploy; prior chains preserved
+[2026-11-28 18:37:44.482] [TTTD] [info] [plugin.cpp:532] DATA_LOADED sound=true prisma=true
+[2026-11-28 18:37:48.603] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:37:48.603] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=252.9043 paused=true uiPending=false
+[2026-11-28 18:38:06.243] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=2.5234988 paused=true uiPending=false
+[2026-11-28 18:38:41.312] [TTTD] [info] [plugin.cpp:142] SKILL_HISTORY_LOAD restored=false smithing=0 enchanting=0
+[2026-11-28 18:38:41.313] [TTTD] [info] [plugin.cpp:143] GROWTH_LOAD restored=false earned=0 spent=0 capacity=1
+[2026-11-28 18:38:45.481] [TTTD] [info] [selection_wheel.inl:17] WHEEL_RESET selected=0 session-only
+[2026-11-28 18:38:45.482] [TTTD] [info] [plugin.cpp:311] WORLD_RESET epoch=3 resumed=true collisionActive=false
+[2026-11-28 18:38:45.611] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:38:45.611] [TTTD] [info] [plugin.cpp:333] CORE_BOOTSTRAP workshop=true level=46 capacity=1
+[2026-11-28 18:38:48.791] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=0.5605301 paused=false uiPending=false
+[2026-11-28 18:38:50.564] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:38:52.361] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:38:53.269] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:38:58.582] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:38:59.147] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=refresh visible=true ready=true
+[2026-11-28 18:38:59.312] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=true
+[2026-11-28 18:39:00.314] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=claim:rapid visible=true ready=true
+[2026-11-28 18:39:02.308] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=claim:wrench visible=true ready=true
+[2026-11-28 18:39:08.741] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=debug:kit visible=true ready=true
+[2026-11-28 18:39:16.096] [TTTD] [info] [plugin.cpp:314] PANEL_ESCAPE native UI-task fallback
+[2026-11-28 18:39:16.139] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:39:17.295] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:39:19.388] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=1.4637822 paused=true uiPending=false
+[2026-11-28 18:39:20.786] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=1.3983517 paused=true uiPending=false
+[2026-11-28 18:39:23.563] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=2.7767959 paused=true uiPending=false
+[2026-11-28 18:39:24.796] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=1.2035062 paused=true uiPending=false
+[2026-11-28 18:39:32.152] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=1.2353393 paused=true uiPending=false
+[2026-11-28 18:39:33.840] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=1.394866 paused=true uiPending=false
+[2026-11-28 18:39:34.933] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=0.36171252 paused=true uiPending=false
+[2026-11-28 18:39:42.327] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:39:43.093] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=0
+[2026-11-28 18:39:43.093] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-28 18:39:43.115] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=true
+[2026-11-28 18:39:43.129] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:39:43.129] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:39:43.130] [TTTD] [info] [plugin.cpp:317] TICK_COST milliseconds=14.9516
+[2026-11-28 18:39:45.921] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0027DC base=FE4EE814 target=00021184 actor=false point=(1271.2433,-101.99206,337.17548) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:39:45.922] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=0 accepted=true handle=0015E168 reason=OK point=(1271.2433,-101.99206,337.17548)
+[2026-11-28 18:39:45.932] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0027DC queued=true
+[2026-11-28 18:39:45.932] [TTTD] [info] [plugin.cpp:279] DEPLOYED kind=0 ref=FF0027DC point=(1271.2433,-101.99206,337.17548)
+[2026-11-28 18:39:46.065] [TTTD] [info] [proxy_guard.inl:36] PROXY_MAGIC_GUARD Character MagicTarget[4] slot=1 SE/AE verified
+[2026-11-28 18:39:46.065] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF002F87 visual=FF0027DC
+[2026-11-28 18:39:46.084] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=34.91922 residual=0
+[2026-11-28 18:39:46.084] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-28 18:39:46.084] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF002F87 hp=300 scale=0.75 position=(1271.2433,-101.99206,337.17548)
+[2026-11-28 18:39:46.887] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-28 18:39:49.914] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:39:51.568] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:39:51.568] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=0
+[2026-11-28 18:39:51.568] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-28 18:39:51.568] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-28 18:39:51.593] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=false
+[2026-11-28 18:39:51.818] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:39:51.818] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:39:51.818] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0027DC actor=FF004793 turretPtr=0x146a8970f40 actorPtr=0x14770f3dc00
+[2026-11-28 18:39:52.853] [TTTD] [info] [plugin.cpp:425] FIRE_BEGIN turret=FF0027DC target=FF004793 smithing=16 enchanting=93 power=1 muzzle=(1303.5204,-144.31795,431.7515)
+[2026-11-28 18:39:52.853] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=1 ref=FF0047A7 kind=0 target=FF004793 plannedFlight=0.006968275 travelBudget=900 position=(1303.5204,-144.31795,431.7515)
+[2026-11-28 18:39:52.853] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:52.854] [TTTD] [info] [plugin.cpp:440] PROJECTILE_PROBE kind=0 ref=FF0047A7 base=FE4EE805 speed=25000.002 range=900 transparency=1 loaded3D=false
+[2026-11-28 18:39:52.854] [TTTD] [info] [plugin.cpp:447] FIRST_SHOT turret=FF0027DC target=FF004793 power=1 playerXP=519
+[2026-11-28 18:39:52.904] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0047A7 handle=0015E16D kind=0 age=0.0514452 life=0.025 rangeBefore=900 rangeAfter=900 moved=58.74081 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:52.904] [TTTD] [info] [plugin.cpp:66] PROJECTILE_MODEL kind=0 loaded=true culled=false transparency=1 model=TTTD\TTTD_Bullet.nif
+[2026-11-28 18:39:52.904] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=1 age=0.0514452 loaded=true life=0.025 distance=58.74081 range=900 position=(1303.5203,-144.31793,431.75146) flags=24058100
+[2026-11-28 18:39:52.904] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:52.904] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=0 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:39:52.904] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0514452 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:52.949] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=1 ref=FF0047A7 target=FF004793 point=(1383.1321,-250.0208,454.51495) age=0.0514452 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:52.949] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=1 age=0.0960532 contactRecorded=true everLoaded=true lastPosition=(1303.5203,-144.31793,431.75146) cause=UNDETERMINED
+[2026-11-28 18:39:53.024] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=2 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.0072808107 travelBudget=900 position=(1302.5568,-145.16235,431.4696)
+[2026-11-28 18:39:53.024] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:53.070] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E16F kind=0 age=0.0461908 life=0.0255 rangeBefore=900 rangeAfter=900 moved=35.597637 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:53.070] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=2 age=0.0461908 loaded=true life=0.0255 distance=35.597637 range=900 position=(1302.5566,-145.16234,431.46957) flags=24058100
+[2026-11-28 18:39:53.070] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:53.070] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=0 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:39:53.070] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0461908 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:53.116] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=2 ref=FF00480F target=FF004793 point=(1386.3347,-261.85077,455.73422) age=0.0461908 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:53.116] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=2 age=0.092821196 contactRecorded=true everLoaded=true lastPosition=(1302.5566,-145.16234,431.46957) cause=UNDETERMINED
+[2026-11-28 18:39:53.195] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=3 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.006455079 travelBudget=900 position=(1303.0609,-145.5972,429.56573)
+[2026-11-28 18:39:53.195] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:53.218] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E171 kind=0 age=0.0236594 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:53.218] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=3 age=0.0236594 loaded=true life=0 distance=0 range=900 position=(1303.0609,-145.5972,429.56573) flags=24058100
+[2026-11-28 18:39:53.218] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:53.218] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:53.218] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0236594 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:53.286] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=3 ref=FF00480F target=FF004793 point=(1382.4772,-254.20195,446.84644) age=0.0236594 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:53.286] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=3 age=0.090938695 contactRecorded=true everLoaded=true lastPosition=(1303.0609,-145.5972,429.56573) cause=UNDETERMINED
+[2026-11-28 18:39:53.286] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=1 age=0.43281978 contact=true hpBefore=300 hpAfter=270.25626 attribution=UNPROVEN
+[2026-11-28 18:39:53.371] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=4 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.0066945534 travelBudget=900 position=(1302.4791,-146.1225,429.2919)
+[2026-11-28 18:39:53.371] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:53.394] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E173 kind=0 age=0.0227775 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:53.394] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=4 age=0.0227775 loaded=true life=0 distance=0 range=900 position=(1302.4791,-146.1225,429.2919) flags=24058100
+[2026-11-28 18:39:53.394] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:53.394] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:53.394] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0227775 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:53.417] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=2 age=0.39372736 contact=true hpBefore=283.6407 hpAfter=270.0596 attribution=UNPROVEN
+[2026-11-28 18:39:53.458] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=4 ref=FF00480F target=FF004793 point=(1393.3114,-273.97128,448.85275) age=0.0462045 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:53.458] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=4 age=0.0866839 contactRecorded=true everLoaded=true lastPosition=(1302.4791,-146.1225,429.29187) cause=UNDETERMINED
+[2026-11-28 18:39:53.565] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=5 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.0081712315 travelBudget=900 position=(1300.3544,-147.82425,428.5458)
+[2026-11-28 18:39:53.565] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:53.587] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E175 kind=0 age=0.0221886 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:53.587] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=5 age=0.0221886 loaded=true life=0 distance=0 range=900 position=(1300.3544,-147.82425,428.5458) flags=24058100
+[2026-11-28 18:39:53.587] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=3 age=0.3925661 contact=true hpBefore=283.6407 hpAfter=261.37518 attribution=UNPROVEN
+[2026-11-28 18:39:53.587] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:53.587] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:53.587] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0221886 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:53.659] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=5 age=0.0940352 contactRecorded=false everLoaded=true lastPosition=(1300.3544,-147.82423,428.54578) cause=UNDETERMINED
+[2026-11-28 18:39:53.749] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=6 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.009337138 travelBudget=900 position=(1298.2289,-148.14656,431.09515)
+[2026-11-28 18:39:53.749] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:53.794] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E177 kind=0 age=0.0449437 life=0.022833332 rangeBefore=900 rangeAfter=900 moved=202.79634 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:53.794] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=6 age=0.0449437 loaded=true life=0.022833332 distance=202.79634 range=900 position=(1298.2288,-148.14655,431.09512) flags=24058100
+[2026-11-28 18:39:53.794] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=4 age=0.42276707 contact=true hpBefore=270.1221 hpAfter=260.8081 attribution=UNPROVEN
+[2026-11-28 18:39:53.794] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:53.794] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=0 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:39:53.794] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0449437 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:53.863] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=6 ref=FF00480F target=00021183 point=(1251.7375,-307.15298,482.026) age=0.0674688 intended=FF004793 intendedMatch=false
+[2026-11-28 18:39:53.863] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=6 age=0.1136866 contactRecorded=true everLoaded=true lastPosition=(1298.2288,-148.14655,431.09512) cause=UNDETERMINED
+[2026-11-28 18:39:53.927] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=7 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.00972809 travelBudget=900 position=(1297.6554,-148.17316,431.82825)
+[2026-11-28 18:39:53.927] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:53.949] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E179 kind=0 age=0.0221822 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:53.949] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=7 age=0.0221822 loaded=true life=0 distance=0 range=900 position=(1297.6554,-148.17316,431.82825) flags=24058100
+[2026-11-28 18:39:53.949] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:53.949] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:53.949] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0221822 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:53.989] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=5 age=0.42389026 contact=false hpBefore=261.4406 hpAfter=260.30893 attribution=UNPROVEN
+[2026-11-28 18:39:54.014] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=7 age=0.0874733 contactRecorded=false everLoaded=true lastPosition=(1297.6553,-148.17316,431.82822) cause=UNDETERMINED
+[2026-11-28 18:39:54.139] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=8 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.009959903 travelBudget=900 position=(1297.4076,-148.0285,432.49054)
+[2026-11-28 18:39:54.139] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:54.158] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E17B kind=0 age=0.0190252 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:54.158] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=8 age=0.0190252 loaded=true life=0 distance=0 range=900 position=(1297.4076,-148.0285,432.49054) flags=24058100
+[2026-11-28 18:39:54.158] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:54.158] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:54.158] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0190252 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:54.200] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=6 age=0.4512549 contact=true hpBefore=260.92352 hpAfter=259.80392 attribution=UNPROVEN
+[2026-11-28 18:39:54.222] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=8 age=0.0836991 contactRecorded=false everLoaded=true lastPosition=(1297.4076,-148.02849,432.4905) cause=UNDETERMINED
+[2026-11-28 18:39:54.333] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=7 age=0.4063067 contact=false hpBefore=260.47226 hpAfter=259.46475 attribution=UNPROVEN
+[2026-11-28 18:39:54.333] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=9 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.01011073 travelBudget=900 position=(1296.5194,-147.30428,435.08685)
+[2026-11-28 18:39:54.334] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:54.354] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E17D kind=0 age=0.0211613 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:54.354] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=9 age=0.0211613 loaded=true life=0 distance=0 range=900 position=(1296.5194,-147.30428,435.08685) flags=24058100
+[2026-11-28 18:39:54.354] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:54.355] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:54.355] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0211613 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:54.422] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=9 age=0.088890806 contactRecorded=false everLoaded=true lastPosition=(1296.5194,-147.30426,435.08682) cause=UNDETERMINED
+[2026-11-28 18:39:54.533] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=8 age=0.39468148 contact=false hpBefore=259.97894 hpAfter=258.9635 attribution=UNPROVEN
+[2026-11-28 18:39:54.533] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=10 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.010117812 travelBudget=900 position=(1296.1993,-147.65129,434.74503)
+[2026-11-28 18:39:54.534] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:54.559] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E17F kind=0 age=0.0261857 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:54.559] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=10 age=0.0261857 loaded=true life=0 distance=0 range=900 position=(1296.1993,-147.65129,434.74503) flags=24058100
+[2026-11-28 18:39:54.559] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:54.560] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:54.560] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0261857 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:54.588] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=6 friendlyProjectilesSkipped=0
+[2026-11-28 18:39:54.636] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=10 age=0.1023562 contactRecorded=false everLoaded=true lastPosition=(1296.1992,-147.65129,434.74503) cause=UNDETERMINED
+[2026-11-28 18:39:54.731] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=9 age=0.39733553 contact=false hpBefore=259.46475 hpAfter=258.491 attribution=UNPROVEN
+[2026-11-28 18:39:54.731] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=11 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.010127098 travelBudget=900 position=(1296.6628,-148.42752,432.5279)
+[2026-11-28 18:39:54.731] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:54.752] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E181 kind=0 age=0.0216301 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:54.752] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=11 age=0.0216301 loaded=true life=0 distance=0 range=900 position=(1296.6628,-148.42752,432.5279) flags=24058100
+[2026-11-28 18:39:54.752] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:54.752] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:54.752] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0216301 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:54.834] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=11 ref=FF00480F target=FF004793 point=(1414.989,-341.94418,526.3407) age=0.0686011 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:54.834] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=11 age=0.1038739 contactRecorded=true everLoaded=true lastPosition=(1296.6627,-148.42752,432.5279) cause=UNDETERMINED
+[2026-11-28 18:39:54.899] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=12 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.010218242 travelBudget=900 position=(1296.3802,-148.84004,431.92233)
+[2026-11-28 18:39:54.899] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:54.922] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E183 kind=0 age=0.0233172 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:54.922] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=12 age=0.0233172 loaded=true life=0 distance=0 range=900 position=(1296.3802,-148.84004,431.92233) flags=24058100
+[2026-11-28 18:39:54.922] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:54.922] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:54.922] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0233172 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:54.966] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=10 age=0.4330676 contact=false hpBefore=258.9635 hpAfter=257.90472 attribution=UNPROVEN
+[2026-11-28 18:39:54.992] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=12 ref=FF00480F target=00021183 point=(1246.6152,-292.22742,484.82538) age=0.0676354 intended=FF004793 intendedMatch=false
+[2026-11-28 18:39:54.992] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=12 age=0.0932376 contactRecorded=true everLoaded=true lastPosition=(1296.3801,-148.84004,431.9223) cause=UNDETERMINED
+[2026-11-28 18:39:55.091] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=13 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.0116822915 travelBudget=900 position=(1293.992,-148.03287,436.2573)
+[2026-11-28 18:39:55.091] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:55.117] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E185 kind=0 age=0.0266463 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:55.118] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=13 age=0.0266463 loaded=true life=0 distance=0 range=900 position=(1293.992,-148.03287,436.2573) flags=24058100
+[2026-11-28 18:39:55.118] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:55.118] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:55.118] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0266463 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:55.168] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=13 ref=FF00480F target=FF004793 point=(1413.0107,-388.59125,511.64432) age=0.0266463 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:55.168] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=13 age=0.0769417 contactRecorded=true everLoaded=true lastPosition=(1293.992,-148.03287,436.2573) cause=UNDETERMINED
+[2026-11-28 18:39:55.168] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=11 age=0.43721697 contact=true hpBefore=258.491 hpAfter=257.44055 attribution=UNPROVEN
+[2026-11-28 18:39:55.302] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=12 age=0.4033987 contact=true hpBefore=258.07892 hpAfter=257.07806 attribution=UNPROVEN
+[2026-11-28 18:39:55.302] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=14 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.013492051 travelBudget=900 position=(1291.9386,-149.44618,435.34573)
+[2026-11-28 18:39:55.302] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:55.324] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E187 kind=0 age=0.0217803 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:55.324] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=14 age=0.0217803 loaded=true life=0 distance=0 range=900 position=(1291.9386,-149.44618,435.34573) flags=24058100
+[2026-11-28 18:39:55.324] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:55.324] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:55.324] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0217803 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:55.379] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=14 ref=FF00480F target=FF004793 point=(1414.891,-430.69284,517.3752) age=0.0217803 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:55.379] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=14 age=0.0767112 contactRecorded=true everLoaded=true lastPosition=(1291.9386,-149.44618,435.34573) cause=UNDETERMINED
+[2026-11-28 18:39:55.487] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=13 age=0.39596242 contact=true hpBefore=257.61682 hpAfter=243.09029 attribution=UNPROVEN
+[2026-11-28 18:39:55.487] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=15 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.014879293 travelBudget=900 position=(1290.2589,-149.80916,436.03098)
+[2026-11-28 18:39:55.487] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:55.534] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E189 kind=0 age=0.0475875 life=0.023166666 rangeBefore=900 rangeAfter=900 moved=215.312 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:55.534] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=15 age=0.0475875 loaded=true life=0.023166666 distance=215.312 range=900 position=(1290.2589,-149.80914,436.03098) flags=24058100
+[2026-11-28 18:39:55.535] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:55.535] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=0 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:39:55.535] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0475875 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:55.568] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=15 ref=FF00480F target=FF004793 point=(1416.1869,-465.6301,532.37573) age=0.0475875 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:55.568] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=15 age=0.0813552 contactRecorded=true everLoaded=true lastPosition=(1290.2589,-149.80914,436.03098) cause=UNDETERMINED
+[2026-11-28 18:39:55.669] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=16 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.015519452 travelBudget=900 position=(1289.6244,-150.16954,435.80142)
+[2026-11-28 18:39:55.669] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:55.688] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E18B kind=0 age=0.0190085 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:55.688] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=16 age=0.0190085 loaded=true life=0 distance=0 range=900 position=(1289.6244,-150.16954,435.80142) flags=24058100
+[2026-11-28 18:39:55.688] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=14 age=0.3857658 contact=true hpBefore=257.07806 hpAfter=242.37654 attribution=UNPROVEN
+[2026-11-28 18:39:55.688] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:55.688] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:55.688] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0190085 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:55.750] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=16 ref=FF00480F target=FF004793 point=(1415.8685,-480.3387,534.6399) age=0.0190085 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:55.750] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=16 age=0.0814485 contactRecorded=true everLoaded=true lastPosition=(1289.6244,-150.16954,435.80142) cause=UNDETERMINED
+[2026-11-28 18:39:55.839] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=17 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.016357604 travelBudget=900 position=(1288.7285,-150.04956,436.71118)
+[2026-11-28 18:39:55.839] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:55.859] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E18D kind=0 age=0.0209004 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:55.859] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=17 age=0.0209004 loaded=true life=0 distance=0 range=900 position=(1288.7285,-150.04956,436.71118) flags=24058100
+[2026-11-28 18:39:55.859] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:55.859] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:55.859] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0209004 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:55.884] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=15 age=0.397311 contact=true hpBefore=243.09029 hpAfter=241.63278 attribution=UNPROVEN
+[2026-11-28 18:39:55.919] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=17 ref=FF00480F target=FF004793 point=(1417.3293,-502.56415,549.2503) age=0.0457047 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:55.919] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=17 age=0.080164805 contactRecorded=true everLoaded=true lastPosition=(1288.7284,-150.04956,436.71118) cause=UNDETERMINED
+[2026-11-28 18:39:56.034] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=18 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.017106699 travelBudget=900 position=(1287.7498,-150.58063,436.3391)
+[2026-11-28 18:39:56.034] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:56.055] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E18F kind=0 age=0.0213026 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:56.055] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=18 age=0.0213026 loaded=true life=0 distance=0 range=900 position=(1287.7498,-150.58063,436.3391) flags=24058100
+[2026-11-28 18:39:56.055] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=16 age=0.3859979 contact=true hpBefore=242.47154 hpAfter=227.44713 attribution=UNPROVEN
+[2026-11-28 18:39:56.055] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:56.055] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:56.055] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0213026 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:56.113] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=18 ref=FF00480F target=FF004793 point=(1416.081,-527.2186,552.98096) age=0.0213026 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:56.113] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=18 age=0.0799741 contactRecorded=true everLoaded=true lastPosition=(1287.7498,-150.58063,436.3391) cause=UNDETERMINED
+[2026-11-28 18:39:56.236] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=17 age=0.397548 contact=true hpBefore=241.80655 hpAfter=226.61131 attribution=UNPROVEN
+[2026-11-28 18:39:56.237] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=19 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.01763135 travelBudget=900 position=(1287.3191,-150.84242,436.09982)
+[2026-11-28 18:39:56.237] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:56.260] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E191 kind=0 age=0.0241541 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:56.260] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=19 age=0.0241541 loaded=true life=0 distance=0 range=900 position=(1287.3191,-150.84242,436.09982) flags=24058100
+[2026-11-28 18:39:56.260] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:56.261] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:56.261] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0241541 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:56.320] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=19 ref=FF00480F target=FF004793 point=(1414.5012,-536.32935,553.2779) age=0.0500929 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:56.320] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=19 age=0.0836806 contactRecorded=true everLoaded=true lastPosition=(1287.319,-150.84242,436.09982) cause=UNDETERMINED
+[2026-11-28 18:39:56.440] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=18 age=0.4062501 contact=true hpBefore=227.56462 hpAfter=216.893 attribution=UNPROVEN
+[2026-11-28 18:39:56.440] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=20 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.018327987 travelBudget=900 position=(1286.8192,-151.31909,435.44135)
+[2026-11-28 18:39:56.440] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:56.463] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E193 kind=0 age=0.023707 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:56.464] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=20 age=0.023707 loaded=true life=0 distance=0 range=900 position=(1286.8192,-151.31909,435.44135) flags=24058100
+[2026-11-28 18:39:56.464] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:56.464] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:56.464] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.023707 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:56.522] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=20 ref=FF00480F target=FF004793 point=(1415.6968,-558.7501,553.30316) age=0.047942102 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:56.523] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=20 age=0.0827378 contactRecorded=true everLoaded=true lastPosition=(1286.8192,-151.31909,435.44135) cause=UNDETERMINED
+[2026-11-28 18:39:56.617] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=21 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.019410918 travelBudget=900 position=(1286.01,-151.81308,434.9086)
+[2026-11-28 18:39:56.617] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:56.664] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E195 kind=0 age=0.0470557 life=0.024833335 rangeBefore=900 rangeAfter=900 moved=191.03313 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:56.664] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=21 age=0.0470557 loaded=true life=0.024833335 distance=191.03313 range=900 position=(1286.0099,-151.81306,434.90857) flags=24058100
+[2026-11-28 18:39:56.664] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=19 age=0.4283598 contact=true hpBefore=226.61131 hpAfter=210.34909 attribution=UNPROVEN
+[2026-11-28 18:39:56.664] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:56.665] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=0 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:39:56.665] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0470557 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:56.699] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=21 ref=FF00480F target=FF004793 point=(1415.8254,-588.8029,556.10693) age=0.0470557 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:56.699] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=21 age=0.0818328 contactRecorded=true everLoaded=true lastPosition=(1286.0099,-151.81306,434.90857) cause=UNDETERMINED
+[2026-11-28 18:39:56.797] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=22 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.020252468 travelBudget=900 position=(1285.5447,-152.18387,434.38266)
+[2026-11-28 18:39:56.797] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:56.818] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E197 kind=0 age=0.0218287 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:56.818] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=22 age=0.0218287 loaded=true life=0 distance=0 range=900 position=(1285.5447,-152.18387,434.38266) flags=24058100
+[2026-11-28 18:39:56.818] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:56.818] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:56.818] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0218287 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:56.876] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=22 ref=FF00480F target=FF004793 point=(1416.4791,-610.7633,556.3966) age=0.0218287 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:56.876] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=22 age=0.0798578 contactRecorded=true everLoaded=true lastPosition=(1285.5447,-152.18387,434.38266) cause=UNDETERMINED
+[2026-11-28 18:39:56.876] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=20 age=0.43647563 contact=true hpBefore=216.893 hpAfter=201.07257 attribution=UNPROVEN
+[2026-11-28 18:39:56.968] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=23 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.021919766 travelBudget=900 position=(1284.8026,-152.95644,433.0437)
+[2026-11-28 18:39:56.968] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:56.987] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E199 kind=0 age=0.0190268 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:56.987] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=23 age=0.0190268 loaded=true life=0 distance=0 range=900 position=(1284.8026,-152.95644,433.0437) flags=24058100
+[2026-11-28 18:39:56.987] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:56.987] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:56.987] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0190268 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:57.041] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=23 ref=FF00480F target=FF004793 point=(1418.2183,-652.8927,552.20795) age=0.0190268 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:57.041] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=23 age=0.0738615 contactRecorded=true everLoaded=true lastPosition=(1284.8026,-152.95644,433.0437) cause=UNDETERMINED
+[2026-11-28 18:39:57.041] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=21 age=0.42416668 contact=true hpBefore=210.59824 hpAfter=200.20926 attribution=UNPROVEN
+[2026-11-28 18:39:57.138] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=24 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.023154145 travelBudget=900 position=(1284.141,-153.35638,432.47266)
+[2026-11-28 18:39:57.138] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:57.158] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E19B kind=0 age=0.0198214 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:57.158] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=24 age=0.0198214 loaded=true life=0 distance=0 range=900 position=(1284.141,-153.35638,432.47266) flags=24058100
+[2026-11-28 18:39:57.158] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:57.158] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:57.158] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0198214 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:57.215] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=24 ref=FF00480F target=FF004793 point=(1416.945,-680.8155,551.96985) age=0.0198214 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:57.215] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=24 age=0.0769467 contactRecorded=true everLoaded=true lastPosition=(1284.141,-153.35638,432.47266) cause=UNDETERMINED
+[2026-11-28 18:39:57.215] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=22 age=0.4186253 contact=true hpBefore=201.4284 hpAfter=199.39514 attribution=UNPROVEN
+[2026-11-28 18:39:57.324] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=25 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.024363372 travelBudget=900 position=(1283.4297,-153.69615,432.04343)
+[2026-11-28 18:39:57.324] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:57.349] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E19D kind=0 age=0.0248223 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:57.349] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=25 age=0.0248223 loaded=true life=0 distance=0 range=900 position=(1283.4297,-153.69615,432.04343) flags=24058100
+[2026-11-28 18:39:57.349] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=23 age=0.3813316 contact=true hpBefore=200.57257 hpAfter=198.67682 attribution=UNPROVEN
+[2026-11-28 18:39:57.349] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:57.349] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:57.349] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0248223 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:57.442] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=25 age=0.1180335 contactRecorded=false everLoaded=true lastPosition=(1411.6155,-697.12024,550.8263) cause=UNDETERMINED
+[2026-11-28 18:39:57.535] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=24 age=0.3969176 contact=true hpBefore=199.7443 hpAfter=197.77185 attribution=UNPROVEN
+[2026-11-28 18:39:57.535] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=26 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.024993347 travelBudget=900 position=(1283.0914,-153.89566,431.72403)
+[2026-11-28 18:39:57.535] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:57.556] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E19F kind=0 age=0.0205986 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:57.556] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=26 age=0.0205986 loaded=true life=0 distance=0 range=900 position=(1283.0914,-153.89566,431.72403) flags=24058100
+[2026-11-28 18:39:57.556] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:57.556] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:57.556] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0205986 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:57.556] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:39:57.610] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=6 friendlyProjectilesSkipped=0
+[2026-11-28 18:39:57.632] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=26 age=0.0972379 contactRecorded=false everLoaded=true lastPosition=(1412.9868,-722.75116,552.339) cause=UNDETERMINED
+[2026-11-28 18:39:57.663] [TTTD] [info] [selection_wheel.inl:77] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:39:57.838] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:39:58.553] [TTTD] [info] [selection_wheel.inl:53] WHEEL_SELECT kind=1 projectile=FE4EE815
+[2026-11-28 18:39:58.588] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:39:58.589] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=1
+[2026-11-28 18:39:58.589] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=1 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-28 18:39:58.589] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=27 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.025140142 travelBudget=900 position=(1282.892,-153.68468,432.394)
+[2026-11-28 18:39:58.589] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:58.633] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E1A1 kind=0 age=0.0449915 life=0.018000001 rangeBefore=900 rangeAfter=900 moved=195.06439 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:58.634] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=27 age=0.0449915 loaded=true life=0.018000001 distance=195.06439 range=900 position=(1282.892,-153.68468,432.39398) flags=24058100
+[2026-11-28 18:39:58.634] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=25 age=0.45631698 contact=false hpBefore=198.79181 hpAfter=196.78354 attribution=UNPROVEN
+[2026-11-28 18:39:58.634] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:58.634] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=0 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:39:58.634] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0449915 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:58.634] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=1 has3D=true
+[2026-11-28 18:39:58.641] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=1 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:39:58.641] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=1 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:39:58.642] [TTTD] [info] [plugin.cpp:317] TICK_COST milliseconds=8.062
+[2026-11-28 18:39:58.695] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=27 ref=FF00480F target=FF004793 point=(1414.0508,-734.32794,562.75867) age=0.068152204 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:58.695] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=27 age=0.106442705 contactRecorded=true everLoaded=true lastPosition=(1382.2023,-594.3428,531.7122) cause=UNDETERMINED
+[2026-11-28 18:39:58.807] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=26 age=0.4185089 contact=false hpBefore=197.77185 hpAfter=196.08688 attribution=UNPROVEN
+[2026-11-28 18:39:58.807] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=28 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.025701452 travelBudget=900 position=(1282.3887,-153.88412,432.16467)
+[2026-11-28 18:39:58.807] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:58.830] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E1A3 kind=0 age=0.0237847 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:58.830] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=28 age=0.0237847 loaded=true life=0 distance=0 range=900 position=(1282.3887,-153.88412,432.16467) flags=24058100
+[2026-11-28 18:39:58.830] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:58.831] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:58.831] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0237847 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:58.937] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=28 ref=FF00480F target=FF004793 point=(1412.0833,-755.94244,564.5832) age=0.0825968 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:58.937] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=28 age=0.1307074 contactRecorded=true everLoaded=true lastPosition=(1282.3887,-153.88411,432.16464) cause=UNDETERMINED
+[2026-11-28 18:39:58.991] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=29 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.026177615 travelBudget=900 position=(1282.0918,-153.7514,432.66766)
+[2026-11-28 18:39:58.991] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:59.017] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E1A5 kind=0 age=0.0260093 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:59.017] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=29 age=0.0260093 loaded=true life=0 distance=0 range=900 position=(1282.0918,-153.7514,432.66766) flags=24058100
+[2026-11-28 18:39:59.017] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=27 age=0.4284722 contact=true hpBefore=196.94186 hpAfter=195.08688 attribution=UNPROVEN
+[2026-11-28 18:39:59.017] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:59.017] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:59.017] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0260093 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:59.076] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=29 ref=FF00480F target=FF004793 point=(1410.305,-763.7692,572.93463) age=0.0260093 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:59.076] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=29 age=0.0851241 contactRecorded=true everLoaded=true lastPosition=(1282.0918,-153.7514,432.66766) cause=UNDETERMINED
+[2026-11-28 18:39:59.203] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=30 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.026977988 travelBudget=900 position=(1281.8313,-153.93712,432.33002)
+[2026-11-28 18:39:59.204] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:59.225] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E1A7 kind=0 age=0.0215909 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:59.225] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=30 age=0.0215909 loaded=true life=0 distance=0 range=900 position=(1281.8313,-153.93712,432.33002) flags=24058100
+[2026-11-28 18:39:59.225] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:59.225] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:59.225] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0215909 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:59.252] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=28 age=0.44574296 contact=true hpBefore=196.08688 hpAfter=193.86105 attribution=UNPROVEN
+[2026-11-28 18:39:59.300] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=30 ref=FF00480F target=FF004793 point=(1410.3135,-782.3403,572.745) age=0.0491303 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:59.300] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=30 age=0.09682959 contactRecorded=true everLoaded=true lastPosition=(1281.8313,-153.93712,432.33002) cause=UNDETERMINED
+[2026-11-28 18:39:59.413] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=29 age=0.42178372 contact=true hpBefore=195.22604 hpAfter=184.48357 attribution=UNPROVEN
+[2026-11-28 18:39:59.413] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=31 ref=FF00480F kind=0 target=FF004793 plannedFlight=0.027243745 travelBudget=900 position=(1281.6499,-153.9708,432.33774)
+[2026-11-28 18:39:59.413] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:59.441] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00480F handle=0015E1A9 kind=0 age=0.0281069 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:59.441] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=31 age=0.0281069 loaded=true life=0 distance=0 range=900 position=(1281.6499,-153.9708,432.33774) flags=24058100
+[2026-11-28 18:39:59.441] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:59.441] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:59.441] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0281069 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:59.514] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=31 ref=FF00480F target=FF004793 point=(1408.1699,-784.33044,573.1916) age=0.053424902 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:59.514] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=31 age=0.1009393 contactRecorded=true everLoaded=true lastPosition=(1281.6499,-153.9708,432.3377) cause=UNDETERMINED
+[2026-11-28 18:39:59.592] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=32 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.027650427 travelBudget=900 position=(1281.3213,-154.31448,431.59937)
+[2026-11-28 18:39:59.592] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:59.623] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1AF kind=0 age=0.0311638 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:59.623] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=32 age=0.0311638 loaded=true life=0 distance=0 range=900 position=(1281.3213,-154.31448,431.59937) flags=24058100
+[2026-11-28 18:39:59.623] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=30 age=0.4194442 contact=true hpBefore=194.12854 hpAfter=183.47273 attribution=UNPROVEN
+[2026-11-28 18:39:59.623] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:59.623] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:59.623] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0311638 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:59.683] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=32 ref=FF004821 target=FF004793 point=(1406.744,-800.1364,566.3878) age=0.0311638 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:59.683] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=32 age=0.091687 contactRecorded=true everLoaded=true lastPosition=(1281.3213,-154.31448,431.59937) cause=UNDETERMINED
+[2026-11-28 18:39:59.721] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF00480F base=FE4EE815 target=00021183 actor=false point=(1440.8925,-315.1412,393.81943) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:39:59.721] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=1 accepted=true handle=0015E1AD reason=OK point=(1440.8925,-315.1412,393.81943)
+[2026-11-28 18:39:59.731] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00480F queued=true
+[2026-11-28 18:39:59.731] [TTTD] [info] [plugin.cpp:279] DEPLOYED kind=1 ref=FF00480F point=(1440.8925,-315.1412,393.81943)
+[2026-11-28 18:39:59.763] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=33 ref=FF004824 kind=0 target=FF004793 plannedFlight=0.028133653 travelBudget=900 position=(1281.2318,-154.1939,431.96793)
+[2026-11-28 18:39:59.763] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:59.763] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF00480F actor=FF004793 turretPtr=0x14794c8f420 actorPtr=0x14770f3dc00
+[2026-11-28 18:39:59.798] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004824 handle=0015E1B7 kind=0 age=0.0349434 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:59.798] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=33 age=0.0349434 loaded=true life=0 distance=0 range=900 position=(1281.2318,-154.1939,431.96793) flags=24058100
+[2026-11-28 18:39:59.798] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:59.798] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:59.798] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0349434 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:59.798] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF00480F returnStatus=DISCARDED
+[2026-11-28 18:39:59.831] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=31 age=0.41855654 contact=true hpBefore=184.48357 hpAfter=182.47774 attribution=UNPROVEN
+[2026-11-28 18:39:59.832] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-28 18:39:59.832] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=25 wait=0.0334787 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-28 18:39:59.832] [TTTD] [info] [engine_art_vfx.inl:128] FLAME_MASTER_ATTACHMENT_POSE slot=25 span=900 owner=FF00480F persistentLease=true
+[2026-11-28 18:39:59.879] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=33 ref=FF004824 target=FF004793 point=(1406.1544,-804.5688,572.4463) age=0.0684221 intended=FF004793 intendedMatch=true
+[2026-11-28 18:39:59.879] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=33 age=0.1161733 contactRecorded=true everLoaded=true lastPosition=(1281.2318,-154.19388,431.9679) cause=UNDETERMINED
+[2026-11-28 18:39:59.933] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=34 ref=FF00482B kind=0 target=FF004793 plannedFlight=0.028502231 travelBudget=900 position=(1281.4619,-153.80812,432.84796)
+[2026-11-28 18:39:59.933] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:39:59.964] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00482B handle=0015E1BE kind=0 age=0.0308902 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:39:59.964] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=34 age=0.0308902 loaded=true life=0 distance=0 range=900 position=(1281.4619,-153.80812,432.84796) flags=24058100
+[2026-11-28 18:39:59.964] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:39:59.964] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:39:59.964] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0308902 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:39:59.965] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF004826 visual=FF00480F
+[2026-11-28 18:39:59.993] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=32 age=0.4015581 contact=true hpBefore=183.61607 hpAfter=181.69188 attribution=UNPROVEN
+[2026-11-28 18:39:59.993] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF004826 drift=14.820343 residual=0
+[2026-11-28 18:39:59.993] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-28 18:39:59.993] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF004826 hp=1200 scale=0.75 position=(1440.8925,-315.1412,393.81943)
+[2026-11-28 18:40:00.027] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=34 ref=FF00482B target=FF004793 point=(1412.5972,-819.6652,588.7626) age=0.0603032 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:00.027] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=34 age=0.0942166 contactRecorded=true everLoaded=true lastPosition=(1281.4619,-153.8081,432.84793) cause=UNDETERMINED
+[2026-11-28 18:40:00.027] [TTTD] [info] [plugin.cpp:425] FIRE_BEGIN turret=FF00480F target=FF004793 smithing=16 enchanting=93 power=1 muzzle=(1438.2301,-377.92825,483.74805)
+[2026-11-28 18:40:00.027] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.2640402 damageRange=900
+[2026-11-28 18:40:00.028] [TTTD] [info] [plugin.cpp:447] FIRST_SHOT turret=FF00480F target=FF004793 power=1 playerXP=519
+[2026-11-28 18:40:00.107] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=35 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.029442769 travelBudget=900 position=(1281.7616,-153.72371,432.90924)
+[2026-11-28 18:40:00.108] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:00.137] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1C4 kind=0 age=0.0295277 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:00.137] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=35 age=0.0295277 loaded=true life=0 distance=0 range=900 position=(1281.7616,-153.72371,432.90924) flags=24058100
+[2026-11-28 18:40:00.137] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:00.137] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:00.137] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0295277 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:00.215] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=35 ref=FF004821 target=FF004793 point=(1421.2202,-840.82684,595.1097) age=0.0596041 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:00.215] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=35 age=0.1080342 contactRecorded=true everLoaded=true lastPosition=(1281.7615,-153.7237,432.9092) cause=UNDETERMINED
+[2026-11-28 18:40:00.215] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=33 age=0.45239055 contact=true hpBefore=182.75856 hpAfter=178.2598 attribution=UNPROVEN
+[2026-11-28 18:40:00.272] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:00.305] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=36 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.030450864 travelBudget=900 position=(1281.7931,-153.47745,433.49988)
+[2026-11-28 18:40:00.305] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:00.338] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1C7 kind=0 age=0.0327079 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:00.338] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=36 age=0.0327079 loaded=true life=0 distance=0 range=900 position=(1281.7931,-153.47745,433.49988) flags=24058100
+[2026-11-28 18:40:00.338] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=34 age=0.40491018 contact=true hpBefore=182.01274 hpAfter=175.2894 attribution=UNPROVEN
+[2026-11-28 18:40:00.338] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:00.338] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:00.338] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0327079 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:00.414] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=36 ref=FF004821 target=FF004793 point=(1426.0978,-859.81854,608.9984) age=0.0669048 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:00.414] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=36 age=0.1086304 contactRecorded=true everLoaded=true lastPosition=(1281.793,-153.47745,433.49985) cause=UNDETERMINED
+[2026-11-28 18:40:00.482] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=37 ref=FF00482B kind=0 target=FF004793 plannedFlight=0.031003423 travelBudget=900 position=(1281.8695,-153.26047,433.981)
+[2026-11-28 18:40:00.482] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:00.510] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00482B handle=0015E1CD kind=0 age=0.0286856 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:00.511] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=37 age=0.0286856 loaded=true life=0 distance=0 range=900 position=(1281.8695,-153.26047,433.981) flags=24058100
+[2026-11-28 18:40:00.511] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:00.511] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:00.511] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0286856 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:00.543] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=35 age=0.43593228 contact=true hpBefore=178.69647 hpAfter=174.29442 attribution=UNPROVEN
+[2026-11-28 18:40:00.591] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=37 ref=FF00482B target=FF004793 point=(1429.6704,-866.347,618.45416) age=0.0614395 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:00.591] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=37 age=0.1096358 contactRecorded=true everLoaded=true lastPosition=(1281.8695,-153.26047,433.981) cause=UNDETERMINED
+[2026-11-28 18:40:00.651] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=38 ref=FF004839 kind=0 target=FF004793 plannedFlight=0.031453717 travelBudget=900 position=(1281.9938,-153.11096,434.27023)
+[2026-11-28 18:40:00.651] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:00.675] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004839 handle=0015E1D2 kind=0 age=0.0244454 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:00.675] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=38 age=0.0244454 loaded=true life=0 distance=0 range=900 position=(1281.9938,-153.11096,434.27023) flags=24058100
+[2026-11-28 18:40:00.675] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=false delay=0.40366977
+[2026-11-28 18:40:00.676] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:00.676] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:00.676] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0244454 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:00.749] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=38 ref=FF004839 target=FF004793 point=(1434.8556,-882.1335,627.5533) age=0.061671298 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:00.749] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=38 age=0.0980103 contactRecorded=true everLoaded=true lastPosition=(1281.9938,-153.11095,434.2702) cause=UNDETERMINED
+[2026-11-28 18:40:00.749] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=36 age=0.44392586 contact=true hpBefore=177.79646 hpAfter=157.31769 attribution=UNPROVEN
+[2026-11-28 18:40:00.822] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=39 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.03208955 travelBudget=900 position=(1282.003,-152.95587,434.62228)
+[2026-11-28 18:40:00.822] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:00.870] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1D5 kind=0 age=0.0484337 life=0.027500004 rangeBefore=900 rangeAfter=900 moved=155.02544 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:00.870] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=39 age=0.0484337 loaded=true life=0.027500004 distance=155.02544 range=900 position=(1282.0029,-152.95586,434.62225) flags=24058100
+[2026-11-28 18:40:00.870] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:00.870] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=0 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:40:00.870] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0484337 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:00.895] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=37 age=0.4133414 contact=true hpBefore=174.63275 hpAfter=153.8237 attribution=UNPROVEN
+[2026-11-28 18:40:00.920] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=39 age=0.098551296 contactRecorded=false everLoaded=true lastPosition=(1415.8553,-787.01697,608.0218) cause=UNDETERMINED
+[2026-11-28 18:40:00.990] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=40 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.032028854 travelBudget=900 position=(1282.038,-152.9471,434.62546)
+[2026-11-28 18:40:00.990] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:01.023] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1D7 kind=0 age=0.0337066 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:01.023] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=40 age=0.0337066 loaded=true life=0 distance=0 range=900 position=(1282.038,-152.9471,434.62546) flags=24058100
+[2026-11-28 18:40:01.023] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:01.023] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:01.023] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0337066 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:01.054] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=38 age=0.40307772 contact=true hpBefore=157.95207 hpAfter=152.8904 attribution=UNPROVEN
+[2026-11-28 18:40:01.108] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=40 age=0.1185408 contactRecorded=false everLoaded=true lastPosition=(1282.038,-152.9471,434.62543) cause=UNDETERMINED
+[2026-11-28 18:40:01.164] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=41 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.032046013 travelBudget=900 position=(1282.0472,-152.85959,434.81927)
+[2026-11-28 18:40:01.164] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:01.192] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1DA kind=0 age=0.0282669 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:01.192] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=41 age=0.0282669 loaded=true life=0 distance=0 range=900 position=(1282.0472,-152.85959,434.81927) flags=24058100
+[2026-11-28 18:40:01.192] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:01.192] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:01.192] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0282669 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:01.247] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=39 age=0.4248807 contact=false hpBefore=156.71352 hpAfter=149.36513 attribution=UNPROVEN
+[2026-11-28 18:40:01.275] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=41 age=0.1111375 contactRecorded=false everLoaded=true lastPosition=(1421.5464,-809.7137,617.2103) cause=UNDETERMINED
+[2026-11-28 18:40:01.378] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=42 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.03219677 travelBudget=900 position=(1282.257,-152.8146,434.81927)
+[2026-11-28 18:40:01.378] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:01.401] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1DC kind=0 age=0.0224957 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:01.401] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=42 age=0.0224957 loaded=true life=0 distance=0 range=900 position=(1282.257,-152.8146,434.81927) flags=24058100
+[2026-11-28 18:40:01.401] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:01.401] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:01.401] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0224957 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:01.428] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=40 age=0.43914852 contact=false hpBefore=153.19244 hpAfter=145.8243 attribution=UNPROVEN
+[2026-11-28 18:40:01.489] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=42 age=0.1105264 contactRecorded=false everLoaded=true lastPosition=(1417.6503,-777.63293,608.5341) cause=UNDETERMINED
+[2026-11-28 18:40:01.489] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=8 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:01.570] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=43 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.032102767 travelBudget=900 position=(1282.9908,-152.55508,435.03113)
+[2026-11-28 18:40:01.571] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:01.598] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1DE kind=0 age=0.0276278 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:01.598] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=43 age=0.0276278 loaded=true life=0 distance=0 range=900 position=(1282.9908,-152.55508,435.03113) flags=24058100
+[2026-11-28 18:40:01.598] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=41 age=0.4342207 contact=false hpBefore=149.88599 hpAfter=144.81592 attribution=UNPROVEN
+[2026-11-28 18:40:01.598] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:01.598] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:01.598] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0276278 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:01.682] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=43 ref=FF004821 target=FF004793 point=(1452.7362,-885.6827,642.2071) age=0.0531996 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:01.682] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=43 age=0.111922696 contactRecorded=true everLoaded=true lastPosition=(1282.9907,-152.55508,435.0311) cause=UNDETERMINED
+[2026-11-28 18:40:01.774] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=44 ref=FF00483E kind=0 target=FF004793 plannedFlight=0.032015234 travelBudget=900 position=(1283.0583,-152.66937,434.7404)
+[2026-11-28 18:40:01.775] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:01.797] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF00483E handle=0015E1E3 kind=0 age=0.022667 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:01.797] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=44 age=0.022667 loaded=true life=0 distance=0 range=900 position=(1283.0583,-152.66937,434.7404) flags=24058100
+[2026-11-28 18:40:01.797] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=42 age=0.41867298 contact=false hpBefore=148.51414 hpAfter=126.228134 attribution=UNPROVEN
+[2026-11-28 18:40:01.797] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:01.797] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:01.797] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.022667 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:01.884] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=44 ref=FF00483E target=FF004793 point=(1456.2721,-902.1904,642.06396) age=0.0705617 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:01.884] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=44 age=0.109979 contactRecorded=true everLoaded=true lastPosition=(1413.683,-712.85364,590.137) cause=UNDETERMINED
+[2026-11-28 18:40:01.958] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=45 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.03234668 travelBudget=900 position=(1282.0822,-152.85141,434.82095)
+[2026-11-28 18:40:01.958] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:01.988] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1E9 kind=0 age=0.029574 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:01.988] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=45 age=0.029574 loaded=true life=0 distance=0 range=900 position=(1282.0822,-152.85141,434.82095) flags=24058100
+[2026-11-28 18:40:01.988] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=43 age=0.4173408 contact=true hpBefore=144.98674 hpAfter=122.824844 attribution=UNPROVEN
+[2026-11-28 18:40:01.988] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:01.988] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:01.988] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.029574 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:02.056] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=45 age=0.0985016 contactRecorded=false everLoaded=true lastPosition=(1410.3934,-754.505,602.0201) cause=UNDETERMINED
+[2026-11-28 18:40:02.132] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=46 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.032982875 travelBudget=900 position=(1280.8157,-153.07748,434.88297)
+[2026-11-28 18:40:02.132] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:02.163] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E1EC kind=0 age=0.0308996 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:02.163] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=46 age=0.0308996 loaded=true life=0 distance=0 range=900 position=(1280.8157,-153.07748,434.88297) flags=24058100
+[2026-11-28 18:40:02.163] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:02.163] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:02.163] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0308996 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:02.210] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=44 age=0.43563646 contact=true hpBefore=126.38545 hpAfter=121.3967 attribution=UNPROVEN
+[2026-11-28 18:40:02.243] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=46 ref=FF004821 target=FF004793 point=(1424.8873,-922.8826,648.1434) age=0.077573895 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:02.244] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=46 age=0.111262396 contactRecorded=true everLoaded=true lastPosition=(1393.5024,-753.5441,601.77374) cause=UNDETERMINED
+[2026-11-28 18:40:02.342] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:02.364] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=45 age=0.4056605 contact=false hpBefore=125.328156 hpAfter=118.08299 attribution=UNPROVEN
+[2026-11-28 18:40:02.567] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=46 age=0.4352616 contact=true hpBefore=121.87483 hpAfter=114.48494 attribution=UNPROVEN
+[2026-11-28 18:40:02.745] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.40389153
+[2026-11-28 18:40:03.269] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF00480F returnStatus=DISCARDED
+[2026-11-28 18:40:03.296] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-28 18:40:03.296] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=25 wait=0.026439 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-28 18:40:03.296] [TTTD] [info] [engine_art_vfx.inl:128] FLAME_MASTER_ATTACHMENT_POSE slot=25 span=900 owner=FF00480F persistentLease=true
+[2026-11-28 18:40:03.545] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.2821148 damageRange=900
+[2026-11-28 18:40:04.503] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=9 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:05.966] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:06.323] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:40:06.340] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:40:06.370] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.40445042
+[2026-11-28 18:40:06.439] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:40:07.057] [TTTD] [info] [selection_wheel.inl:53] WHEEL_SELECT kind=2 projectile=FE4EE816
+[2026-11-28 18:40:07.071] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:40:07.071] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=2
+[2026-11-28 18:40:07.071] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=2 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-28 18:40:07.107] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=2 has3D=true
+[2026-11-28 18:40:07.113] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=2 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:40:07.113] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=2 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:40:07.475] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF00480F returnStatus=DISCARDED
+[2026-11-28 18:40:07.497] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-28 18:40:07.498] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=25 wait=0.0221694 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-28 18:40:07.498] [TTTD] [info] [engine_art_vfx.inl:128] FLAME_MASTER_ATTACHMENT_POSE slot=25 span=900 owner=FF00480F persistentLease=true
+[2026-11-28 18:40:07.736] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.2857076 damageRange=900
+[2026-11-28 18:40:08.216] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=23 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:08.871] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0027DC actor=FF004793 turretPtr=0x146a8970f40 actorPtr=0x14770f3dc00
+[2026-11-28 18:40:09.126] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=47 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.032294545 travelBudget=900 position=(1277.4551,-153.67062,434.70755)
+[2026-11-28 18:40:09.126] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:09.146] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E206 kind=0 age=0.0208389 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:09.146] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=47 age=0.0208389 loaded=true life=0 distance=0 range=900 position=(1277.4551,-153.67062,434.70755) flags=24058100
+[2026-11-28 18:40:09.146] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:09.146] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:09.146] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0208389 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:09.211] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=47 age=0.086158596 contactRecorded=false everLoaded=true lastPosition=(1339.3539,-668.9645,574.51874) cause=UNDETERMINED
+[2026-11-28 18:40:09.317] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=48 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.031041808 travelBudget=900 position=(1278.1821,-153.65668,434.52606)
+[2026-11-28 18:40:09.317] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:09.336] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E208 kind=0 age=0.0191681 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:09.336] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=48 age=0.0191681 loaded=true life=0 distance=0 range=900 position=(1278.1821,-153.65668,434.52606) flags=24058100
+[2026-11-28 18:40:09.336] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:09.336] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:09.336] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0191681 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:09.403] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=48 age=0.0863309 contactRecorded=false everLoaded=true lastPosition=(1345.1355,-652.5932,568.11816) cause=UNDETERMINED
+[2026-11-28 18:40:09.521] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=47 age=0.3961284 contact=false hpBefore=45.40622 hpAfter=42.569305 attribution=UNPROVEN
+[2026-11-28 18:40:09.522] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=49 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.029907728 travelBudget=900 position=(1278.6936,-153.84735,433.90924)
+[2026-11-28 18:40:09.522] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:09.546] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E20A kind=0 age=0.0246261 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=24999.998 speedAfter=24999.998 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:09.546] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=49 age=0.0246261 loaded=true life=0 distance=0 range=900 position=(1278.6936,-153.84735,433.90924) flags=24058100
+[2026-11-28 18:40:09.546] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:09.546] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:09.546] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0246261 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:09.630] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=49 ref=FF004821 target=FF004793 point=(1378.0944,-844.0524,609.3355) age=0.048574902 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:09.630] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=49 age=0.1089121 contactRecorded=true everLoaded=true lastPosition=(1278.6936,-153.84734,433.9092) cause=UNDETERMINED
+[2026-11-28 18:40:09.718] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=48 age=0.400839 contact=false hpBefore=45.16037 hpAfter=26.479065 attribution=UNPROVEN
+[2026-11-28 18:40:09.718] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=50 ref=FF0048CB kind=0 target=FF004793 plannedFlight=0.029906616 travelBudget=900 position=(1278.8423,-153.76248,434.06012)
+[2026-11-28 18:40:09.718] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:09.739] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048CB handle=0015E215 kind=0 age=0.0214158 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:09.739] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=50 age=0.0214158 loaded=true life=0 distance=0 range=900 position=(1278.8423,-153.76248,434.06012) flags=24058100
+[2026-11-28 18:40:09.739] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:09.739] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:09.739] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0214158 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:09.820] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=50 ref=FF0048CB target=FF004793 point=(1382.027,-854.7448,614.3578) age=0.069783196 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:09.820] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=50 age=0.102021895 contactRecorded=true everLoaded=true lastPosition=(1359.1617,-700.9875,575.28424) cause=UNDETERMINED
+[2026-11-28 18:40:09.918] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=51 ref=FF0048D5 kind=0 target=FF004793 plannedFlight=0.03114323 travelBudget=900 position=(1278.5546,-154.19057,433.11774)
+[2026-11-28 18:40:09.918] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:09.938] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048D5 handle=0015E220 kind=0 age=0.0202304 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000 speedAfter=25000 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:09.938] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=51 age=0.0202304 loaded=true life=0 distance=0 range=900 position=(1278.5546,-154.19057,433.11774) flags=24058100
+[2026-11-28 18:40:09.938] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=49 age=0.41618642 contact=true hpBefore=42.569305 hpAfter=23.602356 attribution=UNPROVEN
+[2026-11-28 18:40:09.938] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:09.938] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:09.938] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0202304 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:10.021] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=51 age=0.10373379 contactRecorded=false everLoaded=true lastPosition=(1366.3484,-780.55743,582.97296) cause=UNDETERMINED
+[2026-11-28 18:40:10.110] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=52 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.032737743 travelBudget=900 position=(1278.2706,-153.89758,433.93027)
+[2026-11-28 18:40:10.110] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:10.136] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E226 kind=0 age=0.0262364 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:10.136] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=52 age=0.0262364 loaded=true life=0 distance=0 range=900 position=(1278.2706,-153.89758,433.93027) flags=24058100
+[2026-11-28 18:40:10.136] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=50 age=0.4187109 contact=true hpBefore=26.479065 hpAfter=23.146484 attribution=UNPROVEN
+[2026-11-28 18:40:10.136] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:10.136] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:10.136] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0262364 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:10.178] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048D6 base=FE4EE816 target=00021183 actor=false point=(1470.964,-285.34628,385.4811) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:10.179] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=2 accepted=true handle=0015E221 reason=OK point=(1470.964,-285.34628,385.4811)
+[2026-11-28 18:40:10.191] [TTTD] [info] [plugin.cpp:268] DEPLOY_REJECT no adjacent ground replacing=false slot=2
+[2026-11-28 18:40:10.214] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=52 age=0.1044313 contactRecorded=false everLoaded=true lastPosition=(1366.6508,-806.306,600.72156) cause=UNDETERMINED
+[2026-11-28 18:40:10.279] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=53 ref=FF004821 kind=0 target=FF004793 plannedFlight=0.033590604 travelBudget=900 position=(1277.9229,-153.90149,434.03067)
+[2026-11-28 18:40:10.279] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EE832 mode=0 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-28 18:40:10.303] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF004821 handle=0015E22C kind=0 age=0.0248164 life=0 rangeBefore=900 rangeAfter=900 moved=0 speedBefore=25000.002 speedAfter=25000.002 damageBefore=14.630001 damageAfter=14.630001 once=true
+[2026-11-28 18:40:10.303] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=53 age=0.0248164 loaded=true life=0 distance=0 range=900 position=(1277.9229,-153.90149,434.03067) flags=24058100
+[2026-11-28 18:40:10.303] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=0 cancelled=false has3D=true
+[2026-11-28 18:40:10.304] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=0 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:10.304] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=0 wait=0.0248164 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:10.350] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=51 age=0.43298873 contact=false hpBefore=26.014893 hpAfter=20.209778 attribution=UNPROVEN
+[2026-11-28 18:40:10.381] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=53 ref=FF004821 target=FF004793 point=(1379.4282,-939.69226,636.16064) age=0.0718987 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:10.381] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=53 age=0.1027458 contactRecorded=true everLoaded=true lastPosition=(1352.6749,-734.4073,583.8387) cause=UNDETERMINED
+[2026-11-28 18:40:10.561] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=52 age=0.45121038 contact=false hpBefore=23.213135 hpAfter=17.34137 attribution=UNPROVEN
+[2026-11-28 18:40:10.689] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=53 age=0.41086254 contact=true hpBefore=20.393982 hpAfter=62.04721 attribution=UNPROVEN
+[2026-11-28 18:40:10.862] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:10.961] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF00480F returnStatus=DISCARDED
+[2026-11-28 18:40:10.987] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-28 18:40:10.987] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=25 wait=0.0259878 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-28 18:40:10.987] [TTTD] [info] [engine_art_vfx.inl:128] FLAME_MASTER_ATTACHMENT_POSE slot=25 span=900 owner=FF00480F persistentLease=true
+[2026-11-28 18:40:11.254] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.30378228 damageRange=900
+[2026-11-28 18:40:11.254] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=36 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:11.274] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.4124819
+[2026-11-28 18:40:13.416] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048B7 base=FE4EE816 target=00021183 actor=false point=(1319.4733,-306.98193,370.24576) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:13.416] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=2 accepted=true handle=0015E23F reason=OK point=(1319.4733,-306.98193,370.24576)
+[2026-11-28 18:40:13.427] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0048B7 queued=true
+[2026-11-28 18:40:13.427] [TTTD] [info] [plugin.cpp:279] DEPLOYED kind=2 ref=FF0048B7 point=(1319.4733,-306.98193,370.24576)
+[2026-11-28 18:40:13.488] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0048B7 actor=FF004793 turretPtr=0x146a971ea20 actorPtr=0x14770f3dc00
+[2026-11-28 18:40:13.601] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF0048B8 visual=FF0048B7
+[2026-11-28 18:40:13.627] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=23.160278 residual=0
+[2026-11-28 18:40:13.627] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-28 18:40:13.627] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF0048B8 hp=220 scale=0.75 position=(1319.4733,-306.98193,370.24576)
+[2026-11-28 18:40:13.686] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=29 form=FE4EE84F mode=3 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:13.707] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=29 cancelled=false has3D=true
+[2026-11-28 18:40:13.718] [TTTD] [info] [charge_surface.inl:54] CHARGE_SURFACE_READY kind=1 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:40:13.718] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=29 wait=0.0212392 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:13.718] [TTTD] [info] [engine_art_vfx.inl:128] CHARGE_RING_POSE slot=29 owner=FF0048B7 progress=0 axis=-0.023075992,-0.97221065,0.23296794 muzzle=1317.0867,-407.5328,469.41547
+[2026-11-28 18:40:13.719] [TTTD] [info] [plugin.cpp:317] TICK_COST milliseconds=11.8976
+[2026-11-28 18:40:13.977] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:14.258] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=39 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:14.304] [TTTD] [info] [plugin.cpp:425] FIRE_BEGIN turret=FF0048B7 target=FF004793 smithing=16 enchanting=93 power=2.5080004 muzzle=(1319.0923,-407.79938,468.39523)
+[2026-11-28 18:40:14.305] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=54 ref=FF0048C6 kind=2 target=FF004793 plannedFlight=0.018945454 travelBudget=1738.4615 position=(1319.0923,-407.79938,468.39523)
+[2026-11-28 18:40:14.305] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:14.305] [TTTD] [info] [plugin.cpp:440] PROJECTILE_PROBE kind=2 ref=FF0048C6 base=FE4EE80C speed=40000 range=1738.4615 transparency=1 loaded3D=false
+[2026-11-28 18:40:14.305] [TTTD] [info] [plugin.cpp:447] FIRST_SHOT turret=FF0048B7 target=FF004793 power=2.5080004 playerXP=519
+[2026-11-28 18:40:14.354] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048C6 handle=0015E246 kind=2 age=0.0501944 life=0.025 rangeBefore=1739.2072 rangeAfter=1738.4615 moved=231.19469 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:14.355] [TTTD] [info] [plugin.cpp:66] PROJECTILE_MODEL kind=2 loaded=true culled=false transparency=1 model=TTTD\TTTD_Bullet.nif
+[2026-11-28 18:40:14.355] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=54 age=0.0501944 loaded=true life=0.025 distance=231.19469 range=1738.4615 position=(1319.0923,-407.79938,468.3952) flags=20018100
+[2026-11-28 18:40:14.355] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:40:14.355] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=8 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:40:14.355] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0501944 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:14.372] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048C6 base=FE4EE80C target=FF004793 actor=true point=(1315.5029,-1139.2782,635.3941) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:14.382] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=54 ref=FF0048C6 target=FF004793 point=(1315.5029,-1139.2782,635.3941) age=0.0501944 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:14.382] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=54 age=0.0780644 contactRecorded=true everLoaded=true lastPosition=(1319.0923,-407.79938,468.3952) cause=UNDETERMINED
+[2026-11-28 18:40:14.382] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.4054231
+[2026-11-28 18:40:14.493] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF00480F returnStatus=DISCARDED
+[2026-11-28 18:40:14.518] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-28 18:40:14.518] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=25 wait=0.0248129 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-28 18:40:14.518] [TTTD] [info] [engine_art_vfx.inl:128] FLAME_MASTER_ATTACHMENT_POSE slot=25 span=900 owner=FF00480F persistentLease=true
+[2026-11-28 18:40:14.726] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=54 age=0.4218785 contact=true hpBefore=76.01962 hpAfter=23.775208 attribution=UNPROVEN
+[2026-11-28 18:40:14.971] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=2
+[2026-11-28 18:40:15.025] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.5746797 damageRange=900
+[2026-11-28 18:40:17.085] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:17.171] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=55 ref=FF0048C7 kind=2 target=FF004793 plannedFlight=0.019031245 travelBudget=1738.4615 position=(1318.2693,-408.05667,467.21085)
+[2026-11-28 18:40:17.171] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:17.212] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048C7 handle=0015E24A kind=2 age=0.0415353 life=0.020499999 rangeBefore=1738.4585 rangeAfter=1738.4615 moved=126.69134 speedBefore=40000 speedAfter=40000.004 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:17.212] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=55 age=0.0415353 loaded=true life=0.020499999 distance=126.69134 range=1738.4615 position=(1318.2693,-408.05664,467.21082) flags=20018100
+[2026-11-28 18:40:17.212] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:40:17.212] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:17.212] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0415353 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:17.226] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048C7 base=FE4EE80C target=FF004793 actor=true point=(1310.1522,-1128.9513,622.91504) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:17.249] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=55 ref=FF0048C7 target=FF004793 point=(1310.1522,-1128.9513,622.91504) age=0.0415353 intended=FF004793 intendedMatch=true
+[2026-11-28 18:40:17.249] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=55 age=0.079173595 contactRecorded=true everLoaded=true lastPosition=(1318.2693,-408.05664,467.21082) cause=UNDETERMINED
+[2026-11-28 18:40:17.296] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=56 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:17.526] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=false delay=0.44174057
+[2026-11-28 18:40:17.589] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=55 age=0.41886514 contact=true hpBefore=42.191162 hpAfter=-7.2869873 attribution=UNPROVEN
+[2026-11-28 18:40:19.674] [TTTD] [info] [plugin.cpp:513] DEATH_AUDIT victim=FF004793 killer=00000014 playerCredit=true xpBeforeLastShot=519 xpAfterDeath=520
+[2026-11-28 18:40:20.316] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=56 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:22.130] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:40:23.005] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:40:23.005] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=2
+[2026-11-28 18:40:23.005] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=2 firstPerson=true scope=PLAYER_PRESENTATION
+[2026-11-28 18:40:23.005] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF00480F actor=FF00481F turretPtr=0x14794c8f420 actorPtr=0x147949ba200
+[2026-11-28 18:40:23.005] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF00480F returnStatus=DISCARDED
+[2026-11-28 18:40:23.007] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0048B7 actor=FF00481F turretPtr=0x146a971ea20 actorPtr=0x147949ba200
+[2026-11-28 18:40:23.037] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=25 cancelled=false has3D=false
+[2026-11-28 18:40:23.037] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=2 has3D=true
+[2026-11-28 18:40:23.037] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=2 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:40:23.037] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=2 firstPerson=true local=-28,45,105 scale=0.76 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:40:23.065] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=25 wait=0.0598782 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-28 18:40:23.065] [TTTD] [info] [engine_art_vfx.inl:128] FLAME_MASTER_ATTACHMENT_POSE slot=25 span=900 owner=FF00480F persistentLease=true
+[2026-11-28 18:40:23.131] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:23.566] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF00481F actualTargetMatched=true delay=0.43540096
+[2026-11-28 18:40:23.652] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=56 ref=FF0048CB kind=2 target=FF00481F plannedFlight=0.010074757 travelBudget=1738.4615 position=(1341.9695,-403.7359,474.1187)
+[2026-11-28 18:40:23.652] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:23.701] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048CB handle=0015E24F kind=2 age=0.0485292 life=0.0225 rangeBefore=1736.0326 rangeAfter=1738.4615 moved=344.23264 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:23.701] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=56 age=0.0485292 loaded=true life=0.0225 distance=344.23264 range=1738.4615 position=(1341.9695,-403.73587,474.11868) flags=20018100
+[2026-11-28 18:40:23.701] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:40:23.701] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:23.701] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0485292 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:23.715] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048CB base=FE4EE80C target=FF00481F actor=true point=(1426.7434,-771.1801,582.89233) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:23.729] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=56 ref=FF0048CB target=FF00481F point=(1426.7434,-771.1801,582.89233) age=0.0485292 intended=FF00481F intendedMatch=true
+[2026-11-28 18:40:23.729] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=56 age=0.0770794 contactRecorded=true everLoaded=true lastPosition=(1341.9695,-403.73587,474.11868) cause=UNDETERMINED
+[2026-11-28 18:40:23.805] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.8457594 damageRange=900
+[2026-11-28 18:40:24.051] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=56 age=0.3987222 contact=true hpBefore=292.94626 hpAfter=241.21875 attribution=UNPROVEN
+[2026-11-28 18:40:24.195] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=56 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:26.460] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF00480F returnStatus=DISCARDED
+[2026-11-28 18:40:26.496] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-28 18:40:26.496] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=25 wait=0.0360222 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-28 18:40:26.496] [TTTD] [info] [engine_art_vfx.inl:128] FLAME_MASTER_ATTACHMENT_POSE slot=25 span=900 owner=FF00480F persistentLease=true
+[2026-11-28 18:40:26.534] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=57 ref=FF0048CF kind=2 target=FF00481F plannedFlight=0.010383309 travelBudget=1738.4615 position=(1338.9469,-404.31726,474.36102)
+[2026-11-28 18:40:26.535] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:26.554] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048CF handle=0015E253 kind=2 age=0.0197856 life=0 rangeBefore=1738.4615 rangeAfter=1738.4615 moved=0 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:26.554] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=57 age=0.0197856 loaded=true life=0 distance=0 range=1738.4615 position=(1338.9469,-404.31726,474.36102) flags=20018100
+[2026-11-28 18:40:26.554] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:40:26.554] [TTTD] [warning] [art_materials.inl:28] ART_MATERIAL_PRIVATE_REJECT slot=8 reason=child_or_material_clone original_retained=true
+[2026-11-28 18:40:26.554] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0197856 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:26.587] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048CF base=FE4EE80C target=FF00481F actor=true point=(1416.5656,-788.47345,588.459) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:26.596] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=57 ref=FF0048CF target=FF00481F point=(1416.5656,-788.47345,588.459) age=0.0197856 intended=FF00481F intendedMatch=true
+[2026-11-28 18:40:26.596] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=57 age=0.061710097 contactRecorded=true everLoaded=true lastPosition=(1338.9469,-404.31726,474.36102) cause=UNDETERMINED
+[2026-11-28 18:40:26.703] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:26.903] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=57 age=0.36878398 contact=true hpBefore=222.40875 hpAfter=170.68123 attribution=UNPROVEN
+[2026-11-28 18:40:27.107] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF00481F actualTargetMatched=true delay=0.4050036
+[2026-11-28 18:40:27.234] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=59 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:27.527] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=1.0679837 damageRange=900
+[2026-11-28 18:40:29.398] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=58 ref=FF0048D0 kind=2 target=FF00481F plannedFlight=0.009877975 travelBudget=1738.4615 position=(1338.3945,-405.53006,470.36044)
+[2026-11-28 18:40:29.398] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:29.434] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048D0 handle=0015E256 kind=2 age=0.0357325 life=0.018500002 rangeBefore=1738.4615 rangeAfter=1738.4615 moved=133.65604 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:29.434] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=58 age=0.0357325 loaded=true life=0.018500002 distance=133.65604 range=1738.4615 position=(1338.3944,-405.53003,470.36044) flags=20018100
+[2026-11-28 18:40:29.434] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:40:29.434] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:29.434] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0357325 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:29.448] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048D0 base=FE4EE80C target=FF00481F actor=true point=(1409.5223,-775.011,563.7538) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:29.459] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=58 ref=FF0048D0 target=FF00481F point=(1409.5223,-775.011,563.7538) age=0.0357325 intended=FF00481F intendedMatch=true
+[2026-11-28 18:40:29.459] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=58 age=0.0610363 contactRecorded=true everLoaded=true lastPosition=(1338.3944,-405.53003,470.36044) cause=UNDETERMINED
+[2026-11-28 18:40:29.775] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=58 age=0.37686902 contact=true hpBefore=149.51991 hpAfter=97.792404 attribution=UNPROVEN
+[2026-11-28 18:40:29.962] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF00480F returnStatus=DISCARDED
+[2026-11-28 18:40:30.011] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-28 18:40:30.011] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=25 wait=0.0488211 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-28 18:40:30.011] [TTTD] [info] [engine_art_vfx.inl:128] FLAME_MASTER_ATTACHMENT_POSE slot=25 span=900 owner=FF00480F persistentLease=true
+[2026-11-28 18:40:30.236] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=59 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:30.865] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-28 18:40:31.007] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=1.0482746 damageRange=900
+[2026-11-28 18:40:31.266] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF00481F actualTargetMatched=true delay=0.4009094
+[2026-11-28 18:40:31.949] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.333426 residual=0
+[2026-11-28 18:40:32.276] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=59 ref=FF0048D2 kind=2 target=FF00481F plannedFlight=0.0100836605 travelBudget=1738.4615 position=(1336.9543,-405.5923,471.14978)
+[2026-11-28 18:40:32.276] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:32.317] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048D2 handle=0015E25A kind=2 age=0.0413528 life=0.020666668 rangeBefore=1738.4606 rangeAfter=1738.4615 moved=100.06432 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:32.317] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=59 age=0.0413528 loaded=true life=0.020666668 distance=100.06432 range=1738.4615 position=(1336.9542,-405.59225,471.14975) flags=20018100
+[2026-11-28 18:40:32.317] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:40:32.317] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:32.317] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0413528 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:32.336] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048D2 base=FE4EE80C target=FF00481F actor=true point=(1402.9291,-772.7965,566.9284) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:32.353] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=59 ref=FF0048D2 target=FF00481F point=(1402.9291,-772.7965,566.9284) age=0.0413528 intended=FF00481F intendedMatch=true
+[2026-11-28 18:40:32.353] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=59 age=0.076902196 contactRecorded=true everLoaded=true lastPosition=(1336.9542,-405.59225,471.14975) cause=UNDETERMINED
+[2026-11-28 18:40:32.669] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=59 age=0.39273146 contact=true hpBefore=83.68486 hpAfter=34.308594 attribution=UNPROVEN
+[2026-11-28 18:40:32.953] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.3271787 residual=0
+[2026-11-28 18:40:33.246] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=72 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:33.983] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.0703504 residual=0
+[2026-11-28 18:40:35.020] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.4708798 residual=0
+[2026-11-28 18:40:35.144] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=60 ref=FF0048D3 kind=2 target=FF00481F plannedFlight=0.0060522673 travelBudget=1738.4615 position=(1338.5573,-403.8294,476.19302)
+[2026-11-28 18:40:35.144] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:35.182] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048D3 handle=0015E25D kind=2 age=0.0389341 life=0.020166665 rangeBefore=1738.4615 rangeAfter=1738.4615 moved=297.12387 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:35.183] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=60 age=0.0389341 loaded=true life=0.020166665 distance=297.12387 range=1738.4615 position=(1338.5571,-403.82938,476.193) flags=20018100
+[2026-11-28 18:40:35.183] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:40:35.183] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:35.183] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0389341 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:35.193] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048D3 base=FE4EE80C target=FF00481F actor=true point=(1377.6895,-604.0198,539.29236) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:35.209] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=60 ref=FF0048D3 target=FF00481F point=(1377.6895,-604.0198,539.29236) age=0.0389341 intended=FF00481F intendedMatch=true
+[2026-11-28 18:40:35.210] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=60 age=0.0658062 contactRecorded=true everLoaded=true lastPosition=(1338.5571,-403.82938,476.193) cause=UNDETERMINED
+[2026-11-28 18:40:35.550] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=60 age=0.4063745 contact=true hpBefore=34.308594 hpAfter=-15.067657 attribution=UNPROVEN
+[2026-11-28 18:40:36.085] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.0170581 residual=0
+[2026-11-28 18:40:36.289] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=74 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:36.677] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:40:36.695] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:40:36.798] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:40:37.085] [TTTD] [info] [selection_wheel.inl:53] WHEEL_SELECT kind=3 projectile=FE4EE817
+[2026-11-28 18:40:37.108] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:40:37.109] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=3
+[2026-11-28 18:40:37.109] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=3 firstPerson=true scope=PLAYER_PRESENTATION
+[2026-11-28 18:40:37.145] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=3 has3D=true
+[2026-11-28 18:40:37.152] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=3 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:40:37.152] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=3 firstPerson=true local=-28,45,105 scale=0.76 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:40:37.488] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=3.9015326 residual=0
+[2026-11-28 18:40:38.040] [TTTD] [info] [plugin.cpp:513] DEATH_AUDIT victim=FF00481F killer=00000014 playerCredit=true xpBeforeLastShot=520 xpAfterDeath=521
+[2026-11-28 18:40:38.522] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.6344082 residual=0
+[2026-11-28 18:40:38.901] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048D4 base=FE4EE817 target=00021183 actor=false point=(1465.1031,-366.25455,423.33038) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:38.901] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=3 accepted=true handle=0015E25F reason=OK point=(1465.1031,-366.25455,423.33038)
+[2026-11-28 18:40:38.910] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0048D4 queued=true
+[2026-11-28 18:40:38.910] [TTTD] [info] [plugin.cpp:279] DEPLOYED kind=3 ref=FF0048D4 point=(1465.1031,-366.25455,423.33038)
+[2026-11-28 18:40:39.036] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF0048D5 visual=FF0048D4
+[2026-11-28 18:40:39.054] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048D5 drift=9.725098 residual=0
+[2026-11-28 18:40:39.054] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-28 18:40:39.054] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF0048D5 hp=260 scale=0.75 position=(1465.1031,-366.25455,423.33038)
+[2026-11-28 18:40:39.545] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=3.7343109 residual=0
+[2026-11-28 18:40:39.681] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=84 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:40.554] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.441292 residual=0
+[2026-11-28 18:40:41.583] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.077683 residual=0
+[2026-11-28 18:40:41.819] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:40:42.526] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:40:42.526] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=3
+[2026-11-28 18:40:42.526] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=3 firstPerson=true scope=PLAYER_PRESENTATION
+[2026-11-28 18:40:42.526] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0048D4 actor=FF0048D6 turretPtr=0x1479482d1c0 actorPtr=0x147949b8d00
+[2026-11-28 18:40:42.526] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0048B7 actor=FF0048D6 turretPtr=0x146a971ea20 actorPtr=0x147949b8d00
+[2026-11-28 18:40:42.552] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=3 has3D=true
+[2026-11-28 18:40:42.552] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=3 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:40:42.552] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=3 firstPerson=true local=-28,45,105 scale=0.76 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:40:42.698] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=27 form=FE4EE84D mode=3 owner=FF0048D4 returnStatus=DISCARDED
+[2026-11-28 18:40:42.717] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=27 cancelled=false has3D=true
+[2026-11-28 18:40:42.717] [TTTD] [info] [charge_surface.inl:54] CHARGE_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:40:42.717] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=27 wait=0.0185561 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:42.717] [TTTD] [info] [engine_art_vfx.inl:128] CHARGE_RING_POSE slot=27 owner=FF0048D4 progress=0 axis=-0.05911836,-0.6565544,0.7519583 muzzle=1462.3098,-397.27673,533.9354
+[2026-11-28 18:40:43.158] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=61 ref=FF0048DA kind=2 target=FF0048D6 plannedFlight=0.010676251 travelBudget=1738.4615 position=(1343.3735,-403.70068,473.08743)
+[2026-11-28 18:40:43.158] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048B7 returnStatus=DISCARDED
+[2026-11-28 18:40:43.177] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048DA handle=0015E266 kind=2 age=0.0192946 life=0 rangeBefore=1737.1411 rangeAfter=1738.4615 moved=0 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:43.177] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=61 age=0.0192946 loaded=true life=0 distance=0 range=1738.4615 position=(1343.3735,-403.70068,473.08743) flags=20018100
+[2026-11-28 18:40:43.177] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:40:43.177] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:40:43.177] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0192946 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:40:43.213] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048DA base=FE4EE80C target=FF0048D6 actor=true point=(1433.4866,-772.94403,578.40753) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:43.228] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=61 ref=FF0048DA target=FF0048D6 point=(1433.4866,-772.94403,578.40753) age=0.0192946 intended=FF0048D6 intendedMatch=true
+[2026-11-28 18:40:43.228] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=61 age=0.0698615 contactRecorded=true everLoaded=true lastPosition=(1343.3735,-403.70068,473.08743) cause=UNDETERMINED
+[2026-11-28 18:40:43.325] [TTTD] [info] [plugin.cpp:425] FIRE_BEGIN turret=FF0048D4 target=FF0048D6 smithing=16 enchanting=93 power=4.5980005 muzzle=(1460.2009,-396.1326,534.6798)
+[2026-11-28 18:40:43.325] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=62 ref=FF0048DA kind=3 target=FF0048D6 plannedFlight=1.0889868 travelBudget=1250 position=(1460.2009,-396.1326,534.6798)
+[2026-11-28 18:40:43.325] [TTTD] [info] [plugin.cpp:440] PROJECTILE_PROBE kind=3 ref=FF0048DA base=FE4EE80D speed=2200 range=1250 transparency=1 loaded3D=false
+[2026-11-28 18:40:43.325] [TTTD] [info] [plugin.cpp:447] FIRST_SHOT turret=FF0048D4 target=FF0048D6 power=4.5980005 playerXP=521
+[2026-11-28 18:40:43.344] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=62 age=0.0193199 loaded=false life=0 distance=0 range=1250 position=(1460.2009,-396.1326,534.6798) flags=20010000
+[2026-11-28 18:40:43.395] [TTTD] [info] [transport_runtime.inl:19] MORTAR_VISUAL_AXIS ref=FF0048DA velocity=-295.15863,-1459.0543,1601.9752 physics_unchanged=true
+[2026-11-28 18:40:43.395] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048DA handle=0015E268 kind=3 age=0.070589796 life=0.021833336 rangeBefore=1242.5244 rangeAfter=1250 moved=300.1773 speedBefore=2200 speedAfter=433.83878 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:43.395] [TTTD] [info] [plugin.cpp:66] PROJECTILE_MODEL kind=3 loaded=true culled=false transparency=1 model=TTTD\CP031\Meteor.nif
+[2026-11-28 18:40:43.396] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.0694017 residual=0
+[2026-11-28 18:40:43.396] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=134 friendlyProjectilesSkipped=0
+[2026-11-28 18:40:43.420] [TTTD] [info] [transport_runtime.inl:28] MORTAR_INITIAL_TRAVEL ref=FF0048DA life=0.043166667 movedBefore=309.43256 movedAfter=18.734446 corrected=true range=1250 physical=(1459.1636,-402.5506,541.267) once=true
+[2026-11-28 18:40:43.552] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=61 age=0.39379779 contact=true hpBefore=300 hpAfter=250.62375 attribution=UNPROVEN
+[2026-11-28 18:40:43.615] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=62 age=0.2902272 loaded=true life=0.24283335 distance=95.61252 range=1250 position=(1449.4553,-462.61945,587.83514) flags=A0018140
+[2026-11-28 18:40:43.893] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=62 age=0.56836396 loaded=true life=0.5321667 distance=187.22105 range=1250 position=(1435.3875,-549.664,606.61676) flags=A0018140
+[2026-11-28 18:40:44.156] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=62 age=0.8312486 loaded=true life=0.79116666 distance=273.32315 range=1250 position=(1422.7941,-627.5827,574.4909) flags=A0018140
+[2026-11-28 18:40:44.416] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=62 age=1.0909772 loaded=true life=1.0588334 distance=389.17233 range=1250 position=(1409.779,-708.1088,492.8505) flags=A0018140
+[2026-11-28 18:40:44.467] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048DA base=FE4EE80D target=0007B0B7 actor=false point=(1408.0715,-719.45294,475.37354) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:44.479] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=62 ref=FF0048DA target=0007B0B7 point=(1408.0715,-719.45294,475.37354) age=1.1306014 intended=FF0048D6 intendedMatch=false
+[2026-11-28 18:40:44.479] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=62 age=1.1543902 contactRecorded=true everLoaded=true lastPosition=(1408.1257,-718.3375,478.9503) cause=UNDETERMINED
+[2026-11-28 18:40:44.591] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0048B7 actor=00000000 turretPtr=0x146a971ea20 actorPtr=0x0
+[2026-11-28 18:40:44.795] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=62 age=1.4700398 contact=true hpBefore=250.62375 hpAfter=250.62375 attribution=UNPROVEN
+[2026-11-28 18:40:44.886] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048B8 drift=2.103939 residual=0
+[2026-11-28 18:40:46.429] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=137 friendlyProjectilesSkipped=4
+[2026-11-28 18:40:49.456] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=137 friendlyProjectilesSkipped=4
+[2026-11-28 18:40:50.227] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0048D4 actor=FF0048D6 turretPtr=0x1479482d1c0 actorPtr=0x147949b8d00
+[2026-11-28 18:40:51.098] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=63 ref=FF0048D3 kind=3 target=FF0048D6 plannedFlight=1.0824412 travelBudget=1250 position=(1463.1045,-397.12595,534.1199)
+[2026-11-28 18:40:51.120] [TTTD] [info] [transport_runtime.inl:19] MORTAR_VISUAL_AXIS ref=FF0048D3 velocity=-97.33536,-1501.0673,1605.4042 physics_unchanged=true
+[2026-11-28 18:40:51.120] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048D3 handle=0015E26E kind=3 age=0.0223834 life=0 rangeBefore=1250 rangeAfter=1250 moved=0 speedBefore=2200 speedAfter=443.69 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:51.120] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=63 age=0.0223834 loaded=true life=0 distance=0 range=1250 position=(1463.1045,-397.12595,534.1199) flags=20018140
+[2026-11-28 18:40:51.164] [TTTD] [info] [transport_runtime.inl:28] MORTAR_INITIAL_TRAVEL ref=FF0048D3 life=0.039833333 movedBefore=656.17584 movedAfter=17.281565 corrected=true range=1250 physical=(1462.715,-403.1301,540.5414) once=true
+[2026-11-28 18:40:51.390] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=63 age=0.2922075 loaded=true life=0.27583337 distance=108.32646 range=1250 position=(1458.0815,-474.5744,596.0982) flags=A0018140
+[2026-11-28 18:40:51.664] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=63 age=0.56589305 loaded=true life=0.5345 distance=189.64067 range=1250 position=(1453.0027,-552.8808,613.1069) flags=A0018140
+[2026-11-28 18:40:51.938] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=63 age=0.8400374 loaded=true life=0.8131666 distance=281.54056 range=1250 position=(1447.531,-637.24133,580.05255) flags=A0018140
+[2026-11-28 18:40:52.221] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=63 age=1.1229608 loaded=true life=1.0956665 distance=404.88138 range=1250 position=(1441.9845,-722.7626,492.04654) flags=A0018140
+[2026-11-28 18:40:52.249] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048D3 base=FE4EE80D target=0007B0B7 actor=false point=(1441.6509,-731.71484,477.66165) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:40:52.259] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=63 ref=FF0048D3 target=0007B0B7 point=(1441.6509,-731.71484,477.66165) age=1.1229608 intended=FF0048D6 intendedMatch=false
+[2026-11-28 18:40:52.259] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=63 age=1.1608685 contactRecorded=true everLoaded=true lastPosition=(1441.9845,-722.7626,492.04654) cause=UNDETERMINED
+[2026-11-28 18:40:52.459] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=137 friendlyProjectilesSkipped=4
+[2026-11-28 18:40:52.563] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=63 age=1.4653535 contact=true hpBefore=250.62375 hpAfter=225.73425 attribution=UNPROVEN
+[2026-11-28 18:40:55.463] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=137 friendlyProjectilesSkipped=4
+[2026-11-28 18:40:58.464] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=137 friendlyProjectilesSkipped=4
+[2026-11-28 18:40:58.867] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=64 ref=FF0048DC kind=3 target=FF0048D6 plannedFlight=1.6563042 travelBudget=1374.5746 position=(1459.6185,-395.223,535.3284)
+[2026-11-28 18:40:58.911] [TTTD] [info] [transport_runtime.inl:19] MORTAR_VISUAL_AXIS ref=FF0048DC velocity=-260.2573,-1374.5638,1697.8676 physics_unchanged=true
+[2026-11-28 18:40:58.911] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048DC handle=0015E274 kind=3 age=0.0439385 life=0.0195 rangeBefore=1374.5624 rangeAfter=1374.5746 moved=178.66998 speedBefore=2200 speedAfter=742.33997 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:40:58.911] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=64 age=0.0439385 loaded=true life=0.0195 distance=178.66998 range=1374.5746 position=(1459.6185,-395.223,535.3284) flags=20018140
+[2026-11-28 18:40:58.943] [TTTD] [info] [transport_runtime.inl:28] MORTAR_INITIAL_TRAVEL ref=FF0048DC life=0.05666667 movedBefore=206.07996 movedAfter=41.80584 corrected=true range=1374.5746 physical=(1456.3092,-412.7007,556.18176) once=true
+[2026-11-28 18:40:59.178] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=64 age=0.3115693 loaded=true life=0.284 distance=194.54211 range=1374.5746 position=(1436.0686,-519.6045,663.1267) flags=A0018140
+[2026-11-28 18:40:59.430] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=64 age=0.56357765 loaded=true life=0.5386666 distance=339.50827 range=1374.5746 position=(1413.3937,-639.3619,740.86005) flags=A0018140
+[2026-11-28 18:40:59.707] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=64 age=0.8399364 loaded=true life=0.8095 distance=474.1432 range=1374.5746 position=(1389.2803,-766.72107,774.4366) flags=A0018140
+[2026-11-28 18:40:59.982] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=64 age=1.1155317 loaded=true life=1.0863334 distance=608.6417 range=1374.5746 position=(1364.6321,-896.902,756.8723) flags=A0018140
+[2026-11-28 18:41:00.232] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=64 age=1.3658572 loaded=true life=1.3384999 distance=744.7061 range=1374.5746 position=(1342.1802,-1015.4831,695.0538) flags=A0018140
+[2026-11-28 18:41:00.504] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=64 age=1.6375618 loaded=true life=1.599333 distance=911.34094 range=1374.5746 position=(1318.9564,-1138.14,585.1365) flags=A0018140
+[2026-11-28 18:41:00.543] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=65 ref=FF0048DE kind=3 target=FF0048D6 plannedFlight=1.6564347 travelBudget=1373.6929 position=(1459.6147,-395.24316,535.312)
+[2026-11-28 18:41:00.575] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048DC base=FE4EE80D target=FF0048D6 actor=true point=(1313.0332,-1169.8267,552.10815) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:00.585] [TTTD] [info] [transport_runtime.inl:19] MORTAR_VISUAL_AXIS ref=FF0048DE velocity=-260.4286,-1375.5336,1697.0812 physics_unchanged=true
+[2026-11-28 18:41:00.585] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048DE handle=0015E276 kind=3 age=0.0424404 life=0.019833336 rangeBefore=1373.6929 rangeAfter=1373.6929 moved=178.56978 speedBefore=2200 speedAfter=741.5784 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:41:00.585] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=64 ref=FF0048DC target=FF0048D6 point=(1313.0332,-1169.8267,552.10815) age=1.6761833 intended=FF0048D6 intendedMatch=true
+[2026-11-28 18:41:00.585] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=64 age=1.7186238 contactRecorded=true everLoaded=true lastPosition=(1315.4247,-1156.7933,564.36237) cause=UNDETERMINED
+[2026-11-28 18:41:00.585] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=65 age=0.0424404 loaded=true life=0.019833336 distance=178.56978 range=1373.6929 position=(1459.6147,-395.24313,535.31195) flags=20018140
+[2026-11-28 18:41:00.613] [TTTD] [info] [transport_runtime.inl:28] MORTAR_INITIAL_TRAVEL ref=FF0048DE life=0.039666668 movedBefore=193.27776 movedAfter=29.416634 corrected=true range=1373.6929 physical=(1457.8491,-404.5688,546.5475) once=true
+[2026-11-28 18:41:00.853] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=65 age=0.31022158 loaded=true life=0.2866667 distance=196.21486 range=1373.6929 position=(1435.8596,-520.7087,663.9183) flags=A0018140
+[2026-11-28 18:41:00.896] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=64 age=2.0294566 contact=true hpBefore=225.73425 hpAfter=200.84474 attribution=UNPROVEN
+[2026-11-28 18:41:01.109] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=65 age=0.56652826 loaded=true life=0.55283344 distance=346.88608 range=1373.6929 position=(1412.1642,-645.86066,743.5118) flags=A0018140
+[2026-11-28 18:41:01.376] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=65 age=0.8329273 loaded=true life=0.8230003 distance=480.56174 range=1373.6929 position=(1388.1116,-772.89307,774.4667) flags=A0018140
+[2026-11-28 18:41:01.479] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=137 friendlyProjectilesSkipped=7
+[2026-11-28 18:41:01.643] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=65 age=1.1006815 loaded=true life=1.086667 distance=608.7727 range=1373.6929 position=(1364.6382,-896.8693,756.2137) flags=A0018140
+[2026-11-28 18:41:01.902] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=65 age=1.3593361 loaded=true life=1.3475003 distance=750.0267 range=1373.6929 position=(1341.4166,-1019.51324,691.19135) flags=A0018140
+[2026-11-28 18:41:02.164] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=65 age=1.6210047 loaded=true life=1.6021668 distance=913.4599 range=1373.6929 position=(1318.744,-1139.2572,582.7203) flags=A0018140
+[2026-11-28 18:41:02.233] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048DE base=FE4EE80D target=0007B0B7 actor=false point=(1313.1718,-1168.3241,547.5394) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:02.242] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=65 ref=FF0048DE target=0007B0B7 point=(1313.1718,-1168.3241,547.5394) age=1.6623095 intended=FF0048D6 intendedMatch=false
+[2026-11-28 18:41:02.242] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=65 age=1.6992029 contactRecorded=true everLoaded=true lastPosition=(1315.3906,-1156.968,562.90607) cause=UNDETERMINED
+[2026-11-28 18:41:02.546] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=65 age=2.003349 contact=true hpBefore=225.73425 hpAfter=175.95523 attribution=UNPROVEN
+[2026-11-28 18:41:04.487] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=137 friendlyProjectilesSkipped=10
+[2026-11-28 18:41:07.518] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=137 friendlyProjectilesSkipped=10
+[2026-11-28 18:41:08.448] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=66 ref=FF0048E0 kind=3 target=FF0048D6 plannedFlight=1.6662875 travelBudget=1387.3438 position=(1459.675,-395.28387,535.28894)
+[2026-11-28 18:41:08.492] [TTTD] [info] [transport_runtime.inl:19] MORTAR_VISUAL_AXIS ref=FF0048E0 velocity=-202.14018,-1330.7095,1696.2062 physics_unchanged=true
+[2026-11-28 18:41:08.492] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048E0 handle=0015E282 kind=3 age=0.0435671 life=0.019833334 rangeBefore=1365.4966 rangeAfter=1387.3438 moved=104.01029 speedBefore=2200 speedAfter=745.3292 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:41:08.492] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=66 age=0.0435671 loaded=true life=0.019833334 distance=104.01029 range=1387.3438 position=(1459.6749,-395.28384,535.28894) flags=20018140
+[2026-11-28 18:41:08.510] [TTTD] [info] [transport_runtime.inl:28] MORTAR_INITIAL_TRAVEL ref=FF0048E0 life=0.038999997 movedBefore=118.29575 movedAfter=118.29575 corrected=false range=1387.3438 physical=(1457.9792,-404.35162,546.1965) once=true
+[2026-11-28 18:41:08.749] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=66 age=0.30075312 loaded=true life=0.271 distance=276.7575 range=1387.3438 position=(1437.4545,-514.11145,658.3832) flags=A0018140
+[2026-11-28 18:41:09.018] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=66 age=0.5695902 loaded=true life=0.54800004 distance=435.62735 range=1387.3438 position=(1412.9489,-645.1608,743.8206) flags=A0018140
+[2026-11-28 18:41:09.288] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=66 age=0.8395333 loaded=true life=0.8150001 distance=568.86707 range=1387.3438 position=(1389.3282,-771.4792,776.2571) flags=A0018140
+[2026-11-28 18:41:09.551] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=66 age=1.1023237 loaded=true life=1.0926671 distance=704.5961 range=1387.3438 position=(1364.7635,-902.84357,758.0366) flags=A0018140
+[2026-11-28 18:41:09.823] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=66 age=1.3751374 loaded=true life=1.3505006 distance=844.85095 range=1387.3438 position=(1341.954,-1024.825,693.72327) flags=A0018140
+[2026-11-28 18:41:10.098] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=66 age=1.6495548 loaded=true life=1.6051672 distance=1008.71954 range=1387.3438 position=(1319.4246,-1145.3081,585.3869) flags=A0018140
+[2026-11-28 18:41:10.163] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048E0 base=FE4EE80D target=0007B0B7 actor=false point=(1313.3771,-1177.2826,547.0504) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:10.173] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=66 ref=FF0048E0 target=0007B0B7 point=(1313.3771,-1177.2826,547.0504) age=1.7062007 intended=FF0048D6 intendedMatch=false
+[2026-11-28 18:41:10.173] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=66 age=1.7246927 contactRecorded=true everLoaded=true lastPosition=(1314.0723,-1173.9304,553.14685) cause=UNDETERMINED
+[2026-11-28 18:41:10.477] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=66 age=2.0288699 contact=true hpBefore=175.95523 hpAfter=151.06573 attribution=UNPROVEN
+[2026-11-28 18:41:15.673] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:41:15.685] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:41:15.759] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:41:18.334] [TTTD] [info] [selection_wheel.inl:53] WHEEL_SELECT kind=2 projectile=FE4EE816
+[2026-11-28 18:41:18.361] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:41:18.361] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=2
+[2026-11-28 18:41:18.361] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=2 firstPerson=true scope=PLAYER_PRESENTATION
+[2026-11-28 18:41:18.398] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=2 has3D=true
+[2026-11-28 18:41:18.398] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=2 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:41:18.398] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=2 firstPerson=true local=-28,45,105 scale=0.76 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:41:19.534] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048E3 base=FE4EE816 target=00021183 actor=false point=(1450.9714,-480.51907,465.68805) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:19.535] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=2 accepted=true handle=0015E289 reason=OK point=(1450.9714,-480.51907,465.68805)
+[2026-11-28 18:41:19.543] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0048E3 queued=true
+[2026-11-28 18:41:19.544] [TTTD] [info] [plugin.cpp:279] DEPLOYED kind=2 ref=FF0048E3 point=(1450.9714,-480.51907,465.68805)
+[2026-11-28 18:41:19.587] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0048E3 actor=FF0048D6 turretPtr=0x146a8ac5bc0 actorPtr=0x147949b8d00
+[2026-11-28 18:41:19.672] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF0048E5 visual=FF0048E3
+[2026-11-28 18:41:19.693] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048E5 drift=15.171539 residual=0
+[2026-11-28 18:41:19.693] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-28 18:41:19.693] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF0048E5 hp=220 scale=0.75 position=(1450.9714,-480.51907,465.68805)
+[2026-11-28 18:41:19.693] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=27 form=FE4EE84D mode=3 owner=FF0048E3 returnStatus=DISCARDED
+[2026-11-28 18:41:19.735] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=27 cancelled=false has3D=true
+[2026-11-28 18:41:19.735] [TTTD] [info] [charge_surface.inl:54] CHARGE_SURFACE_READY kind=1 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:41:19.735] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=27 wait=0.0420485 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:41:19.735] [TTTD] [info] [engine_art_vfx.inl:128] CHARGE_RING_POSE slot=27 owner=FF0048E3 progress=0 axis=-0.17611626,-0.9786103,0.1063249 muzzle=1432.7566,-581.7318,551.7597
+[2026-11-28 18:41:20.325] [TTTD] [info] [plugin.cpp:425] FIRE_BEGIN turret=FF0048E3 target=FF0048D6 smithing=16 enchanting=93 power=2.5080004 muzzle=(1429.6117,-581.09106,551.9775)
+[2026-11-28 18:41:20.326] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=67 ref=FF0048EB kind=2 target=FF0048D6 plannedFlight=0.0155658955 travelBudget=1738.4615 position=(1429.6117,-581.09106,551.9775)
+[2026-11-28 18:41:20.326] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048E3 returnStatus=DISCARDED
+[2026-11-28 18:41:20.326] [TTTD] [info] [plugin.cpp:440] PROJECTILE_PROBE kind=2 ref=FF0048EB base=FE4EE80C speed=40000 range=1738.4615 transparency=1 loaded3D=false
+[2026-11-28 18:41:20.326] [TTTD] [info] [plugin.cpp:447] FIRST_SHOT turret=FF0048E3 target=FF0048D6 power=2.5080004 playerXP=521
+[2026-11-28 18:41:20.367] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048EB handle=0015E290 kind=2 age=0.0416647 life=0.019333333 rangeBefore=1738.4615 rangeAfter=1738.4615 moved=325.1389 speedBefore=40000 speedAfter=39999.996 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:41:20.367] [TTTD] [info] [plugin.cpp:66] PROJECTILE_MODEL kind=2 loaded=true culled=false transparency=1 model=TTTD\TTTD_Bullet.nif
+[2026-11-28 18:41:20.367] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=67 age=0.0416647 loaded=true life=0.019333333 distance=325.1389 range=1738.4615 position=(1429.6117,-581.09106,551.9775) flags=20018100
+[2026-11-28 18:41:20.367] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:41:20.367] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:41:20.367] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0416647 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:41:20.379] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048EB base=FE4EE80C target=FF0048D6 actor=true point=(1305.5635,-1170.6185,617.5077) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:20.393] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=67 ref=FF0048EB target=FF0048D6 point=(1305.5635,-1170.6185,617.5077) age=0.0416647 intended=FF0048D6 intendedMatch=true
+[2026-11-28 18:41:20.393] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=67 age=0.0674554 contactRecorded=true everLoaded=true lastPosition=(1429.6117,-581.09106,551.9775) cause=UNDETERMINED
+[2026-11-28 18:41:20.730] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=67 age=0.40463454 contact=true hpBefore=151.06573 hpAfter=101.68948 attribution=UNPROVEN
+[2026-11-28 18:41:21.432] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048EA base=FE4EE816 target=00021183 actor=false point=(1334.9258,-541.2745,450.9169) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:21.432] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=2 accepted=true handle=0015E293 reason=OK point=(1334.9258,-541.2745,450.9169)
+[2026-11-28 18:41:21.441] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0048EA queued=true
+[2026-11-28 18:41:21.441] [TTTD] [info] [plugin.cpp:279] DEPLOYED kind=2 ref=FF0048EA point=(1334.9258,-541.2745,450.9169)
+[2026-11-28 18:41:21.460] [TTTD] [info] [plugin.cpp:366] TARGET turret=FF0048EA actor=FF0048D6 turretPtr=0x146c6b4e840 actorPtr=0x147949b8d00
+[2026-11-28 18:41:21.501] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=28 form=FE4EE84E mode=3 owner=FF0048EA returnStatus=DISCARDED
+[2026-11-28 18:41:21.520] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=28 cancelled=false has3D=true
+[2026-11-28 18:41:21.520] [TTTD] [info] [charge_surface.inl:54] CHARGE_SURFACE_READY kind=1 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:41:21.520] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=28 wait=0.0186595 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:41:21.520] [TTTD] [info] [engine_art_vfx.inl:128] CHARGE_RING_POSE slot=28 owner=FF0048EA progress=0 axis=-0.04903376,-0.98804307,0.14617325 muzzle=1329.8545,-643.4628,541.10986
+[2026-11-28 18:41:21.561] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF0048EB visual=FF0048EA
+[2026-11-28 18:41:21.599] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048EB drift=28.900463 residual=0
+[2026-11-28 18:41:21.599] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-28 18:41:21.599] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF0048EB hp=220 scale=0.75 position=(1334.9258,-541.2745,450.9169)
+[2026-11-28 18:41:22.122] [TTTD] [info] [plugin.cpp:425] FIRE_BEGIN turret=FF0048EA target=FF0048D6 smithing=16 enchanting=93 power=2.5080004 muzzle=(1329.7561,-643.5539,540.4462)
+[2026-11-28 18:41:22.122] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=68 ref=FF0048E6 kind=2 target=FF0048D6 plannedFlight=0.013917782 travelBudget=1738.4615 position=(1329.7561,-643.5539,540.4462)
+[2026-11-28 18:41:22.122] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048EA returnStatus=DISCARDED
+[2026-11-28 18:41:22.122] [TTTD] [info] [plugin.cpp:440] PROJECTILE_PROBE kind=2 ref=FF0048E6 base=FE4EE80C speed=40000 range=1738.4615 transparency=1 loaded3D=false
+[2026-11-28 18:41:22.122] [TTTD] [info] [plugin.cpp:447] FIRST_SHOT turret=FF0048EA target=FF0048D6 power=2.5080004 playerXP=521
+[2026-11-28 18:41:22.165] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048E6 handle=0015E298 kind=2 age=0.0428831 life=0.019333333 rangeBefore=1739.2211 rangeAfter=1738.4615 moved=362.66064 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:41:22.165] [TTTD] [info] [plugin.cpp:66] PROJECTILE_MODEL kind=2 loaded=true culled=false transparency=1 model=TTTD\TTTD_Bullet.nif
+[2026-11-28 18:41:22.165] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=68 age=0.0428831 loaded=true life=0.019333333 distance=362.66064 range=1738.4615 position=(1329.756,-643.5539,540.4462) flags=20018100
+[2026-11-28 18:41:22.165] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:41:22.165] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:41:22.165] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0428831 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:41:22.177] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048E6 base=FE4EE80C target=FF0048D6 actor=true point=(1303.9395,-1171.2904,614.76605) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:22.189] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=68 ref=FF0048E6 target=FF0048D6 point=(1303.9395,-1171.2904,614.76605) age=0.0428831 intended=FF0048D6 intendedMatch=true
+[2026-11-28 18:41:22.189] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=68 age=0.0673811 contactRecorded=true everLoaded=true lastPosition=(1329.756,-643.5539,540.4462) cause=UNDETERMINED
+[2026-11-28 18:41:22.220] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=137 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:22.395] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048E5 drift=2.3362746 residual=0
+[2026-11-28 18:41:22.495] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=68 age=0.3726945 contact=true hpBefore=101.68948 hpAfter=52.313232 attribution=UNPROVEN
+[2026-11-28 18:41:22.619] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048EB drift=2.2594473 residual=0
+[2026-11-28 18:41:23.188] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=69 ref=FF0048EF kind=2 target=FF0048D6 plannedFlight=0.015585171 travelBudget=1738.4615 position=(1430.0746,-581.18634,551.99506)
+[2026-11-28 18:41:23.188] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048E3 returnStatus=DISCARDED
+[2026-11-28 18:41:23.223] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048EF handle=0015E29C kind=2 age=0.0357019 life=0.017166667 rangeBefore=1738.4581 rangeAfter=1738.4615 moved=172.3628 speedBefore=40000 speedAfter=40000 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:41:23.223] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=69 age=0.0357019 loaded=true life=0.017166667 distance=172.3628 range=1738.4615 position=(1430.0745,-581.1863,551.995) flags=20018100
+[2026-11-28 18:41:23.224] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:41:23.224] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:41:23.224] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0357019 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:41:23.236] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048EF base=FE4EE80C target=FF0048D6 actor=true point=(1309.1941,-1169.0377,617.37854) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:23.246] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=69 ref=FF0048EF target=FF0048D6 point=(1309.1941,-1169.0377,617.37854) age=0.0357019 intended=FF0048D6 intendedMatch=true
+[2026-11-28 18:41:23.246] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=69 age=0.058501 contactRecorded=true everLoaded=true lastPosition=(1430.0745,-581.1863,551.995) cause=UNDETERMINED
+[2026-11-28 18:41:23.554] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=69 age=0.3662619 contact=true hpBefore=52.313232 hpAfter=2.9369812 attribution=UNPROVEN
+[2026-11-28 18:41:23.662] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048EB drift=2.1463745 residual=0
+[2026-11-28 18:41:24.732] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048EB drift=2.1352954 residual=0
+[2026-11-28 18:41:24.998] [TTTD] [info] [shot_trace.hpp:21] SHOT_BEGIN id=70 ref=FF0048ED kind=2 target=FF0048D6 plannedFlight=0.014299661 travelBudget=1738.4615 position=(1333.5614,-644.07666,537.24255)
+[2026-11-28 18:41:24.998] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=8 form=FE4EE83A mode=0 owner=FF0048EA returnStatus=DISCARDED
+[2026-11-28 18:41:25.017] [TTTD] [info] [transport_runtime.inl:34] TRANSPORT_READY ref=FF0048ED handle=0015E29F kind=2 age=0.0199086 life=0 rangeBefore=1738.4562 rangeAfter=1738.4615 moved=0 speedBefore=40000 speedAfter=39999.996 damageBefore=0 damageAfter=0 once=true
+[2026-11-28 18:41:25.018] [TTTD] [info] [shot_trace.hpp:31] SHOT_MOVE id=70 age=0.0199086 loaded=true life=0 distance=0 range=1738.4615 position=(1333.5614,-644.07666,537.24255) flags=20018100
+[2026-11-28 18:41:25.018] [TTTD] [info] [engine_art_vfx.inl:120] ART_EFFECT slot=8 cancelled=false has3D=true
+[2026-11-28 18:41:25.018] [TTTD] [info] [art_materials.inl:33] ART_MATERIAL_PRIVATE_READY slot=8 properties=4 pixels=UNVERIFIED
+[2026-11-28 18:41:25.018] [TTTD] [info] [engine_art_vfx.inl:128] ART_FIRST_POSE slot=8 wait=0.0199086 model=TTTD\CP031\Beam.nif pixels=UNVERIFIED
+[2026-11-28 18:41:25.048] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0048ED base=FE4EE80C target=FF0048D6 actor=true point=(1325.6014,-1193.4506,597.1887) priorChain=preserved damage=UNVERIFIED
+[2026-11-28 18:41:25.061] [TTTD] [info] [shot_trace.hpp:26] SHOT_CONTACT id=70 ref=FF0048ED target=FF0048D6 point=(1325.6014,-1193.4506,597.1887) age=0.0199086 intended=FF0048D6 intendedMatch=true
+[2026-11-28 18:41:25.062] [TTTD] [info] [shot_trace.hpp:33] SHOT_GONE id=70 age=0.0639029 contactRecorded=true everLoaded=true lastPosition=(1333.5614,-644.07666,537.24255) cause=UNDETERMINED
+[2026-11-28 18:41:25.255] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=140 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:25.391] [TTTD] [info] [shot_trace.hpp:35] SHOT_END id=70 age=0.3935849 contact=true hpBefore=4.853668 hpAfter=-44.466064 attribution=UNPROVEN
+[2026-11-28 18:41:27.509] [TTTD] [info] [plugin.cpp:513] DEATH_AUDIT victim=FF0048D6 killer=00000014 playerCredit=true xpBeforeLastShot=521 xpAfterDeath=522
+[2026-11-28 18:41:28.256] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=149 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:29.389] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048EB drift=106.41627 residual=0
+[2026-11-28 18:41:29.452] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:41:29.463] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:41:29.542] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:41:33.307] [TTTD] [info] [selection_wheel.inl:53] WHEEL_SELECT kind=0 projectile=FE4EE814
+[2026-11-28 18:41:33.333] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:41:33.333] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=0
+[2026-11-28 18:41:33.333] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=true scope=PLAYER_PRESENTATION
+[2026-11-28 18:41:33.367] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=true
+[2026-11-28 18:41:33.367] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:41:33.367] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=true local=-28,45,105 scale=0.76 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:41:34.955] [TTTD] [info] [wrench_runtime.inl:16] WRENCH_AV_GUARD Character ActorValueOwner[5] slot=6 SE/AE verified
+[2026-11-28 18:41:34.955] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:41:35.074] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=220 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:35.108] [TTTD] [info] [wrench_runtime.inl:52] WRENCH_FIXED_DAMAGE actor=FF0048E5 applied=1
+[2026-11-28 18:41:35.108] [TTTD] [info] [combat_runtime.inl:38] MAINTENANCE_REPAIR actor=FF0048E5 before=181.62173 after=203.62173 fraction=0.1
+[2026-11-28 18:41:35.108] [TTTD] [info] [wrench_runtime.inl:53] WRENCH_BUFF turret=FF0048E3 damageBonus=0.3 buffSeconds=20 life=30
+[2026-11-28 18:41:35.108] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF0048E5 before=220 after=203.62173 max=220
+[2026-11-28 18:41:35.108] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF0048E3 surfaces=11 contact=true flow=true pixels=UNVERIFIED
+[2026-11-28 18:41:35.165] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048E5 drift=3.9631515 residual=0
+[2026-11-28 18:41:35.465] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF0048E5 before=203.62173 after=172.39096 max=220
+[2026-11-28 18:41:38.076] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=248 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:39.644] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:41:39.858] [TTTD] [info] [wrench_runtime.inl:52] WRENCH_FIXED_DAMAGE actor=FF0048EB applied=1
+[2026-11-28 18:41:39.858] [TTTD] [info] [combat_runtime.inl:38] MAINTENANCE_REPAIR actor=FF0048EB before=181.54611 after=203.54611 fraction=0.1
+[2026-11-28 18:41:39.858] [TTTD] [info] [wrench_runtime.inl:53] WRENCH_BUFF turret=FF0048EA damageBonus=0.3 buffSeconds=20 life=30
+[2026-11-28 18:41:39.858] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0048EB drift=2.387756 residual=0
+[2026-11-28 18:41:39.858] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF0048EB before=220 after=203.54611 max=220
+[2026-11-28 18:41:39.858] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF0048EA surfaces=11 contact=true flow=true pixels=UNVERIFIED
+[2026-11-28 18:41:41.078] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=283 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:44.081] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:47.087] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:49.973] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:41:49.987] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:41:50.076] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:41:51.450] [TTTD] [info] [plugin.cpp:314] PANEL_ESCAPE native UI-task fallback
+[2026-11-28 18:41:51.493] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:41:51.534] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:52.243] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=0
+[2026-11-28 18:41:52.243] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=true scope=PLAYER_PRESENTATION
+[2026-11-28 18:41:52.268] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=true
+[2026-11-28 18:41:52.268] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:41:52.268] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=true local=-28,45,105 scale=0.76 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:41:54.557] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:54.880] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:41:54.894] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:41:54.962] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:41:56.294] [TTTD] [info] [plugin.cpp:314] PANEL_ESCAPE native UI-task fallback
+[2026-11-28 18:41:56.320] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:41:56.320] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=0
+[2026-11-28 18:41:56.320] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=true scope=PLAYER_PRESENTATION
+[2026-11-28 18:41:56.353] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=true
+[2026-11-28 18:41:56.353] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:41:56.353] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=true local=-28,45,105 scale=0.76 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:41:58.967] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:41:59.966] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:41:59.979] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:42:00.035] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:42:03.835] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:42:03.835] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=true kind=0
+[2026-11-28 18:42:03.835] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=true scope=PLAYER_PRESENTATION
+[2026-11-28 18:42:03.873] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=true
+[2026-11-28 18:42:03.873] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:42:03.873] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=true local=-28,45,105 scale=0.76 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:42:04.179] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=0
+[2026-11-28 18:42:05.764] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:42:07.594] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-28 18:42:07.610] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14620315321551332649
+[2026-11-28 18:42:07.682] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:42:22.494] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:42:22.494] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=0
+[2026-11-28 18:42:22.494] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-28 18:42:22.532] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=true
+[2026-11-28 18:42:22.532] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:42:22.532] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:42:23.594] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:42:26.481] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:42:26.638] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:42:27.140] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:42:27.959] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:42:28.737] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:42:29.639] [TTTD] [info] [plugin.cpp:471] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=361 friendlyProjectilesSkipped=14
+[2026-11-28 18:42:29.857] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-28 18:43:12.338] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:13.015] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:13.801] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:14.481] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:16.650] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:17.302] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:18.084] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:19.006] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:20.986] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:21.617] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:22.427] [TTTD] [info] [wrench_runtime.inl:24] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-28 18:43:26.104] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 18:43:27.615] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:43:27.615] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=0
+[2026-11-28 18:43:27.615] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-28 18:43:27.629] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=true
+[2026-11-28 18:43:27.629] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:43:27.629] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:43:28.065] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=true
+[2026-11-28 18:44:45.533] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=buy:maintenance_amount visible=true ready=true
+[2026-11-28 18:44:50.406] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=buy:maintenance_time visible=true ready=true
+[2026-11-28 18:45:11.960] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=settings:language:en visible=true ready=true
+[2026-11-28 18:45:11.961] [TTTD] [info] [progression_panel.inl:117] PANEL_SETTINGS language=1 damagePercent=100 developer=true
+[2026-11-28 18:45:14.315] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=settings:language:ko visible=true ready=true
+[2026-11-28 18:45:14.316] [TTTD] [info] [progression_panel.inl:117] PANEL_SETTINGS language=0 damagePercent=100 developer=true
+[2026-11-28 18:45:15.435] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-28 18:45:15.437] [TTTD] [info] [plugin.cpp:314] PANEL_ESCAPE native UI-task fallback
+[2026-11-28 18:45:15.471] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 18:45:15.471] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=0
+[2026-11-28 18:45:15.471] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=0 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-28 18:45:15.508] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=0 has3D=true
+[2026-11-28 18:45:15.509] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=0 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-28 18:45:15.509] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=0 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-28 18:45:18.754] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false

@@ -1,0 +1,2 @@
+PASS 15 ballistic endpoint cases and unreachable target guards
+PASS 4200 SE/AE SDK matrix aim cases; elevation limits; skill multipliers; ActorValueOwner receiver and null/NaN guards; scalar audio ABI

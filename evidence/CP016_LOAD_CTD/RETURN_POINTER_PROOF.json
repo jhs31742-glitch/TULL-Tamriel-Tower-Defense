@@ -1,0 +1,10 @@
+{
+  "RAX": "0x20",
+  "RDX": "0x1",
+  "RSP": "0x67330fe9e0",
+  "R8": "0xe0001",
+  "R9": "0x1",
+  "RIP": "0x7ff7d4c37595",
+  "caller_output_buffer_RSP_plus_40": "0x67330fea20",
+  "buffer_low_byte": "0x20"
+}

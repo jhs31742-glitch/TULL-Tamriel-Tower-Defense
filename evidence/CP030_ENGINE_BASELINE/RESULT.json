@@ -1,0 +1,40 @@
+{
+  "version": "0.6.3-cp030",
+  "date": "2026-11-22",
+  "scope": "FIRST CONTROLLED BASELINE + ballistic travel budget + shot trace + enlarged custom maintenance aura",
+  "source": "IMPLEMENTED",
+  "build": "DEV and PUBLIC PASS",
+  "tests": "3/3 each; includes independent numerical arc travel check",
+  "assets": "PASS byte-preserved controls/controllers, custom 4-lane SVG/DDS, full mips",
+  "ESP": "46 existing identical; 1 existing ARTO / 2 fields; 3 new ARTOs",
+  "deploy": "existing DEV updated; targeted source/package/installed hashes match",
+  "nonTargetInstalledFiles": 110,
+  "runtime": "NOT_RUN; four-attack VFX normalization is NOT complete",
+  "art": "old copied POT glyph preview rejected; new original engineering marks enlarged/upward as directed; game appearance unverified",
+  "sourceChanges": [
+    "ballistic_budget.hpp",
+    "CMakeLists.txt",
+    "engine_baseline_vfx.inl",
+    "math_tests.cpp",
+    "placement_hook.hpp",
+    "plugin.cpp",
+    "shot_trace.hpp",
+    "wrench_runtime.inl"
+  ],
+  "targets": [
+    "TULL Tamriel Tower Defense.esp",
+    "textures/TTTD/CP030/AuraGlyph.dds",
+    "textures/TOAM/VFX/Arcana_Beam_SoftStrip_Neutral.dds",
+    "textures/TOAM/VFX/TOAM_Beam_Streak.dds",
+    "meshes/TTTD/CP030_ControlArt.nif",
+    "meshes/TTTD/CP030_ControlBeam.nif",
+    "meshes/TTTD/CP030_MaintenanceAura.nif",
+    "meshes/TTTD/CP030_RebuiltFire.nif",
+    "SKSE/Plugins/TTTDNative.dll",
+    "RELEASE_NOTES_CP030_KO.md"
+  ],
+  "installedDLL": "3f6e8168f50a480eb729f0dde91e4232edeb42b3c58c967deb355786ee1fe818",
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.3-cp030 DEV Baseline Candidate.zip",
+  "packageSHA256": "84a9fd14020b18ebb77864413a9bd3c65eea22df13f0812fb030ccd2402c4f56",
+  "preview": "G:\\SkyrimDev\\TTTD\\evidence\\CP030_ENGINE_BASELINE\\AURA_REVIEW\\PREVIEW\\MAINTENANCE_AURA_CP030_LARGE_ENGINEERING.gif"
+}

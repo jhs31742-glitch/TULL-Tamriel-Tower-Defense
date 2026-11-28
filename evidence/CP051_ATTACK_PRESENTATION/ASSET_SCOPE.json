@@ -1,0 +1,52 @@
+[
+  {
+    "path": "meshes/TTTD/CP051/FlameMaster.nif",
+    "changedBlocks": [
+      1,
+      7,
+      9,
+      10,
+      12,
+      13,
+      16,
+      17,
+      18,
+      21
+    ],
+    "sha256": "66a6330cdc9185e7ec2042051d8212762a7748ad0c7a28ac4e31c9ee3457696b"
+  },
+  {
+    "path": "meshes/TTTD/CP047/MortarFire.nif",
+    "changedBlocks": [
+      1,
+      7,
+      9,
+      10,
+      12,
+      13,
+      16,
+      17,
+      18,
+      21
+    ],
+    "sha256": "5dc0e0576179ce3cd124f543c0d1e0a9bf2901cb8e3144ffcf248359c84f8b1c"
+  },
+  {
+    "path": "meshes/TTTD/CP031/Flame.nif",
+    "changedBlocks": [
+      92,
+      95,
+      115
+    ],
+    "sha256": "b96e752bca9c2c45f0eb1e26d604cda0968fdc8b893a0850b18c1e979057e7e3"
+  },
+  {
+    "path": "meshes/TTTD/CP031/Meteor.nif",
+    "changedBlocks": [
+      74,
+      75,
+      87
+    ],
+    "sha256": "2522aba6c58c8317cd83f49cf093f45d50b5c92358c26de07e0accd21cd24e78"
+  }
+]

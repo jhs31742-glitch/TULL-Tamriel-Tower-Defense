@@ -1,0 +1,335 @@
+{
+  "version": "0.5.2-cp016",
+  "target": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "protectedDrift": [],
+  "changed": [
+    "CORE_TEST_GUIDE_KO.md",
+    "meta.ini",
+    "README_TTTD_KO.md",
+    "SKSE/Plugins/TTTDNative.dll",
+    "PrismaUI/views/TTTD/panel-preview.js",
+    "PrismaUI/views/TTTD/panel.html",
+    "PrismaUI/views/TTTD/panel.js"
+  ],
+  "files": [
+    {
+      "path": "CORE_TEST_GUIDE_KO.md",
+      "bytes": 7397,
+      "sha256": "4faf96ca2293d37fe542928d6e8275314540b1c8ed649129826109eac23cf51f"
+    },
+    {
+      "path": "DESIGN_DIRECTION_KO.md",
+      "bytes": 3424,
+      "sha256": "3a784435c884bdd79dc1087fe90a33f3fc69909e504089806f4de67b98a824e7"
+    },
+    {
+      "path": "meta.ini",
+      "bytes": 310,
+      "sha256": "71451517e4f5001b345ec083f1255ec88337faa3a3e30e0f97ce65a9b639e44e"
+    },
+    {
+      "path": "README_TTTD_KO.md",
+      "bytes": 7397,
+      "sha256": "4faf96ca2293d37fe542928d6e8275314540b1c8ed649129826109eac23cf51f"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 4351,
+      "sha256": "162223a16f6dac84fe805db342556ee05f41e0342bd2a97730a0165d5b395a5b"
+    },
+    {
+      "path": "TTTD_ART_STATE_KO.md",
+      "bytes": 2886,
+      "sha256": "902ed8d9614313349109f9137cd2eeb7c71fca9aea1663fe5d8046f896b2b93b"
+    },
+    {
+      "path": "TULL Tamriel Tower Defense.esp",
+      "bytes": 10486,
+      "sha256": "aaa851c9b63be633de033d67ce68442c83a1394df9417145bed836f2564681b8"
+    },
+    {
+      "path": "Scripts/TTTDController.pex",
+      "bytes": 5514,
+      "sha256": "7daa20d899e50e37be37fd3e0b4de71784a4a94f5500a7472926e59bd09c9414"
+    },
+    {
+      "path": "Scripts/TTTDDeployEffect.pex",
+      "bytes": 743,
+      "sha256": "2206446426da26eb337c3dcac6a8ce28187265fe3b02cc17f3d3b1b15fe2672e"
+    },
+    {
+      "path": "Scripts/TTTDNative.pex",
+      "bytes": 985,
+      "sha256": "6d790e5562e1adbab6240ab44421be4420822edaff62b1071c12dd9f169c58b5"
+    },
+    {
+      "path": "Scripts/TTTDOverdriveEffect.pex",
+      "bytes": 690,
+      "sha256": "3773cca0793cddcf5f2556997153ed5e4041a9fcbd8de68ec710a50176e2cb5a"
+    },
+    {
+      "path": "Scripts/TTTDPanelEffect.pex",
+      "bytes": 684,
+      "sha256": "c29fd7f2274366b3f8d86df800811d070f72dc5ec57f0e5aa803aaaec30385d9"
+    },
+    {
+      "path": "Scripts/TTTDPlayerAlias.pex",
+      "bytes": 674,
+      "sha256": "b1ef8917876c9ea579422d2b857391331d8d50f0bf21c395ad5436452c63f3ea"
+    },
+    {
+      "path": "SEQ/TULL Tamriel Tower Defense.seq",
+      "bytes": 4,
+      "sha256": "4df985a5e08956a47dea0448bf29cca566d63ebc407813d4729552c37127c479"
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_d.dds",
+      "bytes": 1398256,
+      "sha256": "724e32f8b1eae6277fdbf1fe7457cd723f7663b016a7a6361274a4909853559c"
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_g.dds",
+      "bytes": 1398256,
+      "sha256": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f"
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_n.dds",
+      "bytes": 1398256,
+      "sha256": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075"
+    },
+    {
+      "path": "textures/TTTD/HT_Atlas_d.dds",
+      "bytes": 1398256,
+      "sha256": "8c183256dccc33157bae056f02c81b2dc11c4087ecbb12d5a9145a88ae211a3c"
+    },
+    {
+      "path": "textures/TTTD/HT_Atlas_g.dds",
+      "bytes": 1398256,
+      "sha256": "7db2b0f6471941261e8575f22b225119f7142d3be3124a4c0c42d34203622fd7"
+    },
+    {
+      "path": "textures/TTTD/HT_Atlas_n.dds",
+      "bytes": 1398256,
+      "sha256": "8e462cd767b69ad266f0427df014c5913992c1dabfdc397e27b09f1273caf988"
+    },
+    {
+      "path": "textures/TTTD/TTTD_Flash_d.dds",
+      "bytes": 176,
+      "sha256": "50e9a49e6691f95046911cc1b0b0fe4a42816fca55f4d267656d86af8583a6ac"
+    },
+    {
+      "path": "Source/Scripts/TTTDController.psc",
+      "bytes": 7277,
+      "sha256": "f66394f128cc76e467b8c3b1f36201bf056d444669dc28a19aac721359c0c3a6"
+    },
+    {
+      "path": "Source/Scripts/TTTDDeployEffect.psc",
+      "bytes": 295,
+      "sha256": "6ff749c8bca504100f4739f6458ae0b7a0c2a27b7f58fe0d659abd8361a0de95"
+    },
+    {
+      "path": "Source/Scripts/TTTDNative.psc",
+      "bytes": 265,
+      "sha256": "9184daffb4adcff569f494cf6707626f50c605ceab243dee11e71b4c6ff8006b"
+    },
+    {
+      "path": "Source/Scripts/TTTDPlayerAlias.psc",
+      "bytes": 204,
+      "sha256": "5b6a6d641184db7f44b9a77d8176ad820cf72f1a3ca8bb7acd7c4ac69046fae7"
+    },
+    {
+      "path": "sound/fx/TTTD/wpn_assaultcarb_fire_3d_01.wav",
+      "bytes": 161352,
+      "sha256": "7cded77d38780db23c5cc79d6f50d24dbd972ad9a4626c59f4a04590540c226e"
+    },
+    {
+      "path": "sound/fx/TTTD/wpn_assaultcarb_fire_3d_02.wav",
+      "bytes": 159434,
+      "sha256": "1ff503c6e8bd332c93ba64d7c1020a0ce2b9d13bf722100da8e83af6c796ef5d"
+    },
+    {
+      "path": "sound/fx/TTTD/wpn_assaultcarb_fire_3d_03.wav",
+      "bytes": 138374,
+      "sha256": "ee5713f7b1f5255594b43555d0ddd9e23f83605364849053882ac05130d5711c"
+    },
+    {
+      "path": "SKSE/Plugins/TTTDNative.dll",
+      "bytes": 769024,
+      "sha256": "7bf73e815d94bfb5599917f3d1cc2b9e5a6ab2a90c5eae688169c9c548d59119"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/index.html",
+      "bytes": 2609,
+      "sha256": "f7ea2a4cf2b904b2c2291b53335cae5874510c3092e77c9ce2b8f8a7014b528a"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/layout-core.js",
+      "bytes": 11118,
+      "sha256": "6f6ef666c4a8451a394237109a2422bc0d9744210839a85d936a482cd780972e"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/layout-presets.js",
+      "bytes": 8429,
+      "sha256": "77c70dec57ba61b5239f7639cf216dbfcfb0ee137573dd5a13015c420e4581a3"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-claims.css",
+      "bytes": 1808,
+      "sha256": "20e26e863ca0b81eb7031f70baf4e4073c40a7931527d17765c7553a3b1c1678"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-i18n.js",
+      "bytes": 11810,
+      "sha256": "55fa4bc02b0778be659ecad6bc74260c6fa0384b1a7c1a3b1a6205cfae440bfc"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-layout.js",
+      "bytes": 949,
+      "sha256": "87aa6166927044ec6e7bf1897845c373d9f5381d0cc96ccb0d05f33d4ac3c9d0"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-points.css",
+      "bytes": 1500,
+      "sha256": "3743e04dbf31555cf06d75637ecf43636f7e0e8fe72973df015a3749a80cb72d"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-preview.js",
+      "bytes": 10239,
+      "sha256": "1382f0054862915860ab8e63502023a3d025e49f658cd92728d81c011339c1ed"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-rework.css",
+      "bytes": 4082,
+      "sha256": "780b4e1885c898bbc342ed3bd06e132b51ac8bd7966106696a5f234ceba47c5d"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel.css",
+      "bytes": 11862,
+      "sha256": "1a95e9f612319d792ea41472610664385cf26a5fc64e660952cd8c02be582ec0"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel.html",
+      "bytes": 4180,
+      "sha256": "62846b0f1811140be2c71db16370c56869f03900fd9fbc8cc0618534105dac17"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel.js",
+      "bytes": 23870,
+      "sha256": "d6228294be91586a3b3674bcd71b0a23bba39753caff082ec39884b4d9cff3ab"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Heavy.png",
+      "bytes": 490285,
+      "sha256": "61cad79e90dedfeb4af5719e9978f19a21e5f93d7db5388d9fa189d3ee435d78"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Heavy_Blueprint.png",
+      "bytes": 153324,
+      "sha256": "204a53e1f53483b9c85c5ce665e59726d221ff5d02b588cc83208962e3c76603"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Heavy_Blueprint.svg",
+      "bytes": 740214,
+      "sha256": "cfdf40ac16058c4748bdfc08af179a4d23d44645958b501670d4391f7e94acb0"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Howitzer.png",
+      "bytes": 505717,
+      "sha256": "0f444f9581bf984a55ae36bf487e7533966ec3ac17064382728b48e2524c9267"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Howitzer_Blueprint.png",
+      "bytes": 173751,
+      "sha256": "de25b831bafc80b2bbb4f4809edb7800137c0d884fe22e63a76700ab48b58eb1"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Howitzer_Blueprint.svg",
+      "bytes": 643185,
+      "sha256": "c785056fe45b40d3b8c099d16284a83c625beb0f922d60951f499c2dae4d05e0"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/LongRange.png",
+      "bytes": 500532,
+      "sha256": "75963aeb2d43ee83e0c2f5f68da6063319644dd38ddafd7c639deb1a5d087e2b"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/LongRange_Blueprint.png",
+      "bytes": 139584,
+      "sha256": "e3a0e31479b854e594f8f9bdee25448293a8dfcc8389190063b1479e2536ae19"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/LongRange_Blueprint.svg",
+      "bytes": 790905,
+      "sha256": "85d79ec6d7ad3aaafaca177bd1e441ac7a242fb0c343904516d6f97ffa2e1797"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Rapid.png",
+      "bytes": 493217,
+      "sha256": "9c0c032a5f1e02f27e598e2a476d6e81b2f59458115025323b54c2a68e46c14a"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Rapid_Blueprint.png",
+      "bytes": 159928,
+      "sha256": "1507cd3eba7bc413afff87f244f11d509f1c5085ef3479c2b138d7e3027a31ff"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Rapid_Blueprint.svg",
+      "bytes": 793974,
+      "sha256": "ea73f8e424c4df476e885ab4305cd72bc716b72675408deccea6cd92d0326e57"
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Wrench.png",
+      "bytes": 559723,
+      "sha256": "1538e65d27eb6113ae1208defac50c53b9dbf7f6c3e16ebe2795b8361c3b145f"
+    },
+    {
+      "path": "meshes/TTTD/MagMuzzle.nif",
+      "bytes": 681,
+      "sha256": "2edc38d70120f5bcbe4aee223fb4f84380b6796c5623713b2273c5479b4e7f41"
+    },
+    {
+      "path": "meshes/TTTD/TTTD_Bullet.nif",
+      "bytes": 1386,
+      "sha256": "64213d9e792b07e0154aa61443699ad8c3701ecc49db5979ed81bb0829e49607"
+    },
+    {
+      "path": "meshes/TTTD/TTTD_HoverTurret.nif",
+      "bytes": 16787083,
+      "sha256": "ce53d83832147e25b33d833657c5e56ebdcfe0b0ea80068bf82f22e4151a847f"
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Heavy.nif",
+      "bytes": 16619581,
+      "sha256": "3b4e207319b2ec108659b6b71273ee68fad96b371851eafb14adc8e0fe173b48"
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Howitzer.nif",
+      "bytes": 16606525,
+      "sha256": "58e420d3b6adb1af132d6987fb7c08c235ca8fca02481e06ec3e8035043d0ae0"
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_LongRange.nif",
+      "bytes": 16152161,
+      "sha256": "8b1bb6d6984e9b34c67334b647ecd6333cb20c6bb31b623fb4723b2554370712"
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Rapid.nif",
+      "bytes": 16787083,
+      "sha256": "ce53d83832147e25b33d833657c5e56ebdcfe0b0ea80068bf82f22e4151a847f"
+    },
+    {
+      "path": "meshes/TTTD/Weapons/TTTD_Wrench.nif",
+      "bytes": 3483195,
+      "sha256": "8acf9ed3f089cdbb2c55c3c377b574d3ff4f402e0e8bb27ba9d6993119e2543f"
+    }
+  ],
+  "sourceOnlyAssetsNotAddedToInstallOrPackage": [
+    "meshes/TTTD/DW_Heavy.nif",
+    "meshes/TTTD/DW_Howitzer.nif",
+    "meshes/TTTD/DW_LongRange.nif",
+    "meshes/TTTD/DW_Rapid.nif"
+  ],
+  "sourceBuildTest": "PASS",
+  "game": "USER_QA_PENDING",
+  "rootCause": "Verified wrong bool return ABI truncated engine buffer address 0x67330fea20 to 0x20"
+}

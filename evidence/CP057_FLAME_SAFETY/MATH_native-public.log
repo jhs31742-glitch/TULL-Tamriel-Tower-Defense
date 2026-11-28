@@ -1,0 +1,15 @@
+PASS 84 close/coincident/distant flame cases: physical bore never reverses; yaw/pitch and invalid guards
+PASS 20 ascent/apex/descent frames: +Y follows velocity, -Y trail stays behind; vertical and invalid-velocity guards
+PASS meteor trail interpolation, no pre-launch/future particles, monotonic timestamps, bounded history after long flight
+PASS 27 actor-attached art world/parent transforms and singular-parent rejection
+PASS independent MSVC virtual result-buffer ABI, all four arguments, output/input canaries, relation policy, original exclusions, load gates and 5000 concurrent snapshot cycles
+PASS wrench first-contact sweep, miss/zero-length guards, cooldown first-hit consumption
+PASS all 57 purchase stages cost exactly 50 points; zero-point resource gates; v1/v2 refunds preserve every rank and unlock; corrupt ledger rejected
+PASS shared-only HP/lifetime; free maintenance entitlement; unified buff; 30/60/90 repair; 5-material gold gate; obsolete-rank rejection/refund; flame3/.5 cycle
+PASS progression: point high-water cap 50, initial 1/30, capacity 1/2/3, shared/type isolation, locked/capped/corrupt state guards, independent buff cooldown overwrite; 19 limited-lob endpoints; SE/AE runtime policy
+PASS recycled placement RefID/new-handle admission; same-cast dedup; 3D range/ground footprint and mortar minimum boundary
+PASS observed CP037 first-movement distance offset; retained arc travel; genuine overshoot and invalid-input guards
+PASS observed CP031 clipped-range regression, post-model gravity, physical damage restoration, retained elapsed time/distance and invalid-input guards
+PASS short moving pulse length/endpoint/lifetime regression; no full-distance beam
+PASS 15 ballistic endpoint cases and unreachable target guards
+PASS 4200 SE/AE SDK matrix aim cases; elevation limits; skill multipliers; ActorValueOwner receiver and null/NaN guards; scalar audio ABI

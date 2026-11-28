@@ -1,0 +1,40 @@
+{
+  "status": "CANDIDATE_INSTALLED",
+  "version": "0.6.18-cp052",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "9952a29c16ccc3a58cc0a8751d0aae7f4bac616ed996236ab29f9e0d0bd8e064",
+  "changed": [
+    "meta.ini",
+    "RELEASE_NOTES_CP052_KO.md",
+    "SKSE/Plugins/TTTDNative.dll",
+    "PrismaUI/views/TTTD/panel-i18n.js",
+    "PrismaUI/views/TTTD/panel-preview.js",
+    "PrismaUI/views/TTTD/panel.html",
+    "PrismaUI/views/TTTD/panel.js",
+    "meshes/TTTD/CP031/Flame.nif"
+  ],
+  "installedFiles": 238,
+  "build": "DEV/PUBLIC Release PASS",
+  "tests": "4/4 each",
+  "UI": "1600x900/1280x720 PASS",
+  "protected": [
+    "TULL Tamriel Tower Defense.esp",
+    "SKSE/Plugins/TTTDSettings.ini",
+    "SKSE/Plugins/TTTD_Hologram_Layout.json",
+    "meshes/TTTD/CP031/Beam.nif",
+    "meshes/TTTD/CP031/Meteor.nif"
+  ],
+  "runtime": "NOT_LAUNCHED; FLAME_OUTPUT_UNVERIFIED",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.18-cp052 DEV Local Update Candidate.zip",
+      "sha256": "5e74a2750a8412349afe6a5fbb5a4a7d2432d8751e25271390a29dd9642662ed"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.18-cp052 PUBLIC Local Update Candidate.zip",
+      "sha256": "2097e4e540e8ffb5a42115c84a69eb471988b4dcb02cd0f2965ff3d643cff196"
+    }
+  ]
+}

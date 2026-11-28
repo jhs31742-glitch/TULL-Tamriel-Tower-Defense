@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0-hf1",
+  "installed_folder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "payload_files": 25,
+  "all_installed_payload_hashes_match": true,
+  "release": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.2.0-hf1 Combat Candidate.zip",
+  "release_sha256": "b8b8b8e49998e207c78c81b04d83cc893c781f8e73c5224e01d25f83f4476045",
+  "cpp_release_build": "UNCHANGED_FROM_0.2.0_PASS",
+  "papyrus_controller_and_native_compile": "UNCHANGED_FROM_0.2.0_PASS",
+  "sdk_math_cases_previous_build": 4200,
+  "timer_dom_previous_build": "PASS",
+  "nif_and_texture_dependencies": "PASS",
+  "generated_glow_shader_regression": "PASS; old 4 generated shapes rejected; new 4 accepted",
+  "normal_map": "1024x1024 BC3 with 11 mipmaps; material-specific specular alpha",
+  "exports": "UNCHANGED Query, Version, Load",
+  "live_esp_records": 8,
+  "runtime_game_validation": {
+    "SE1597_previous_0.2.0": "DLL_LOAD_CONFIRMED; CTD_ON_SPAWN_RENDER_HTFlashGeometry2",
+    "SE1597_this_HF1": "PENDING_RETEST",
+    "AE1170": "NOT_RUN",
+    "combat_damage": "NOT_RUN",
+    "kill_credit": "NOT_RUN",
+    "character_XP_change": "NOT_RUN",
+    "Prisma_view_previous_0.2.0": "LOAD_CONFIRMED; position untested"
+  },
+  "elemental_hit_and_conversion": "FUTURE_CP004_NOT_IMPLEMENTED",
+  "dependencies_read_only": {
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\README.md": "d4ef86c88d9032b86821680acb41392e366d87d480cb8ecd0c8935a223c32646",
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\include\\RE\\P\\Projectile.h": "fc7a4f4887114c55c596999333ca95f61896a092a9a868fdae15f14b7d9eceae",
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\include\\RE\\P\\PlayerCharacter.h": "0e11e9791df7f50559dc1b4b9935fed56772a4a88f48e6a466fac55d935ea89f",
+    "G:\\SkyrimDev\\BasicAttackMagic\\build\\msvc\\commonlibsse-ng\\CommonLibSSE.lib": "86078c09f8cbe4748f85efb4f3d6154e2a5e5b90f13a0b81dee199048d6f9233",
+    "G:\\SkyrimDev\\TTTD\\Source\\Native\\PrismaUI_API.h": "073d8ef2ce374297ccf6d822956296609cc15db598b018df27f0840c98f33cff"
+  }
+}

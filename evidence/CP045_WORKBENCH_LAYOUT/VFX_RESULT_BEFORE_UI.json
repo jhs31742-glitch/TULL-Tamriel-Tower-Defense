@@ -1,0 +1,26 @@
+{
+  "version": "0.6.13-cp045",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "52d8096b8bfc0a60a6288e594504e17618f75af16615f45f513c1b1e2e946502",
+  "ESP": "1ede0d60eeefb17222b3820a4b36ae3c5b3fd080669d35b9bb0803456b123e2a",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "4/4 each",
+  "ui": "PASS",
+  "assetCount": 6,
+  "chargeResource": "SHA-identical to runtime-proven CP031 Beam",
+  "hologram": "original XYZ/bounds/descriptor/topology preserved; projected UV and private transforms",
+  "preserved": "ESP, settings, layout, wrench, maintenance, flame asset, balance and non-target installed files SHA-identical",
+  "game": "NOT_LAUNCHED_OR_OPERATED; VISUAL_RECOVERY_UNVERIFIED",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.13-cp045 DEV Update Candidate.zip",
+      "sha256": "6986cd4f6ff49493b3ac58046cb9ef57567771d61a887898c803df8b84c6e18a"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.13-cp045 PUBLIC Update Candidate.zip",
+      "sha256": "b31cee084960699fd677f6089e4a7e1aec053a45474127d499d0c7979f365fba"
+    }
+  ]
+}

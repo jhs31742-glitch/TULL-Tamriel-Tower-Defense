@@ -1,0 +1,971 @@
+[
+  {
+    "id": "t0_damage",
+    "index": 6,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      4,
+      0,
+      0,
+      80
+    ],
+    "sum": 30,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "t0_damage",
+    "index": 6,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      3,
+      2,
+      0,
+      220
+    ],
+    "sum": 55,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "t0_damage",
+    "index": 6,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      2,
+      3,
+      1,
+      510
+    ],
+    "sum": 80,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "t0_rate",
+    "index": 7,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      3,
+      1,
+      0,
+      100
+    ],
+    "sum": 40,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "t0_rate",
+    "index": 7,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      3,
+      2,
+      0,
+      260
+    ],
+    "sum": 65,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "t0_rate",
+    "index": 7,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      2,
+      3,
+      1,
+      550
+    ],
+    "sum": 90,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "t0_range",
+    "index": 8,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      2,
+      0,
+      0,
+      120
+    ],
+    "sum": 50,
+    "smith": 0,
+    "enchant": 20,
+    "perk": 0
+  },
+  {
+    "id": "t0_range",
+    "index": 8,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      1,
+      1,
+      1,
+      270
+    ],
+    "sum": 75,
+    "smith": 0,
+    "enchant": 30,
+    "perk": 781975
+  },
+  {
+    "id": "t0_range",
+    "index": 8,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      1,
+      2,
+      2,
+      550
+    ],
+    "sum": 100,
+    "smith": 0,
+    "enchant": 40,
+    "perk": 781975
+  },
+  {
+    "id": "t1_damage",
+    "index": 10,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      3,
+      1,
+      0,
+      110
+    ],
+    "sum": 30,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "t1_damage",
+    "index": 10,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      3,
+      2,
+      0,
+      270
+    ],
+    "sum": 55,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "t1_damage",
+    "index": 10,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      2,
+      3,
+      1,
+      600
+    ],
+    "sum": 80,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "t1_rate",
+    "index": 11,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      2,
+      1,
+      0,
+      140
+    ],
+    "sum": 40,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "t1_rate",
+    "index": 11,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      2,
+      2,
+      0,
+      320
+    ],
+    "sum": 65,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "t1_rate",
+    "index": 11,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      1,
+      3,
+      1,
+      640
+    ],
+    "sum": 90,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "t1_range",
+    "index": 12,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      2,
+      0,
+      0,
+      130
+    ],
+    "sum": 50,
+    "smith": 0,
+    "enchant": 20,
+    "perk": 0
+  },
+  {
+    "id": "t1_range",
+    "index": 12,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      1,
+      1,
+      1,
+      300
+    ],
+    "sum": 75,
+    "smith": 0,
+    "enchant": 30,
+    "perk": 781975
+  },
+  {
+    "id": "t1_range",
+    "index": 12,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      1,
+      2,
+      2,
+      600
+    ],
+    "sum": 100,
+    "smith": 0,
+    "enchant": 40,
+    "perk": 781975
+  },
+  {
+    "id": "t2_damage",
+    "index": 14,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      2,
+      1,
+      0,
+      150
+    ],
+    "sum": 30,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "t2_damage",
+    "index": 14,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      2,
+      2,
+      1,
+      380
+    ],
+    "sum": 55,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "t2_damage",
+    "index": 14,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      3,
+      1,
+      2,
+      2,
+      760
+    ],
+    "sum": 80,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "t2_rate",
+    "index": 15,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      2,
+      1,
+      0,
+      120
+    ],
+    "sum": 40,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "t2_rate",
+    "index": 15,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      2,
+      2,
+      1,
+      320
+    ],
+    "sum": 65,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "t2_rate",
+    "index": 15,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      1,
+      3,
+      1,
+      640
+    ],
+    "sum": 90,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "t2_range",
+    "index": 16,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      1,
+      1,
+      0,
+      140
+    ],
+    "sum": 50,
+    "smith": 0,
+    "enchant": 20,
+    "perk": 0
+  },
+  {
+    "id": "t2_range",
+    "index": 16,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      1,
+      2,
+      1,
+      360
+    ],
+    "sum": 75,
+    "smith": 0,
+    "enchant": 30,
+    "perk": 781975
+  },
+  {
+    "id": "t2_range",
+    "index": 16,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      0,
+      2,
+      2,
+      720
+    ],
+    "sum": 100,
+    "smith": 0,
+    "enchant": 40,
+    "perk": 781975
+  },
+  {
+    "id": "t3_damage",
+    "index": 18,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      2,
+      2,
+      0,
+      150
+    ],
+    "sum": 30,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "t3_damage",
+    "index": 18,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      2,
+      3,
+      1,
+      380
+    ],
+    "sum": 55,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "t3_damage",
+    "index": 18,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      3,
+      1,
+      3,
+      2,
+      810
+    ],
+    "sum": 80,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "t3_rate",
+    "index": 19,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      2,
+      1,
+      0,
+      130
+    ],
+    "sum": 40,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "t3_rate",
+    "index": 19,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      2,
+      2,
+      1,
+      340
+    ],
+    "sum": 65,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "t3_rate",
+    "index": 19,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      1,
+      3,
+      2,
+      680
+    ],
+    "sum": 90,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "t3_range",
+    "index": 20,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      1,
+      1,
+      0,
+      140
+    ],
+    "sum": 50,
+    "smith": 0,
+    "enchant": 20,
+    "perk": 0
+  },
+  {
+    "id": "t3_range",
+    "index": 20,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      1,
+      2,
+      1,
+      360
+    ],
+    "sum": 75,
+    "smith": 0,
+    "enchant": 30,
+    "perk": 781975
+  },
+  {
+    "id": "t3_range",
+    "index": 20,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      0,
+      2,
+      2,
+      720
+    ],
+    "sum": 100,
+    "smith": 0,
+    "enchant": 40,
+    "perk": 781975
+  },
+  {
+    "id": "capacity",
+    "index": 0,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      1,
+      5,
+      1,
+      0,
+      210
+    ],
+    "sum": 50,
+    "smith": 20,
+    "enchant": 10,
+    "perk": 0
+  },
+  {
+    "id": "capacity",
+    "index": 0,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      4,
+      6,
+      4,
+      1,
+      680
+    ],
+    "sum": 110,
+    "smith": 45,
+    "enchant": 35,
+    "perk": 832526
+  },
+  {
+    "id": "all_life",
+    "index": 1,
+    "rank": 1,
+    "points": 0,
+    "cost": [
+      0,
+      2,
+      0,
+      0,
+      130
+    ],
+    "sum": 30,
+    "smith": 0,
+    "enchant": 20,
+    "perk": 0
+  },
+  {
+    "id": "all_life",
+    "index": 1,
+    "rank": 2,
+    "points": 0,
+    "cost": [
+      1,
+      2,
+      1,
+      0,
+      260
+    ],
+    "sum": 55,
+    "smith": 0,
+    "enchant": 30,
+    "perk": 781975
+  },
+  {
+    "id": "all_life",
+    "index": 1,
+    "rank": 3,
+    "points": 0,
+    "cost": [
+      2,
+      1,
+      2,
+      1,
+      420
+    ],
+    "sum": 80,
+    "smith": 0,
+    "enchant": 40,
+    "perk": 781975
+  },
+  {
+    "id": "all_life",
+    "index": 1,
+    "rank": 4,
+    "points": 0,
+    "cost": [
+      3,
+      0,
+      2,
+      2,
+      680
+    ],
+    "sum": 105,
+    "smith": 0,
+    "enchant": 50,
+    "perk": 781975
+  },
+  {
+    "id": "maintenance_amount",
+    "index": 2,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      4,
+      1,
+      0,
+      80
+    ],
+    "sum": 30,
+    "smith": 15,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "maintenance_amount",
+    "index": 2,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      4,
+      2,
+      0,
+      210
+    ],
+    "sum": 55,
+    "smith": 25,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "maintenance_amount",
+    "index": 2,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      3,
+      3,
+      1,
+      510
+    ],
+    "sum": 80,
+    "smith": 35,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "maintenance_time",
+    "index": 3,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      2,
+      0,
+      0,
+      110
+    ],
+    "sum": 40,
+    "smith": 0,
+    "enchant": 15,
+    "perk": 0
+  },
+  {
+    "id": "maintenance_time",
+    "index": 3,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      2,
+      1,
+      1,
+      280
+    ],
+    "sum": 65,
+    "smith": 0,
+    "enchant": 25,
+    "perk": 781975
+  },
+  {
+    "id": "maintenance_time",
+    "index": 3,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      1,
+      2,
+      2,
+      610
+    ],
+    "sum": 90,
+    "smith": 0,
+    "enchant": 35,
+    "perk": 781975
+  },
+  {
+    "id": "all_durability",
+    "index": 4,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      4,
+      2,
+      0,
+      150
+    ],
+    "sum": 40,
+    "smith": 20,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "all_durability",
+    "index": 4,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      3,
+      3,
+      0,
+      340
+    ],
+    "sum": 65,
+    "smith": 30,
+    "enchant": 0,
+    "perk": 832525
+  },
+  {
+    "id": "all_durability",
+    "index": 4,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      3,
+      2,
+      3,
+      1,
+      720
+    ],
+    "sum": 90,
+    "smith": 40,
+    "enchant": 0,
+    "perk": 832526
+  },
+  {
+    "id": "maintenance_repair",
+    "index": 5,
+    "rank": 1,
+    "points": 1,
+    "cost": [
+      0,
+      3,
+      1,
+      0,
+      150
+    ],
+    "sum": 50,
+    "smith": 20,
+    "enchant": 20,
+    "perk": 0
+  },
+  {
+    "id": "maintenance_repair",
+    "index": 5,
+    "rank": 2,
+    "points": 1,
+    "cost": [
+      1,
+      3,
+      2,
+      1,
+      380
+    ],
+    "sum": 75,
+    "smith": 30,
+    "enchant": 30,
+    "perk": 781975
+  },
+  {
+    "id": "maintenance_repair",
+    "index": 5,
+    "rank": 3,
+    "points": 1,
+    "cost": [
+      2,
+      2,
+      3,
+      2,
+      760
+    ],
+    "sum": 100,
+    "smith": 40,
+    "enchant": 40,
+    "perk": 781975
+  },
+  {
+    "id": "unlock_1",
+    "index": 22,
+    "rank": 1,
+    "points": 0,
+    "cost": [
+      2,
+      3,
+      1,
+      0,
+      300
+    ],
+    "sum": 45,
+    "smith": 0,
+    "enchant": 0,
+    "perk": 0
+  },
+  {
+    "id": "unlock_2",
+    "index": 23,
+    "rank": 1,
+    "points": 0,
+    "cost": [
+      4,
+      2,
+      2,
+      1,
+      680
+    ],
+    "sum": 90,
+    "smith": 0,
+    "enchant": 0,
+    "perk": 781975
+  },
+  {
+    "id": "unlock_3",
+    "index": 24,
+    "rank": 1,
+    "points": 0,
+    "cost": [
+      5,
+      2,
+      3,
+      2,
+      1020
+    ],
+    "sum": 125,
+    "smith": 0,
+    "enchant": 0,
+    "perk": 832526
+  }
+]

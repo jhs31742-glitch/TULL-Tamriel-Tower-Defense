@@ -1,0 +1,30 @@
+{
+  "version": "0.5.3-cp017",
+  "installed": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "changed_existing": [
+    "PrismaUI/views/TTTD/index.html",
+    "PrismaUI/views/TTTD/panel-preview.js",
+    "PrismaUI/views/TTTD/panel.html",
+    "PrismaUI/views/TTTD/panel.js",
+    "SKSE/Plugins/TTTDNative.dll",
+    "TULL Tamriel Tower Defense.esp",
+    "meta.ini"
+  ],
+  "added": [
+    "RELEASE_NOTES_CP017_KO.md"
+  ],
+  "protected_drift": [],
+  "native_sha256": "1ed150ea4f7c7775214578bd46aec340ab2cce66a23ea5b966c98b284050e7c1",
+  "esp_sha256": "c60b5e8f9c3930b8abd3919754721bfdac4d13601ec5e14a9fe013458d390e1b",
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.5.3-cp017 DEV Candidate.zip",
+  "package_sha256": "3cb5e83af7a602292eb42b58e9820ef495bff06ba4b697e42635a239f3c9488b",
+  "package_files": 62,
+  "archive_readback": "all SHA256 match",
+  "DEV_BUILD": "PASS",
+  "PUBLIC_BUILD": "PASS",
+  "DEV_CTEST": "PASS",
+  "PUBLIC_CTEST": "PASS",
+  "RUNTIME": "NOT_RUN_USER_QA",
+  "AE_RUNTIME": "NOT_RUN",
+  "ART_ACCEPTANCE": "PENDING_USER"
+}

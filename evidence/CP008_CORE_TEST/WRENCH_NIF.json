@@ -1,0 +1,8 @@
+{
+  "path": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\Weapons\\TTTD_Wrench.nif",
+  "shapes": 6,
+  "triangles": 38676,
+  "collision": "coarse vanilla-layer clutter capsule, mass4; dropped-item game test required",
+  "grip": "own B -> vanilla mace +Y, grip origin centered",
+  "status": "SSE NIF export, independently parsed; not yet game-tested"
+}

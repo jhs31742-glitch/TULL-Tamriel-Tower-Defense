@@ -1,0 +1,50 @@
+{
+  "version": "0.4.3-cp012",
+  "installed": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "files": [
+    {
+      "path": "PrismaUI\\views\\TTTD\\panel.html",
+      "sha256": "7c18b87fbc167e0ac51ed5c0af931c558ce40366014eab6c999e6958aab33c9e"
+    },
+    {
+      "path": "PrismaUI\\views\\TTTD\\panel.js",
+      "sha256": "daeefe9d2d83e04a86e4249926f76417e0a744825d7773c596a82e0e0ecd9d36"
+    },
+    {
+      "path": "PrismaUI\\views\\TTTD\\panel-preview.js",
+      "sha256": "289665c7d4edd556728b409ab083599990366b0f8f70145f9cedfec76105c074"
+    },
+    {
+      "path": "PrismaUI\\views\\TTTD\\panel-rework.css",
+      "sha256": "2d2abd1b7708330d17bbb62bf5b647816d74c2b408f6fd9f310d2db0397e5418"
+    },
+    {
+      "path": "PrismaUI\\views\\TTTD\\layout-core.js",
+      "sha256": "80d9cc31b0fa40c064edc5059d037c9e5f542a87055104fc25436b67130df5f3"
+    },
+    {
+      "path": "PrismaUI\\views\\TTTD\\layout-presets.js",
+      "sha256": "7b12243d57d84e4424a77361dc8e421b28d06ffc3bb616e0c721d1fb38f2e97b"
+    },
+    {
+      "path": "PrismaUI\\views\\TTTD\\panel-layout.js",
+      "sha256": "38e7117679928d5a650b6676c67ddc9dab84675b467bf8e83eefac343bedfdc4"
+    },
+    {
+      "path": "PrismaUI\\views\\TTTD\\panel-i18n.js",
+      "sha256": "27b2357f901355c009699fbddc06e05ea1b4c6f7b018610aa4a0288381c47b18"
+    },
+    {
+      "path": "SKSE\\Plugins\\TTTDNative.dll",
+      "sha256": "76c737ceb0b00d5f2510f8bbaa73843873e453626bb9ed03fa65333cf7dc354b"
+    }
+  ],
+  "espUnchanged": true,
+  "nonTargetsUnchanged": true,
+  "publicDebugTokensAbsent": true,
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TTTD_UI_Layout_Editor_0.2.0.zip",
+  "packageFiles": 18,
+  "packageSha256": "e6de063e73c818bf1cac4c421fb1dd9defae89c658882357645fc843149fcb47",
+  "gameRuntime": "NOT_RUN",
+  "settingsDurability": "disabled pending health system"
+}

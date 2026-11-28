@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "changedNative": [
+    "CMakeLists.txt",
+    "math_tests.cpp",
+    "plugin.cpp",
+    "progression_panel.inl",
+    "turret_math.hpp"
+  ],
+  "nifChangedBlocks": [
+    0,
+    1
+  ],
+  "activeGraph": [
+    0,
+    115,
+    80,
+    81
+  ],
+  "rootController": null,
+  "rootExtras": [
+    [
+      "BSXFlags",
+      "BSX"
+    ]
+  ],
+  "geometry": "26 vertices / 16 triangles; all geometry/shader/alpha blocks byte-identical",
+  "legacyBlocks": "serialized but unreachable from active root; no sequence/behavior attachment",
+  "FG": "32 frame DDS, math, render, material and clone code unchanged",
+  "tests": "5/5 DEV and PUBLIC; 84 new bore direction cases each",
+  "runtime": "NOT_RUN; CTD resolution unverified"
+}

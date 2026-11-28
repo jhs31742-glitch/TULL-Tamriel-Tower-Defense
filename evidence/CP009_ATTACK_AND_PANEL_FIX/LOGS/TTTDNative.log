@@ -1,0 +1,16 @@
+[2026-11-20 06:44:09.796] [TTTD] [info] [plugin.cpp:381] TTTDNative 0.4.1 runtime=1-5-97-0
+[2026-11-20 06:47:50.179] [TTTD] [info] [plugin.cpp:359] DATA_PROFILE kind=0 shot=true base=true deployProjectile=true
+[2026-11-20 06:47:50.179] [TTTD] [info] [plugin.cpp:359] DATA_PROFILE kind=1 shot=true base=true deployProjectile=true
+[2026-11-20 06:47:50.179] [TTTD] [info] [plugin.cpp:359] DATA_PROFILE kind=2 shot=true base=true deployProjectile=true
+[2026-11-20 06:47:50.179] [TTTD] [info] [plugin.cpp:359] DATA_PROFILE kind=3 shot=true base=true deployProjectile=true
+[2026-11-20 06:47:50.179] [TTTD] [info] [placement_hook.hpp:65] DEPLOY_HOOK installed missile AddImpact slot=BD; chained previous=true
+[2026-11-20 06:47:50.179] [TTTD] [info] [plugin.cpp:362] DATA_LOADED sound=true prisma=true
+[2026-11-20 06:48:15.629] [TTTD] [info] [plugin.cpp:80] GROWTH_LOAD restored=false earned=0 spent=0 capacity=1
+[2026-11-20 06:48:21.598] [TTTD] [info] [plugin.cpp:208] CORE_BOOTSTRAP workshop=true level=43 capacity=1
+[2026-11-20 06:50:28.382] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(243.64551,216.60628,0.34995618)
+[2026-11-20 06:50:28.391] [TTTD] [info] [plugin.cpp:170] DEPLOYED kind=0 ref=FF00387D point=(243.64551,216.60628,0.34995618)
+[2026-11-20 06:51:25.917] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(-29.766191,137.09653,1.9481316)
+[2026-11-20 06:51:25.924] [TTTD] [info] [plugin.cpp:170] DEPLOYED kind=0 ref=FF00387D point=(-29.766191,137.09653,1.9481316)
+[2026-11-20 06:51:36.057] [TTTD] [info] [plugin.cpp:239] TARGET turret=FF00387D actor=FF00387D
+[2026-11-20 06:51:36.960] [TTTD] [info] [plugin.cpp:278] FIRE_BEGIN turret=FF00387D target=FF00387D smithing=13 enchanting=90 power=2.2555556 muzzle=(20.02363,110.0136,75.98901)
+[2026-11-20 06:51:36.969] [TTTD] [info] [plugin.cpp:288] FIRST_SHOT turret=FF00387D target=FF00387D power=2.2555556 playerXP=627

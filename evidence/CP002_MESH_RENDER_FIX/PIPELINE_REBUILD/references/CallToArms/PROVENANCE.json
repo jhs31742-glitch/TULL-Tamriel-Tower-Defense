@@ -1,0 +1,34 @@
+{
+  "provider": "(74) \ub354\ud568_0315_\ub9c8\ubc95) Call to Arms",
+  "source_records": [
+    "00095B:Call to Arms.esp",
+    "000920:Call to Arms.esp"
+  ],
+  "scope": "User-authorized local reuse investigation; no public redistribution rights inferred. Assets not included in summon-only runtime package.",
+  "assets": [
+    {
+      "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\(74) \ub354\ud568_0315_\ub9c8\ubc95) Call to Arms\\sound\\fx\\Call_to_Arms_M16A4\\wpn_assaultcarb_fire_3d_01.wav",
+      "reference": "G:\\SkyrimDev\\TTTD\\evidence\\CP002_MESH_RENDER_FIX\\PIPELINE_REBUILD\\references\\CallToArms\\wpn_assaultcarb_fire_3d_01.wav",
+      "sha256": "7cded77d38780db23c5cc79d6f50d24dbd972ad9a4626c59f4a04590540c226e",
+      "status": "STAGED_REFERENCE_NOT_CONNECTED"
+    },
+    {
+      "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\(74) \ub354\ud568_0315_\ub9c8\ubc95) Call to Arms\\sound\\fx\\Call_to_Arms_M16A4\\wpn_assaultcarb_fire_3d_02.wav",
+      "reference": "G:\\SkyrimDev\\TTTD\\evidence\\CP002_MESH_RENDER_FIX\\PIPELINE_REBUILD\\references\\CallToArms\\wpn_assaultcarb_fire_3d_02.wav",
+      "sha256": "1ff503c6e8bd332c93ba64d7c1020a0ce2b9d13bf722100da8e83af6c796ef5d",
+      "status": "STAGED_REFERENCE_NOT_CONNECTED"
+    },
+    {
+      "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\(74) \ub354\ud568_0315_\ub9c8\ubc95) Call to Arms\\sound\\fx\\Call_to_Arms_M16A4\\wpn_assaultcarb_fire_3d_03.wav",
+      "reference": "G:\\SkyrimDev\\TTTD\\evidence\\CP002_MESH_RENDER_FIX\\PIPELINE_REBUILD\\references\\CallToArms\\wpn_assaultcarb_fire_3d_03.wav",
+      "sha256": "ee5713f7b1f5255594b43555d0ddd9e23f83605364849053882ac05130d5711c",
+      "status": "STAGED_REFERENCE_NOT_CONNECTED"
+    },
+    {
+      "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\(74) \ub354\ud568_0315_\ub9c8\ubc95) Call to Arms\\meshes\\Effect\\MagMuzzle.nif",
+      "reference": "G:\\SkyrimDev\\TTTD\\evidence\\CP002_MESH_RENDER_FIX\\PIPELINE_REBUILD\\references\\CallToArms\\MagMuzzle.nif",
+      "sha256": "2edc38d70120f5bcbe4aee223fb4f84380b6796c5623713b2273c5479b4e7f41",
+      "status": "STAGED_REFERENCE_NOT_CONNECTED; BSValueNode/controller mesh, zero geometry"
+    }
+  ]
+}

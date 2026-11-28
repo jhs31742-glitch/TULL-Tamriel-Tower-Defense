@@ -1,0 +1,9 @@
+{
+  "modified": [
+    "approved_vfx.inl",
+    "plugin.cpp"
+  ],
+  "scope": "Only surface shader submission excluded; startup identification clarified. No installation or ESP edits.",
+  "runtime": "NOT_RUN",
+  "cause": "NOT_CONFIRMED"
+}

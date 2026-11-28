@@ -1,0 +1,170 @@
+{
+  "status": "PASS",
+  "NIF": {
+    "changedBlocks": [
+      115
+    ],
+    "activeBlocks": [
+      0,
+      80,
+      81,
+      115
+    ],
+    "oldRibbon": false,
+    "externalEmitterDependency": false,
+    "sourceGeometry": "byte-identical CP038/CP053 BrightGlowMesh01:0"
+  },
+  "texture": {
+    "size": [
+      2048,
+      1024
+    ],
+    "frames": 32,
+    "alphaExtrema": [
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        255
+      ],
+      [
+        0,
+        252
+      ]
+    ]
+  },
+  "nativeModified": [
+    "CMakeLists.txt",
+    "engine_art_vfx.inl",
+    "plugin.cpp",
+    "progression_panel.inl"
+  ],
+  "nativeAdded": [
+    "flame_surface.inl",
+    "flame_visual_math.hpp",
+    "flame_visual_tests.cpp"
+  ],
+  "preservation": "charge/shot/request/flame activation and all other Native files identical",
+  "mathChecks": 69120,
+  "build": "DEV/PUBLIC Release",
+  "tests": "5/5 each",
+  "runtime": "NOT_RUN; actual game display pending"
+}

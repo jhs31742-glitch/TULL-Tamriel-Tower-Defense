@@ -1,0 +1,289 @@
+--- before/art_pose.hpp
++++ after/art_pose.hpp
+@@ -0,0 +1,17 @@
++#pragma once
++#include <RE/Skyrim.h>
++#include <optional>
++#include <cmath>
++namespace tttd {
++// Arcana's world-to-parent conversion. A world point must never be assigned
++// directly to an actor-attached local transform.
++inline std::optional<RE::NiTransform> artLocalPose(const RE::NiTransform& parent,const RE::NiTransform& desired){
++ if(!std::isfinite(parent.scale)||std::abs(parent.scale)<.001f||!std::isfinite(desired.scale)||desired.scale<=0)return {};
++ const auto inverse=parent.rotate.Transpose();RE::NiTransform local;
++ local.translate=inverse*(desired.translate-parent.translate)*(1.f/parent.scale);
++ local.rotate=inverse*desired.rotate;local.scale=desired.scale/parent.scale;
++ for(float v:{local.translate.x,local.translate.y,local.translate.z,local.scale})if(!std::isfinite(v))return {};
++ for(int i=0;i<3;++i)for(int j=0;j<3;++j)if(!std::isfinite(local.rotate.entry[i][j]))return {};
++ return local;
++}
++}
+--- before/CMakeLists.txt
++++ after/CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required(VERSION 3.24)
+-project(TTTDNative VERSION 0.6.3 LANGUAGES CXX)
++project(TTTDNative VERSION 0.6.4 LANGUAGES CXX)
+ set(CMAKE_CXX_STANDARD 23)
+ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreadedDLL")
+ set(SDK "G:/SkyrimDev/BasicAttackMagic/lib/commonlibsse-ng" CACHE PATH "Read-only alandtse NG SDK")
+--- before/engine_art_vfx.inl
++++ after/engine_art_vfx.inl
+@@ -0,0 +1,108 @@
++// Arcana/EngineCircle ownership: submit -> exact target/form -> 3D -> pose -> retire.
++// Native projectiles and damage remain independent of presentation readiness.
++namespace approvedVfx {
++RE::TESEffectShader* buffShader{};RE::TESObjectLIGH *warmLight{},*coldLight{};
++std::array<RE::BGSArtObject*,3> auraArts{};
++std::array<RE::BGSArtObject*,30> attackArts{};
++enum class Mode {Pulse,Meteor,Flame,Charge,Aura};
++struct Lease {
++ RE::NiPointer<RE::ModelReferenceEffect> effect;RE::ObjectRefHandle owner;RE::ProjectileHandle projectile;
++ RE::BGSArtObject* form{};Mode mode{};RE::NiPoint3 position{},direction{0,1,0};
++ float wait{},visibleAge{},refresh{},length{1},width{1};bool active{},cancelled{},posed{},modelLogged{};
++};
++std::array<Lease,33> leases{};
++void finish(Lease& s){if(s.effect)s.effect->finished=true;s={};}
++void cancel(Lease& s){if(s.effect)finish(s);else if(s.active)s.cancelled=true;}
++void clear(){for(auto& s:leases)cancel(s);}
++void retireOwner(RE::ObjectRefHandle owner){for(auto& s:leases)if(s.owner==owner)cancel(s);}
++// Exact final TOAM EngineArtRequest contract. EAX/AL is not a defined status.
++void submit(RE::PlayerCharacter* p,RE::BGSArtObject* art){
++ using Fn=void(*)(RE::TESObjectREFR*,RE::BGSArtObject*,float,RE::TESObjectREFR*,bool,bool,RE::NiAVObject*,bool);
++ static REL::Relocation<Fn> apply{REL::RelocationID(22289,22769)};
++ apply(p,art,2.f,nullptr,false,false,p->Get3D(false),false);
++}
++void request(unsigned i,RE::ObjectRefHandle owner,Mode mode,RE::NiPoint3 pos,RE::NiPoint3 direction,float span,float width){
++ if(i>=leases.size())return;auto& s=leases[i];auto* form=i<30?attackArts[i]:auraArts[i-30];
++ auto* player=RE::PlayerCharacter::GetSingleton();if(!form||!player||!player->Get3D(false))return;
++ if(s.active&&(s.owner!=owner||s.mode!=mode)){cancel(s);return;}
++ if(s.cancelled)return;
++ if(!s.active){s={};s.active=true;s.owner=owner;s.mode=mode;s.form=form;submit(player,form);
++  SKSE::log::info("ART_REQUEST slot={} form={:08X} mode={} owner={:08X} returnStatus=DISCARDED",i,form->GetFormID(),unsigned(mode),owner.get()?owner.get()->GetFormID():0);}
++ const float n=length(direction);s.position=pos;s.direction=n>.001f?direction*(1/n):RE::NiPoint3{0,1,0};s.length=std::max(1.f,span);s.width=width;s.refresh=.2f;
++}
++void buff(Slot& s,unsigned i,float){
++ if(i>=3)return;if(s.buff.left<=0){cancel(leases[30+i]);return;}auto t=s.turret.get();if(!t)return;
++ request(30+i,s.turret,Mode::Aura,t->GetPosition(),{0,1,0},1,1.7f);
++}
++void charge(Slot& s,unsigned i,RE::NiPoint3 point,bool active,float){
++ if(i>=3)return;if(!active||!s.charged||s.cooldown>.6f){cancel(leases[27+i]);return;}
++ // This private slot owns its form. Select before submission, never while bound.
++ if(!leases[27+i].active&&attackArts[27+i])attackArts[27+i]->SetModel(s.kind==tttd::TurretKind::Howitzer?"TTTD\\CP031\\Meteor.nif":"TTTD\\CP031\\Charge.nif");
++ const float progress=std::clamp(1.f-s.cooldown/.6f,0.f,1.f);
++ request(27+i,s.turret,Mode::Charge,point,{0,1,0},1,.15f+.6f*progress);
++}
++void flame(Slot& s,unsigned i,RE::NiPoint3 point,RE::NiPoint3 direction,float range,bool active,float){
++ if(i>=3)return;if(!active){cancel(leases[24+i]);return;}
++ request(24+i,s.turret,Mode::Flame,point,direction,range,1.f);
++}
++void shot(RE::TESObjectREFR* owner,RE::ProjectileHandle projectile,tttd::TurretKind kind,RE::NiPoint3 from,RE::NiPoint3 to){
++ if(!owner||kind==tttd::TurretKind::Heavy)return;
++ const unsigned begin=kind==tttd::TurretKind::Rapid?0:kind==tttd::TurretKind::LongRange?8:16;
++ for(unsigned i=begin;i<begin+8;++i)if(!leases[i].active){
++  request(i,owner->CreateRefHandle(),kind==tttd::TurretKind::Howitzer?Mode::Meteor:Mode::Pulse,from,to-from,length(to-from),kind==tttd::TurretKind::Rapid?.55f:1.3f);
++  leases[i].projectile=projectile;return;
++ }
++}
++void alpha(RE::NiAVObject* n,float value){if(!n)return;n->fadeAmount=value;n->SetAppCulled(value<=0);if(auto* node=n->AsNode())for(auto& c:node->GetChildren())if(c)alpha(c.get(),value);}
++RE::NiMatrix3 frame(RE::NiPoint3 direction){
++ RE::NiPoint3 x{direction.y,-direction.x,0};float n=length(x);x=n>.001f?x*(1/n):RE::NiPoint3{1,0,0};
++ RE::NiPoint3 z{x.y*direction.z-x.z*direction.y,x.z*direction.x-x.x*direction.z,x.x*direction.y-x.y*direction.x};
++ const std::array<float,3> side{x.x,x.y,x.z},forward{direction.x,direction.y,direction.z},up{z.x,z.y,z.z};
++ RE::NiMatrix3 m;for(int r=0;r<3;r++){m.entry[r][0]=side[r];m.entry[r][1]=forward[r];m.entry[r][2]=up[r];}return m;
++}
++bool pose(Lease& s){
++ auto* root=s.effect?s.effect->Get3D():nullptr;if(!root)return false;RE::NiUpdateData update{};root->Update(update);
++ const bool beam=s.mode==Mode::Pulse||s.mode==Mode::Flame;
++ auto* axis=root->GetObjectByName(beam?"AS_BeamAxis":"AS_CirclePose");if(!axis||!axis->parent)return false;
++ const auto parent=axis->parent->world;if(!std::isfinite(parent.scale)||std::abs(parent.scale)<.001f)return false;
++ auto rotation=frame(s.direction);
++ if(beam){for(int r=0;r<3;r++){rotation.entry[r][0]*=s.width;rotation.entry[r][1]*=s.length/512.f;rotation.entry[r][2]*=s.width;}}
++ RE::NiTransform desired;desired.translate=s.position;desired.rotate=rotation;desired.scale=beam?1.f:s.width;
++ auto local=tttd::artLocalPose(parent,desired);if(!local)return false;axis->local=*local;
++ root->Update(update);alpha(root,s.mode==Mode::Pulse?std::clamp(1.f-s.visibleAge/.14f,0.f,1.f):1.f);
++ return true;
++}
++void resourceProof(){
++ static bool done=false;if(done)return;done=true;
++ for(const char* path:{"meshes\\TOAM\\VFX\\Beams\\Beam_Body_Unit_Static.nif","meshes\\TTTD\\CP030_ControlBeam.nif","meshes\\TOAM\\Arcana\\VFX\\Arcana_Beam.nif","meshes\\TTTD\\CP031\\Aura.nif","meshes\\TTTD\\CP031\\Beam.nif"}){
++  RE::BSResourceNiBinaryStream stream(path);std::uint64_t hash=14695981039346656037ull;unsigned bytes=0;std::array<unsigned char,4096> buffer{};
++  for(unsigned block=0;block<128;++block){const auto prior=stream.tell();const bool full=stream.read(buffer.data(),unsigned(buffer.size()));const auto count=std::min<unsigned>(stream.tell()-prior,unsigned(buffer.size()));for(unsigned k=0;k<count;++k){hash^=buffer[k];hash*=1099511628211ull;}bytes+=count;if(!full)break;}
++  SKSE::log::info("ART_RESOURCE_BYTES path={} bytes={} fnv64={:016X} error={}",path,bytes,hash,int(stream.lastError));
++ }
++}
++void tick(float dt,RE::NiCamera*){
++ if(!std::isfinite(dt)||dt<=0)return;dt=std::min(dt,.1f);auto* p=RE::PlayerCharacter::GetSingleton();if(!p)return;
++ bool pending=false;for(auto& s:leases)if(s.active){s.wait+=dt;s.refresh-=dt;if(!s.effect&&s.wait<2.2f)pending=true;}
++ // One bounded request window and one ProcessLists pass, independent of tower count.
++ if(pending)if(auto* lists=RE::ProcessLists::GetSingleton())lists->ForEachModelEffect([&](RE::ModelReferenceEffect* effect){
++  if(!effect||effect->finished||effect->target.get().get()!=p)return RE::BSContainer::ForEachResult::kContinue;
++  for(auto& s:leases)if(s.active&&!s.effect&&s.form==effect->artObject){s.effect.reset(effect);SKSE::log::info("ART_EFFECT slot={} cancelled={} has3D={}",&s-leases.data(),s.cancelled,effect->Get3D()!=nullptr);if(s.cancelled)effect->finished=true;break;}
++  return RE::BSContainer::ForEachResult::kContinue;
++ });
++ for(auto& s:leases)if(s.active){
++  const auto i=unsigned(&s-leases.data());if(s.cancelled){if(s.effect||s.wait>=2.2f)finish(s);continue;}
++  if(!s.owner.get()||(s.effect&&s.effect->finished)){cancel(s);continue;}
++  if((s.mode==Mode::Aura||s.mode==Mode::Charge||s.mode==Mode::Flame)&&s.refresh<=0){cancel(s);continue;}
++  if(s.mode==Mode::Meteor){auto projectile=s.projectile.get();if(!projectile){cancel(s);continue;}
++   auto* model=projectile->Get3D();s.position=model?model->world.translate:projectile->GetPosition();auto v=projectile->GetProjectileRuntimeData().linearVelocity;const float n=length(v);if(n>1)s.direction=v*(1/n);s.width=.8f;}
++  if(!s.effect||!s.effect->Get3D()){
++   if(s.wait>=1.8f){SKSE::log::warn("ART_TIMEOUT slot={} phase={} model={}",i,s.effect?"MODEL_3D":"EFFECT_ACQUIRE",s.form?s.form->GetModel():"null");resourceProof();cancel(s);}continue;
++  }
++  s.effect->lifetime=s.effect->age+2.f;
++  if(!pose(s)){if(s.wait>=1.8f){SKSE::log::warn("ART_POSE_TIMEOUT slot={}",i);cancel(s);}continue;}
++  if(!s.posed){s.posed=true;SKSE::log::info("ART_FIRST_POSE slot={} wait={} pixels=UNVERIFIED",i,s.wait);}
++  s.visibleAge+=dt;if(s.mode==Mode::Pulse&&s.visibleAge>.14f)finish(s);
++ }
++}
++void resolve(RE::TESDataHandler* data){for(unsigned i=0;i<attackArts.size();++i)attackArts[i]=data->LookupForm<RE::BGSArtObject>(0x832+i,plugin);SKSE::log::info("ART_FORMS_CP031 ready={}",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));}
++}
+--- before/math_tests.cpp
++++ after/math_tests.cpp
+@@ -1,6 +1,7 @@
+ #include <RE/Skyrim.h>
+ #include "turret_math.hpp"
+ #include "ballistic_budget.hpp"
++#include "art_pose.hpp"
+ #include "engine_adapters.hpp"
+ #include "turret_profiles.hpp"
+ #include "runtime_policy.hpp"
+@@ -51,6 +52,18 @@
+ }
+ }
+ int main(){
++ unsigned poseCases=0;
++ for(float heading:{0.f,.7f,2.4f})for(float scale:{.75f,1.f,1.7f})for(float movement:{-250.f,0.f,480.f}){
++  RE::NiTransform parent,desired;parent.rotate.MakeZRotation(heading);parent.scale=scale;parent.translate={movement,160.f,90.f};
++  desired.rotate.MakeXRotation(.4f);desired.scale=1.7f;desired.translate={80.f,-120.f,18.f};
++  for(int row=0;row<3;++row)desired.rotate.entry[row][1]*=3.f;
++  auto local=tttd::artLocalPose(parent,desired);if(!local)return 120;
++  auto composed=parent * *local;
++  for(RE::NiPoint3 sample:{RE::NiPoint3{},RE::NiPoint3{0,512,0},RE::NiPoint3{22,0,0}}){auto delta=composed*sample-desired*sample;if(std::sqrt(delta.x*delta.x+delta.y*delta.y+delta.z*delta.z)>.003f)return 121;}
++  ++poseCases;
++ }
++ RE::NiTransform badParent,desired;badParent.scale=0;if(tttd::artLocalPose(badParent,desired))return 122;
++ std::cout<<"PASS "<<poseCases<<" actor-attached art world/parent transforms and singular-parent rejection\n";
+  // Independently integrate ascending/descending trajectories. A horizontal range
+  // alone clips the 1050-unit shot before its full arc completes.
+  for(float distance:{350.f,700.f,1050.f,1365.f})for(float height:{-100.f,0.f,300.f}){
+--- before/placement_hook.hpp
++++ after/placement_hook.hpp
+@@ -26,7 +26,7 @@
+ inline ArrowFunction originalArrow{};
+ inline Impact* arrowThunk(RE::ArrowProjectile* arrow,RE::TESObjectREFR* ref,const RE::NiPoint3& point,const RE::NiPoint3& velocity,RE::hkpCollidable* contact,std::int32_t a,bool b){
+  if(ignoreFriendlyImpact&&ignoreFriendlyImpact(arrow,ref))return nullptr;
+- if(arrow&&filterContactsFor&&filterContactsFor(arrow))tttd::trace::enqueue({0,arrow->GetFormID(),ref?ref->GetFormID():0,point,0});
++ if(arrow&&filterContactsFor&&filterContactsFor(arrow))tttd::trace::enqueue({0,arrow->GetFormID(),ref?ref->GetFormID():0,point,0,arrow->CreateRefHandle().native_handle()});
+  return originalArrow?originalArrow(arrow,ref,point,velocity,contact,a,b):nullptr;
+ }
+ inline void installArrowSafety(){
+@@ -52,7 +52,7 @@
+   });
+   if(contacts->hits.empty())return true; // pass through removed allies; no engine hit dispatch
+  }
+- const bool owned=projectile&&filterContactsFor&&filterContactsFor(projectile);tttd::trace::ContactScope scope(owned?projectile->GetFormID():tttd::trace::processingProjectile);
++ const bool owned=projectile&&filterContactsFor&&filterContactsFor(projectile);tttd::trace::ContactScope scope(owned?projectile->GetFormID():tttd::trace::processingProjectile,owned?projectile->CreateRefHandle().native_handle():tttd::trace::processingHandle);
+  return prior?prior(projectile,contacts):true;
+ }
+ inline bool arrowContactsThunk(RE::MissileProjectile* p,RE::hkpAllCdPointCollector* c){return contactsThunk(p,c,arrowContacts);}
+@@ -91,7 +91,7 @@
+ inline Impact* thunk(RE::MissileProjectile* missile,RE::TESObjectREFR* ref,const RE::NiPoint3& point,const RE::NiPoint3& velocity,RE::hkpCollidable* contact,std::int32_t a,bool b){
+  if(ignoreFriendlyImpact&&ignoreFriendlyImpact(missile,ref))return nullptr;
+  if(missile&&filterContactsFor&&filterContactsFor(missile)){
+-  tttd::trace::enqueue({0,missile->GetFormID(),ref?ref->GetFormID():0,point,0});
++  tttd::trace::enqueue({0,missile->GetFormID(),ref?ref->GetFormID():0,point,0,missile->CreateRefHandle().native_handle()});
+   static std::atomic_uint auditCount{};
+   if(auditCount.fetch_add(1,std::memory_order_relaxed)<48)SKSE::log::info("OWN_PROJECTILE_IMPACT projectile={:08X} base={:08X} target={:08X} actor={} point=({},{},{}) priorChain=preserved damage=UNVERIFIED",missile->GetFormID(),missile->GetProjectileBase()?missile->GetProjectileBase()->GetFormID():0,ref?ref->GetFormID():0,ref&&ref->GetFormType()==RE::FormType::ActorCharacter,point.x,point.y,point.z);
+  }
+--- before/plugin.cpp
++++ after/plugin.cpp
+@@ -15,6 +15,7 @@
+ #include "turret_profiles.hpp"
+ #include "placement_hook.hpp"
+ #include "ballistic_budget.hpp"
++#include "art_pose.hpp"
+ #include "runtime_policy.hpp"
+ #include "progression.hpp"
+ #include "core_forms.hpp"
+@@ -205,7 +206,7 @@
+  if(auto* node=n->AsNode())for(auto& c:node->GetChildren())if(c)if(auto* out=camera(c.get()))return out;
+  return nullptr;
+ }
+-#include "engine_baseline_vfx.inl"
++#include "engine_art_vfx.inl"
+ void publish() {
+  publishProxyInterfaces();
+  std::lock_guard lock(publishedLock);
+@@ -507,7 +508,7 @@
+  if(m->type==SKSE::MessagingInterface::kPostLoad)prisma=static_cast<PRISMA_UI_API::IVPrismaUI1*>(PRISMA_UI_API::RequestPluginAPI(PRISMA_UI_API::InterfaceVersion::V1));
+  if(m->type==SKSE::MessagingInterface::kDataLoaded) {
+   if(auto* forms=RE::TESDataHandler::GetSingleton()){for(unsigned i=0;i<3;++i)approvedVfx::auraArts[i]=forms->LookupForm<RE::BGSArtObject>(0x82F+i,plugin);SKSE::log::info("AURA_ART_FORMS ready={}",std::all_of(approvedVfx::auraArts.begin(),approvedVfx::auraArts.end(),[](auto* form){return form!=nullptr;}));}
+-  auto* data=RE::TESDataHandler::GetSingleton();sound=data->LookupForm<RE::BGSSoundDescriptorForm>(0x804,plugin);
++  auto* data=RE::TESDataHandler::GetSingleton();approvedVfx::resolve(data);sound=data->LookupForm<RE::BGSSoundDescriptorForm>(0x804,plugin);
+   approvedVfx::buffShader=data->LookupForm<RE::TESEffectShader>(0x82E,plugin);approvedVfx::warmLight=data->LookupForm<RE::TESObjectLIGH>(0x82C,plugin);approvedVfx::coldLight=data->LookupForm<RE::TESObjectLIGH>(0x82D,plugin);frostChargeArt=data->LookupForm<RE::BGSArtObject>(0x82B,plugin);shotProjectiles={data->LookupForm<RE::BGSProjectile>(0x805,plugin),data->LookupForm<RE::BGSProjectile>(0x80B,plugin),data->LookupForm<RE::BGSProjectile>(0x80C,plugin),data->LookupForm<RE::BGSProjectile>(0x80D,plugin)};proxyBase=data->LookupForm<RE::TESNPC>(0x827,plugin);flameDamage=data->LookupForm<RE::SpellItem>(0x82A,plugin);rapidProjectile=data->LookupForm<RE::BGSProjectile>(0x805,plugin);rapidAmmo=data->LookupForm<RE::TESAmmo>(0x1397D,"Skyrim.esm");rapidWeapon=data->LookupForm<RE::TESObjectWEAP>(0x13985,"Skyrim.esm");
+   shotSounds={data->LookupForm<RE::BGSSoundDescriptorForm>(0x10D9FC,"Skyrim.esm"),data->LookupForm<RE::BGSSoundDescriptorForm>(0x3E5E4,"Skyrim.esm"),data->LookupForm<RE::BGSSoundDescriptorForm>(0x3EAC6,"Skyrim.esm"),data->LookupForm<RE::BGSSoundDescriptorForm>(0x3F2EA,"Skyrim.esm")};
+   std::array<RE::BGSProjectile*,4> placementForms{};constexpr std::array<std::uint32_t,4> baseIDs{0x800,0x808,0x809,0x80A};
+@@ -529,9 +530,9 @@
+ }
+ bool supported(REL::Version v){return tttd::supportsRuntime(v);}
+ }
+-extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,3,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
++extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,4,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSE::QueryInterface* s,SKSE::PluginInfo* i) {
+- i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,3,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
++ i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,4,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
+ }
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* s) {
+  if(s->IsEditor()||!supported(s->RuntimeVersion()))return false;
+@@ -544,7 +545,7 @@
+   else if(!ec){auto owner=panelSettingsPath;panelSettingsPath=path->parent_path()/"TTTDSettings.ini";loadPanelSettings();panelSettingsPath=owner;if(!savePanelSettings())SKSE::log::error("PANEL_SETTINGS initial write failed");}
+   const auto utf8=panelSettingsPath.u8string();SKSE::log::info("PANEL_SETTINGS file={}",std::string_view(reinterpret_cast<const char*>(utf8.data()),utf8.size()));
+  }
+- SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.3-cp030 runtime={}",s->RuntimeVersion().string());
++ SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.4-cp031 runtime={}",s->RuntimeVersion().string());
+  if(!SKSE::GetTaskInterface()||!SKSE::GetMessagingInterface()||!SKSE::GetPapyrusInterface())return false;
+  SKSE::GetMessagingInterface()->RegisterListener(message);SKSE::GetPapyrusInterface()->Register(bind);
+  if(auto* serialization=SKSE::GetSerializationInterface()){
+--- before/shot_trace.hpp
++++ after/shot_trace.hpp
+@@ -7,10 +7,10 @@
+ namespace tttd::trace {
+ // Hooks enqueue POD only. Actor values and projectile handles are read on the
+ // existing main-thread tick. No new engine hooks, damage writes or game tasks.
+-struct Event {unsigned type;RE::FormID projectile,target;RE::NiPoint3 point;float damage;};
++struct Event {unsigned type;RE::FormID projectile,target;RE::NiPoint3 point;float damage;std::uint32_t nativeHandle{};};
+ inline std::mutex eventLock;inline std::vector<Event> events;inline std::atomic_uint dropped{};
+-inline thread_local RE::FormID processingProjectile{};
+-struct ContactScope {RE::FormID previous;ContactScope(RE::FormID id):previous(processingProjectile){processingProjectile=id;}~ContactScope(){processingProjectile=previous;}};
++inline thread_local RE::FormID processingProjectile{};inline thread_local std::uint32_t processingHandle{};
++struct ContactScope {RE::FormID previous;std::uint32_t previousHandle;ContactScope(RE::FormID id,std::uint32_t handle):previous(processingProjectile),previousHandle(processingHandle){processingProjectile=id;processingHandle=handle;}~ContactScope(){processingProjectile=previous;processingHandle=previousHandle;}};
+ inline void enqueue(Event e){std::lock_guard guard(eventLock);if(events.size()<256)events.push_back(e);else ++dropped;}
+ struct Shot {std::uint64_t id;RE::FormID reference;RE::ProjectileHandle handle;RE::ActorHandle target;unsigned kind;RE::NiPoint3 start,last;float age{},nextSample{},deadline{},before{},budget{};bool loaded{},gone{},impact{},stalled{};float goneAge{};};
+ inline std::vector<Shot> shots;inline std::uint64_t sequence{};
+@@ -22,12 +22,12 @@
+ }
+ inline void tick(float dt){
+  std::vector<Event> incoming;{std::lock_guard guard(eventLock);incoming.swap(events);}
+- for(const auto& e:incoming){auto shot=std::find_if(shots.begin(),shots.end(),[&](const auto& s){return s.reference==e.projectile;});if(shot==shots.end())continue;
++ for(const auto& e:incoming){auto shot=std::find_if(shots.begin(),shots.end(),[&](const auto& s){return s.reference==e.projectile && e.nativeHandle && s.handle.native_handle()==e.nativeHandle;});if(shot==shots.end())continue;
+   if(e.type==0){shot->impact=true;SKSE::log::info("SHOT_CONTACT id={} ref={:08X} target={:08X} point=({},{},{}) age={}",shot->id,e.projectile,e.target,e.point.x,e.point.y,e.point.z,shot->age);}
+   else SKSE::log::info("SHOT_DAMAGE_CHAIN id={} ref={:08X} victim={:08X} requestedDamage={} chain=forwarded result=NOT_PROVEN",shot->id,e.projectile,e.target,e.damage);
+  }
+  for(auto& s:shots){s.age+=dt;auto p=s.handle.get();
+-  if(p){auto& d=p->GetProjectileRuntimeData();s.last=p->GetPosition();s.loaded|=p->Get3D()!=nullptr;
++  if(p){auto& d=p->GetProjectileRuntimeData();s.last=p->Get3D()?p->Get3D()->world.translate:p->GetPosition();s.loaded|=p->Get3D()!=nullptr;
+    if(s.age>=s.nextSample){s.nextSample=s.age+.25f;SKSE::log::info("SHOT_MOVE id={} age={} loaded={} life={} distance={} range={} position=({},{},{}) flags={:08X}",s.id,s.age,p->Get3D()!=nullptr,d.livingTime,d.distanceMoved,d.range,s.last.x,s.last.y,s.last.z,d.flags.underlying());}
+    auto delta=s.last-s.start;if(!s.stalled&&s.age>.3f&&delta.x*delta.x+delta.y*delta.y+delta.z*delta.z<1){s.stalled=true;SKSE::log::warn("SHOT_STALLED id={} age={} loaded={} queued={}",s.id,s.age,s.loaded,bool(d.projectileDBFiles));}
+   }else if(!s.gone){s.gone=true;s.goneAge=s.age;SKSE::log::info("SHOT_GONE id={} age={} contactRecorded={} everLoaded={} lastPosition=({},{},{}) cause=UNDETERMINED",s.id,s.age,s.impact,s.loaded,s.last.x,s.last.y,s.last.z);}
+--- before/wrench_runtime.inl
++++ after/wrench_runtime.inl
+@@ -75,7 +75,7 @@
+ std::atomic<HealthDamageFunction> previousHealthDamage{};
+ void wrenchHealthDamage(RE::Actor* target,RE::Actor* attacker,float damage){
+  const bool maintenance=ready.load(std::memory_order_acquire)&&wrenchDamageWindow.load(std::memory_order_acquire)&&attacker&&attacker->GetFormID()==0x14&&proxyActor(target);
+- if(tttd::trace::processingProjectile&&target)tttd::trace::enqueue({1,tttd::trace::processingProjectile,target->GetFormID(),{},maintenance?0.f:damage});
++ if(tttd::trace::processingProjectile&&target)tttd::trace::enqueue({1,tttd::trace::processingProjectile,target->GetFormID(),{},maintenance?0.f:damage,tttd::trace::processingHandle});
+  // Legitimate enemy damage retains the original chain even during a player swing.
+  if(auto prior=previousHealthDamage.load(std::memory_order_acquire)){if(maintenance)prior(target,attacker,0.f);else{ApprovedProxyDamage allow;prior(target,attacker,damage);}}
+ }

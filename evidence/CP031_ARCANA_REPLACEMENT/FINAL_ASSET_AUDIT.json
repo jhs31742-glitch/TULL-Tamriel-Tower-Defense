@@ -1,0 +1,38 @@
+[
+  {
+    "path": "meshes\\TTTD\\CP031\\Aura.nif",
+    "nodes": 38,
+    "shapes": 12,
+    "sha256": "4f8b8d0d8e04d5da6c4862804d1f2475aca19e3680c3cf4de2201ab4cfe49d8f"
+  },
+  {
+    "path": "meshes\\TTTD\\CP031\\Beam.nif",
+    "nodes": 9,
+    "shapes": 4,
+    "sha256": "47c3fbeb6592c2a787377d9457665863535b052b935ab703486269e1178f2068"
+  },
+  {
+    "path": "meshes\\TTTD\\CP031\\Charge.nif",
+    "nodes": 11,
+    "shapes": 1,
+    "sha256": "55f8c000f6f34b4b6987acfc0cadff5adfa1f25efda35753750c626e16aa2ba6"
+  },
+  {
+    "path": "meshes\\TTTD\\CP031\\Flame.nif",
+    "nodes": 19,
+    "shapes": 2,
+    "sha256": "fc425c703ea1e97449684b7c9f5e85e5d6731cf292b4269d633d6bb93cc7802c"
+  },
+  {
+    "path": "meshes\\TTTD\\CP031\\Meteor.nif",
+    "nodes": 14,
+    "shapes": 4,
+    "sha256": "08b26c51d352c5d2bb7a3d060627d2b4a0700a32d423334c934f214bfaa90a74"
+  },
+  {
+    "path": "meshes\\TOAM\\Arcana\\VFX\\Arcana_Beam.nif",
+    "nodes": 9,
+    "shapes": 4,
+    "sha256": "47c3fbeb6592c2a787377d9457665863535b052b935ab703486269e1178f2068"
+  }
+]

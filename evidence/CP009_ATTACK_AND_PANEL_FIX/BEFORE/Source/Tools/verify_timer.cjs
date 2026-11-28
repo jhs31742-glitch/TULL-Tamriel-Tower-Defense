@@ -1,0 +1,15 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const html=fs.readFileSync('G:/SkyrimDev/TTTD/assets/Data/PrismaUI/views/TTTD/index.html','utf8');
+const children=[];
+const document={body:{append:n=>children.push(n)},createElement:()=>({style:{},hidden:false,lastChild:{textContent:''},path:{setAttribute(k,v){this[k]=v}},querySelector(){return this.path}})};
+const context={document,window:{},Math,JSON};vm.createContext(context);
+vm.runInContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],context);
+const update=context.window.TTTDUpdate;
+assert.equal(children.length,3);
+update(JSON.stringify([{id:0,x:.2,y:.3,fraction:1,seconds:30},{id:2,x:.7,y:.8,fraction:.25,seconds:7.3}]));
+assert.equal(children[0].style.left,'20%');assert.equal(children[2].lastChild.textContent,8);assert.equal(children[1].hidden,true);
+assert.match(children[0].path.d,/A16 16 0 1 1/);assert.match(children[2].path.d,/A16 16 0 0 1/);
+update(JSON.stringify([{id:1,x:.5,y:.5,fraction:0,seconds:0}]));assert.equal(children[0].hidden,true);assert.equal(children[1].path.d,'');
+update('[]');assert(children.every(n=>n.hidden));
+update('broken');assert(children.every(n=>n.hidden));
+console.log('PASS timer DOM: three slots, projection coordinates, SVG sectors, seconds, cleanup, invalid JSON. Browser/Prisma rendering is NOT tested.');

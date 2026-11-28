@@ -1,0 +1,67 @@
+{
+  "status": "CANDIDATE_INSTALLED",
+  "version": "0.6.22-cp056",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "e7260a135de355ad08c9bb7a072b5f89c2e881156a9e054b778cae632a7ce3ca",
+  "changed": [
+    "meta.ini",
+    "RELEASE_NOTES_CP056_KO.md",
+    "textures/TTTD/CP056/FG_Frame_00.dds",
+    "textures/TTTD/CP056/FG_Frame_01.dds",
+    "textures/TTTD/CP056/FG_Frame_02.dds",
+    "textures/TTTD/CP056/FG_Frame_03.dds",
+    "textures/TTTD/CP056/FG_Frame_04.dds",
+    "textures/TTTD/CP056/FG_Frame_05.dds",
+    "textures/TTTD/CP056/FG_Frame_06.dds",
+    "textures/TTTD/CP056/FG_Frame_07.dds",
+    "textures/TTTD/CP056/FG_Frame_08.dds",
+    "textures/TTTD/CP056/FG_Frame_09.dds",
+    "textures/TTTD/CP056/FG_Frame_10.dds",
+    "textures/TTTD/CP056/FG_Frame_11.dds",
+    "textures/TTTD/CP056/FG_Frame_12.dds",
+    "textures/TTTD/CP056/FG_Frame_13.dds",
+    "textures/TTTD/CP056/FG_Frame_14.dds",
+    "textures/TTTD/CP056/FG_Frame_15.dds",
+    "textures/TTTD/CP056/FG_Frame_16.dds",
+    "textures/TTTD/CP056/FG_Frame_17.dds",
+    "textures/TTTD/CP056/FG_Frame_18.dds",
+    "textures/TTTD/CP056/FG_Frame_19.dds",
+    "textures/TTTD/CP056/FG_Frame_20.dds",
+    "textures/TTTD/CP056/FG_Frame_21.dds",
+    "textures/TTTD/CP056/FG_Frame_22.dds",
+    "textures/TTTD/CP056/FG_Frame_23.dds",
+    "textures/TTTD/CP056/FG_Frame_24.dds",
+    "textures/TTTD/CP056/FG_Frame_25.dds",
+    "textures/TTTD/CP056/FG_Frame_26.dds",
+    "textures/TTTD/CP056/FG_Frame_27.dds",
+    "textures/TTTD/CP056/FG_Frame_28.dds",
+    "textures/TTTD/CP056/FG_Frame_29.dds",
+    "textures/TTTD/CP056/FG_Frame_30.dds",
+    "textures/TTTD/CP056/FG_Frame_31.dds",
+    "SKSE/Plugins/TTTDNative.dll"
+  ],
+  "installedFiles": 275,
+  "build": "DEV/PUBLIC Release PASS",
+  "tests": "5/5 each",
+  "UI": "UNCHANGED from CP052; no new UI test claimed",
+  "protected": [
+    "TULL Tamriel Tower Defense.esp",
+    "SKSE/Plugins/TTTDSettings.ini",
+    "SKSE/Plugins/TTTD_Hologram_Layout.json",
+    "meshes/TTTD/CP031/Beam.nif",
+    "meshes/TTTD/CP031/Meteor.nif"
+  ],
+  "runtime": "NOT_LAUNCHED; FG_SINGLE_FRAME_IMPLEMENTED; TEMPORAL_RUNTIME_UNVERIFIED",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.22-cp056 DEV Local Update Candidate.zip",
+      "sha256": "e50fbbd1a58a978bc20ca092f50b1f685279b17ccd169cef0958004ab936493a"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.22-cp056 PUBLIC Local Update Candidate.zip",
+      "sha256": "8aebd764c8f3bd2dcc70de9fdf06f5b33d08dc29f42031e34e58ef4284b4c910"
+    }
+  ]
+}

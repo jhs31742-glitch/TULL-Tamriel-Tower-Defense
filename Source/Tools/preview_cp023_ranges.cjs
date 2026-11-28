@@ -1,0 +1,11 @@
+const {chromium}=require('../../.work/ui_test/node_modules/playwright');
+const fs=require('fs'),out='G:/SkyrimDev/TTTD/evidence/CP023_WHEEL_SETTINGS/PREVIEW';
+(async()=>{const b=await chromium.launch({headless:true,executablePath:'C:/Users/jhs31/AppData/Local/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-win64/chrome-headless-shell.exe'});try{
+const p=await b.newPage({viewport:{width:1600,height:900}});
+const photo='data:image/png;base64,'+fs.readFileSync(out+'/scene.png').toString('base64');
+for(const all of [true]){
+await p.setContent(`<style>body{margin:0;font-family:'Malgun Gothic',sans-serif;color:#eee8d8}img,svg{position:absolute;inset:0;width:1600px;height:900px}.note{position:absolute;background:#0b1917ed;border:1px solid #9a8458;border-radius:5px;padding:15px 20px;left:28px;top:24px;line-height:1.7}.note strong{font-size:21px}.note small{font-size:13px;color:#bac6bd}.legend{position:absolute;right:28px;bottom:70px;background:#0b1917ed;padding:14px 20px;border:1px solid #9a8458;line-height:1.8}</style><img src="${photo}"><svg viewBox="0 0 1600 900"><g fill="none" stroke-linecap="round"><ellipse cx="230" cy="692" rx="655" ry="225" stroke="#101914" stroke-opacity=".55" stroke-width="5"/><ellipse cx="230" cy="692" rx="655" ry="225" stroke="#81dbed" stroke-opacity=".55" stroke-width="1.4"/><ellipse cx="230" cy="692" rx="225" ry="78" stroke="#ef625c" stroke-opacity=".55" stroke-width="1.4" />${all?'<ellipse cx="817" cy="420" rx="465" ry="122" stroke="#81dbed" stroke-opacity=".55" stroke-width="1.4"/><ellipse cx="726" cy="363" rx="350" ry="83" stroke="#81dbed" stroke-opacity=".55" stroke-width="1.4"/>':''}</g></svg><div class="note"><strong>사거리 표시 시안 ${all?'C · 전체 사거리 ON/OFF':'A · 조준한 포탑만 표시'}</strong><br><small>실제 게임 스크린샷 위 합성 · 색상과 선 표현 검토용<br>원의 반경은 실제 게임 사거리 수치와 무관합니다.</small></div><div class="legend"><span style="color:#81dbed">━━ 전체 포탑 최대 사거리</span><br><span style="color:#ef625c">┄┄ 박격포 최소 사거리 · 실선</span>${all?'<br><span style="color:#81dbed">━━ 방사형 사거리</span><br><span style="color:#81dbed">━━ 다른 포탑 사거리</span>':''}<br><small>색을 채우지 않은 얇은 선 · 설정에서 전체 ON/OFF</small></div>`);
+await p.screenshot({path:out+(all?'/RANGE_FINAL.png':'/RANGE_A.png')});
+} }finally{await b.close();}})().catch(e=>{console.error(e);process.exitCode=1;});
+
+

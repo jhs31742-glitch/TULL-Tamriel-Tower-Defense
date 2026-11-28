@@ -1,0 +1,11 @@
+{
+  "protected_count": 201,
+  "protected_changes": [],
+  "charge_first_pose_count": 76,
+  "charge_wait_min": 0.0154018,
+  "charge_wait_max": 0.0492717,
+  "production_changes": false,
+  "deployed": false,
+  "game_launched": false,
+  "visual_approval": "PENDING"
+}

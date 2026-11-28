@@ -1,0 +1,681 @@
+[2026-11-20 22:36:38.533] [TTTD] [info] [plugin.cpp:463] TTTDNative 0.5.3 runtime=1-5-97-0
+[2026-11-20 22:39:17.525] [TTTD] [info] [plugin.cpp:440] DATA_PROFILE kind=0 shot=true base=true deployProjectile=true
+[2026-11-20 22:39:17.525] [TTTD] [info] [plugin.cpp:440] DATA_PROFILE kind=1 shot=true base=true deployProjectile=true
+[2026-11-20 22:39:17.525] [TTTD] [info] [plugin.cpp:440] DATA_PROFILE kind=2 shot=true base=true deployProjectile=true
+[2026-11-20 22:39:17.525] [TTTD] [info] [plugin.cpp:440] DATA_PROFILE kind=3 shot=true base=true deployProjectile=true
+[2026-11-20 22:39:17.525] [TTTD] [info] [wrench_runtime.inl:52] WRENCH_DAMAGE_GUARD Character slot=104 ABI=void(actor,attacker,float) SE/AE prior=true
+[2026-11-20 22:39:17.525] [TTTD] [info] [collision_runtime.hpp:57] COLLISION_HOOK ABI=result-buffer/4-registers; loading=pass-through; SE/AE prior=true
+[2026-11-20 22:39:17.525] [TTTD] [info] [placement_hook.hpp:68] DEPLOY_HOOK installed missile AddImpact slot=BD; chained previous=true
+[2026-11-20 22:39:17.525] [TTTD] [info] [plugin.cpp:443] DATA_LOADED sound=true prisma=true
+[2026-11-20 22:39:36.487] [TTTD] [info] [plugin.cpp:105] GROWTH_LOAD restored=false earned=0 spent=0 capacity=1
+[2026-11-20 22:39:39.729] [TTTD] [info] [plugin.cpp:258] WORLD_RESET epoch=3 resumed=true collisionActive=false
+[2026-11-20 22:39:39.854] [TTTD] [info] [plugin.cpp:271] CORE_BOOTSTRAP workshop=true level=43 capacity=1
+[2026-11-20 22:40:52.910] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=refresh visible=true ready=true
+[2026-11-20 22:40:55.109] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=claim:rapid visible=true ready=true
+[2026-11-20 22:40:59.678] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=claim:wrench visible=true ready=true
+[2026-11-20 22:41:04.332] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=debug:skills100 visible=true ready=true
+[2026-11-20 22:41:05.710] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=debug:kit visible=true ready=true
+[2026-11-20 22:41:06.364] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=debug:materials visible=true ready=true
+[2026-11-20 22:41:06.367] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=000DB8A2 before=1 after=101 expected=101 verified=true
+[2026-11-20 22:41:06.367] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=0005ACE4 before=12 after=112 expected=112 verified=true
+[2026-11-20 22:41:06.367] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=0005ACE5 before=10 after=110 expected=110 verified=true
+[2026-11-20 22:41:06.367] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=0005AD93 before=4 after=104 expected=104 verified=true
+[2026-11-20 22:41:06.367] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=0000000F before=4344 after=14344 expected=14344 verified=true
+[2026-11-20 22:41:07.618] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=debug:materials visible=true ready=true
+[2026-11-20 22:41:07.621] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=000DB8A2 before=101 after=201 expected=201 verified=true
+[2026-11-20 22:41:07.621] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=0005ACE4 before=112 after=212 expected=212 verified=true
+[2026-11-20 22:41:07.621] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=0005ACE5 before=110 after=210 expected=210 verified=true
+[2026-11-20 22:41:07.621] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=0005AD93 before=104 after=204 expected=204 verified=true
+[2026-11-20 22:41:07.621] [TTTD] [info] [progression_panel.inl:132] MATERIAL_GRANT form=0000000F before=14344 after=24344 expected=24344 verified=true
+[2026-11-20 22:41:18.256] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:capacity visible=true ready=true
+[2026-11-20 22:41:18.634] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:capacity visible=true ready=true
+[2026-11-20 22:41:40.889] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 22:42:08.972] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(-284.13266,-104.96127,0.3499567)
+[2026-11-20 22:42:08.980] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004229 queued=true
+[2026-11-20 22:42:08.980] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF004229 point=(-284.13266,-104.96127,0.3499567)
+[2026-11-20 22:42:09.080] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00422B visual=FF004229
+[2026-11-20 22:42:09.093] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=9.914676 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:42:09.093] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00422B hp=1000 scale=0.75 position=(-284.13266,-104.96127,10.264632)
+[2026-11-20 22:42:10.330] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:13.367] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:16.371] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:19.400] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:21.480] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(-308.9125,39.596626,0.3499567)
+[2026-11-20 22:42:21.485] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00422C queued=true
+[2026-11-20 22:42:21.485] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF00422C point=(-349.63965,225.1803,0)
+[2026-11-20 22:42:21.566] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00422D visual=FF00422C
+[2026-11-20 22:42:21.606] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=7.6026783 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:42:21.606] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00422D hp=1000 scale=0.75 position=(-349.6396,225.18027,7.6026783)
+[2026-11-20 22:42:22.425] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:25.468] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004229 actor=FF00422F turretPtr=0x2efe8c45260 actorPtr=0x2efedc99900
+[2026-11-20 22:42:25.468] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00422C actor=FF00422F turretPtr=0x2efede9fb00 actorPtr=0x2efedc99900
+[2026-11-20 22:42:25.737] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004229 target=FF00422F smithing=100 enchanting=100 power=1 muzzle=(-341.16565,-74.68209,76.007706)
+[2026-11-20 22:42:25.739] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0431389 radius=900
+[2026-11-20 22:42:25.739] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004229 target=FF00422F power=1 playerXP=627
+[2026-11-20 22:42:26.161] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF00422C target=FF00422F smithing=100 enchanting=100 power=1 muzzle=(-379.63354,167.99539,75.50305)
+[2026-11-20 22:42:26.162] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0276546 radius=900
+[2026-11-20 22:42:26.162] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF00422C target=FF00422F power=1 playerXP=627
+[2026-11-20 22:42:26.629] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:28.231] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=1000 after=970.56433 max=1000
+[2026-11-20 22:42:29.201] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.006381035 radius=900
+[2026-11-20 22:42:29.661] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=1 friendlyDenied=28 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:29.724] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=0.021323204 radius=900
+[2026-11-20 22:42:30.792] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=970.56433 after=941.12866 max=1000
+[2026-11-20 22:42:32.023] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=941.12866 after=911.693 max=1000
+[2026-11-20 22:42:32.696] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0016205311 radius=900
+[2026-11-20 22:42:32.696] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=3 friendlyDenied=84 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:32.963] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=2.7508633 radius=900
+[2026-11-20 22:42:33.291] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=911.693 after=882.2573 max=1000
+[2026-11-20 22:42:34.923] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=882.2573 after=843.99097 max=1000
+[2026-11-20 22:42:35.138] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(-406.0256,-8.088615,0.3499567)
+[2026-11-20 22:42:35.143] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004304 queued=true
+[2026-11-20 22:42:35.143] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF004304 point=(-524.49835,352.97122,0)
+[2026-11-20 22:42:35.159] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004304 actor=FF00422F turretPtr=0x2efede9cc20 actorPtr=0x2efedc99900
+[2026-11-20 22:42:35.230] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004397 visual=FF004304
+[2026-11-20 22:42:35.265] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=6.163122 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:42:35.265] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004397 hp=1000 scale=0.75 position=(-524.49835,352.9712,6.163122)
+[2026-11-20 22:42:35.724] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=5 friendlyDenied=140 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:35.752] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004304 target=FF00422F smithing=100 enchanting=100 power=1 muzzle=(-482.70602,303.74542,75.4667)
+[2026-11-20 22:42:35.752] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0278555 radius=900
+[2026-11-20 22:42:35.752] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004304 target=FF00422F power=1 playerXP=627
+[2026-11-20 22:42:37.612] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.019923925 radius=900
+[2026-11-20 22:42:42.746] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=2.9397283 radius=900
+[2026-11-20 22:42:42.920] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF00422B before=1000 after=1000 fraction=0
+[2026-11-20 22:42:42.920] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF00422D before=843.99097 after=843.99097 fraction=0
+[2026-11-20 22:42:42.920] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004397 before=1000 after=1000 fraction=0
+[2026-11-20 22:42:42.920] [TTTD] [info] [progression_panel.inl:198] FLEET_OVERDRIVE damageBonus=0.3 duration=20
+[2026-11-20 22:42:43.716] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=843.99097 after=814.5553 max=1000
+[2026-11-20 22:42:44.849] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=7 friendlyDenied=168 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:44.988] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422B before=1000 after=970.56433 max=1000
+[2026-11-20 22:42:44.989] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=814.5553 after=785.1196 max=1000
+[2026-11-20 22:42:45.335] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.015536308 radius=900
+[2026-11-20 22:42:45.799] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.009162188 radius=900
+[2026-11-20 22:42:46.270] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=2.9636161 radius=900
+[2026-11-20 22:42:46.673] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=785.1196 after=746.8532 max=1000
+[2026-11-20 22:42:46.866] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422B before=970.56433 after=932.298 max=1000
+[2026-11-20 22:42:52.192] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=287 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:52.292] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422D before=746.8532 after=717.41754 max=1000
+[2026-11-20 22:42:52.497] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00422B before=932.298 after=902.8623 max=1000
+[2026-11-20 22:42:53.157] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.007885456 radius=900
+[2026-11-20 22:42:53.626] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.006521225 radius=900
+[2026-11-20 22:42:54.094] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=2.9583614 radius=900
+[2026-11-20 22:42:54.128] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(177.61345,-486.88885,0.3499567)
+[2026-11-20 22:42:54.135] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0043BE queued=true
+[2026-11-20 22:42:54.135] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF0043BE point=(177.61345,-486.88885,0.3499567)
+[2026-11-20 22:42:54.159] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043BE actor=FF00422F turretPtr=0x2efed27b240 actorPtr=0x2efedc99900
+[2026-11-20 22:42:54.191] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(208.30252,-518.7504,0.3499567)
+[2026-11-20 22:42:54.199] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0043C3 queued=true
+[2026-11-20 22:42:54.199] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF0043C3 point=(362.75284,-629.408,0)
+[2026-11-20 22:42:54.224] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043C3 actor=FF00422F turretPtr=0x2efe8c916c0 actorPtr=0x2efedc99900
+[2026-11-20 22:42:54.224] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0043C5 visual=FF0043BE
+[2026-11-20 22:42:54.254] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=5.031699 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:42:54.254] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0043C5 hp=350 scale=0.75 position=(177.61342,-486.8888,5.3816557)
+[2026-11-20 22:42:54.331] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0043C6 visual=FF0043C3
+[2026-11-20 22:42:54.361] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=4.303211 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:42:54.361] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0043C6 hp=350 scale=0.75 position=(362.75284,-629.408,4.303211)
+[2026-11-20 22:42:54.664] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF0043BE target=FF00422F smithing=100 enchanting=100 power=3 muzzle=(154.33734,-465.4875,110.53572)
+[2026-11-20 22:42:54.664] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF0043BE target=FF00422F power=3 playerXP=627
+[2026-11-20 22:42:54.727] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF0043C3 target=FF00422F smithing=100 enchanting=100 power=3 muzzle=(339.24417,-608.7469,110.47306)
+[2026-11-20 22:42:54.727] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF0043C3 target=FF00422F power=3 playerXP=627
+[2026-11-20 22:42:55.194] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:56.549] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004304 actor=00000000 turretPtr=0x2efede9cc20 actorPtr=0x0
+[2026-11-20 22:42:58.216] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:42:58.255] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043BE actor=FF00422F turretPtr=0x2efed27b240 actorPtr=0x2efedc99900
+[2026-11-20 22:43:01.813] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043C3 actor=FF0043CC turretPtr=0x2efe8c916c0 actorPtr=0x2efed31c100
+[2026-11-20 22:43:02.055] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:04.754] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004304 actor=FF00422F turretPtr=0x2efede9cc20 actorPtr=0x2efedc99900
+[2026-11-20 22:43:04.756] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0298155 radius=900
+[2026-11-20 22:43:05.086] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:06.118] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043BE actor=FF0043CC turretPtr=0x2efed27b240 actorPtr=0x2efed31c100
+[2026-11-20 22:43:08.094] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:08.126] [TTTD] [info] [plugin.cpp:425] DEATH_AUDIT victim=FF00422F killer=00000014 playerCredit=true xpBeforeLastShot=627 xpAfterDeath=629
+[2026-11-20 22:43:11.113] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:14.124] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:14.477] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043BE actor=FF0043CC turretPtr=0x2efed27b240 actorPtr=0x2efed31c100
+[2026-11-20 22:43:16.854] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043BE actor=FF0043CC turretPtr=0x2efed27b240 actorPtr=0x2efed31c100
+[2026-11-20 22:43:17.151] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:19.176] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043BE actor=FF0043CC turretPtr=0x2efed27b240 actorPtr=0x2efed31c100
+[2026-11-20 22:43:23.004] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:24.312] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(-87.81917,-79.25321,0.34995618)
+[2026-11-20 22:43:24.318] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004231 queued=true
+[2026-11-20 22:43:24.318] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF004231 point=(-87.81917,-79.25321,0.34995618)
+[2026-11-20 22:43:24.344] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(-80.50246,-60.008614,0.34995618)
+[2026-11-20 22:43:24.352] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0043C2 queued=true
+[2026-11-20 22:43:24.352] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF0043C2 point=(-51.79271,127.80978,0)
+[2026-11-20 22:43:24.369] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043C2 actor=FF0043CC turretPtr=0x2efe8c91da0 actorPtr=0x2efed31c100
+[2026-11-20 22:43:24.369] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004231 actor=FF0043CC turretPtr=0x2effcd02b60 actorPtr=0x2efed31c100
+[2026-11-20 22:43:24.416] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004303 visual=FF004231
+[2026-11-20 22:43:24.449] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=7.787376 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:43:24.449] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004303 hp=220 scale=0.75 position=(-87.81917,-79.25321,8.137332)
+[2026-11-20 22:43:24.477] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004231 target=FF0043CC smithing=100 enchanting=100 power=0.792 muzzle=(-1.7777634,-136.64316,75.42148)
+[2026-11-20 22:43:24.477] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004231 target=FF0043CC power=0.792 playerXP=629
+[2026-11-20 22:43:24.507] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0043C7 visual=FF0043C2
+[2026-11-20 22:43:24.538] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=9.524694 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:43:24.538] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0043C7 hp=350 scale=0.75 position=(-51.7927,127.80976,9.524694)
+[2026-11-20 22:43:24.568] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF0043C2 target=FF0043CC smithing=100 enchanting=100 power=3 muzzle=(-30.826994,104.45671,110.39688)
+[2026-11-20 22:43:24.568] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF0043C2 target=FF0043CC power=3 playerXP=629
+[2026-11-20 22:43:26.005] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=344 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:26.644] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C6 before=350 after=315.8435 max=350
+[2026-11-20 22:43:29.014] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=372 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:31.639] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004231 actor=00000000 turretPtr=0x2effcd02b60 actorPtr=0x0
+[2026-11-20 22:43:32.035] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=372 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:32.186] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004231 actor=FF0043CC turretPtr=0x2effcd02b60 actorPtr=0x2efed31c100
+[2026-11-20 22:43:32.711] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004231 actor=00000000 turretPtr=0x2effcd02b60 actorPtr=0x0
+[2026-11-20 22:43:32.876] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004231 actor=FF0043CC turretPtr=0x2effcd02b60 actorPtr=0x2efed31c100
+[2026-11-20 22:43:33.074] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043C2 actor=FF0043CC turretPtr=0x2efe8c91da0 actorPtr=0x2efed31c100
+[2026-11-20 22:43:33.404] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004231 actor=00000000 turretPtr=0x2effcd02b60 actorPtr=0x0
+[2026-11-20 22:43:34.266] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004231 actor=FF0043CC turretPtr=0x2effcd02b60 actorPtr=0x2efed31c100
+[2026-11-20 22:43:35.042] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=372 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:38.070] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004303 before=220 after=185.8435 max=220
+[2026-11-20 22:43:38.070] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=400 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:41.096] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=10 friendlyDenied=406 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:41.495] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004303 before=185.8435 after=151.68703 max=220
+[2026-11-20 22:43:46.499] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004303 before=151.68703 after=107.2836 max=220
+[2026-11-20 22:43:47.257] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=0 accepted=true point=(232.83234,-83.99712,0.34995618)
+[2026-11-20 22:43:47.264] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0043CB queued=true
+[2026-11-20 22:43:47.264] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=0 ref=FF0043CB point=(232.83234,-83.99712,0.34995618)
+[2026-11-20 22:43:47.294] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043CB actor=FF0043CC turretPtr=0x2efed1ffba0 actorPtr=0x2efed31c100
+[2026-11-20 22:43:47.364] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0043CD visual=FF0043CB
+[2026-11-20 22:43:47.391] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=8.683079 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:43:47.391] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0043CD hp=300 scale=0.75 position=(232.8323,-83.99712,9.033035)
+[2026-11-20 22:43:47.391] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=12 friendlyDenied=464 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:47.865] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF0043CB target=FF0043CC smithing=100 enchanting=100 power=1 muzzle=(176.77586,-80.874176,83.26706)
+[2026-11-20 22:43:47.865] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF0043CB target=FF0043CC power=1 playerXP=629
+[2026-11-20 22:43:49.233] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004303 before=107.2836 after=73.127106 max=220
+[2026-11-20 22:43:50.399] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=492 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:50.999] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004303 before=73.127106 after=28.723679 max=220
+[2026-11-20 22:43:53.424] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=520 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:56.415] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF0043C7 before=350 after=350 fraction=0
+[2026-11-20 22:43:56.415] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF0043CD before=300 after=300 fraction=0
+[2026-11-20 22:43:56.415] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004303 before=28.723679 after=28.723679 fraction=0
+[2026-11-20 22:43:56.415] [TTTD] [info] [progression_panel.inl:198] FLEET_OVERDRIVE damageBonus=0.3 duration=20
+[2026-11-20 22:43:56.436] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=520 friendlyProjectilesSkipped=0
+[2026-11-20 22:43:59.453] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=520 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:00.186] [TTTD] [info] [plugin.cpp:281] TURRET_DESTROYED ref=FF004231
+[2026-11-20 22:44:04.089] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=549 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:04.759] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(183.62767,58.663498,0.34995618)
+[2026-11-20 22:44:04.765] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0043D1 queued=true
+[2026-11-20 22:44:04.765] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF0043D1 point=(514.0612,-128.98956,0)
+[2026-11-20 22:44:04.783] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043D1 actor=FF0043CC turretPtr=0x2efed264cc0 actorPtr=0x2efed31c100
+[2026-11-20 22:44:04.864] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0043CE visual=FF0043D1
+[2026-11-20 22:44:04.881] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=9.22649 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:44:04.881] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0043CE hp=1000 scale=0.75 position=(514.06116,-128.98955,9.22649)
+[2026-11-20 22:44:05.120] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF0043D1 target=FF0043CC smithing=100 enchanting=100 power=1 muzzle=(449.79285,-122.70757,75.283356)
+[2026-11-20 22:44:05.120] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0292319 radius=900
+[2026-11-20 22:44:05.120] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF0043D1 target=FF0043CC power=1 playerXP=629
+[2026-11-20 22:44:05.728] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=350 after=315.8435 max=350
+[2026-11-20 22:44:06.233] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043CD before=300 after=280.2519 max=300
+[2026-11-20 22:44:07.090] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=581 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:08.624] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.032968044 radius=900
+[2026-11-20 22:44:09.062] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=315.8435 after=305.739 max=350
+[2026-11-20 22:44:10.098] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=585 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:11.191] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043C2 actor=FF0043CC turretPtr=0x2efe8c91da0 actorPtr=0x2efed31c100
+[2026-11-20 22:44:13.691] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0318954 radius=900
+[2026-11-20 22:44:14.223] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043D1 actor=00000000 turretPtr=0x2efed264cc0 actorPtr=0x0
+[2026-11-20 22:44:14.293] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043CB actor=00000000 turretPtr=0x2efed1ffba0 actorPtr=0x0
+[2026-11-20 22:44:14.693] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=585 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:16.062] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:44:17.696] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=604 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:19.215] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=305.739 after=271.58252 max=350
+[2026-11-20 22:44:19.524] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:44:20.150] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043CB actor=FF0043CC turretPtr=0x2efed1ffba0 actorPtr=0x2efed31c100
+[2026-11-20 22:44:20.499] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=271.58252 after=256.39166 max=350
+[2026-11-20 22:44:20.720] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=655 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:21.537] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:44:21.793] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043D1 actor=FF0043CC turretPtr=0x2efed264cc0 actorPtr=0x2efed31c100
+[2026-11-20 22:44:22.388] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=256.39166 after=222.23517 max=350
+[2026-11-20 22:44:22.522] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=222.23517 after=207.04431 max=350
+[2026-11-20 22:44:22.686] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=207.04431 after=191.85345 max=350
+[2026-11-20 22:44:22.860] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=191.85345 after=176.6626 max=350
+[2026-11-20 22:44:23.051] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=176.6626 after=161.47174 max=350
+[2026-11-20 22:44:23.083] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:44:23.266] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=161.47174 after=146.28088 max=350
+[2026-11-20 22:44:23.446] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=146.28088 after=131.09003 max=350
+[2026-11-20 22:44:23.616] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043C7 before=131.09003 after=115.89917 max=350
+[2026-11-20 22:44:23.721] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=683 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:24.447] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=2.694845 radius=900
+[2026-11-20 22:44:26.595] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:44:26.661] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF0043CE before=964.0692 after=964.0692 fraction=0
+[2026-11-20 22:44:26.661] [TTTD] [info] [wrench_runtime.inl:21] WRENCH_BUFF turret=FF0043D1 damageBonus=0.3 buffSeconds=20 life=30
+[2026-11-20 22:44:26.674] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043CE before=1000 after=964.0692 max=1000
+[2026-11-20 22:44:26.750] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=754 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:27.835] [TTTD] [info] [plugin.cpp:425] DEATH_AUDIT victim=FF0043CC killer=00000014 playerCredit=true xpBeforeLastShot=629 xpAfterDeath=631
+[2026-11-20 22:44:29.773] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=764 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:32.812] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:35.816] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:38.837] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:41.843] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:44.757] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:44:44.874] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:46.822] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:44:47.903] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:49.654] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:44:50.936] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:52.344] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:44:53.964] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:44:55.368] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:44:58.641] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:45:02.391] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:45:04.872] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(69.50466,292.8845,0.34995538)
+[2026-11-20 22:45:04.878] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0043CF queued=true
+[2026-11-20 22:45:04.878] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF0043CF point=(69.50466,292.8845,0.34995538)
+[2026-11-20 22:45:04.968] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0043D0 visual=FF0043CF
+[2026-11-20 22:45:04.982] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=13.073431 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:45:04.982] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0043D0 hp=350 scale=0.75 position=(69.50465,292.88443,13.423387)
+[2026-11-20 22:45:06.055] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=766 friendlyProjectilesSkipped=0
+[2026-11-20 22:45:07.024] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:45:07.063] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0043D0 before=350 after=281.73187 max=350
+[2026-11-20 22:45:07.063] [TTTD] [info] [wrench_runtime.inl:20] WRENCH_DISMANTLE turret=FF0043CF engineHit=true
+[2026-11-20 22:46:06.409] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=0 accepted=true point=(1470.0516,126.22008,0.34995618)
+[2026-11-20 22:46:06.415] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0043D3 queued=true
+[2026-11-20 22:46:06.415] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=0 ref=FF0043D3 point=(1470.0516,126.22008,0.34995618)
+[2026-11-20 22:46:06.482] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(1488.4845,155.2808,0.34995618)
+[2026-11-20 22:46:06.491] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0043D7 queued=true
+[2026-11-20 22:46:06.491] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF0043D7 point=(1553.9839,333.6339,0)
+[2026-11-20 22:46:06.511] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0043D8 visual=FF0043D3
+[2026-11-20 22:46:06.511] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=14.203088 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:46:06.511] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0043D8 hp=300 scale=0.75 position=(1470.0516,126.22007,14.553044)
+[2026-11-20 22:46:06.602] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0043D9 visual=FF0043D7
+[2026-11-20 22:46:06.616] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=14.6264515 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:46:06.616] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0043D9 hp=1000 scale=0.75 position=(1553.9839,333.63388,14.6264515)
+[2026-11-20 22:46:08.750] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=798 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:08.839] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(1385.2345,269.94748,0.34995538)
+[2026-11-20 22:46:08.845] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0045A5 queued=true
+[2026-11-20 22:46:08.845] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF0045A5 point=(1270.5404,118.47055,0)
+[2026-11-20 22:46:08.928] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF0045A7 visual=FF0045A5
+[2026-11-20 22:46:08.942] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=12.689258 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:46:08.942] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF0045A7 hp=1000 scale=0.75 position=(1270.5402,118.470535,12.689258)
+[2026-11-20 22:46:10.544] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043D3 actor=FF0045A9 turretPtr=0x2efe8b25c60 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:10.544] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0043D7 actor=FF0045A9 turretPtr=0x2efe8b27a60 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:10.544] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0045A5 actor=FF0045A9 turretPtr=0x2efe8b27100 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:11.310] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF0045A5 target=FF0045A9 smithing=100 enchanting=100 power=1 muzzle=(1252.366,180.43515,75.16407)
+[2026-11-20 22:46:11.312] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=0.0400443 radius=900
+[2026-11-20 22:46:11.312] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF0045A5 target=FF0045A9 power=1 playerXP=631
+[2026-11-20 22:46:11.619] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF0043D3 target=FF0045A9 smithing=100 enchanting=100 power=1 muzzle=(1423.5768,157.72545,83.240005)
+[2026-11-20 22:46:11.619] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF0043D3 target=FF0045A9 power=1 playerXP=631
+[2026-11-20 22:46:11.673] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF0043D7 target=FF0045A9 smithing=100 enchanting=100 power=1 muzzle=(1489.7986,326.55692,75.39172)
+[2026-11-20 22:46:11.673] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0354503 radius=900
+[2026-11-20 22:46:11.673] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF0043D7 target=FF0045A9 power=1 playerXP=631
+[2026-11-20 22:46:12.874] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=798 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:16.432] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0045A7 before=1000 after=965.8435 max=1000
+[2026-11-20 22:46:17.468] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=0.0067801476 radius=900
+[2026-11-20 22:46:17.838] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.009755373 radius=900
+[2026-11-20 22:46:18.433] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(1751.0345,195.06068,0.34995618)
+[2026-11-20 22:46:18.440] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004626 queued=true
+[2026-11-20 22:46:18.441] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF004626 point=(1751.0345,195.06068,0.34995618)
+[2026-11-20 22:46:18.494] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(1781.3163,194.21483,0.34995618)
+[2026-11-20 22:46:18.502] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004626 actor=FF0045A9 turretPtr=0x2efed265940 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:18.503] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004629 queued=true
+[2026-11-20 22:46:18.503] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF004629 point=(1963.5006,248.1488,0)
+[2026-11-20 22:46:18.528] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004629 actor=FF0045A9 turretPtr=0x2efed1fe340 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:18.566] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF0045A7 before=965.8435 after=931.687 max=1000
+[2026-11-20 22:46:18.566] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=854 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:18.566] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004628 visual=FF004626
+[2026-11-20 22:46:18.597] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=11.933577 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:46:18.597] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004628 hp=350 scale=0.75 position=(1751.0347,195.06068,12.283533)
+[2026-11-20 22:46:18.665] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004627 visual=FF004629
+[2026-11-20 22:46:18.693] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=13.432465 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:46:18.693] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004627 hp=220 scale=0.75 position=(1963.5004,248.14877,13.432465)
+[2026-11-20 22:46:19.097] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004626 target=FF0045A9 smithing=100 enchanting=100 power=3 muzzle=(1719.1256,197.19803,110.2073)
+[2026-11-20 22:46:19.097] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004626 target=FF0045A9 power=3 playerXP=631
+[2026-11-20 22:46:19.097] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004629 target=FF0045A9 smithing=100 enchanting=100 power=0.792 muzzle=(1860.1091,245.52737,75.319626)
+[2026-11-20 22:46:19.097] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004629 target=FF0045A9 power=0.792 playerXP=631
+[2026-11-20 22:46:20.598] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004629 actor=00000000 turretPtr=0x2efed1fe340 actorPtr=0x0
+[2026-11-20 22:46:20.987] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=0.025033474 radius=900
+[2026-11-20 22:46:21.592] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=864 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:22.599] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF0045A5 actor=00000000 turretPtr=0x2efe8b27100 actorPtr=0x0
+[2026-11-20 22:46:27.284] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004629 actor=FF0045A9 turretPtr=0x2efed1fe340 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:27.404] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004628 before=350 after=350 fraction=0
+[2026-11-20 22:46:27.404] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004627 before=220 after=220 fraction=0
+[2026-11-20 22:46:27.404] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF0045A7 before=931.687 after=931.687 fraction=0
+[2026-11-20 22:46:27.404] [TTTD] [info] [progression_panel.inl:198] FLEET_OVERDRIVE damageBonus=0.3 duration=20
+[2026-11-20 22:46:28.379] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=13 friendlyDenied=873 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:28.426] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004628 before=350 after=315.8435 max=350
+[2026-11-20 22:46:30.254] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004628 before=315.8435 after=281.687 max=350
+[2026-11-20 22:46:31.248] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(2011.9348,693.53217,0.34995383)
+[2026-11-20 22:46:31.254] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004621 queued=true
+[2026-11-20 22:46:31.254] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF004621 point=(2011.9348,693.53217,0.34995383)
+[2026-11-20 22:46:31.281] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004621 actor=FF0045A9 turretPtr=0x2efeded9260 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:31.350] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004624 visual=FF004621
+[2026-11-20 22:46:31.350] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=18.074774 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:46:31.350] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004624 hp=350 scale=0.75 position=(2011.9347,693.5321,18.424728)
+[2026-11-20 22:46:31.390] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=14 friendlyDenied=929 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:31.752] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004621 target=FF0045A9 smithing=100 enchanting=100 power=3 muzzle=(1997.7642,664.9924,110.313866)
+[2026-11-20 22:46:31.752] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004621 target=FF0045A9 power=3 playerXP=631
+[2026-11-20 22:46:31.953] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004628 before=281.687 after=237.2836 max=350
+[2026-11-20 22:46:34.413] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=961 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:34.587] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004629 actor=00000000 turretPtr=0x2efed1fe340 actorPtr=0x0
+[2026-11-20 22:46:35.809] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004628 before=237.2836 after=203.1271 max=350
+[2026-11-20 22:46:37.420] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=998 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:38.183] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004628 before=203.1271 after=168.97061 max=350
+[2026-11-20 22:46:40.455] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1026 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:40.519] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004629 actor=FF0045A9 turretPtr=0x2efed1fe340 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:41.620] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004628 before=168.97061 after=134.81412 max=350
+[2026-11-20 22:46:43.481] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1054 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:46.510] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1054 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:47.846] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004628 before=134.81412 after=100.65762 max=350
+[2026-11-20 22:46:49.546] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1082 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:50.372] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004621 actor=FF0045A9 turretPtr=0x2efeded9260 actorPtr=0x2ec62d31900
+[2026-11-20 22:46:52.584] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1082 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:55.609] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1082 friendlyProjectilesSkipped=0
+[2026-11-20 22:46:58.614] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1082 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:04.886] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(1557.508,642.9268,0.34995538)
+[2026-11-20 22:47:04.892] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004622 queued=true
+[2026-11-20 22:47:04.892] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF004622 point=(1557.508,642.9268,0.34995538)
+[2026-11-20 22:47:04.949] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004622 actor=FF0045A9 turretPtr=0x2efe8b2d940 actorPtr=0x2ec62d31900
+[2026-11-20 22:47:05.005] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004623 visual=FF004622
+[2026-11-20 22:47:05.034] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=15.880042 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:47:05.034] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004623 hp=1000 scale=0.75 position=(1557.5078,642.9268,16.229998)
+[2026-11-20 22:47:05.207] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004622 target=FF0045A9 smithing=100 enchanting=100 power=1 muzzle=(1618.8418,622.7269,75.66727)
+[2026-11-20 22:47:05.208] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0274096 radius=900
+[2026-11-20 22:47:05.208] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004622 target=FF0045A9 power=1 playerXP=631
+[2026-11-20 22:47:07.879] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1082 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:07.925] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(1538.0239,990.7511,0.34995618)
+[2026-11-20 22:47:07.930] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004625 queued=true
+[2026-11-20 22:47:07.930] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF004625 point=(1538.0239,990.7511,0.34995618)
+[2026-11-20 22:47:07.944] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004625 actor=FF0045A9 turretPtr=0x2efe8b2f880 actorPtr=0x2ec62d31900
+[2026-11-20 22:47:08.016] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00462B visual=FF004625
+[2026-11-20 22:47:08.041] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=20.728315 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:47:08.041] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00462B hp=1000 scale=0.75 position=(1538.0237,990.7511,21.078272)
+[2026-11-20 22:47:08.070] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004625 target=FF0045A9 smithing=100 enchanting=100 power=1 muzzle=(1587.8424,949.6652,75.42224)
+[2026-11-20 22:47:08.071] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.029583 radius=900
+[2026-11-20 22:47:08.071] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004625 target=FF0045A9 power=1 playerXP=631
+[2026-11-20 22:47:08.704] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.023810148 radius=900
+[2026-11-20 22:47:10.289] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(1423.3185,983.2176,0.34995618)
+[2026-11-20 22:47:10.293] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00462E queued=true
+[2026-11-20 22:47:10.294] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF00462E point=(1410.2664,793.66644,0)
+[2026-11-20 22:47:10.378] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00462F visual=FF00462E
+[2026-11-20 22:47:10.403] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=19.623146 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:47:10.403] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00462F hp=220 scale=0.75 position=(1410.2661,793.6663,19.623146)
+[2026-11-20 22:47:10.901] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1082 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:11.541] [TTTD] [info] [plugin.cpp:425] DEATH_AUDIT victim=FF0045A9 killer=00000014 playerCredit=true xpBeforeLastShot=631 xpAfterDeath=633
+[2026-11-20 22:47:13.245] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004622 actor=FF00462A turretPtr=0x2efe8b2d940 actorPtr=0x2ec62d31300
+[2026-11-20 22:47:13.245] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004625 actor=FF00462A turretPtr=0x2efe8b2f880 actorPtr=0x2ec62d31300
+[2026-11-20 22:47:13.245] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00462E actor=FF00462A turretPtr=0x2efed1fd800 actorPtr=0x2ec62d31300
+[2026-11-20 22:47:13.975] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF00462E target=FF00462A smithing=100 enchanting=100 power=0.792 muzzle=(1339.3748,868.9728,75.34882)
+[2026-11-20 22:47:13.975] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF00462E target=FF00462A power=0.792 playerXP=633
+[2026-11-20 22:47:14.965] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1082 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:15.744] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=1.644793 radius=900
+[2026-11-20 22:47:16.096] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=2.1648307 radius=900
+[2026-11-20 22:47:17.464] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=1000 after=970.56433 max=1000
+[2026-11-20 22:47:17.973] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=15 friendlyDenied=1110 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:20.532] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=970.56433 after=941.12866 max=1000
+[2026-11-20 22:47:21.058] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=1.597025 radius=900
+[2026-11-20 22:47:21.460] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=2.167334 radius=900
+[2026-11-20 22:47:21.621] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(1666.8602,435.00217,0.34995538)
+[2026-11-20 22:47:21.628] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00462D queued=true
+[2026-11-20 22:47:21.628] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF00462D point=(1666.8602,435.00217,0.34995538)
+[2026-11-20 22:47:21.671] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00462D actor=FF00462A turretPtr=0x2effcd00fe0 actorPtr=0x2ec62d31300
+[2026-11-20 22:47:21.734] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004635 visual=FF00462D
+[2026-11-20 22:47:21.753] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=15.433829 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:47:21.753] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004635 hp=350 scale=0.75 position=(1666.8602,435.0021,15.783785)
+[2026-11-20 22:47:21.820] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=941.12866 after=911.693 max=1000
+[2026-11-20 22:47:22.021] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF00462D target=FF00462A smithing=100 enchanting=100 power=3 muzzle=(1658.3466,465.64648,110.36786)
+[2026-11-20 22:47:22.021] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF00462D target=FF00462A power=3 playerXP=633
+[2026-11-20 22:47:22.863] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=16 friendlyDenied=1166 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:24.928] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=911.693 after=882.2573 max=1000
+[2026-11-20 22:47:25.433] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=1.5654892 radius=900
+[2026-11-20 22:47:25.890] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=18 friendlyDenied=1195 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:26.132] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=882.2573 after=852.82166 max=1000
+[2026-11-20 22:47:27.362] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=852.82166 after=823.386 max=1000
+[2026-11-20 22:47:28.664] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=823.386 after=793.9503 max=1000
+[2026-11-20 22:47:28.898] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=20 friendlyDenied=1279 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:28.989] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=1.6219234 radius=900
+[2026-11-20 22:47:31.717] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=793.9503 after=764.51465 max=1000
+[2026-11-20 22:47:31.916] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=21 friendlyDenied=1320 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:32.490] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=1.6226562 radius=900
+[2026-11-20 22:47:32.947] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00462B before=764.51465 after=735.079 max=1000
+[2026-11-20 22:47:34.092] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(998.34,-130.5164,0.34995618)
+[2026-11-20 22:47:34.099] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004634 queued=true
+[2026-11-20 22:47:34.099] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF004634 point=(998.34,-130.5164,0.34995618)
+[2026-11-20 22:47:34.116] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004634 actor=FF00462A turretPtr=0x2efe8b2eac0 actorPtr=0x2ec62d31300
+[2026-11-20 22:47:34.191] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004636 visual=FF004634
+[2026-11-20 22:47:34.223] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=9.876194 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:47:34.223] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004636 hp=350 scale=0.75 position=(998.3399,-130.5164,10.2261505)
+[2026-11-20 22:47:34.913] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004634 target=FF00462A smithing=100 enchanting=100 power=3 muzzle=(1016.1893,-105.03401,110.98637)
+[2026-11-20 22:47:34.913] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004634 target=FF00462A power=3 playerXP=633
+[2026-11-20 22:47:34.955] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1361 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:37.977] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1361 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:38.415] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00462E actor=00000000 turretPtr=0x2efed1fd800 actorPtr=0x0
+[2026-11-20 22:47:41.007] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1365 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:44.011] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1365 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:47.038] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1365 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:47.946] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00462D actor=FF00462A turretPtr=0x2effcd00fe0 actorPtr=0x2ec62d31300
+[2026-11-20 22:47:50.074] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1365 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:53.098] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1365 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:53.324] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004636 before=350 after=350 fraction=0
+[2026-11-20 22:47:53.324] [TTTD] [info] [progression_panel.inl:198] FLEET_OVERDRIVE damageBonus=0.3 duration=20
+[2026-11-20 22:47:56.126] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1365 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:59.161] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1365 friendlyProjectilesSkipped=0
+[2026-11-20 22:47:59.964] [TTTD] [info] [plugin.cpp:425] DEATH_AUDIT victim=FF00462A killer=00000014 playerCredit=true xpBeforeLastShot=633 xpAfterDeath=635
+[2026-11-20 22:48:02.191] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1365 friendlyProjectilesSkipped=0
+[2026-11-20 22:48:05.225] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1372 friendlyProjectilesSkipped=0
+[2026-11-20 22:48:08.254] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1372 friendlyProjectilesSkipped=0
+[2026-11-20 22:48:13.024] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1383 friendlyProjectilesSkipped=0
+[2026-11-20 22:48:13.824] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:48:13.902] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004636 before=313.923 after=313.923 fraction=0
+[2026-11-20 22:48:13.902] [TTTD] [info] [wrench_runtime.inl:21] WRENCH_BUFF turret=FF004634 damageBonus=0.3 buffSeconds=20 life=30
+[2026-11-20 22:48:13.921] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004636 before=350 after=313.923 max=350
+[2026-11-20 22:48:16.056] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1442 friendlyProjectilesSkipped=0
+[2026-11-20 22:48:17.129] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:48:17.338] [TTTD] [info] [wrench_runtime.inl:20] WRENCH_DISMANTLE turret=FF004634 engineHit=true
+[2026-11-20 22:49:01.687] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:maintenance_repair visible=true ready=true
+[2026-11-20 22:49:04.555] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:maintenance_repair visible=true ready=true
+[2026-11-20 22:49:05.582] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:maintenance_repair visible=true ready=true
+[2026-11-20 22:49:07.730] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:maintenance_time visible=true ready=true
+[2026-11-20 22:49:07.997] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:maintenance_time visible=true ready=true
+[2026-11-20 22:49:08.237] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:maintenance_time visible=true ready=true
+[2026-11-20 22:49:09.942] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:maintenance_amount visible=true ready=true
+[2026-11-20 22:49:10.215] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:maintenance_amount visible=true ready=true
+[2026-11-20 22:49:20.220] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:all_life visible=true ready=true
+[2026-11-20 22:49:20.473] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:all_life visible=true ready=true
+[2026-11-20 22:49:20.686] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:all_life visible=true ready=true
+[2026-11-20 22:49:20.884] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:all_life visible=true ready=true
+[2026-11-20 22:49:23.013] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:all_durability visible=true ready=true
+[2026-11-20 22:49:23.225] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=buy:all_durability visible=true ready=true
+[2026-11-20 22:49:38.785] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 22:49:41.635] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:49:43.336] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(266.9606,-72.206,0.34995538)
+[2026-11-20 22:49:43.341] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00462C queued=true
+[2026-11-20 22:49:43.341] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF00462C point=(266.9606,-72.206,0.34995538)
+[2026-11-20 22:49:43.436] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00464D visual=FF00462C
+[2026-11-20 22:49:43.452] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=9.625086 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:49:43.452] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00464D hp=384 scale=0.75 position=(266.96054,-72.206,9.975041)
+[2026-11-20 22:49:44.528] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1470 friendlyProjectilesSkipped=0
+[2026-11-20 22:49:45.230] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:49:45.311] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF00464D before=347.84738 after=384 fraction=0.90000004
+[2026-11-20 22:49:45.311] [TTTD] [info] [wrench_runtime.inl:21] WRENCH_BUFF turret=FF00462C damageBonus=0.5 buffSeconds=35 life=50
+[2026-11-20 22:49:47.553] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1528 friendlyProjectilesSkipped=0
+[2026-11-20 22:49:48.847] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(211.2876,-248.49913,0.34995618)
+[2026-11-20 22:49:48.854] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00464E queued=true
+[2026-11-20 22:49:48.854] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF00464E point=(211.2876,-248.49913,0.34995618)
+[2026-11-20 22:49:48.960] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00464F visual=FF00464E
+[2026-11-20 22:49:48.992] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=6.802201 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:49:48.992] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00464F hp=384 scale=0.75 position=(211.28757,-248.4991,7.152157)
+[2026-11-20 22:49:50.553] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1531 friendlyProjectilesSkipped=0
+[2026-11-20 22:49:52.084] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(231.47818,-184.1324,0.34995618)
+[2026-11-20 22:49:52.091] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF002CD7 queued=true
+[2026-11-20 22:49:52.092] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF002CD7 point=(517.80237,65.70445,0)
+[2026-11-20 22:49:52.179] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00387D visual=FF002CD7
+[2026-11-20 22:49:52.179] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=12.186272 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:49:52.179] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00387D hp=384 scale=0.75 position=(517.80237,65.70445,12.186272)
+[2026-11-20 22:49:53.576] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1547 friendlyProjectilesSkipped=0
+[2026-11-20 22:49:53.583] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(297.55014,-173.47891,0.34995538)
+[2026-11-20 22:49:53.589] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004650 queued=true
+[2026-11-20 22:49:53.589] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF004650 point=(387.6229,195.69165,0)
+[2026-11-20 22:49:53.670] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004654 visual=FF004650
+[2026-11-20 22:49:53.681] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=12.599881 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:49:53.681] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004654 hp=384 scale=0.75 position=(387.62283,195.69164,12.599881)
+[2026-11-20 22:49:55.004] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(280.64227,-162.72859,0.34995538)
+[2026-11-20 22:49:55.010] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004655 queued=true
+[2026-11-20 22:49:55.010] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF004655 point=(344.3561,16.270142,0)
+[2026-11-20 22:49:55.092] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004656 visual=FF004655
+[2026-11-20 22:49:55.109] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=126.61719 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:49:55.109] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004656 hp=384 scale=0.75 position=(218.30768,10.02538,10.232708)
+[2026-11-20 22:49:56.615] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1547 friendlyProjectilesSkipped=0
+[2026-11-20 22:49:57.948] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(333.84695,-60.48605,0.34995538)
+[2026-11-20 22:49:57.956] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004657 queued=true
+[2026-11-20 22:49:57.956] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF004657 point=(179.58597,-171.40742,0)
+[2026-11-20 22:49:58.046] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004658 visual=FF004657
+[2026-11-20 22:49:58.077] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=8.683646 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:49:58.078] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004658 hp=384 scale=0.75 position=(179.58597,-171.40741,8.683646)
+[2026-11-20 22:49:59.644] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1547 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:01.298] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:50:01.364] [TTTD] [info] [wrench_runtime.inl:20] WRENCH_DISMANTLE turret=FF004650 engineHit=true
+[2026-11-20 22:50:02.674] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1575 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:03.643] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:50:05.375] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:50:05.696] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1575 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:07.146] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:50:08.700] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1575 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:09.143] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:50:11.316] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:50:11.424] [TTTD] [info] [wrench_runtime.inl:20] WRENCH_DISMANTLE turret=FF004655 engineHit=true
+[2026-11-20 22:50:11.702] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1603 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:14.727] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1614 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:15.116] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:50:15.154] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004658 before=347.70114 after=384 fraction=0.90000004
+[2026-11-20 22:50:15.154] [TTTD] [info] [wrench_runtime.inl:21] WRENCH_BUFF turret=FF004657 damageBonus=0.5 buffSeconds=35 life=50
+[2026-11-20 22:50:17.729] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1673 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:18.880] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(80.02248,-398.93588,0.3499567)
+[2026-11-20 22:50:18.885] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF000A6B queued=true
+[2026-11-20 22:50:18.885] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF000A6B point=(80.02248,-398.93588,0.3499567)
+[2026-11-20 22:50:18.980] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004659 visual=FF000A6B
+[2026-11-20 22:50:18.996] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=6.6240516 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:50:18.996] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004659 hp=384 scale=0.75 position=(80.02248,-398.93588,6.974008)
+[2026-11-20 22:50:20.734] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1681 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:21.238] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=false left=false engineHit=true
+[2026-11-20 22:50:21.300] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004659 before=347.62552 after=384 fraction=0.90000004
+[2026-11-20 22:50:21.300] [TTTD] [info] [wrench_runtime.inl:21] WRENCH_BUFF turret=FF000A6B damageBonus=0.5 buffSeconds=35 life=50
+[2026-11-20 22:50:23.755] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1788 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:25.155] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=2 accepted=true point=(134.85738,-624.5367,0.3499567)
+[2026-11-20 22:50:25.163] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00465A queued=true
+[2026-11-20 22:50:25.163] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=2 ref=FF00465A point=(134.85738,-624.5367,0.3499567)
+[2026-11-20 22:50:25.248] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00465B visual=FF00465A
+[2026-11-20 22:50:25.248] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=4.8658366 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:50:25.248] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00465B hp=384 scale=0.75 position=(134.85738,-624.5367,5.215793)
+[2026-11-20 22:50:26.755] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1853 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:27.470] [TTTD] [info] [wrench_runtime.inl:9] WRENCH_SWING power=true left=false engineHit=true
+[2026-11-20 22:50:27.535] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465B before=384 after=315.24118 max=384
+[2026-11-20 22:50:27.535] [TTTD] [info] [wrench_runtime.inl:20] WRENCH_DISMANTLE turret=FF00465A engineHit=true
+[2026-11-20 22:50:29.778] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1881 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:32.808] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1881 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:35.810] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:38.830] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:44.522] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:47.463] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=0 accepted=true point=(239.38226,-304.64148,0.3499567)
+[2026-11-20 22:50:47.469] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00465C queued=true
+[2026-11-20 22:50:47.469] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=0 ref=FF00465C point=(224.47668,-684.349,0)
+[2026-11-20 22:50:47.556] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:47.569] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00465D visual=FF00465C
+[2026-11-20 22:50:47.584] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=4.811187 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:50:47.584] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00465D hp=480.00003 scale=0.75 position=(224.47664,-684.34894,4.811187)
+[2026-11-20 22:50:50.588] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:56.300] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:50:56.865] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(186.15674,-475.48254,0.3499567)
+[2026-11-20 22:50:56.872] [TTTD] [info] [plugin.cpp:212] DEPLOY_REJECT no adjacent ground
+[2026-11-20 22:50:59.301] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:02.342] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:05.369] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:08.391] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:11.397] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:14.430] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:15.080] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=3 accepted=true point=(-90.12402,-490.4306,0.3499567)
+[2026-11-20 22:51:15.085] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF00465E queued=true
+[2026-11-20 22:51:15.085] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=3 ref=FF00465E point=(-90.12402,-490.4306,0.3499567)
+[2026-11-20 22:51:15.172] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF00465F visual=FF00465E
+[2026-11-20 22:51:15.188] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=5.854629 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:51:15.188] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF00465F hp=540 scale=0.75 position=(-90.12402,-490.4305,6.2045856)
+[2026-11-20 22:51:17.455] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:24.905] [TTTD] [info] [placement_hook.hpp:54] DEPLOY_IMPACT kind=1 accepted=true point=(147.27484,-542.6941,0.3499567)
+[2026-11-20 22:51:24.910] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:24.910] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004663 queued=true
+[2026-11-20 22:51:24.910] [TTTD] [info] [plugin.cpp:227] DEPLOYED kind=1 ref=FF004663 point=(522.23083,-604.4029,0)
+[2026-11-20 22:51:25.024] [TTTD] [info] [combat_runtime.inl:16] PROXY_ACCEPT actor=FF004664 visual=FF004663
+[2026-11-20 22:51:25.038] [TTTD] [info] [combat_runtime.inl:24] PROXY_GEOMETRY offset=6.0007224 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-20 22:51:25.038] [TTTD] [info] [combat_runtime.inl:24] PROXY_READY actor=FF004664 hp=1320 scale=0.75 position=(522.23083,-604.4029,6.0007224)
+[2026-11-20 22:51:27.933] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1894 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:30.965] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1899 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:33.965] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1934 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:36.026] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 22:51:39.316] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF004664 before=1320 after=1320 fraction=0.90000004
+[2026-11-20 22:51:39.316] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF00465D before=480.00003 after=480.00003 fraction=0.90000004
+[2026-11-20 22:51:39.316] [TTTD] [info] [combat_runtime.inl:32] MAINTENANCE_REPAIR actor=FF00465F before=540 after=540 fraction=0.90000004
+[2026-11-20 22:51:39.316] [TTTD] [info] [progression_panel.inl:198] FLEET_OVERDRIVE damageBonus=0.5 duration=35
+[2026-11-20 22:51:41.188] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=FF004666 turretPtr=0x2efe8c35b20 actorPtr=0x2ec62d33d00
+[2026-11-20 22:51:41.188] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00465C actor=FF004666 turretPtr=0x2efe8a7cc20 actorPtr=0x2ec62d33d00
+[2026-11-20 22:51:41.188] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00465E actor=FF004666 turretPtr=0x2efe8c34f40 actorPtr=0x2ec62d33d00
+[2026-11-20 22:51:41.251] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF00465E target=FF004666 smithing=100 enchanting=100 power=4.5 muzzle=(-70.898796,-514.6902,111.124054)
+[2026-11-20 22:51:41.251] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF00465E target=FF004666 power=4.5 playerXP=635
+[2026-11-20 22:51:41.289] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1934 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:41.357] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF004663 target=FF004666 smithing=100 enchanting=100 power=1 muzzle=(476.42474,-649.91693,75.52558)
+[2026-11-20 22:51:41.358] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.035357 radius=900
+[2026-11-20 22:51:41.358] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF004663 target=FF004666 power=1 playerXP=635
+[2026-11-20 22:51:41.863] [TTTD] [info] [plugin.cpp:349] FIRE_BEGIN turret=FF00465C target=FF004666 smithing=100 enchanting=100 power=1 muzzle=(225.00314,-740.45544,83.159996)
+[2026-11-20 22:51:41.864] [TTTD] [info] [plugin.cpp:363] FIRST_SHOT turret=FF00465C target=FF004666 power=1 playerXP=635
+[2026-11-20 22:51:42.652] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=480.00003 after=457.21375 max=480.00003
+[2026-11-20 22:51:42.730] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=00000000 turretPtr=0x2efe8c35b20 actorPtr=0x0
+[2026-11-20 22:51:44.292] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00465C actor=00000000 turretPtr=0x2efe8a7cc20 actorPtr=0x0
+[2026-11-20 22:51:44.292] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1935 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:44.484] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=457.21375 after=432.03375 max=480.00003
+[2026-11-20 22:51:45.260] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=432.03375 after=406.85376 max=480.00003
+[2026-11-20 22:51:46.190] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=406.85376 after=387.48453 max=480.00003
+[2026-11-20 22:51:47.148] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=387.48453 after=368.1153 max=480.00003
+[2026-11-20 22:51:47.298] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=23 friendlyDenied=1997 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:48.648] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=368.1153 after=348.7461 max=480.00003
+[2026-11-20 22:51:49.678] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=348.7461 after=329.37683 max=480.00003
+[2026-11-20 22:51:50.013] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=FF004666 turretPtr=0x2efe8c35b20 actorPtr=0x2ec62d33d00
+[2026-11-20 22:51:50.013] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00465C actor=FF004666 turretPtr=0x2efe8a7cc20 actorPtr=0x2ec62d33d00
+[2026-11-20 22:51:50.318] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=25 friendlyDenied=2053 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:50.424] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1320 after=1306.9644 max=1320
+[2026-11-20 22:51:50.643] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1306.9644 after=1293.9943 max=1320
+[2026-11-20 22:51:50.785] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=329.37683 after=304.19684 max=480.00003
+[2026-11-20 22:51:50.826] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1293.9943 after=1280.5393 max=1320
+[2026-11-20 22:51:51.011] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1280.5393 after=1266.6887 max=1320
+[2026-11-20 22:51:51.221] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1266.6887 after=1252.8088 max=1320
+[2026-11-20 22:51:51.391] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1252.8088 after=1238.9288 max=1320
+[2026-11-20 22:51:51.428] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=304.19684 after=284.82764 max=480.00003
+[2026-11-20 22:51:51.558] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1238.9288 after=1225.0891 max=1320
+[2026-11-20 22:51:51.742] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1225.0891 after=1211.2339 max=1320
+[2026-11-20 22:51:51.817] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=284.82764 after=265.45837 max=480.00003
+[2026-11-20 22:51:51.914] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1211.2339 after=1197.3458 max=1320
+[2026-11-20 22:51:52.075] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=00000000 turretPtr=0x2efe8c35b20 actorPtr=0x0
+[2026-11-20 22:51:52.075] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00465C actor=00000000 turretPtr=0x2efe8a7cc20 actorPtr=0x0
+[2026-11-20 22:51:52.754] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=265.45837 after=246.08916 max=480.00003
+[2026-11-20 22:51:53.351] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=26 friendlyDenied=2109 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:54.253] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=246.08916 after=220.26352 max=480.00003
+[2026-11-20 22:51:55.283] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=220.26352 after=194.4379 max=480.00003
+[2026-11-20 22:51:56.214] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=194.4379 after=168.61227 max=480.00003
+[2026-11-20 22:51:56.354] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=29 friendlyDenied=2200 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:57.744] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=168.61227 after=142.78665 max=480.00003
+[2026-11-20 22:51:58.872] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=142.78665 after=109.21332 max=480.00003
+[2026-11-20 22:51:59.188] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=FF004666 turretPtr=0x2efe8c35b20 actorPtr=0x2ec62d33d00
+[2026-11-20 22:51:59.190] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=1 phase=0.0503678 radius=900
+[2026-11-20 22:51:59.190] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00465C actor=FF004666 turretPtr=0x2efe8a7cc20 actorPtr=0x2ec62d33d00
+[2026-11-20 22:51:59.386] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=32 friendlyDenied=2256 friendlyProjectilesSkipped=0
+[2026-11-20 22:51:59.510] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=109.21332 after=83.387695 max=480.00003
+[2026-11-20 22:51:59.909] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=83.387695 after=57.562073 max=480.00003
+[2026-11-20 22:52:00.849] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF00465D before=57.562073 after=31.73645 max=480.00003
+[2026-11-20 22:52:01.782] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=00000000 turretPtr=0x2efe8c35b20 actorPtr=0x0
+[2026-11-20 22:52:01.782] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF00465C actor=00000000 turretPtr=0x2efe8a7cc20 actorPtr=0x0
+[2026-11-20 22:52:02.409] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=33 friendlyDenied=2284 friendlyProjectilesSkipped=0
+[2026-11-20 22:52:02.609] [TTTD] [info] [plugin.cpp:281] TURRET_DESTROYED ref=FF00465C
+[2026-11-20 22:52:05.432] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=33 friendlyDenied=2317 friendlyProjectilesSkipped=0
+[2026-11-20 22:52:06.944] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=FF004666 turretPtr=0x2efe8c35b20 actorPtr=0x2ec62d33d00
+[2026-11-20 22:52:07.736] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=0.83183414 radius=900
+[2026-11-20 22:52:08.448] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=33 friendlyDenied=2320 friendlyProjectilesSkipped=0
+[2026-11-20 22:52:09.031] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=00000000 turretPtr=0x2efe8c35b20 actorPtr=0x0
+[2026-11-20 22:52:09.505] [TTTD] [info] [plugin.cpp:303] TARGET turret=FF004663 actor=FF004666 turretPtr=0x2efe8c35b20 actorPtr=0x2ec62d33d00
+[2026-11-20 22:52:10.307] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1197.3458 after=1163.7725 max=1320
+[2026-11-20 22:52:10.938] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1163.7725 after=1137.9469 max=1320
+[2026-11-20 22:52:11.409] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1137.9469 after=1112.1212 max=1320
+[2026-11-20 22:52:11.477] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=33 friendlyDenied=2348 friendlyProjectilesSkipped=0
+[2026-11-20 22:52:11.802] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=2.1618626 radius=900
+[2026-11-20 22:52:12.344] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1112.1212 after=1086.2955 max=1320
+[2026-11-20 22:52:13.245] [TTTD] [info] [combat_runtime.inl:28] TURRET_HP actor=FF004664 before=1086.2955 after=1060.47 max=1320
+[2026-11-20 22:52:14.478] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=33 friendlyDenied=2376 friendlyProjectilesSkipped=0
+[2026-11-20 22:52:15.534] [TTTD] [info] [combat_runtime.inl:40] FLAME_PULSE hits=1 taunts=0 phase=2.1542044 radius=900
+[2026-11-20 22:52:17.502] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=33 friendlyDenied=2376 friendlyProjectilesSkipped=0
+[2026-11-20 22:52:18.395] [TTTD] [info] [plugin.cpp:425] DEATH_AUDIT victim=FF004666 killer=00000014 playerCredit=true xpBeforeLastShot=635 xpAfterDeath=637
+[2026-11-20 22:52:20.534] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=33 friendlyDenied=2376 friendlyProjectilesSkipped=0
+[2026-11-20 22:52:23.558] [TTTD] [info] [plugin.cpp:384] COLLISION_PAIRS hostileAllowed=33 friendlyDenied=2376 friendlyProjectilesSkipped=0

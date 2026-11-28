@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "flameChangedBlocks": [
+    0,
+    18,
+    97
+  ],
+  "flame": "root behavior+manager disconnected; emitter direct float26=180 and bool27=true; standalone flag72; speed/life/cone/particle/geometry/shader unchanged",
+  "charge": "4 procedural folded BC3 textures; Beam resource bytes/path unchanged",
+  "runtime": "UNVERIFIED"
+}

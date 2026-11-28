@@ -1,0 +1,92 @@
+{
+  "status": "PASS",
+  "layout": {
+    "firstPerson": {
+      "position": [
+        -28,
+        45,
+        105
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        17
+      ],
+      "scale": 0.76,
+      "size": [
+        44,
+        1,
+        62
+      ],
+      "basis": [
+        [
+          0.9563047559630354,
+          0.29237170472273677,
+          0
+        ],
+        [
+          -0.29237170472273677,
+          0.9563047559630354,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "thirdPerson": {
+      "position": [
+        -19,
+        26,
+        109
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        8
+      ],
+      "scale": 0.61,
+      "size": [
+        44,
+        1,
+        62
+      ],
+      "basis": [
+        [
+          0.9902680687415704,
+          0.13917310096006544,
+          0
+        ],
+        [
+          -0.13917310096006544,
+          0.9902680687415704,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "source": "G:\\SkyrimDev\\TTTD\\evidence\\CP049_USER_HOLOGRAM_LAYOUT\\USER_FORMATION.json",
+  "editor": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\Tools\\TTTD_HologramEditor\\index.html",
+  "portable": "G:\\SkyrimDev\\TTTD\\releases\\TTTD Hologram Editor - CP049.zip",
+  "installedFiles": 228,
+  "preserved": "all installed non-target files including DLL, ESP, INI and attack assets; original formation editor untouched",
+  "validation": "native parser agrees with JS normalized data; camera math + browser independent-view tests PASS",
+  "game": "NOT_LAUNCHED; actual camera height/FOV not measured"
+}

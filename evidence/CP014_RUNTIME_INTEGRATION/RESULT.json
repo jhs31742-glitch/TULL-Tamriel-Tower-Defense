@@ -1,0 +1,42 @@
+{
+  "version": "0.5.0-cp014",
+  "source": "IMPLEMENTED_CANDIDATE",
+  "build": {
+    "DEV": "PASS",
+    "PUBLIC": "PASS"
+  },
+  "ctest": {
+    "DEV": "1/1",
+    "PUBLIC": "1/1"
+  },
+  "recordCheck": "0 findings for target plugin",
+  "staticUI": {
+    "thirdLayoutPreserved": true,
+    "fonts": 50,
+    "blocks": 23,
+    "materialKinds": 5,
+    "numericUpgradeDescriptions": 18,
+    "publicDebugCommandsAbsent": 7,
+    "fixture": "sample only",
+    "runtime": "NOT_RUN"
+  },
+  "browser": [
+    "third layout",
+    "current green underlined values",
+    "30/60/90 tooltip",
+    "five materials",
+    "version footer",
+    "ESC preview command reached"
+  ],
+  "deploy": {
+    "folder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+    "protectedDrift": 0
+  },
+  "runtime": "NOT_RUN",
+  "incomplete": [
+    "landing preview circle",
+    "true hostile-only Havok pair collision",
+    "save/load orphan-reference cleanup verification",
+    "new English dynamic description review"
+  ]
+}

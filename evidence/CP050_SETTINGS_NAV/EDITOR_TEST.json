@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "uploadedPreset": "exact values retained",
+  "firstPerson": "perspective, camera-relative input and drag",
+  "cameraSettings": "preview-only, no game-coordinate changes",
+  "independence": "FP edits preserve TP; TP edits preserve FP",
+  "undo": "one screen drag restores prior coordinates",
+  "errors": []
+}

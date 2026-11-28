@@ -1,0 +1,6 @@
+INFO:pynifly:PyNifly 27.0.0 registered
+WRENCH_NIF_EXPORT_COMPLETE {'path': 'G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\Weapons\\TTTD_Wrench.nif', 'shapes': 6, 'triangles': 38668, 'collision': 'coarse vanilla-layer clutter capsule, mass4; dropped-item game test required', 'grip': 'own B -> vanilla mace +Y, grip origin centered', 'status': 'SSE NIF export, independently parsed; not yet game-tested'}
+Blender 4.5.1 LTS (hash b0a72b245dcf built 2025-07-29 06:36:07)
+Read blend: "G:\SkyrimDev\TTTD\Source\Dwemer\DW_Wrench_B.blend"
+
+Blender quit

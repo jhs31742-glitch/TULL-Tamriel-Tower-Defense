@@ -1,0 +1,7 @@
+{
+  "rangeToggle": "PASS global ON/OFF",
+  "wheelShade": "PASS ON/OFF and defaults; range unchanged",
+  "rangeCanvas": "PASS cyan and red alpha .55 solid unfilled lines, removal clears buffer",
+  "javascriptErrors": [],
+  "runtime": "NOT_RUN"
+}

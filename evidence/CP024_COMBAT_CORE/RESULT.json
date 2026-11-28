@@ -1,0 +1,40 @@
+{
+  "version": "0.5.9-cp024",
+  "buildDEV": "PASS",
+  "buildPUBLIC": "PASS",
+  "tests": "2/2 per build PASS",
+  "browser": "PASS",
+  "papyrusCompile": "PASS",
+  "runtimePolicyUnchanged": true,
+  "fullPointCost": 50,
+  "purchaseCount": 57,
+  "upgradeScheduleUnchanged": true,
+  "materials": [
+    130,
+    114,
+    120,
+    76,
+    13050
+  ],
+  "deploy": "PASS",
+  "changed": [
+    "meta.ini",
+    "RELEASE_NOTES_CP024_KO.md",
+    "TULL Tamriel Tower Defense.esp",
+    "Scripts/TTTDController.pex",
+    "Source/Scripts/TTTDController.psc",
+    "SKSE/Plugins/TTTDNative.dll",
+    "PrismaUI/views/TTTD/panel-preview.js",
+    "PrismaUI/views/TTTD/panel.html"
+  ],
+  "nonTargetInstalledFilesUnchanged": true,
+  "userSettingsPreserved": true,
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.5.9-cp024 DEV Candidate.zip",
+  "sha256": "7d5a26669a0c85bde08b0f39e6c124d0c3882a1d5026e7685dc7a4d0d5f96bb7",
+  "runtimeSE": "NOT_RUN",
+  "runtimeAE": "NOT_RUN",
+  "VFXVisibility": "UNVERIFIED",
+  "projectileQueueRootCause": "NOT_FULLY_CONFIRMED",
+  "knownHookInteroperability": "IMPLEMENTED_RUNTIME_UNVERIFIED",
+  "saveFilesModified": false
+}

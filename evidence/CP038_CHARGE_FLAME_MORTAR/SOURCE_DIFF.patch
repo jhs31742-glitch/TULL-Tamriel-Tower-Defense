@@ -1,0 +1,401 @@
+--- before/ballistic_budget.hpp
++++ after/ballistic_budget.hpp
+@@ -1,7 +1,21 @@
+ #pragma once
+ #include "turret_math.hpp"
+ namespace tttd {
+-// Target acquisition range is horizontal game balance. The engine's projectile
++// Integrate genuine arc travel for the one initial-movement accounting check.
++inline std::optional<float> initialArcTravel(float horizontal,float vertical,float gravity,float time){
++ if(!std::isfinite(horizontal)||!std::isfinite(vertical)||!std::isfinite(gravity)||!std::isfinite(time)||horizontal<0||gravity<=0||time<0||time>1.5f)return {};
++ double total=0;constexpr int n=16;double step=time/n;
++ for(int i=0;i<=n;++i)total+=(i==0||i==n?1:i%2?4:2)*std::hypot(horizontal,vertical-gravity*step*i);
++ return float(total*step/3);
++}
++inline std::optional<float> initialTravelAccounting(float moved,float physicalChord,float horizontal,float vertical,float gravity,float time){
++ auto expected=initialArcTravel(horizontal,vertical,gravity,time);
++ if(!expected||!std::isfinite(moved)||!std::isfinite(physicalChord)||moved<0||physicalChord<0)return {};
++ // Reject a real overshoot/teleport instead of relabelling it as an accounting offset.
++ if(physicalChord>*expected+48.f||moved<=*expected+128.f)return {};
++ return std::max(*expected,physicalChord);
++}
++// Target acquisition bounds actor positions. The engine's projectile
+ // travel budget must cover the complete rising/falling path to that target.
+ inline float lobTravelBudget(float targetRange,const Lob& arc,float gravity){
+  if(!std::isfinite(targetRange)||!std::isfinite(arc.time)||!std::isfinite(arc.speed)||!std::isfinite(gravity)||targetRange<=0||arc.time<=0||arc.speed<=0||gravity<=0)return targetRange;
+--- before/CMakeLists.txt
++++ after/CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required(VERSION 3.24)
+-project(TTTDNative VERSION 0.6.8 LANGUAGES CXX)
++project(TTTDNative VERSION 0.6.9 LANGUAGES CXX)
+ set(CMAKE_CXX_STANDARD 23)
+ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreadedDLL")
+ set(SDK "G:/SkyrimDev/BasicAttackMagic/lib/commonlibsse-ng" CACHE PATH "Read-only alandtse NG SDK")
+--- before/engine_art_vfx.inl
++++ after/engine_art_vfx.inl
+@@ -45,6 +45,9 @@
+ void shot(RE::TESObjectREFR* owner,RE::ProjectileHandle projectile,tttd::TurretKind kind,RE::NiPoint3 from,RE::NiPoint3 to){
+  if(!owner||kind==tttd::TurretKind::Heavy)return;
+  for(unsigned i=27;i<30;++i){auto& s=leases[i];if(s.active&&s.owner==owner->CreateRefHandle()&&!s.cancelled){s.released=true;s.tailAge=0;}}
++ // The missile now owns its fireball model and all attached effects. An ARTO on
++ // the player must never be a second, independently moving copy of this shot.
++ if(kind==tttd::TurretKind::Howitzer)return;
+  const unsigned begin=kind==tttd::TurretKind::Rapid?0:kind==tttd::TurretKind::LongRange?8:16;
+  for(unsigned i=begin;i<begin+8;++i)if(!leases[i].active){request(i,owner->CreateRefHandle(),kind==tttd::TurretKind::Howitzer?Mode::Meteor:Mode::Round,from,to-from,length(to-from));
+   auto& s=leases[i];s.projectile=projectile;s.from=from;s.to=to;s.cold=kind==tttd::TurretKind::LongRange;s.duration=std::clamp(length(to-from)/6500.f,.08f,.14f);return;}
+@@ -66,12 +69,13 @@
+ void history(Lease& s,RE::NiPoint3 point){s.trail.push(point,s.wait);}
+ std::optional<RE::NiPoint3> past(const Lease& s,float age){return s.trail.at(s.wait-age);}
+ bool pose(Lease& s,RE::NiCamera* cam){
+- auto* root=s.effect?s.effect->Get3D():nullptr;if(!root)return false;RE::NiUpdateData update{};update.flags.set(RE::NiUpdateData::Flag::kDirty);root->Update(update);auto* axis=node(s,s.mode==Mode::Round||s.mode==Mode::Flame?"AS_BeamAxis":"AS_CirclePose");if(!axis||!axis->parent)return false;
++ auto* root=s.effect?s.effect->Get3D():nullptr;if(!root)return false;RE::NiUpdateData update{};update.flags.set(RE::NiUpdateData::Flag::kDirty);root->Update(update);auto* axis=node(s,s.mode==Mode::Meteor?"AS_CirclePose":"AS_BeamAxis");if(!axis||!axis->parent)return false;
+  RE::NiTransform desired;desired.translate=s.position;desired.rotate=frame(s.direction);desired.scale=1.f;
+  if(s.mode==Mode::Round){auto pulse=tttd::pulsePose(s.span,s.visibleAge,s.duration,s.cold);desired.translate=s.from+s.direction*pulse.travel;
+   for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=s.cold?1.f:.45f;desired.rotate.entry[r][1]*=pulse.length/512.f;desired.rotate.entry[r][2]*=s.cold?1.f:.45f;}
+- }else if(s.mode==Mode::Charge){desired.rotate.MakeZRotation(0.f);desired.scale=.18f+.65f*s.progress;}
+- else if(s.mode==Mode::Flame){for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=1.45f;desired.rotate.entry[r][1]*=s.span/512.f;desired.rotate.entry[r][2]*=1.45f;}}
++ }else if(s.mode==Mode::Charge){const float diameter=12+20*s.progress,width=6+8*s.progress;desired.translate=s.position-s.direction*(diameter*.5f);
++  for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=width;desired.rotate.entry[r][1]*=diameter/512.f;desired.rotate.entry[r][2]*=width;}}
++ else if(s.mode==Mode::Flame){for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=1.15f;desired.rotate.entry[r][1]*=s.span/512.f;desired.rotate.entry[r][2]*=1.15f;}}
+  else if(s.mode==Mode::Meteor){desired.scale=.9f;}
+  auto local=tttd::artLocalPose(axis->parent->world,desired);if(!local)return false;axis->local=*local;
+  float opacity=1.f;if(s.mode==Mode::Charge&&s.released)opacity=std::max(0.f,1-s.tailAge/.12f);if(s.mode==Mode::Meteor&&s.ended)opacity=std::max(0.f,1-s.tailAge/.5f);
+@@ -80,7 +84,7 @@
+  // The compact frost glow is used for both charges: no fireball tail at the muzzle.
+  if(s.mode==Mode::Meteor){alpha(node(s,"FlameSide:0"),0);alpha(node(s,"Cylinder02:0"),0);}
+  RE::NiColor color=s.cold?RE::NiColor{.24f,.72f,1.f}:RE::NiColor{1.f,.52f,.09f};
+- artMaterials::apply(s.materials,s.effect.get(),color,s.mode==Mode::Flame?2.8f:s.mode==Mode::Meteor?2.5f:1.5f);
++ if(s.mode!=Mode::Flame)artMaterials::apply(s.materials,s.effect.get(),color,s.mode==Mode::Meteor?2.5f:1.5f);
+  root->Update(update);root->UpdateWorldBound();return true;
+ }
+ void tick(float dt,RE::NiCamera* cam){
+@@ -99,13 +103,13 @@
+ void resolve(RE::TESDataHandler* data){
+  std::unordered_map<std::string,bool> checked;
+  for(unsigned i=0;i<attackArts.size();++i){auto* form=data->LookupForm<RE::BGSArtObject>(0x832+i,plugin);attackArts[i]=form;if(!form)continue;
+-  const std::string expected=i<16?"TTTD\\CP031\\Beam.nif":i<24?"TTTD\\CP031\\Meteor.nif":i<27?"TTTD\\CP031\\Flame.nif":"TTTD\\CP031\\Charge.nif";
++  const std::string expected=i<16?"TTTD\\CP031\\Beam.nif":i<24?"TTTD\\CP031\\Meteor.nif":i<27?"TTTD\\CP031\\Flame.nif":"TTTD\\CP031\\Beam.nif";
+   const char* model=form->GetModel();if(!model||expected!=model){SKSE::log::error("ART_MODEL_RECORD_MISMATCH slot={} expected={} actual={}",i,expected,model?model:"null");continue;}
+   const std::string path=std::string("meshes\\")+model;if(checked.contains(path))continue;checked.emplace(path,true);
+   RE::BSResourceNiBinaryStream stream(path.c_str());std::uint64_t hash=14695981039346656037ull;unsigned bytes=0;std::array<unsigned char,4096> buffer{};
+   for(unsigned block=0;block<128;++block){auto prior=stream.tell();bool full=stream.read(buffer.data(),unsigned(buffer.size()));unsigned count=std::min<unsigned>(stream.tell()-prior,unsigned(buffer.size()));for(unsigned k=0;k<count;++k){hash^=buffer[k];hash*=1099511628211ull;}bytes+=count;if(!full)break;}
+   SKSE::log::info("ART_RESOURCE_BYTES path={} bytes={} fnv64={:016X} streamError={} modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED",path,bytes,hash,int(stream.lastError));
+  }
+- SKSE::log::info("ART_FORMS_CP037 forms={} carrier=CP031_USER_PROVEN probeBlocking=false actualRequestAndGet3D=AUTHORITY runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));
++ SKSE::log::info("ART_FORMS_CP038 forms={} charge=STATIC_BEAM meteor=NATIVE_PROJECTILE probeBlocking=false runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));
+ }
+ }
+--- before/math_tests.cpp
++++ after/math_tests.cpp
+@@ -37,6 +37,31 @@
+  ++positioned;return sound==expectedSound&&x==1.25f&&y==-240.5f&&z==73.125f;
+ }
+ bool adapterTests(){
++ {
++  // A recycled FF0048C8 RefID appeared across multiple casts/kinds in CP037.
++  // Only repeated contact from the SAME generation and base is a duplicate.
++  std::unordered_map<std::uint64_t,bool> impacts;
++  if(!impacts.emplace(tttd::placementImpactKey(0x15E001,0x817),true).second)return false;
++  if(impacts.emplace(tttd::placementImpactKey(0x15E001,0x817),true).second)return false;
++  if(!impacts.emplace(tttd::placementImpactKey(0x16E001,0x817),true).second||!impacts.emplace(tttd::placementImpactKey(0x15E001,0x814),true).second)return false;
++  auto radius=tttd::groundRangeRadius(700,420);if(!radius||std::abs(*radius-560)>.001f)return false;
++  if(!tttd::inAttackRange(*radius-.05f,0,420,700)||tttd::inAttackRange(*radius+.05f,0,420,700))return false;
++  if(tttd::inAttackRange(249,0,0,1250,tttd::mortarMinimumRange)||!tttd::inAttackRange(250,0,0,1250,tttd::mortarMinimumRange)||tttd::inAttackRange(1251,0,0,1250,tttd::mortarMinimumRange))return false;
++  for(unsigned kind=0;kind<4;++kind)for(unsigned rank=0;rank<=3;++rank){tttd::growth::State state;state.ranks[tttd::growth::typeRank(kind,tttd::growth::Range)]=rank;auto type=static_cast<tttd::TurretKind>(kind);const float before=tttd::profile(type).range*(1+.1f*rank);if(std::abs(tttd::growth::profile(state,type).range-before-200.f)>.001f)return false;}
++  if(tttd::groundRangeRadius(700,701)||tttd::groundRangeRadius(NAN,0)||tttd::inAttackRange(NAN,0,0,700))return false;
++  std::cout<<"PASS recycled placement RefID/new-handle admission; same-cast dedup; 3D range/ground footprint and mortar minimum boundary\n";
++ }
++ {
++  // CP037 shot 48: 733.51 units charged after 0.262 s despite about 117 units
++  // of physical movement. Preserve the real arc travel, remove only the launch offset.
++  const float speed=544.81366f,angle=50.f*std::numbers::pi_v<float>/180.f;
++  auto corrected=tttd::initialTravelAccounting(733.5104f,117.f,speed*std::cos(angle),speed*std::sin(angle),980,.26216665f);
++  if(!corrected||*corrected<117||*corrected>150)return false;
++  if(tttd::initialTravelAccounting(120,117,speed*std::cos(angle),speed*std::sin(angle),980,.26216665f))return false;
++  if(tttd::initialTravelAccounting(733,650,speed*std::cos(angle),speed*std::sin(angle),980,.26216665f))return false;
++  if(tttd::initialTravelAccounting(NAN,0,100,100,980,.1f)||tttd::initialArcTravel(100,100,0,.1f))return false;
++  std::cout<<"PASS observed CP037 first-movement distance offset; retained arc travel; genuine overshoot and invalid-input guards\n";
++ }
+  {TestProjectile p;p.data.range=641.7954f;p.data.distanceMoved=494.64603f;p.data.livingTime=.32f;
+   if(!tttd::restoreFlightState(&p,{0,500,600},1777.3969f,980,7,false)||std::abs(p.data.linearVelocity.z-286.4f)>.01f||p.data.range!=1777.3969f||p.data.distanceMoved!=494.64603f||p.data.livingTime!=.32f)return false;
+   if(!tttd::restoreFlightState(&p,{0,25000,0},700,0,49.5f,true)||p.data.weaponDamage!=49.5f||p.data.distanceMoved!=494.64603f)return false;
+@@ -189,7 +214,7 @@
+   if(full.spent!=50||available(full)!=0)return 98;
+   for(unsigned rank=0;rank<4;++rank)if(!buy(AllLife))return 99; // resource-only stages still buyable with 0 points
+   if(full.ranks!=maxima||full.unlocked!=15||full.spent!=50||!valid(full)||fullInvestmentCost!=50)return 100;
+-  if(std::abs(tttd::growth::profile(full,tttd::TurretKind::LongRange).range-2000.f)>.01f)return 112;
++  if(std::abs(tttd::growth::profile(full,tttd::TurretKind::LongRange).range-2200.f)>.01f)return 112;
+   auto old=full;old.ranks[typeRank(0,Damage)]=0;old.ranks[typeRank(1,Damage)]=0;old.ranks[typeRank(2,Damage)]=2;old.spent=legacyInvestment(old);if(old.spent!=50)return 101;
+   auto migrated=migrateV2(old);if(!migrated||migrated->ranks!=old.ranks||migrated->unlocked!=old.unlocked||migrated->spent!=43||available(*migrated)!=7)return 102;
+   auto corrupt=old;--corrupt.spent;if(migrateV2(corrupt))return 103;
+--- before/placement_hook.hpp
++++ after/placement_hook.hpp
+@@ -7,6 +7,7 @@
+ #include <functional>
+ #include "turret_profiles.hpp"
+ #include "shot_trace.hpp"
++#include "placement_policy.hpp"
+ namespace tttd::placement {
+ using Callback=std::function<void(TurretKind,const RE::NiPoint3&,RE::FormID)>;
+ inline Callback accepted;
+@@ -16,7 +17,7 @@
+ inline ContactScope filterContactsFor{};
+ inline std::array<RE::BGSProjectile*,4> forms{};
+ inline std::mutex lock;
+-inline std::unordered_map<RE::FormID,std::chrono::steady_clock::time_point> firstImpacts;
++inline std::unordered_map<std::uint64_t,std::chrono::steady_clock::time_point> firstImpacts;
+ // The SE crash dump proves a pointer return at BD: call [vtable+5E8],
+ // R13=RAX, then write [R13+48]. The SDK's void declaration loses this ABI.
+ using Impact=RE::Projectile::ImpactData;
+@@ -67,26 +68,29 @@
+  SKSE::log::info("CONTACT_SAFETY slot=BE ABI=bool(projectile,collector*); scoped all own shots/deploy; prior chains preserved");
+ }
+ inline bool finite(RE::NiPoint3 p){return std::isfinite(p.x)&&std::isfinite(p.y)&&std::isfinite(p.z);}
+-inline bool ground(RE::MissileProjectile* missile,RE::NiPoint3 point,RE::NiPoint3 incoming,RE::hkpCollidable* contact){
+- if(!contact||!finite(point)||!finite(incoming))return false;
++inline bool ground(RE::MissileProjectile* missile,RE::NiPoint3 point,RE::NiPoint3 incoming,RE::hkpCollidable* contact,const char*& reason){
++ reason="invalid_contact_or_vector";if(!contact||!finite(point)||!finite(incoming))return false;
+  const auto contactLayer=contact->GetCollisionLayer();using L=RE::COL_LAYER;
+- if(contactLayer==L::kBiped||contactLayer==L::kCharController||contactLayer==L::kDeadBip||contactLayer==L::kBipedNoCC||contactLayer==L::kWater||contactLayer==L::kTrigger||contactLayer==L::kNonCollidable)return false;
++ reason="blocked_collision_layer";if(contactLayer==L::kBiped||contactLayer==L::kCharController||contactLayer==L::kDeadBip||contactLayer==L::kBipedNoCC||contactLayer==L::kWater||contactLayer==L::kTrigger||contactLayer==L::kNonCollidable)return false;
+  const float magnitude=std::sqrt(incoming.x*incoming.x+incoming.y*incoming.y+incoming.z*incoming.z);
+- if(magnitude<.01f)return false;
++ reason="zero_incoming";if(magnitude<.01f)return false;
+  auto* cell=missile->GetParentCell();auto* physics=cell?cell->GetbhkWorld():nullptr;auto* world=physics?physics->GetWorld1():nullptr;
+- auto* base=missile->GetProjectileBase();if(!world||!base)return false;
++ auto* base=missile->GetProjectileBase();reason="missing_physics_or_base";if(!world||!base)return false;
+  const auto layer=base->data.collisionLayer?base->data.collisionLayer->collisionIdx:static_cast<std::uint32_t>(RE::COL_LAYER::kSpell);
+- if(layer>0x7f)return false;
++ reason="invalid_collision_filter";if(layer>0x7f)return false;
+  // POT Siege: the callback argument points opposite to the verified travel axis.
+  const auto direction=incoming*(-1.f/magnitude),from=point-direction*16.f,to=point+direction*16.f;
+  const float scale=RE::bhkWorld::GetWorldScale();RE::hkpWorldRayCastInput input{};
+  input.from=RE::hkVector4(from.x*scale,from.y*scale,from.z*scale,0);input.to=RE::hkVector4(to.x*scale,to.y*scale,to.z*scale,0);
+  input.enableShapeCollectionFilter=true;input.filterInfo.filter=(missile->GetCollisionGroup()<<16)|layer;
+  RE::hkpWorldRayCastOutput out{};{RE::BSReadLockGuard guard(physics->worldLock);world->CastRay(input,out);}
+- if(!out.HasHit()||out.rootCollidable!=contact||!std::isfinite(out.hitFraction)||out.hitFraction<0||out.hitFraction>1)return false;
++ reason="ground_probe_miss";if(!out.HasHit()||!std::isfinite(out.hitFraction)||out.hitFraction<0||out.hitFraction>1)return false;
++ reason="ground_collider_mismatch";if(out.rootCollidable!=contact)return false;
+  alignas(16)float normal[4];_mm_storeu_ps(normal,out.normal.quad);
+  const auto hit=from+(to-from)*out.hitFraction,delta=hit-point;
+- return std::isfinite(normal[2])&&normal[2]>=.70710678f&&delta.x*delta.x+delta.y*delta.y+delta.z*delta.z<=64.f;
++ reason="ground_slope";if(!std::isfinite(normal[2])||normal[2]<.70710678f)return false;
++ reason="ground_hit_offset";if(delta.x*delta.x+delta.y*delta.y+delta.z*delta.z>64.f)return false;
++ reason="OK";return true;
+ }
+ inline Impact* thunk(RE::MissileProjectile* missile,RE::TESObjectREFR* ref,const RE::NiPoint3& point,const RE::NiPoint3& velocity,RE::hkpCollidable* contact,std::int32_t a,bool b){
+  if(ignoreFriendlyImpact&&ignoreFriendlyImpact(missile,ref))return nullptr;
+@@ -102,11 +106,12 @@
+    if(shooter&&shooter->GetFormID()==0x14){
+     auto now=std::chrono::steady_clock::now();std::lock_guard guard(lock);
+     std::erase_if(firstImpacts,[&](auto& p){return now-p.second>std::chrono::seconds(20);});
+-    first=firstImpacts.emplace(missile->GetFormID(),now).second;
++    const auto handle=missile->CreateRefHandle().native_handle();
++    if(handle)first=firstImpacts.emplace(tttd::placementImpactKey(handle,base->GetFormID()),now).second;
+    }
+    if(first){
+-    const bool ok=(!ref||ref->GetFormType()!=RE::FormType::ActorCharacter)&&ground(missile,point,velocity,contact);
+-    SKSE::log::info("DEPLOY_IMPACT kind={} accepted={} point=({},{},{})",it-forms.begin(),ok,point.x,point.y,point.z);
++    const char* reason="actor_contact";const bool ok=(!ref||ref->GetFormType()!=RE::FormType::ActorCharacter)&&ground(missile,point,velocity,contact,reason);
++    SKSE::log::info("DEPLOY_IMPACT kind={} accepted={} handle={:08X} reason={} point=({},{},{})",it-forms.begin(),ok,missile->CreateRefHandle().native_handle(),reason,point.x,point.y,point.z);
+     if(ok&&accepted)accepted(static_cast<TurretKind>(it-forms.begin()),point,missile->GetParentCell()->GetFormID());
+    }
+   }
+--- before/placement_policy.hpp
++++ after/placement_policy.hpp
+@@ -4,6 +4,8 @@
+ #include <cstdint>
+ #include <string_view>
+ namespace tttd {
++// A transient RefID is recycled across casts. Native handles include the generation.
++inline constexpr std::uint64_t placementImpactKey(std::uint32_t nativeHandle,std::uint32_t projectileBase){return (std::uint64_t(projectileBase)<<32)|nativeHandle;}
+ struct PlacementSlot {bool live{};std::uint64_t serial{};};
+ struct PlacementPlan {unsigned index{};bool replacing{};};
+ inline PlacementPlan planPlacement(const std::array<PlacementSlot,3>& slots,unsigned capacity){
+--- before/plugin.cpp
++++ after/plugin.cpp
+@@ -188,8 +188,8 @@
+  if(!a||!t||!p)return false;
+  auto* ac=a->GetParentCell();auto* tc=t->GetParentCell();
+  if(!ac||!tc||(ac!=tc&&(ac->IsInteriorCell()||tc->IsInteriorCell())))return false;
+- if(profile.trajectory==tttd::Trajectory::HighArc&&std::hypot(a->GetPositionX()-t->GetPositionX(),a->GetPositionY()-t->GetPositionY())<tttd::mortarMinimumRange)return false;
+- return a&&a!=p&&!proxyActor(a)&&!a->IsDead()&&!a->IsDisabled()&&a->Get3D()&&!a->IsChild()&&!a->IsGhost()&&!a->IsPlayerTeammate()&&a->IsHostileToActor(p)&&a->GetWorldspace()==t->GetWorldspace()&&length(a->GetPosition()-t->GetPosition())<=profile.range;
++ const auto offset=a->GetPosition()-t->GetPosition();if(!tttd::inAttackRange(offset.x,offset.y,offset.z,profile.range,profile.trajectory==tttd::Trajectory::HighArc?tttd::mortarMinimumRange:0.f))return false;
++ return a!=p&&!proxyActor(a)&&!a->IsDead()&&!a->IsDisabled()&&a->Get3D()&&!a->IsChild()&&!a->IsGhost()&&!a->IsPlayerTeammate()&&a->IsHostileToActor(p)&&a->GetWorldspace()==t->GetWorldspace();
+ }
+ void quarantineProxy(RE::Actor*,RE::TESObjectREFR* visual=nullptr);
+ #include "proxy_guard.inl"
+@@ -427,9 +427,8 @@
+      if(result){result.get()->GetProjectileRuntimeData().range=travelBudget;tttd::trace::begin(result,a.get(),static_cast<unsigned>(s.kind),origin,plannedFlight,travelBudget);approvedVfx::shot(t.get(),result,s.kind,origin,origin+d);}
+      if(result&&s.kind==tttd::TurretKind::Rapid){auto projectile=result.get();auto& runtime=projectile->GetProjectileRuntimeData();runtime.range=profile.range;runtime.distanceMoved=0;const float norm=length(d);if(norm>.01f&&!tttd::setLaunchVelocity(projectile.get(),d*(profile.projectileSpeed/norm),30000.f))SKSE::log::warn("RAPID_SPEED_SETUP failed speed={}",projectile->GetSpeed());runtime.weaponDamage=profile.baseDamage*skills->multiplier*s.buff.multiplier()*(panelSettings.damagePercent/100.f);}
+      if(result){auto norm=length(d);auto velocity=lobVelocity.value_or(norm>.01f?d*(profile.projectileSpeed/norm):RE::NiPoint3{});transport::watch(result,s.kind,origin,velocity,travelBudget,g,profile.baseDamage*skills->multiplier*s.buff.multiplier()*(panelSettings.damagePercent/100.f));}
+-     if(result&&lobVelocity){auto missile=result.get();if(!tttd::setLaunchVelocity(missile.get(),*lobVelocity)){
+-       SKSE::log::error("MORTAR velocity setup failed; retiring projectile");if(missile){missile->Disable();missile->SetDelete(true);}s.cooldown=.5f;return;
+-      }}
++     // Apply the mortar speed only after model initialization in transport::tick.
++     // Scaling speedMult here made initialization scale the travel range as well.
+      if(result||coneShot) {
+       // Physical shots are followed through their actual lifetime, not one fixed HP sample.
+       if(result){result.get()->GetProjectileRuntimeData().transparency=1.f;if(s.shot==0)projectileProbes.push_back({result,0,s.kind});
+@@ -536,9 +535,9 @@
+ }
+ bool supported(REL::Version v){return tttd::supportsRuntime(v);}
+ }
+-extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,8,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
++extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,9,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSE::QueryInterface* s,SKSE::PluginInfo* i) {
+- i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,8,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
++ i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,9,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
+ }
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* s) {
+  if(s->IsEditor()||!supported(s->RuntimeVersion()))return false;
+@@ -551,7 +550,7 @@
+   else if(!ec){auto owner=panelSettingsPath;panelSettingsPath=path->parent_path()/"TTTDSettings.ini";loadPanelSettings();panelSettingsPath=owner;if(!savePanelSettings())SKSE::log::error("PANEL_SETTINGS initial write failed");}
+   const auto utf8=panelSettingsPath.u8string();SKSE::log::info("PANEL_SETTINGS file={}",std::string_view(reinterpret_cast<const char*>(utf8.data()),utf8.size()));
+  }
+- SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.8-cp037 runtime={}",s->RuntimeVersion().string());
++ SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.9-cp038 runtime={}",s->RuntimeVersion().string());
+  if(!SKSE::GetTaskInterface()||!SKSE::GetMessagingInterface()||!SKSE::GetPapyrusInterface())return false;
+  SKSE::GetMessagingInterface()->RegisterListener(message);SKSE::GetPapyrusInterface()->Register(bind);
+  if(auto* serialization=SKSE::GetSerializationInterface()){
+--- before/progression.hpp
++++ after/progression.hpp
+@@ -62,7 +62,7 @@
+ inline float durabilityPercent(const State& s){return 10.f*s.ranks[AllDurability];}
+ inline float durability(const State& s,TurretKind k){constexpr std::array<float,4> base{300,1200,220,260};return (base[static_cast<unsigned>(k)]+durabilityFlat(s))*(1+durabilityPercent(s)/100);}
+ inline float tauntRange(const State& s){return 900.f*(1+.1f*s.ranks[typeRank(1,Rate)]);}
+-inline TurretProfile profile(const State& s,TurretKind kind){auto p=tttd::profile(kind);const auto k=static_cast<unsigned>(kind);p.baseDamage*=1+.1f*s.ranks[typeRank(k,Damage)];if(kind!=TurretKind::Heavy)p.shotsPerSecond*=1+.08f*s.ranks[typeRank(k,Rate)];p.range*=1+.1f*s.ranks[typeRank(k,Range)];return p;}
++inline TurretProfile profile(const State& s,TurretKind kind){auto p=tttd::profile(kind);const auto k=static_cast<unsigned>(kind);p.baseDamage*=1+.1f*s.ranks[typeRank(k,Damage)];if(kind!=TurretKind::Heavy)p.shotsPerSecond*=1+.08f*s.ranks[typeRank(k,Rate)];p.range=p.range*(1+.1f*s.ranks[typeRank(k,Range)])+tttd::maximumRangeBonus;return p;}
+ inline bool flameActive(float phase){return std::fmod(std::max(0.f,phase),3.5f)<3.f;}
+ inline bool isOffer(unsigned i){return i<25&&(i<6||i>=22||(i-6)%4!=3);}
+ // v1 used duplicate wrench/power ranks and per-type lifetimes. Preserve stronger ranks,
+--- before/range_overlay.hpp
++++ after/range_overlay.hpp
+@@ -2,7 +2,17 @@
+ #include <array>
+ #include <algorithm>
+ #include <cmath>
++#include <optional>
+ namespace tttd {
++inline bool inAttackRange(float x,float y,float z,float maximum,float minimum=0){
++ if(!std::isfinite(x)||!std::isfinite(y)||!std::isfinite(z)||!std::isfinite(maximum)||!std::isfinite(minimum)||maximum<=0||minimum<0)return false;
++ const double horizontal=double(x)*x+double(y)*y;
++ return horizontal>=double(minimum)*minimum&&horizontal+double(z)*z<=double(maximum)*maximum;
++}
++inline std::optional<float> groundRangeRadius(float maximum,float height){
++ if(!std::isfinite(maximum)||maximum<=0||!std::isfinite(height)||std::abs(height)>maximum)return {};
++ return float(std::sqrt(std::max(0.,double(maximum)*maximum-double(height)*height)));
++}
+ // Clip segments before sending them to the canvas, including circles crossing screen edges.
+ inline bool clipRangeLine(std::array<float,2>& a,std::array<float,2>& b){
+  if(!std::isfinite(a[0])||!std::isfinite(a[1])||!std::isfinite(b[0])||!std::isfinite(b[1]))return false;
+--- before/range_overlay.inl
++++ after/range_overlay.inl
+@@ -1,10 +1,35 @@
+-// Presentation only: use the same upgraded profile as targeting. No physics or damage writes.
++// Cache the ground footprint of the same 3D range used by target acquisition.
++// Never draw a guessed horizontal plane through raised ground or a lower floor.
++struct RangeGroundCache {RE::ObjectRefHandle owner;std::uint64_t generation{};RE::NiPoint3 center{};float radius{};bool minimum{};std::array<std::optional<RE::NiPoint3>,65> points;};
++std::array<RangeGroundCache,6> rangeGroundCache;
++std::optional<RE::NiPoint3> rangeGround(RE::TESObjectREFR* reference,RE::NiPoint3 point){
++ auto* cell=reference->GetParentCell();auto* physics=cell?cell->GetbhkWorld():nullptr;auto* world=physics?physics->GetWorld1():nullptr;auto* player=RE::PlayerCharacter::GetSingleton();if(!world||!player)return {};
++ RE::CFilter filter{};player->GetCollisionFilterInfo(filter);filter.SetCollisionLayer(RE::COL_LAYER::kCharController);const float scale=RE::bhkWorld::GetWorldScale();
++ auto from=point+RE::NiPoint3{0,0,96},to=point-RE::NiPoint3{0,0,160};RE::BSReadLockGuard lock(physics->worldLock);
++ for(unsigned i=0;i<8;++i){auto delta=to-from;float distance=length(delta);if(distance<1)return {};
++  RE::hkpWorldRayCastInput input{};input.from=RE::hkVector4(from.x*scale,from.y*scale,from.z*scale,0);input.to=RE::hkVector4(to.x*scale,to.y*scale,to.z*scale,0);input.enableShapeCollectionFilter=true;input.filterInfo=filter;
++  RE::hkpWorldRayCastOutput out{};world->CastRay(input,out);if(!out.HasHit()||!out.rootCollidable||!std::isfinite(out.hitFraction))return {};
++  auto hit=from+delta*out.hitFraction;if(ignored(out.rootCollidable->GetCollisionLayer())){from=hit+delta*(2.f/distance);continue;}
++  alignas(16)float normal[4];_mm_storeu_ps(normal,out.normal.quad);if(!std::isfinite(normal[2])||normal[2]<.5f)return {};return hit;
++ }return {};
++}
++void cacheRangeGround(RangeGroundCache& cache,RE::TESObjectREFR* ref,float radius,bool minimum){
++ auto center=ref->GetPosition();auto handle=ref->CreateRefHandle();const auto generation=epoch.load();
++ if(cache.owner==handle&&cache.generation==generation&&cache.radius==radius&&cache.minimum==minimum&&length(cache.center-center)<.01f)return;
++ cache={};cache.owner=handle;cache.generation=generation;cache.center=center;cache.radius=radius;cache.minimum=minimum;
++ for(unsigned j=0;j<=64;++j){const float angle=j*2*pi/64;const RE::NiPoint3 direction{std::cos(angle),std::sin(angle),0};float horizontal=radius;std::optional<RE::NiPoint3> ground;
++  for(unsigned k=0;k<4;++k){ground=rangeGround(ref,center+direction*horizontal);if(!ground||minimum)break;auto next=tttd::groundRangeRadius(radius,ground->z-center.z);if(!next){ground.reset();break;}if(std::abs(*next-horizontal)<.1f)break;horizontal=*next;}
++  if(ground&&!minimum&&std::abs(length(*ground-center)-radius)>1.f)ground.reset();
++  if(ground)ground->z+=3.f;cache.points[j]=ground;
++ }
++}
+ std::string rangeOverlay(RE::NiCamera* cam,const tttd::growth::State& progress){
+  if(!panelSettings.rangeDisplay||!cam||wheelBlockedContext())return {};
+- std::string rings;auto ring=[&](RE::NiPoint3 center,float radius,bool minimum){
++ std::string rings;auto ring=[&](RE::TESObjectREFR* ref,float radius,bool minimum,unsigned cacheIndex){
++  auto& cache=rangeGroundCache[cacheIndex];cacheRangeGround(cache,ref,radius,minimum);
+   std::string lines;std::optional<std::array<float,2>> previous;
+-  for(unsigned j=0;j<=128;++j){const float angle=j*2*pi/128;const RE::NiPoint3 point=center+RE::NiPoint3{radius*std::cos(angle),radius*std::sin(angle),3};float x{},y{},z{};
+-   const bool projected=cam->WorldPtToScreenPt3(point,x,y,z,1e-5f);
++  for(const auto& point:cache.points){if(!point){previous.reset();continue;}float x{},y{},z{};
++   const bool projected=cam->WorldPtToScreenPt3(*point,x,y,z,1e-5f);
+    if(!projected||z<=0||!std::isfinite(x)||!std::isfinite(y)||std::abs(x)>10000||std::abs(y)>10000){previous.reset();continue;}
+    const std::array<float,2> current{x,1-y};
+    if(previous){auto a=*previous,b=current;if(tttd::clipRangeLine(a,b)){if(!lines.empty())lines+=",";lines+=std::format("[{},{},{},{}]",a[0],a[1],b[0],b[1]);}}
+@@ -12,9 +37,9 @@
+   }
+   if(lines.empty())return;if(!rings.empty())rings+=",";rings+=std::format("{{\"minimum\":{},\"lines\":[{}]}}",minimum,lines);
+  };
+- for(const auto& slot:slots){auto ref=slot.turret.get();if(!ref||slot.left<=0||ref->IsDisabled()||!ref->Get3D())continue;
+-  auto profile=tttd::growth::profile(progress,slot.kind);ring(ref->GetPosition(),profile.range,false);
+-  if(slot.kind==tttd::TurretKind::Howitzer)ring(ref->GetPosition(),tttd::mortarMinimumRange,true);
++ for(unsigned i=0;i<slots.size();++i){const auto& slot=slots[i];auto ref=slot.turret.get();if(!ref||slot.left<=0||ref->IsDisabled()||!ref->Get3D())continue;
++  auto profile=tttd::growth::profile(progress,slot.kind);ring(ref.get(),profile.range,false,2*i);
++  if(slot.kind==tttd::TurretKind::Howitzer)ring(ref.get(),tttd::mortarMinimumRange,true,2*i+1);
+  }
+  return rings.empty()?std::string{}:std::format("{{\"id\":-2,\"rings\":[{}]}}",rings);
+ }
+--- before/shot_trace.hpp
++++ after/shot_trace.hpp
+@@ -27,7 +27,7 @@
+   else SKSE::log::info("SHOT_DAMAGE_CHAIN id={} ref={:08X} victim={:08X} requestedDamage={} chain=forwarded result=NOT_PROVEN",shot->id,e.projectile,e.target,e.damage);
+  }
+  for(auto& s:shots){s.age+=dt;auto p=s.handle.get();
+-  if(p){auto& d=p->GetProjectileRuntimeData();s.last=p->Get3D()?p->Get3D()->world.translate:p->GetPosition();s.loaded|=p->Get3D()!=nullptr;
++  if(p){auto& d=p->GetProjectileRuntimeData();s.last=p->GetPosition();s.loaded|=p->Get3D()!=nullptr;
+    if(s.age>=s.nextSample){s.nextSample=s.age+.25f;SKSE::log::info("SHOT_MOVE id={} age={} loaded={} life={} distance={} range={} position=({},{},{}) flags={:08X}",s.id,s.age,p->Get3D()!=nullptr,d.livingTime,d.distanceMoved,d.range,s.last.x,s.last.y,s.last.z,d.flags.underlying());}
+    auto delta=s.last-s.start;if(!s.stalled&&s.age>.3f&&delta.x*delta.x+delta.y*delta.y+delta.z*delta.z<1){s.stalled=true;SKSE::log::warn("SHOT_STALLED id={} age={} loaded={} queued={}",s.id,s.age,s.loaded,bool(d.projectileDBFiles));}
+   }else if(!s.gone){s.gone=true;s.goneAge=s.age;SKSE::log::info("SHOT_GONE id={} age={} contactRecorded={} everLoaded={} lastPosition=({},{},{}) cause=UNDETERMINED",s.id,s.age,s.impact,s.loaded,s.last.x,s.last.y,s.last.z);}
+--- before/transport_runtime.inl
++++ after/transport_runtime.inl
+@@ -1,7 +1,7 @@
+ // One post-model-initialization correction. Never reset distance each frame or
+ // apply fallback damage: native collision and resistance retain damage ownership.
+ namespace transport {
+-struct Pending {RE::ProjectileHandle handle;RE::NiPoint3 origin,velocity;float budget{},gravity{},age{},damage{};tttd::TurretKind kind;};
++struct Pending {RE::ProjectileHandle handle;RE::NiPoint3 origin,velocity;float budget{},gravity{},age{},damage{};tttd::TurretKind kind;bool ready{};};
+ std::vector<Pending> pending;
+ void clear(){pending.clear();}
+ void watch(RE::ProjectileHandle handle,tttd::TurretKind kind,RE::NiPoint3 origin,RE::NiPoint3 velocity,float budget,float gravity,float damage){
+@@ -11,12 +11,18 @@
+ void tick(float dt){
+  for(auto& s:pending){s.age+=dt;auto p=s.handle.get();if(!p){s.age=2;continue;}auto& d=p->GetProjectileRuntimeData();
+   if(!p->Get3D()||!d.flags.all(RE::Projectile::Flags::kInited)||d.flags.any(RE::Projectile::Flags::kDestroyed,RE::Projectile::Flags::kProcessedImpacts))continue;
++  if(s.ready){
++   if(!d.flags.all(RE::Projectile::Flags::kMoved))continue;
++   const float before=d.distanceMoved;auto corrected=tttd::initialTravelAccounting(before,length(p->GetPosition()-s.origin),std::hypot(s.velocity.x,s.velocity.y),s.velocity.z,s.gravity,d.livingTime);
++   if(corrected)d.distanceMoved=*corrected;
++   SKSE::log::info("MORTAR_INITIAL_TRAVEL ref={:08X} life={} movedBefore={} movedAfter={} corrected={} range={} physical=({},{},{}) once=true",p->GetFormID(),d.livingTime,before,d.distanceMoved,bool(corrected),d.range,p->GetPositionX(),p->GetPositionY(),p->GetPositionZ());s.age=2;continue;
++  }
+   const float before=d.range,beforeSpeed=p->GetSpeed(),beforeDamage=d.weaponDamage;
+   // User traces prove pre-ready range changes. Restore the recorded budget once
+   // after model preparation; retain distance already consumed by the engine.
+   if(!tttd::restoreFlightState(p.get(),s.velocity,s.budget,s.gravity,s.damage,s.kind==tttd::TurretKind::Rapid)){SKSE::log::warn("TRANSPORT_READY invalid flight state ref={:08X}",p->GetFormID());s.age=2;continue;}
+   SKSE::log::info("TRANSPORT_READY ref={:08X} handle={:08X} kind={} age={} life={} rangeBefore={} rangeAfter={} moved={} speedBefore={} speedAfter={} damageBefore={} damageAfter={} once=true",p->GetFormID(),s.handle.native_handle(),unsigned(s.kind),s.age,d.livingTime,before,d.range,d.distanceMoved,beforeSpeed,p->GetSpeed(),beforeDamage,d.weaponDamage);
+-  s.age=2;
++  if(s.kind==tttd::TurretKind::Howitzer)s.ready=true;else s.age=2;
+  }
+  std::erase_if(pending,[](const auto& s){return s.age>=1.5f;});
+ }
+--- before/turret_profiles.hpp
++++ after/turret_profiles.hpp
+@@ -4,7 +4,8 @@
+ #include <string_view>
+ namespace tttd {
+ enum class TurretKind:std::uint8_t {Rapid,Heavy,LongRange,Howitzer};
+-inline constexpr float mortarMinimumRange=350.f;
++inline constexpr float mortarMinimumRange=250.f;
++inline constexpr float maximumRangeBonus=200.f;
+ enum class Trajectory:std::uint8_t {Direct,HighArc};
+ struct TurretProfile {
+  TurretKind kind;std::string_view name;Trajectory trajectory;

@@ -1,0 +1,20 @@
+msbuild 버전 18.10.1-1.26427.6+3cd27c13e(.NET Framework용)
+
+  TTTDEconomyTests.vcxproj -> G:\SkyrimDev\TTTD\build\native\Release\TTTDEconomyTests.exe
+  TTTDSettingsTests.vcxproj -> G:\SkyrimDev\TTTD\build\native\Release\TTTDSettingsTests.exe
+  TTTDBalanceExport.vcxproj -> G:\SkyrimDev\TTTD\build\native\Release\TTTDBalanceExport.exe
+  math_tests.cpp
+  plugin.cpp
+G:\SkyrimDev\BasicAttackMagic\lib\commonlibsse-ng\include\RE\C\CombatBehaviorTreeConditionalNode.h(96,9): warning C4005: 'DECLARE_SPECIALIZATION': 매크로 재정의 [G:\SkyrimDev\TTTD\build\native\TTTDMathTests.vcxproj]
+  (소스 파일 '../../Source/Native/math_tests.cpp'을(를) 컴파일하는 중)
+      G:\SkyrimDev\BasicAttackMagic\lib\commonlibsse-ng\include\RE\C\CombatBehaviorTreeConditionalNode.h(62,9):
+      'DECLARE_SPECIALIZATION'의 이전 정의를 참조하십시오.
+  
+G:\SkyrimDev\BasicAttackMagic\lib\commonlibsse-ng\include\RE\C\CombatBehaviorTreeConditionalNode.h(96,9): warning C4005: 'DECLARE_SPECIALIZATION': 매크로 재정의 [G:\SkyrimDev\TTTD\build\native\TTTDNative.vcxproj]
+  (소스 파일 '../../Source/Native/plugin.cpp'을(를) 컴파일하는 중)
+      G:\SkyrimDev\BasicAttackMagic\lib\commonlibsse-ng\include\RE\C\CombatBehaviorTreeConditionalNode.h(62,9):
+      'DECLARE_SPECIALIZATION'의 이전 정의를 참조하십시오.
+  
+  TTTDMathTests.vcxproj -> G:\SkyrimDev\TTTD\build\native\Release\TTTDMathTests.exe
+     G:/SkyrimDev/TTTD/build/native/Release/TTTDNative.lib 라이브러리 및 G:/SkyrimDev/TTTD/build/native/Release/TTTDNative.exp 개체를 생성하고 있습니다.
+  TTTDNative.vcxproj -> G:\SkyrimDev\TTTD\build\native\Release\TTTDNative.dll

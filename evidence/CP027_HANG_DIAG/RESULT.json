@@ -1,0 +1,12 @@
+{
+  "userObservation": "Freeze at Z; unable to progress",
+  "cause": "NOT_CONFIRMED",
+  "primaryIsolationCandidate": "Maintenance surface shader path",
+  "rapidAsset": "FAIL_RUNTIME_RESOURCE_LOOKUP error=1 root=false",
+  "diagnosticBuild": "PASS",
+  "installedChanged": false,
+  "runtimeRetest": "NOT_RUN",
+  "installedDLL_SHA256": "144a016bc0074d1fbac97e606c2fcaa399a500894d9137038a84555b86bbe13d",
+  "candidateDLL_SHA256": "07338908c6e4f5382673a407cbd282d781e7c5549867318c3aa29c41cc0b86ea",
+  "package": "G:\\SkyrimDev\\TTTD\\evidence\\CP027_HANG_DIAG\\TTTD_CP027_Surface_Off_DIAGNOSTIC_NOT_INSTALLED.zip"
+}

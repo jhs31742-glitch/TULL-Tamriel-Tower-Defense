@@ -1,0 +1,50 @@
+[
+  {
+    "file": "TTTD_RapidRound_CP026.nif",
+    "shapes": 2,
+    "triangles": 448,
+    "sha256": "7e244983101f95d66ca593ca6b9ec677d3f5a753eaeaaeb68e38193fcc19d9f6",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "TTTD_IceLance_CP026.nif",
+    "shapes": 2,
+    "triangles": 232,
+    "sha256": "6eaf81dd43bdb6731e31778ba993b873a6b9afb2f69355f6440d508ee5a3fcda",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "TTTD_MortarOrb_CP026.nif",
+    "shapes": 3,
+    "triangles": 672,
+    "sha256": "e5c9c1f51fb1a3bdd049dba8f7f38aff542c1067fe76a9097c5dbcea88d697c4",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "TTTD_FlameJet_CP026.nif",
+    "shapes": 10,
+    "triangles": 503,
+    "sha256": "b014d303904e4a4a1ef2e0a0336f59864e4a6428c3d9fb3e30282ed0ac1a6d5f",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "TTTD_FrostCharge_CP026.nif",
+    "shapes": 1,
+    "triangles": 224,
+    "sha256": "faae8f224d5f6c4a1cd26bde1bd13140fb5719072d61af17f2badefeca7a87d6",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "TTTD_MaintenanceFlow_CP026.nif",
+    "shapes": 30,
+    "triangles": 5328,
+    "sha256": "33abdde2fb91d380d0a366e17e301ad23325d452f6147617c077de4b5100c03d",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  }
+]

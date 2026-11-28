@@ -1,0 +1,1 @@
+{"status": "PASS", "scope": "settings tabs + tall icon navigation + persisted hologramDisplay gate; CP048 attack source unchanged", "native": "4/4 CTests each DEV/PUBLIC including false roundtrip and malformed boolean fallback", "ui": "general/visual separation; three toggles; nav hit areas; workbench10views and repair ranks passed"}

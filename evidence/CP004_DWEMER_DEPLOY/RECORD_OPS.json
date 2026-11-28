@@ -1,0 +1,1392 @@
+[
+  {
+    "formid": "000800:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uc5f0\uc0ac \ud0c0\uc6cc"
+  },
+  {
+    "formid": "000800:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\Towers\\TTTD_Rapid.nif"
+      }
+    }
+  },
+  {
+    "formid": "000805:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "25000"
+  },
+  {
+    "formid": "000805:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "2700"
+  },
+  {
+    "formid": "000805:TULL Tamriel Tower Defense.esp",
+    "field_path": "Lifetime",
+    "value": "2"
+  },
+  {
+    "formid": "000805:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "000806:TULL Tamriel Tower Defense.esp",
+    "field_path": "Projectile",
+    "value": "000805:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "000806:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "Hostile, Detrimental, NoDuration, NoArea, HideInUI"
+  },
+  {
+    "formid": "000807:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uc5f0\uc0ac \uc0ac\uaca9"
+  },
+  {
+    "formid": "000807:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "000807:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "000807:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Spell"
+  },
+  {
+    "formid": "000807:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+  },
+  {
+    "formid": "000807:TULL Tamriel Tower Defense.esp",
+    "field_path": "Effects",
+    "op": "ReplaceAll",
+    "composes": [
+      {
+        "type": "Effect",
+        "fields": {
+          "BaseEffect": "000806:TULL Tamriel Tower Defense.esp"
+        },
+        "sets": [
+          {
+            "path": "Data",
+            "compose": {
+              "type": "EffectData",
+              "fields": {
+                "Magnitude": "9",
+                "Area": "0",
+                "Duration": "0"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Missile"
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "1500"
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "6000"
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "Lifetime",
+    "value": "6"
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "CollisionRadius",
+    "value": "3"
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "DisableCombatAimCorrection"
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uc5f0\uc0ac \uc124\uce58\ud0c4"
+  },
+  {
+    "formid": "000814:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\TTTD_Bullet.nif"
+      }
+    }
+  },
+  {
+    "formid": "000818:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uc5f0\uc0ac \ud0c0\uc6cc \uc124\uce58"
+  },
+  {
+    "formid": "000818:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "000818:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "000818:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "NoMagnitude, NoDuration, NoArea, HideInUI, NoHitEvent"
+  },
+  {
+    "formid": "000818:TULL Tamriel Tower Defense.esp",
+    "field_path": "MagicSkill",
+    "value": "Conjuration"
+  },
+  {
+    "formid": "000818:TULL Tamriel Tower Defense.esp",
+    "field_path": "SkillUsageMultiplier",
+    "value": "0"
+  },
+  {
+    "formid": "000818:TULL Tamriel Tower Defense.esp",
+    "field_path": "Projectile",
+    "value": "000814:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "000818:TULL Tamriel Tower Defense.esp",
+    "field_path": "Archetype",
+    "compose": {
+      "type": "MagicEffectArchetype",
+      "fields": {
+        "Type": "Script",
+        "ActorValue": "None"
+      }
+    }
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD: \uc5f0\uc0ac \ud0c0\uc6cc \uc124\uce58"
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Spell"
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "BaseCost",
+    "value": "25"
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "ChargeTime",
+    "value": "0.5"
+  },
+  {
+    "formid": "00081C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+      "type": "Effect",
+      "fields": {
+        "BaseEffect": "000818:TULL Tamriel Tower Defense.esp"
+      },
+      "sets": [
+        {
+          "path": "Data",
+          "compose": {
+            "type": "EffectData",
+            "fields": {
+              "Magnitude": "0",
+              "Area": "0",
+              "Duration": "0"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "formid": "000808:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \ub300\uad6c\uacbd \ud0c0\uc6cc"
+  },
+  {
+    "formid": "000808:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\Towers\\TTTD_Heavy.nif"
+      }
+    }
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Missile"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "MuzzleFlash, Supersonic, DisableCombatAimCorrection"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\TTTD_Bullet.nif"
+      }
+    }
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "CollisionRadius",
+    "value": "2"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "2500"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "25000"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlash",
+    "value": "01CBB3:Skyrim.esm"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlashModel",
+    "value": "TTTD\\MagMuzzle.nif"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlashDuration",
+    "value": "0.07"
+  },
+  {
+    "formid": "00080E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Archetype",
+    "compose": {
+      "type": "MagicEffectArchetype",
+      "fields": {
+        "Type": "ValueModifier",
+        "ActorValue": "Health"
+      }
+    }
+  },
+  {
+    "formid": "00080E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Conditions",
+    "op": "ReplaceAll",
+    "composes": [
+      {
+        "type": "ConditionFloat",
+        "fields": {
+          "ComparisonValue": "1",
+          "CompareOperator": "EqualTo"
+        },
+        "sets": [
+          {
+            "path": "Data",
+            "compose": {
+              "type": "IsHostileToActorConditionData",
+              "fields": {
+                "RunOnType": "Subject",
+                "TargetNpc": "000014:Skyrim.esm"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "formid": "00080E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "Hostile, Detrimental, NoDuration, NoArea, HideInUI"
+  },
+  {
+    "formid": "00080E:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "00080E:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "00080E:TULL Tamriel Tower Defense.esp",
+    "field_path": "SkillUsageMultiplier",
+    "value": "0"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "18000"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "2500"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Lifetime",
+    "value": "2"
+  },
+  {
+    "formid": "00080B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "00080E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Projectile",
+    "value": "00080B:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "00080E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "Hostile, Detrimental, NoDuration, NoArea, HideInUI"
+  },
+  {
+    "formid": "000811:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \ub300\uad6c\uacbd \uc0ac\uaca9"
+  },
+  {
+    "formid": "000811:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "000811:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "000811:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Spell"
+  },
+  {
+    "formid": "000811:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+  },
+  {
+    "formid": "000811:TULL Tamriel Tower Defense.esp",
+    "field_path": "Effects",
+    "op": "ReplaceAll",
+    "composes": [
+      {
+        "type": "Effect",
+        "fields": {
+          "BaseEffect": "00080E:TULL Tamriel Tower Defense.esp"
+        },
+        "sets": [
+          {
+            "path": "Data",
+            "compose": {
+              "type": "EffectData",
+              "fields": {
+                "Magnitude": "60",
+                "Area": "0",
+                "Duration": "0"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Missile"
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "1500"
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "6000"
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "Lifetime",
+    "value": "6"
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "CollisionRadius",
+    "value": "3"
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "DisableCombatAimCorrection"
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \ub300\uad6c\uacbd \uc124\uce58\ud0c4"
+  },
+  {
+    "formid": "000815:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\TTTD_Bullet.nif"
+      }
+    }
+  },
+  {
+    "formid": "000819:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \ub300\uad6c\uacbd \ud0c0\uc6cc \uc124\uce58"
+  },
+  {
+    "formid": "000819:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "000819:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "000819:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "NoMagnitude, NoDuration, NoArea, HideInUI, NoHitEvent"
+  },
+  {
+    "formid": "000819:TULL Tamriel Tower Defense.esp",
+    "field_path": "MagicSkill",
+    "value": "Conjuration"
+  },
+  {
+    "formid": "000819:TULL Tamriel Tower Defense.esp",
+    "field_path": "SkillUsageMultiplier",
+    "value": "0"
+  },
+  {
+    "formid": "000819:TULL Tamriel Tower Defense.esp",
+    "field_path": "Projectile",
+    "value": "000815:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "000819:TULL Tamriel Tower Defense.esp",
+    "field_path": "Archetype",
+    "compose": {
+      "type": "MagicEffectArchetype",
+      "fields": {
+        "Type": "Script",
+        "ActorValue": "None"
+      }
+    }
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD: \ub300\uad6c\uacbd \ud0c0\uc6cc \uc124\uce58"
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Spell"
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "BaseCost",
+    "value": "40"
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "ChargeTime",
+    "value": "0.5"
+  },
+  {
+    "formid": "00081D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+      "type": "Effect",
+      "fields": {
+        "BaseEffect": "000819:TULL Tamriel Tower Defense.esp"
+      },
+      "sets": [
+        {
+          "path": "Data",
+          "compose": {
+            "type": "EffectData",
+            "fields": {
+              "Magnitude": "0",
+              "Area": "0",
+              "Duration": "0"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "formid": "000809:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uc7a5\uac70\ub9ac \ud0c0\uc6cc"
+  },
+  {
+    "formid": "000809:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\Towers\\TTTD_LongRange.nif"
+      }
+    }
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Missile"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "MuzzleFlash, Supersonic, DisableCombatAimCorrection"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\TTTD_Bullet.nif"
+      }
+    }
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "CollisionRadius",
+    "value": "2"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "2500"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "25000"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlash",
+    "value": "01CBB3:Skyrim.esm"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlashModel",
+    "value": "TTTD\\MagMuzzle.nif"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlashDuration",
+    "value": "0.07"
+  },
+  {
+    "formid": "00080F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Archetype",
+    "compose": {
+      "type": "MagicEffectArchetype",
+      "fields": {
+        "Type": "ValueModifier",
+        "ActorValue": "Health"
+      }
+    }
+  },
+  {
+    "formid": "00080F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Conditions",
+    "op": "ReplaceAll",
+    "composes": [
+      {
+        "type": "ConditionFloat",
+        "fields": {
+          "ComparisonValue": "1",
+          "CompareOperator": "EqualTo"
+        },
+        "sets": [
+          {
+            "path": "Data",
+            "compose": {
+              "type": "IsHostileToActorConditionData",
+              "fields": {
+                "RunOnType": "Subject",
+                "TargetNpc": "000014:Skyrim.esm"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "formid": "00080F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "Hostile, Detrimental, NoDuration, NoArea, HideInUI"
+  },
+  {
+    "formid": "00080F:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "00080F:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "00080F:TULL Tamriel Tower Defense.esp",
+    "field_path": "SkillUsageMultiplier",
+    "value": "0"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "40000"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "5500"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Lifetime",
+    "value": "2"
+  },
+  {
+    "formid": "00080C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "00080F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Projectile",
+    "value": "00080C:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "00080F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "Hostile, Detrimental, NoDuration, NoArea, HideInUI"
+  },
+  {
+    "formid": "000812:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uc7a5\uac70\ub9ac \uc0ac\uaca9"
+  },
+  {
+    "formid": "000812:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "000812:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "000812:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Spell"
+  },
+  {
+    "formid": "000812:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+  },
+  {
+    "formid": "000812:TULL Tamriel Tower Defense.esp",
+    "field_path": "Effects",
+    "op": "ReplaceAll",
+    "composes": [
+      {
+        "type": "Effect",
+        "fields": {
+          "BaseEffect": "00080F:TULL Tamriel Tower Defense.esp"
+        },
+        "sets": [
+          {
+            "path": "Data",
+            "compose": {
+              "type": "EffectData",
+              "fields": {
+                "Magnitude": "75",
+                "Area": "0",
+                "Duration": "0"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Missile"
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "1500"
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "6000"
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "Lifetime",
+    "value": "6"
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "CollisionRadius",
+    "value": "3"
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "DisableCombatAimCorrection"
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uc7a5\uac70\ub9ac \uc124\uce58\ud0c4"
+  },
+  {
+    "formid": "000816:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\TTTD_Bullet.nif"
+      }
+    }
+  },
+  {
+    "formid": "00081A:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uc7a5\uac70\ub9ac \ud0c0\uc6cc \uc124\uce58"
+  },
+  {
+    "formid": "00081A:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "00081A:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "00081A:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "NoMagnitude, NoDuration, NoArea, HideInUI, NoHitEvent"
+  },
+  {
+    "formid": "00081A:TULL Tamriel Tower Defense.esp",
+    "field_path": "MagicSkill",
+    "value": "Conjuration"
+  },
+  {
+    "formid": "00081A:TULL Tamriel Tower Defense.esp",
+    "field_path": "SkillUsageMultiplier",
+    "value": "0"
+  },
+  {
+    "formid": "00081A:TULL Tamriel Tower Defense.esp",
+    "field_path": "Projectile",
+    "value": "000816:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "00081A:TULL Tamriel Tower Defense.esp",
+    "field_path": "Archetype",
+    "compose": {
+      "type": "MagicEffectArchetype",
+      "fields": {
+        "Type": "Script",
+        "ActorValue": "None"
+      }
+    }
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD: \uc7a5\uac70\ub9ac \ud0c0\uc6cc \uc124\uce58"
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Spell"
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "BaseCost",
+    "value": "40"
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "ChargeTime",
+    "value": "0.5"
+  },
+  {
+    "formid": "00081E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+      "type": "Effect",
+      "fields": {
+        "BaseEffect": "00081A:TULL Tamriel Tower Defense.esp"
+      },
+      "sets": [
+        {
+          "path": "Data",
+          "compose": {
+            "type": "EffectData",
+            "fields": {
+              "Magnitude": "0",
+              "Area": "0",
+              "Duration": "0"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "formid": "00080A:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uace1\uc0ac\ud3ec \ud0c0\uc6cc"
+  },
+  {
+    "formid": "00080A:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\Towers\\TTTD_Howitzer.nif"
+      }
+    }
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Missile"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "MuzzleFlash, Supersonic, DisableCombatAimCorrection"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\TTTD_Bullet.nif"
+      }
+    }
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "CollisionRadius",
+    "value": "2"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "2500"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "25000"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlash",
+    "value": "01CBB3:Skyrim.esm"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlashModel",
+    "value": "TTTD\\MagMuzzle.nif"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "MuzzleFlashDuration",
+    "value": "0.07"
+  },
+  {
+    "formid": "000810:TULL Tamriel Tower Defense.esp",
+    "field_path": "Archetype",
+    "compose": {
+      "type": "MagicEffectArchetype",
+      "fields": {
+        "Type": "ValueModifier",
+        "ActorValue": "Health"
+      }
+    }
+  },
+  {
+    "formid": "000810:TULL Tamriel Tower Defense.esp",
+    "field_path": "Conditions",
+    "op": "ReplaceAll",
+    "composes": [
+      {
+        "type": "ConditionFloat",
+        "fields": {
+          "ComparisonValue": "1",
+          "CompareOperator": "EqualTo"
+        },
+        "sets": [
+          {
+            "path": "Data",
+            "compose": {
+              "type": "IsHostileToActorConditionData",
+              "fields": {
+                "RunOnType": "Subject",
+                "TargetNpc": "000014:Skyrim.esm"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "formid": "000810:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "Hostile, Detrimental, NoDuration, NoArea, HideInUI"
+  },
+  {
+    "formid": "000810:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "000810:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "000810:TULL Tamriel Tower Defense.esp",
+    "field_path": "SkillUsageMultiplier",
+    "value": "0"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "2200"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "15000"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Lifetime",
+    "value": "16"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "1"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "Explosion, MuzzleFlash, DisableCombatAimCorrection"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Explosion",
+    "value": "000820:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "000810:TULL Tamriel Tower Defense.esp",
+    "field_path": "Projectile",
+    "value": "00080D:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "000810:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "Hostile, Detrimental, NoDuration, HideInUI"
+  },
+  {
+    "formid": "000813:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uace1\uc0ac\ud3ec \uc0ac\uaca9"
+  },
+  {
+    "formid": "000813:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "000813:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "000813:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Spell"
+  },
+  {
+    "formid": "000813:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+  },
+  {
+    "formid": "000813:TULL Tamriel Tower Defense.esp",
+    "field_path": "Effects",
+    "op": "ReplaceAll",
+    "composes": [
+      {
+        "type": "Effect",
+        "fields": {
+          "BaseEffect": "000810:TULL Tamriel Tower Defense.esp"
+        },
+        "sets": [
+          {
+            "path": "Data",
+            "compose": {
+              "type": "EffectData",
+              "fields": {
+                "Magnitude": "100",
+                "Area": "180",
+                "Duration": "0"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Missile"
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "Speed",
+    "value": "1500"
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "Gravity",
+    "value": "0"
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "Range",
+    "value": "6000"
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "Lifetime",
+    "value": "6"
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "CollisionRadius",
+    "value": "3"
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "DisableCombatAimCorrection"
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uace1\uc0ac\ud3ec \uc124\uce58\ud0c4"
+  },
+  {
+    "formid": "000817:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model",
+    "compose": {
+      "type": "Model",
+      "fields": {
+        "File": "TTTD\\TTTD_Bullet.nif"
+      }
+    }
+  },
+  {
+    "formid": "00081B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD \uace1\uc0ac\ud3ec \ud0c0\uc6cc \uc124\uce58"
+  },
+  {
+    "formid": "00081B:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "00081B:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "00081B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "NoMagnitude, NoDuration, NoArea, HideInUI, NoHitEvent"
+  },
+  {
+    "formid": "00081B:TULL Tamriel Tower Defense.esp",
+    "field_path": "MagicSkill",
+    "value": "Conjuration"
+  },
+  {
+    "formid": "00081B:TULL Tamriel Tower Defense.esp",
+    "field_path": "SkillUsageMultiplier",
+    "value": "0"
+  },
+  {
+    "formid": "00081B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Projectile",
+    "value": "000817:TULL Tamriel Tower Defense.esp"
+  },
+  {
+    "formid": "00081B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Archetype",
+    "compose": {
+      "type": "MagicEffectArchetype",
+      "fields": {
+        "Type": "Script",
+        "ActorValue": "None"
+      }
+    }
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Name",
+    "value": "TTTD: \uace1\uc0ac\ud3ec \ud0c0\uc6cc \uc124\uce58"
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "CastType",
+    "value": "FireAndForget"
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "TargetType",
+    "value": "Aimed"
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Type",
+    "value": "Spell"
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "EquipmentType",
+    "value": "013F44:Skyrim.esm"
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Flags",
+    "value": "ManualCostCalc"
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "BaseCost",
+    "value": "50"
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "ChargeTime",
+    "value": "0.5"
+  },
+  {
+    "formid": "00081F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Effects",
+    "op": "Add",
+    "compose": {
+      "type": "Effect",
+      "fields": {
+        "BaseEffect": "00081B:TULL Tamriel Tower Defense.esp"
+      },
+      "sets": [
+        {
+          "path": "Data",
+          "compose": {
+            "type": "EffectData",
+            "fields": {
+              "Magnitude": "0",
+              "Area": "0",
+              "Duration": "0"
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "formid": "000820:TULL Tamriel Tower Defense.esp",
+    "field_path": "Damage",
+    "value": "0"
+  },
+  {
+    "formid": "000820:TULL Tamriel Tower Defense.esp",
+    "field_path": "Force",
+    "value": "0"
+  },
+  {
+    "formid": "000820:TULL Tamriel Tower Defense.esp",
+    "field_path": "Radius",
+    "value": "180"
+  },
+  {
+    "formid": "000820:TULL Tamriel Tower Defense.esp",
+    "field_path": "SoundLevel",
+    "value": "Loud"
+  }
+]

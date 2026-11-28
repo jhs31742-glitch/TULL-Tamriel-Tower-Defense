@@ -1,0 +1,31 @@
+{
+  "magnetGeometry": "edge, gap, tolerance, resize passed",
+  "individualStats": "observed first stat42px, other3 remain36px",
+  "toastEditing": "observed y120 and visible preview",
+  "schemaTests": [
+    {
+      "file": "내 TTTD 수정안 1차수정.json",
+      "legacyCoordinatesPreserved": true,
+      "roundTrip": true,
+      "isolatedLayer": true,
+      "fontAndGrid": true,
+      "invalidRejected": true
+    },
+    {
+      "file": "내 TTTD 수정안 1차수정 2.json",
+      "legacyCoordinatesPreserved": true,
+      "roundTrip": true,
+      "isolatedLayer": true,
+      "fontAndGrid": true,
+      "invalidRejected": true
+    }
+  ],
+  "fonts": 48,
+  "nativeBuilds": [
+    "DEV Release",
+    "PUBLIC Release"
+  ],
+  "ctest": "1/1 each",
+  "runtime": "NOT_RUN",
+  "browser": "2x2, merged tabs, tooltips, EN-KO, DEV toggle, damage sample105, per-menu layer and font editing observed"
+}

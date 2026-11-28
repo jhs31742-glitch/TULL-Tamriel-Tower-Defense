@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net9.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
+<ItemGroup>
+<Reference Include="Mutagen.Bethesda.Skyrim"><HintPath>H:/Modding 2/Tool/Parallax Gen/Mutagen.Bethesda.Skyrim.dll</HintPath></Reference>
+<Reference Include="Mutagen.Bethesda.Core"><HintPath>H:/Modding 2/Tool/Parallax Gen/Mutagen.Bethesda.Core.dll</HintPath></Reference>
+<Reference Include="Mutagen.Bethesda.Kernel"><HintPath>H:/Modding 2/Tool/Parallax Gen/Mutagen.Bethesda.Kernel.dll</HintPath></Reference>
+<Reference Include="Loqui"><HintPath>H:/Modding 2/Tool/Parallax Gen/Loqui.dll</HintPath></Reference><Reference Include="Noggog.CSharpExt"><HintPath>H:/Modding 2/Tool/Parallax Gen/Noggog.CSharpExt.dll</HintPath></Reference></ItemGroup>
+</Project>
+

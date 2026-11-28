@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "layers": [
+    {
+      "block": 3,
+      "width": 44.00000090782459,
+      "height": 62.0,
+      "chargeDiameter": 8.32,
+      "chargeAxialLength": 4,
+      "projectedUV": "PASS"
+    },
+    {
+      "block": 7,
+      "width": 44.00000342955956,
+      "height": 62.0,
+      "chargeDiameter": 20.8,
+      "chargeAxialLength": 4,
+      "projectedUV": "PASS"
+    },
+    {
+      "block": 10,
+      "width": 43.99999737739563,
+      "height": 62.0,
+      "chargeDiameter": 32.0,
+      "chargeAxialLength": 4,
+      "projectedUV": "PASS"
+    },
+    {
+      "block": 14,
+      "width": 43.99999901652336,
+      "height": 62.0,
+      "chargeDiameter": 38.4,
+      "chargeAxialLength": 4,
+      "projectedUV": "PASS"
+    }
+  ],
+  "engine": "UNTESTED"
+}

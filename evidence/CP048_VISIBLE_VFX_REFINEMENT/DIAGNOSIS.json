@@ -1,0 +1,31 @@
+{
+  "userReport": "hologram visible; charge visible but wrong shape; flame still wrong",
+  "videoSeconds": [
+    28,
+    170.54
+  ],
+  "sampledFrames": [
+    6,
+    34
+  ],
+  "additionalFrames": 15,
+  "requestsByMode": {
+    "0": 285,
+    "1": 0,
+    "2": 82,
+    "3": 4,
+    "4": 0
+  },
+  "hologramRequestedAndPosed": [
+    13,
+    13
+  ],
+  "attackRequestedAndPosed": [
+    371,
+    371
+  ],
+  "timeouts": 0,
+  "chargeFirstPoses": 4,
+  "generalMaterialRejects": 89,
+  "flameCandidate": "manager-controlled blend emitter replaced by constant standalone controller; requires engine check"
+}

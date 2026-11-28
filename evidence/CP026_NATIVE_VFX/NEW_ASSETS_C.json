@@ -1,0 +1,26 @@
+[
+  {
+    "file": "TTTD_FireParticle_C.nif",
+    "shapes": 1,
+    "triangles": 2,
+    "sha256": "a069ead25d03aca86645badbef4cd25e82840fb255ba6a042b3bf009efabb57c",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "TTTD_ChargeParticle_C.nif",
+    "shapes": 1,
+    "triangles": 2,
+    "sha256": "0a5cba4164dd1bebb6697cd712f18cb64e54ce7ada3c3183433acab60a75fe4b",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "TTTD_MuzzleFlash_C.nif",
+    "shapes": 1,
+    "triangles": 2,
+    "sha256": "da56d006a7ebfbaa12c6e9e156d9efe084c84ff597c47762e54c42b6cd89e341",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  }
+]

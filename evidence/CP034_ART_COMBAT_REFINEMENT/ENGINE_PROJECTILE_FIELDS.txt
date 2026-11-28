@@ -1,0 +1,896 @@
+FUNCTION 007314A0..00731A4A
+007319F1 movss xmm3, dword ptr [rbp + 0x18]
+007319F6 movss dword ptr [rsp + 0x68], xmm3
+007319FC movss xmm0, dword ptr [rsp + 0x68]
+00731A02 mulss xmm0, xmm2
+00731A06 movss dword ptr [rsp + 0x60], xmm0
+00731A0C lea rdx, [rsp + 0x58]
+00731A11 mov rcx, rdi
+00731A14 call 0x296910
+00731A19 xor al, al
+00731A1B lea r11, [rsp + 0x190]
+00731A23 mov rbx, qword ptr [r11 + 0x40]
+00731A27 movaps xmm6, xmmword ptr [r11 - 0x10]
+00731A2C movaps xmm7, xmmword ptr [r11 - 0x20]
+00731A31 movaps xmm8, xmmword ptr [r11 - 0x30]
+00731A36 movaps xmm9, xmmword ptr [r11 - 0x40]
+00731A3B mov rsp, r11
+00731A3E pop r15
+00731A40 pop r14
+00731A42 pop r13
+FUNCTION 007321A0..00732200
+007321A0 push rbx
+007321A2 sub rsp, 0x20
+007321A6 mov rbx, rcx
+007321A9 call 0x744dd0
+007321AE mov eax, dword ptr [rbx + 0x1cc]
+007321B4 shr eax, 0x12
+007321B7 test al, 1
+007321B9 je 0x7321fa
+007321BB movss xmm0, dword ptr [rip + 0x16aeca5]
+007321C3 comiss xmm0, dword ptr [rbx + 0x1c0]
+007321CA ja 0x7321fa
+007321CC mov rax, qword ptr [rbx]
+007321CF mov rcx, rbx
+007321D2 call qword ptr [rax + 0x380]
+007321D8 test rax, rax
+007321DB je 0x7321f0
+007321DD mov rdx, qword ptr [rax]
+007321E0 mov rcx, rax
+007321E3 call qword ptr [rdx + 0x18]
+FUNCTION 00733C7F..00733CB1
+00733C7F movss xmm1, dword ptr [rbx + 0x190]
+00733C87 lea rdx, [rbp + 0x67]
+00733C8B divss xmm1, xmm0
+00733C8F mov rcx, rdi
+00733C92 movss dword ptr [rbp + 0x67], xmm1
+00733C97 call 0x7344f0
+00733C9C lea r11, [rsp + 0xb0]
+00733CA4 mov rbx, qword ptr [r11 + 0x20]
+00733CA8 mov rdi, qword ptr [r11 + 0x28]
+00733CAC mov rsp, r11
+FUNCTION 00734100..0073415F
+00734114 mov rcx, rbx
+00734117 call qword ptr [rax + 0x380]
+0073411D mov rdx, rax
+00734120 mov rcx, rbx
+00734123 mov rdi, rax
+00734126 call 0x734440
+0073412B xorps xmm1, xmm1
+0073412E comiss xmm0, xmm1
+00734131 jbe 0x734152
+00734133 movss xmm1, dword ptr [rbx + 0x190]
+0073413B lea rdx, [rsp + 0x30]
+00734140 divss xmm1, xmm0
+00734144 mov rcx, rdi
+00734147 movss dword ptr [rsp + 0x30], xmm1
+0073414D call 0x7344f0
+00734152 xor eax, eax
+00734154 mov rbx, qword ptr [rsp + 0x38]
+00734159 add rsp, 0x20
+0073415D pop rdi
+FUNCTION 007341B4..00734292
+0073425A subss xmm2, dword ptr [rbx + 0x58]
+0073425F mulss xmm1, xmm1
+00734263 mulss xmm0, xmm0
+00734267 mulss xmm2, xmm2
+0073426B addss xmm2, xmm1
+0073426F xorps xmm1, xmm1
+00734272 addss xmm2, xmm0
+00734276 xorps xmm0, xmm0
+00734279 sqrtss xmm0, xmm2
+0073427D movss dword ptr [rbx + 0x190], xmm0
+00734285 call 0x753d40
+0073428A mov rax, rsi
+0073428D mov rbp, qword ptr [rsp + 0x70]
+FUNCTION 007343F0..00734437
+007343F0 mov qword ptr [rsp + 8], rbx
+007343F5 push rdi
+007343F6 sub rsp, 0x20
+007343FA mov rbx, rdx
+007343FD mov rdi, rcx
+00734400 call 0x734440
+00734405 xorps xmm1, xmm1
+00734408 comiss xmm0, xmm1
+0073440B jbe 0x73442c
+0073440D movss xmm1, dword ptr [rdi + 0x190]
+00734415 lea rdx, [rsp + 0x40]
+0073441A divss xmm1, xmm0
+0073441E mov rcx, rbx
+00734421 movss dword ptr [rsp + 0x40], xmm1
+00734427 call 0x7344f0
+0073442C mov rbx, qword ptr [rsp + 0x30]
+00734431 add rsp, 0x20
+00734435 pop rdi
+00734436 ret 
+FUNCTION 00735440..0073568C
+00735445 push r14
+00735447 sub rsp, 0x60
+0073544B mov qword ptr [rax - 0x58], 0xfffffffffffffffe
+00735453 mov qword ptr [rax + 0x10], rbx
+00735457 mov qword ptr [rax + 0x20], rbp
+0073545B movaps xmmword ptr [rax - 0x28], xmm6
+0073545F movaps xmmword ptr [rax - 0x38], xmm7
+00735463 movaps xmm6, xmm1
+00735466 mov rdi, rcx
+00735469 movss xmm0, dword ptr [rcx + 0x1c0]
+00735471 comiss xmm0, dword ptr [rcx + 0x190]
+00735478 jbe 0x73547f
+0073547A call 0x74bc00
+0073547F mov ecx, dword ptr [rdi + 0x10]
+00735482 mov eax, ecx
+00735484 shr eax, 5
+00735487 test al, 1
+00735489 jne 0x73566d
+0073548F shr ecx, 0xb
+00735492 test cl, 1
+0073557B movzx r14d, r14b
+0073557F mov eax, 1
+00735584 comiss xmm0, dword ptr [rip + 0x16ab90d]
+0073558B cmova r14d, eax
+0073558F movaps xmm1, xmm6
+00735592 mov rcx, rdi
+00735595 call 0x7512a0
+0073559A cmp qword ptr [rdi + 0xe0], 0
+007355A2 je 0x7355de
+007355A4 movss xmm0, dword ptr [rdi + 0x1c0]
+007355AC comiss xmm0, xmm7
+007355AF jbe 0x7355de
+007355B1 mulss xmm0, dword ptr [rdi + 0x1e0]
+007355B9 addss xmm0, dword ptr [rdi + 0x1e4]
+007355C1 mov rax, qword ptr [rdi + 0x1f8]
+007355C8 mov rcx, qword ptr [rax + 0x10]
+007355CC test rcx, rcx
+007355CF je 0x7355de
+007355D1 mulss xmm0, dword ptr [rip + 0xe0b073]
+00735606 je 0x735610
+00735608 mov rcx, rsi
+0073560B call 0xc61b60
+00735610 movaps xmm1, xmm6
+00735613 mov rcx, rdi
+00735616 call 0x753d40
+0073561B movaps xmm1, xmm6
+0073561E mov rcx, rdi
+00735621 call 0x7369b0
+00735626 movss xmm0, dword ptr [rdi + 0x1c0]
+0073562E comiss xmm0, dword ptr [rdi + 0x190]
+00735635 jbe 0x73564c
+00735637 test rsi, rsi
+0073563A je 0x735643
+0073563C or dword ptr [rsi + 0xf4], 1
+00735643 mov rcx, rdi
+00735646 call 0x74bc00
+0073564B nop 
+0073564C test rbx, rbx
+0073564F je 0x73566d
+FUNCTION 007356DA..00735723
+007356DA movaps xmmword ptr [rsp + 0x20], xmm6
+007356DF je 0x735723
+007356E1 movss xmm6, dword ptr [rcx + 0x190]
+007356E9 call 0x74dc20
+007356EE mulss xmm0, dword ptr [rip + 0xf42e9a]
+007356F6 xorps xmm1, xmm1
+007356F9 comiss xmm1, dword ptr [rbx + 0x19c]
+00735700 andps xmm0, xmmword ptr [rip + 0xdfa359]
+00735707 jae 0x735723
+00735709 subss xmm6, xmm0
+0073570D comiss xmm6, dword ptr [rbx + 0x1c0]
+00735714 jb 0x735723
+00735716 xor al, al
+00735718 movaps xmm6, xmmword ptr [rsp + 0x20]
+0073571D add rsp, 0x30
+00735721 pop rbx
+00735722 ret 
+FUNCTION 00739080..007390E4
+00739094 mov rdi, rcx
+00739097 jae 0x739127
+0073909D movss xmm1, dword ptr [rcx + 0xb4]
+007390A5 mov rcx, qword ptr [rcx + 0x40]
+007390A9 call 0x3bf730
+007390AE mov rax, qword ptr [rdi + 0x110]
+007390B5 movss dword ptr [rdi + 0x134], xmm0
+007390BD test rax, rax
+007390C0 je 0x73911f
+007390C2 mov eax, dword ptr [rax + 0x190]
+007390C8 add eax, -6
+007390CB cmp eax, 0x11
+007390CE ja 0x73911f
+007390D0 mov rcx, rdi
+007390D3 call 0x739140
+007390D8 test rax, rax
+007390DB je 0x73911f
+007390DD mov rcx, qword ptr [rdi + 0x110]
+FUNCTION 007390E4..0073911F
+007390E4 mov qword ptr [rsp + 0x30], rbx
+007390E9 lea rbx, [rax + 0xb0]
+007390F0 mov rax, qword ptr [rbx]
+007390F3 mov edx, dword ptr [rcx + 0x190]
+007390F9 mov rcx, rbx
+007390FC call qword ptr [rax + 8]
+007390FF movaps xmm1, xmm0
+00739102 mov rcx, rbx
+00739105 call 0x3bde70
+0073910A mulss xmm0, dword ptr [rdi + 0x134]
+00739112 mov rbx, qword ptr [rsp + 0x30]
+00739117 movss dword ptr [rdi + 0x134], xmm0
+FUNCTION 0073DD40..0073E32D
+0073DF72 movss dword ptr [rsp + 0x38], xmm0
+0073DF78 movss dword ptr [rsp + 0x30], xmm1
+0073DF7E movss dword ptr [rsp + 0x28], xmm2
+0073DF84 movss dword ptr [rsp + 0x20], xmm4
+0073DF8A movss xmm3, dword ptr [r15 + 0x50]
+0073DF90 lea r8, [rsp + 0x40]
+0073DF95 mov edx, 3
+0073DF9A lea rcx, [rbp + 0x80]
+0073DFA1 call 0x74e100
+0073DFA6 movss xmm12, dword ptr [r15 + 0x190]
+0073DFAF movaps xmm0, xmm12
+0073DFB3 subss xmm0, dword ptr [r15 + 0x1c0]
+0073DFBC movss xmm1, dword ptr [rsp + 0x58]
+0073DFC2 mulss xmm1, xmm0
+0073DFC6 movss xmm2, dword ptr [rsp + 0x54]
+0073DFCC mulss xmm2, xmm0
+0073DFD0 movss xmm4, dword ptr [rsp + 0x50]
+0073DFD6 mulss xmm4, xmm0
+0073DFDA movss xmm5, dword ptr [rsp + 0x48]
+0073DFE0 movaps xmm3, xmm5
+0073DFE3 addss xmm3, xmm1
+FUNCTION 00742977..00742A0C
+00742977 mov qword ptr [rsp + 0x70], r14
+0074297C test rax, rax
+0074297F je 0x742988
+00742981 movss xmm2, dword ptr [rax + 0x18]
+00742986 jmp 0x742990
+00742988 movss xmm2, dword ptr [rip + 0xde0948]
+00742990 mov dword ptr [rbx + 0x88], 0xffffffff
+0074299A cmp rcx, qword ptr [rip + 0x27bcec7]
+007429A1 je 0x7429af
+007429A3 mov eax, dword ptr [rcx + 0x190]
+007429A9 mov dword ptr [rbx + 0x88], eax
+007429AF cmp qword ptr [rbx + 0x48], 0
+007429B4 je 0x7429d9
+007429B6 mov eax, dword ptr [rbx + 0x80]
+007429BC shr eax, 0xd
+007429BF test al, 1
+007429C1 je 0x7429d9
+007429C3 movzx eax, byte ptr [rcx + 0x19d]
+007429CA mov r14b, 1
+FUNCTION 00742C00..00742D68
+00742CC1 call 0x32ece0
+00742CC6 mov r8, qword ptr [rbx + 0x30]
+00742CCA mov eax, dword ptr [r14]
+00742CCD mov dword ptr [rbx + 0x54], eax
+00742CD0 mov dword ptr [rbx + 0x88], 0xffffffff
+00742CDA test r8, r8
+00742CDD je 0x742cf5
+00742CDF cmp r8, qword ptr [rip + 0x27bcb82]
+00742CE6 je 0x742cf5
+00742CE8 mov eax, dword ptr [r8 + 0x190]
+00742CEF mov dword ptr [rbx + 0x88], eax
+00742CF5 xorps xmm3, xmm3
+00742CF8 mov rdx, rbp
+00742CFB mov rcx, rsi
+00742CFE call 0x7431d0
+00742D03 mov rcx, rbx
+00742D06 movss dword ptr [rbx + 0x68], xmm0
+00742D0B call 0x7442f0
+00742D10 mov eax, dword ptr [rdi + 0x1cc]
+FUNCTION 00744B40..00744BF8
+00744BB4 lea rdx, [rax + 0x1f8]
+00744BBB mov rcx, rbx
+00744BBE call qword ptr [r8 + 0x150]
+00744BC5 nop 
+00744BC6 test rax, rax
+00744BC9 je 0x744bdd
+00744BCB mov rcx, qword ptr [rax + 0x30]
+00744BCF mov r8, qword ptr [rcx]
+00744BD2 mov rdx, rax
+00744BD5 call qword ptr [r8 + 0x1c0]
+00744BDC nop 
+00744BDD mov rcx, rdi
+00744BE0 call 0x283bd0
+00744BE5 nop 
+00744BE6 mov rcx, rdi
+00744BE9 mov rbx, qword ptr [rsp + 0x40]
+00744BEE add rsp, 0x30
+00744BF2 pop rdi
+00744BF3 jmp 0x74ad10
+FUNCTION 00744C10..00744DC2
+00744D78 mov r8b, 1
+00744D7B xor edx, edx
+00744D7D mov rcx, rdi
+00744D80 call 0x752ed0
+00744D85 mov rax, qword ptr [rbx]
+00744D88 lea rdx, [rsp + 0x50]
+00744D8D mov rcx, rbx
+00744D90 mov qword ptr [rsp + 0x50], 0
+00744D99 call qword ptr [rax + 0x180]
+00744D9F movss xmm0, dword ptr [rdi + 0x190]
+00744DA7 comiss xmm0, dword ptr [rdi + 0x1c0]
+00744DAE jae 0x744db7
+00744DB0 or dword ptr [rbx + 0xf4], 1
+00744DB7 mov rbx, qword ptr [rsp + 0x58]
+00744DBC add rsp, 0x40
+00744DC0 pop rdi
+00744DC1 ret 
+FUNCTION 00744DD0..007454E7
+00744E4B or r14d, 0xffffffff
+00744E4F cmp byte ptr [rip + 0x16cae2a], 0
+00744E56 je 0x744eaf
+00744E58 mov rdx, qword ptr [rdi]
+00744E5B mov rcx, rdi
+00744E5E call qword ptr [rdx + 0x610]
+00744E64 test al, al
+00744E66 jne 0x744eaf
+00744E68 mov rcx, qword ptr [rip + 0x2a8c331]
+00744E6F mov rcx, qword ptr [rcx + 0x1c0]
+00744E76 test rcx, rcx
+00744E79 je 0x744eaf
+00744E7B mov qword ptr [rbp + 0x7f], rbx
+00744E7F test rbx, rbx
+00744E82 je 0x744e88
+00744E84 lock inc dword ptr [rbx + 8]
+00744E88 lea rdx, [rbp + 0x7f]
+00744E8C call 0x12ebc20
+00744E91 nop 
+00744E96 test rcx, rcx
+00744E99 je 0x744eaf
+00744E9B mov eax, r14d
+00744E9E lock xadd dword ptr [rcx + 8], eax
+00744EA3 cmp eax, 1
+00744EA6 jne 0x744eaf
+00744EA8 mov rax, qword ptr [rcx]
+00744EAB call qword ptr [rax + 8]
+00744EAE nop 
+00744EAF movss xmm0, dword ptr [rdi + 0x1c0]
+00744EB7 comiss xmm0, dword ptr [rdi + 0x190]
+00744EBE jbe 0x744ee1
+00744EC0 cmp qword ptr [rdi + 0xa0], 0
+00744EC8 jne 0x744ed4
+00744ECA cmp qword ptr [rdi + 0x98], 0
+00744ED2 je 0x744eed
+00744ED4 mov eax, dword ptr [rdi + 0x1cc]
+00744EDA shr eax, 0x16
+00744EDD test al, 1
+00744EDF jne 0x744eed
+007453A8 cmp qword ptr [rdi + 0xa0], 0
+007453B0 jne 0x7453bc
+007453B2 cmp qword ptr [rdi + 0x98], 0
+007453BA je 0x7453eb
+007453BC mov rdx, qword ptr [rdi + 0x98]
+007453C3 cmp byte ptr [rdx + 0x48], 0
+007453C7 jne 0x7453eb
+007453C9 test byte ptr [rdi + 0x1cc], 1
+007453D0 je 0x7453e3
+007453D2 movss xmm0, dword ptr [rdi + 0x1c0]
+007453DA comiss xmm0, dword ptr [rdi + 0x190]
+007453E1 jbe 0x7453eb
+007453E3 mov rcx, rdi
+007453E6 call 0x296910
+007453EB test r13b, r13b
+007453EE sete r8b
+007453F2 xor r9d, r9d
+007453F5 movzx edx, r12b
+007453F9 mov rcx, rdi
+007453FC call 0x752ed0
+00745436 dec r14d
+00745439 test r14d, 0x3ff
+00745440 jne 0x745449
+00745442 mov rax, qword ptr [rcx]
+00745445 call qword ptr [rax + 8]
+00745448 nop 
+00745449 movaps xmm1, xmm13
+0074544D mov rcx, rdi
+00745450 call 0x753d40
+00745455 movss xmm0, dword ptr [rdi + 0x190]
+0074545D comiss xmm0, dword ptr [rdi + 0x1c0]
+00745464 jae 0x7454b3
+00745466 cmp qword ptr [rdi + 0xa0], 0
+0074546E jne 0x74547a
+00745470 cmp qword ptr [rdi + 0x98], 0
+00745478 je 0x745487
+0074547A mov eax, dword ptr [rdi + 0x1cc]
+00745480 shr eax, 0x16
+00745483 test al, 1
+00745485 je 0x7454b3
+FUNCTION 007454F0..0074562B
+00745509 je 0x745566
+0074550B mov eax, dword ptr [rcx + 0x1cc]
+00745511 shr eax, 0x16
+00745514 test al, 1
+00745516 jne 0x745566
+00745518 cmp qword ptr [rcx + 0xa0], 0
+00745520 jne 0x74552c
+00745522 cmp qword ptr [rcx + 0x98], 0
+0074552A je 0x745566
+0074552C movss xmm6, dword ptr [rcx + 0x190]
+00745534 call 0x74dc20
+00745539 mulss xmm0, dword ptr [rip + 0xf3304f]
+00745541 xorps xmm1, xmm1
+00745544 comiss xmm1, dword ptr [rbx + 0x19c]
+0074554B andps xmm0, xmmword ptr [rip + 0xdea50e]
+00745552 jae 0x745566
+00745554 subss xmm6, xmm0
+00745558 comiss xmm6, dword ptr [rbx + 0x1c0]
+0074555F jb 0x745566
+00745561 mov dil, 1
+00745564 jmp 0x745579
+00745566 mov rcx, rbx
+00745569 call 0x74c710
+0074556E movzx edi, al
+00745571 test al, al
+00745573 je 0x745617
+00745579 mov rcx, qword ptr [rip + 0x27806e0]
+FUNCTION 00745AE0..00746D53
+00745AE4 push rbx
+00745AE5 push rsi
+00745AE6 push rdi
+00745AE7 push r12
+00745AE9 push r13
+00745AEB push r14
+00745AED push r15
+00745AEF lea rbp, [rax - 0xc98]
+00745AF6 sub rsp, 0xd58
+00745AFD mov qword ptr [rbp + 0x190], 0xfffffffffffffffe
+00745B08 movaps xmmword ptr [rax - 0x58], xmm6
+00745B0C movaps xmmword ptr [rax - 0x68], xmm7
+00745B10 movaps xmmword ptr [rax - 0x78], xmm8
+00745B15 movaps xmmword ptr [rax - 0x88], xmm9
+00745B1D movaps xmmword ptr [rax - 0x98], xmm10
+00745B25 movaps xmmword ptr [rax - 0xa8], xmm11
+00745B2D movaps xmmword ptr [rax - 0xb8], xmm12
+00745B35 movaps xmmword ptr [rax - 0xc8], xmm13
+00745B3D movaps xmmword ptr [rax - 0xd8], xmm14
+0074617B lea rcx, [rbp + 0x1a0]
+00746182 call 0x185e80
+00746187 movups xmm0, xmmword ptr [rax]
+0074618A movups xmm2, xmm0
+0074618D movups xmmword ptr [rbp + 0x1a0], xmm0
+00746194 movups xmm1, xmmword ptr [rax + 0x10]
+00746198 movups xmm0, xmm1
+0074619B movups xmmword ptr [rbp + 0x1b0], xmm1
+007461A2 mov eax, dword ptr [rax + 0x20]
+007461A5 mov dword ptr [rbp + 0x1c0], eax
+007461AB shufps xmm2, xmm2, 0x55
+007461AF movss dword ptr [rsp + 0x30], xmm2
+007461B5 movss dword ptr [rsp + 0x34], xmm0
+007461BB shufps xmm0, xmm0, 0xff
+007461BF movss dword ptr [rsp + 0x38], xmm0
+007461C5 lea rcx, [rsp + 0x30]
+007461CA call 0x1799d0
+007461CF movss xmm6, dword ptr [rsp + 0x38]
+007461D5 movaps xmm3, xmm6
+007463A7 mov rcx, qword ptr [rbp + 0xcb8]
+007463AE test rcx, rcx
+007463B1 je 0x7463bd
+007463B3 mov rax, qword ptr [rcx + 0x10]
+007463B7 mov qword ptr [rbp + 0x40], rax
+007463BB jmp 0x7463c1
+007463BD mov qword ptr [rbp + 0x40], r15
+007463C1 movaps xmm0, xmmword ptr [rdx + 0x170]
+007463C8 movaps xmm1, xmmword ptr [rdx + 0x180]
+007463CF movaps xmm2, xmmword ptr [rdx + 0x190]
+007463D6 movaps xmm3, xmmword ptr [rdx + 0x1a0]
+007463DD movaps xmmword ptr [rbp + 0x230], xmm0
+007463E4 movaps xmmword ptr [rbp + 0x240], xmm1
+007463EB movaps xmmword ptr [rbp + 0x250], xmm2
+007463F2 movaps xmmword ptr [rbp + 0x260], xmm3
+007463F9 mov rax, qword ptr [rcx + 0x10]
+007463FD movaps xmm0, xmmword ptr [rax + 0x170]
+00746404 movaps xmm1, xmmword ptr [rax + 0x180]
+0074640B movaps xmm2, xmmword ptr [rax + 0x190]
+00746412 movaps xmm3, xmmword ptr [rax + 0x1a0]
+00746419 movaps xmmword ptr [rbp + 0x1f0], xmm0
+00746420 movaps xmmword ptr [rbp + 0x200], xmm1
+00746427 movaps xmmword ptr [rbp + 0x210], xmm2
+0074642E movaps xmmword ptr [rbp + 0x220], xmm3
+00746435 lea rcx, [rbp + 0x230]
+0074643C call 0x9c81e0
+00746441 lea rcx, [rbp + 0x1f0]
+00746448 call 0x9c81e0
+0074685C movzx ecx, ax
+0074685F mov edx, ecx
+00746861 mov eax, 0xa
+00746866 test ecx, ecx
+00746868 cmove edx, eax
+0074686B mov dword ptr [r8 + 0x4c], edx
+0074686F mov eax, ebx
+00746871 shl edx, 0x10
+00746874 or eax, edx
+00746876 movss xmm0, dword ptr [rsi + 0x190]
+0074687E subss xmm0, dword ptr [rsi + 0x1c0]
+00746886 movss xmm3, dword ptr [rsp + 0x48]
+0074688C mulss xmm3, xmm0
+00746890 movss xmm2, dword ptr [rsp + 0x44]
+00746896 mulss xmm2, xmm0
+0074689A movss xmm1, dword ptr [rsp + 0x40]
+007468A0 mulss xmm1, xmm0
+007468A4 mov dword ptr [rbp + 0x294], eax
+007468AA mulss xmm6, xmm13
+007468AF movss dword ptr [rbp + 0x10], xmm6
+FUNCTION 00746D60..00747516
+00747093 mov ebx, dword ptr [rax + 0x2c]
+00747096 bts ebx, 0xe
+0074709A mov rcx, r15
+0074709D call 0x5d2190
+007470A2 test rax, rax
+007470A5 je 0x7470d3
+007470A7 mov rcx, r15
+007470AA call 0x5d2190
+007470AF mov r8, qword ptr [rax]
+007470B2 lea rdx, [rbp + 0x190]
+007470B9 mov rcx, rax
+007470BC call qword ptr [r8 + 0x40]
+007470C0 mov ecx, dword ptr [rbp + 0x190]
+007470C6 and ecx, 0xffff0000
+007470CC movzx eax, bx
+007470CF mov ebx, ecx
+007470D1 or ebx, eax
+007470D3 mov rcx, r13
+007470D6 call 0xda38f0
+007470DB test rax, rax
+007470DE je 0x7470e3
+007470E0 mov dword ptr [rax + 0x2c], ebx
+FUNCTION 00747E80..00747F90
+00747EA0 cmp qword ptr [rax + 0x30], 0
+00747EA5 je 0x747ed2
+00747EA7 call 0x63f810
+00747EAC nop 
+00747EAD mov rdx, qword ptr [rbx + 0x10]
+00747EB1 test al, al
+00747EB3 jne 0x747ec5
+00747EB5 mov rcx, qword ptr [rdx + 0x30]
+00747EB9 mov rax, qword ptr [rcx]
+00747EBC call qword ptr [rax + 0x1c0]
+00747EC2 nop 
+00747EC3 jmp 0x747ed2
+00747EC5 mov rcx, qword ptr [rip + 0x27f0aac]
+00747ECC call 0x5c2740
+00747ED1 nop 
+00747ED2 mov rcx, qword ptr [rbx + 0x10]
+00747ED6 or edi, 0xffffffff
+00747ED9 test rcx, rcx
+00747EDC je 0x747ef9
+FUNCTION 007490C0..007491D5
+0074912C call 0x1d1ca0
+00749131 movzx ecx, word ptr [rsi + 0x44]
+00749135 cmp cx, ax
+00749138 je 0x74916a
+0074913A mov ebp, dword ptr [rbx + 0x14]
+0074913D movsx edi, ax
+00749140 movsx esi, cx
+00749143 mov rax, qword ptr [rbx]
+00749146 mov rcx, rbx
+00749149 call qword ptr [rax + 0x190]
+0074914F mov rdx, rax
+00749152 mov dword ptr [rsp + 0x20], edi
+00749156 mov r9d, esi
+00749159 mov r8d, ebp
+0074915C lea rcx, [rip + 0xf33f65]
+00749163 call 0x579000
+00749168 jmp 0x74919f
+0074916A movzx eax, word ptr [rsi + 0x46]
+0074916E cmp ax, -1
+FUNCTION 00749CC0..00749D17
+00749CC0 push rbx
+00749CC2 sub rsp, 0x30
+00749CC6 cmp byte ptr [rip + 0x16c5fb3], 0
+00749CCD mov rbx, rcx
+00749CD0 je 0x749cea
+00749CD2 mov rax, qword ptr [rip + 0x2a874c7]
+00749CD9 mov rcx, qword ptr [rax + 0x1c0]
+00749CE0 test rcx, rcx
+00749CE3 je 0x749cea
+00749CE5 call 0x7561b0
+00749CEA movss xmm0, dword ptr [rip + 0x2821c56]
+00749CF2 lea rdx, [rsp + 0x20]
+00749CF7 xor eax, eax
+00749CF9 mov rcx, rbx
+00749CFC mov qword ptr [rsp + 0x20], rax
+00749D01 movss dword ptr [rsp + 0x20], xmm0
+FUNCTION 0074A750..0074A93D
+0074A898 mov qword ptr [rbx + 0x180], rax
+0074A89F mov dword ptr [rbx + 0x188], 0x3f800000
+0074A8A9 mov qword ptr [rbx + 0x18c], 0x3f800000
+0074A8B4 mov qword ptr [rbx + 0x194], rax
+0074A8BB mov dword ptr [rbx + 0x19c], 0x3f800000
+0074A8C5 mov qword ptr [rbx + 0x1a0], 0x7f7fffff
+0074A8D0 mov qword ptr [rbx + 0x1a8], rax
+0074A8D7 mov qword ptr [rbx + 0x1b0], rax
+0074A8DE mov qword ptr [rbx + 0x1b8], rax
+0074A8E5 mov qword ptr [rbx + 0x1c0], rax
+0074A8EC mov qword ptr [rbx + 0x1c8], 0x3f800000
+0074A8F7 mov word ptr [rbx + 0x1d0], ax
+0074A8FE lea rcx, [rbx + 0xa8]
+0074A905 call 0xc6aed0
+0074A90A test byte ptr [rbx + 0x1ce], 1
+0074A911 jne 0x74a934
+0074A913 mov rdx, rbx
+0074A916 mov rcx, qword ptr [rip + 0x177924b]
+0074A91D call 0x749a90
+FUNCTION 0074A950..0074AD05
+0074AAA8 mov qword ptr [rbx + 0x178], rbp
+0074AAAF mov qword ptr [rbx + 0x180], rbp
+0074AAB6 mov dword ptr [rbx + 0x188], 0x3f800000
+0074AAC0 mov dword ptr [rbx + 0x18c], 0x3f800000
+0074AACA mov qword ptr [rbx + 0x194], rbp
+0074AAD1 mov dword ptr [rbx + 0x19c], 0x3f800000
+0074AADB mov qword ptr [rbx + 0x1a0], 0x7f7fffff
+0074AAE6 mov qword ptr [rbx + 0x1b0], rbp
+0074AAED mov qword ptr [rbx + 0x1b8], rbp
+0074AAF4 mov qword ptr [rbx + 0x1c0], rbp
+0074AAFB mov eax, dword ptr [rsi + 0x98]
+0074AB01 mov dword ptr [rbx + 0x1c8], eax
+0074AB07 mov dword ptr [rbx + 0x1cc], ebp
+0074AB0D mov word ptr [rbx + 0x1d0], bp
+0074AB14 mov rax, qword ptr [rsi + 0x28]
+0074AB18 mov edi, ebp
+0074AB1A test rax, rax
+0074AB1D je 0x74ab27
+0074AB1F cmp byte ptr [rax + 0x1a], 0x3e
+0074AB3B call 0x296800
+0074AB40 movss xmm1, dword ptr [rsi + 0x4c]
+0074AB45 mov rcx, rbx
+0074AB48 call 0x296680
+0074AB4D xorps xmm1, xmm1
+0074AB50 mov rcx, rbx
+0074AB53 call 0x296740
+0074AB58 mov rax, qword ptr [rsi + 0x20]
+0074AB5C movss xmm0, dword ptr [rax + 0x8c]
+0074AB64 movss dword ptr [rbx + 0x190], xmm0
+0074AB6C mov rcx, qword ptr [rbx + 0x158]
+0074AB73 test rcx, rcx
+0074AB76 je 0x74ab84
+0074AB78 call 0x100df0
+0074AB7D mov qword ptr [rbx + 0x168], rax
+0074AB84 mov rdx, qword ptr [rsi + 0x28]
+0074AB88 test rdx, rdx
+0074AB8B je 0x74ab9e
+0074AB8D test dword ptr [rdx + 0x28], 0x3ff
+FUNCTION 0074B170..0074B9A4
+0074B290 test al, al
+0074B292 je 0x74b2dc
+0074B294 test rbx, rbx
+0074B297 je 0x74b2dc
+0074B299 mov dword ptr [rbx + 0x194], r13d
+0074B2A0 mov rcx, rbx
+0074B2A3 call 0x62d720
+0074B2A8 mov rax, qword ptr [rbx + 0x40]
+0074B2AC movss xmm0, dword ptr [rax + 0x8c]
+0074B2B4 movss dword ptr [rbx + 0x190], xmm0
+0074B2BC mov rax, qword ptr [rbx]
+0074B2BF mov rcx, rbx
+0074B2C2 call qword ptr [rax + 0x5b8]
+0074B2C8 mov rax, qword ptr [rbx]
+0074B2CB mov rcx, rbx
+0074B2CE call qword ptr [rax + 0x548]
+0074B2D4 xor r15b, r15b
+0074B2D7 jmp 0x74b590
+0074B2DC mov ecx, 0x240
+FUNCTION 0074CE00..0074D238
+0074CE3D mov r8d, r9d
+0074CE40 mov rcx, rdi
+0074CE43 call 0x599db0
+0074CE48 lea rdx, [rsi + 0x188]
+0074CE4F mov dword ptr [rsp + 0x20], r15d
+0074CE54 mov r9d, 4
+0074CE5A mov r8d, r9d
+0074CE5D mov rcx, rdi
+0074CE60 call 0x599db0
+0074CE65 lea rdx, [rsi + 0x190]
+0074CE6C mov dword ptr [rsp + 0x20], r15d
+0074CE71 mov r9d, 4
+0074CE77 mov r8d, r9d
+0074CE7A mov rcx, rdi
+0074CE7D call 0x599db0
+0074CE82 lea rdx, [rsi + 0x18c]
+0074CE89 mov dword ptr [rsp + 0x20], r15d
+0074CE8E mov r9d, 4
+0074CE94 mov r8d, r9d
+0074D002 mov rax, qword ptr [rcx]
+0074D005 call qword ptr [rax + 8]
+0074D008 nop 
+0074D009 lea rdx, [rsi + 0xf0]
+0074D010 mov dword ptr [rsp + 0x20], r15d
+0074D015 mov r9d, 4
+0074D01B lea r8d, [r9 + 8]
+0074D01F mov rcx, rdi
+0074D022 call 0x599db0
+0074D027 lea rdx, [rsi + 0x1c0]
+0074D02E mov dword ptr [rsp + 0x20], r15d
+0074D033 mov r9d, 4
+0074D039 mov r8d, r9d
+0074D03C mov rcx, rdi
+0074D03F call 0x599db0
+0074D044 lea rdx, [rsi + 0x1c4]
+0074D04B mov dword ptr [rsp + 0x20], r15d
+0074D050 mov r9d, 4
+0074D056 mov r8d, r9d
+FUNCTION 0074D240..0074D85E
+0074D297 mov r9d, 4
+0074D29D mov r8d, r9d
+0074D2A0 mov rcx, r15
+0074D2A3 call 0x597d50
+0074D2A8 lea rdx, [r14 + 0x188]
+0074D2AF mov r9d, 4
+0074D2B5 mov r8d, r9d
+0074D2B8 mov rcx, r15
+0074D2BB call 0x597d50
+0074D2C0 lea rdx, [r14 + 0x190]
+0074D2C7 mov r9d, 4
+0074D2CD mov r8d, r9d
+0074D2D0 mov rcx, r15
+0074D2D3 call 0x597d50
+0074D2D8 lea rdx, [r14 + 0x18c]
+0074D2DF mov r9d, 4
+0074D2E5 mov r8d, r9d
+0074D2E8 mov rcx, r15
+0074D2EB call 0x597d50
+0074D3E8 call 0x12e070
+0074D3ED lea rdx, [r14 + 0x124]
+0074D3F4 mov rcx, r15
+0074D3F7 call 0x12e070
+0074D3FC lea rdx, [r14 + 0xf0]
+0074D403 lea r9d, [rsi + 4]
+0074D407 lea r8d, [rsi + 0xc]
+0074D40B mov rcx, r15
+0074D40E call 0x597d50
+0074D413 lea rdx, [r14 + 0x1c0]
+0074D41A mov r9d, 4
+0074D420 mov r8d, r9d
+0074D423 mov rcx, r15
+0074D426 call 0x597d50
+0074D42B lea rdx, [r14 + 0x1c4]
+0074D432 mov r9d, 4
+0074D438 mov r8d, r9d
+0074D43B mov rcx, r15
+0074D43E call 0x597d50
+FUNCTION 0074D970..0074DBA6
+0074D9BA call 0x2877b0
+0074D9BF mov rcx, rbx
+0074D9C2 call 0x62d720
+0074D9C7 xor r14d, r14d
+0074D9CA mov dword ptr [rbx + 0x1cc], r14d
+0074D9D1 mov dword ptr [rbx + 0x188], 0x3f800000
+0074D9DB mov qword ptr [rbx + 0x18c], 0x3f800000
+0074D9E6 mov qword ptr [rbx + 0x194], r14
+0074D9ED mov dword ptr [rbx + 0x19c], 0x3f800000
+0074D9F7 mov dword ptr [rbx + 0x1c0], r14d
+0074D9FE movss xmm0, dword ptr [rip + 0x28c496a]
+0074DA06 movss dword ptr [rbx + 0xfc], xmm0
+0074DA0E movss xmm1, dword ptr [rip + 0x28c495e]
+0074DA16 movss dword ptr [rbx + 0x100], xmm1
+0074DA1E movss xmm0, dword ptr [rip + 0x28c4952]
+0074DA26 movss dword ptr [rbx + 0x104], xmm0
+0074DA2E mov eax, dword ptr [rbx + 0xfc]
+0074DA34 mov dword ptr [rbx + 0xf0], eax
+0074DA3A mov eax, dword ptr [rbx + 0x100]
+FUNCTION 0074ED10..0074F63B
+0074EF0F shl ebx, 0x10
+0074EF12 or ebx, edi
+0074EF14 mov rax, qword ptr [r14 + 0x110]
+0074EF1B test rax, rax
+0074EF1E je 0x74ef2f
+0074EF20 cmp qword ptr [rax + 0x10], 0
+0074EF25 je 0x74ef2f
+0074EF27 mov rax, qword ptr [rax + 0x10]
+0074EF2B mov qword ptr [rbp + 0x40], rax
+0074EF2F movss xmm0, dword ptr [r14 + 0x190]
+0074EF38 subss xmm0, dword ptr [r14 + 0x1c0]
+0074EF41 mulss xmm6, xmm0
+0074EF45 mulss xmm7, xmm0
+0074EF49 mulss xmm8, xmm0
+0074EF4E lea rdx, [rsp + 0x48]
+0074EF53 mov rcx, r12
+0074EF56 call 0xda4cd0
+0074EF5B mov rax, qword ptr [r12]
+0074EF5F mov rcx, r12
+0074EF62 call qword ptr [rax + 0x138]
+FUNCTION 0074F650..0074FCE4
+0074F928 mulss xmm2, xmm6
+0074F92C movaps xmm0, xmm5
+0074F92F mulss xmm0, xmm5
+0074F933 addss xmm2, xmm0
+0074F937 movaps xmm1, xmm4
+0074F93A mulss xmm1, xmm4
+0074F93E addss xmm2, xmm1
+0074F942 xorps xmm0, xmm0
+0074F945 sqrtss xmm0, xmm2
+0074F949 movss dword ptr [rbx + 0x190], xmm0
+0074F951 lea rcx, [rbx + 0xf0]
+0074F958 movss dword ptr [rcx], xmm6
+0074F95C movss dword ptr [rcx + 4], xmm5
+0074F961 movss dword ptr [rcx + 8], xmm4
+0074F966 call 0x1799d0
+0074F96B or r14d, 0xffffffff
+0074F96F mov ecx, r13d
+0074F972 lea rax, [rbp - 0x20]
+0074F976 mov edx, dword ptr [rax]
+FUNCTION 00751430..007516D2
+0075155D movss xmm1, dword ptr [rsi + 4]
+00751562 subss xmm1, dword ptr [r14 + 4]
+00751568 movss xmm0, dword ptr [rsi]
+0075156C subss xmm0, dword ptr [r14]
+00751571 lea rcx, [rdi + 0xf0]
+00751578 movss dword ptr [rcx], xmm0
+0075157C movss dword ptr [rcx + 4], xmm1
+00751581 movss dword ptr [rcx + 8], xmm2
+00751586 call 0x496d90
+0075158B addss xmm0, dword ptr [rdi + 0x1c0]
+00751593 movss dword ptr [rdi + 0x1c0], xmm0
+0075159B cmp dword ptr [rbp - 0x28], r15d
+0075159F setg al
+007515A2 test al, al
+007515A4 je 0x7515c7
+007515A6 lea rcx, [rbp - 0x40]
+007515AA call 0xdede80
+007515AF mov rax, qword ptr [rdi]
+007515B2 lea rdx, [rbp - 0x40]
+007515B6 mov rcx, rdi
+FUNCTION 00752E80..00752ECA
+00752E8B add rcx, 0xf0
+00752E92 mov dword ptr [rcx], eax
+00752E94 mov eax, dword ptr [rdx + 4]
+00752E97 mov dword ptr [rcx + 4], eax
+00752E9A mov eax, dword ptr [rdx + 8]
+00752E9D mov dword ptr [rcx + 8], eax
+00752EA0 test r8b, r8b
+00752EA3 je 0x752ec0
+00752EA5 call 0x496d90
+00752EAA addss xmm0, dword ptr [rbx + 0x1c0]
+00752EB2 movss dword ptr [rbx + 0x1c0], xmm0
+00752EBA add rsp, 0x20
+00752EBE pop rbx
+00752EBF ret 
+00752EC0 add rsp, 0x20
+00752EC4 pop rbx
+00752EC5 jmp 0x1799d0
+FUNCTION 007531C0..007539D8
+0075397B and r9b, 1
+0075397F movss xmm0, dword ptr [rdi + 0x188]
+00753987 movss dword ptr [rsp + 0x20], xmm0
+0075398D mov r8, qword ptr [rdi + 0x168]
+00753994 mov rdx, qword ptr [rdi + 0x158]
+0075399B lea rcx, [rbp - 0x20]
+0075399F call 0x73fe00
+007539A4 lea rcx, [rbp - 0x20]
+007539A8 call 0x740810
+007539AD lea r11, [rsp + 0x1c0]
+007539B5 mov rbx, qword ptr [r11 + 0x38]
+007539B9 mov rsi, qword ptr [r11 + 0x40]
+007539BD mov rdi, qword ptr [r11 + 0x48]
+007539C1 movaps xmm6, xmmword ptr [r11 - 0x10]
+007539C6 movaps xmm7, xmmword ptr [r11 - 0x20]
+007539CB mov rsp, r11
+007539CE pop r15
+007539D0 pop r14
+007539D2 pop r13
+FUNCTION 00755BF5..00755C11
+00755BF5 mov qword ptr [rsp + 0x1c0], r14
+00755BFD call 0x142780
+00755C02 mov r14, rax
+00755C05 test rax, rax
+00755C08 je 0x755eff
+00755C0E mov rcx, rax
+FUNCTION 00755EFF..00755F07
+00755EFF mov r14, qword ptr [rsp + 0x1c0]
+FUNCTION 007570F0..0075755A
+007574C1 test rdx, rdx
+007574C4 je 0x757514
+007574C6 mov rdx, qword ptr [rdx + 0x48]
+007574CA mov rcx, qword ptr [rip + 0x16b69ff]
+007574D1 call 0x12b9a10
+007574D6 mov rcx, qword ptr [rip + 0x16b69f3]
+007574DD mov rax, qword ptr [rdi + 0x70]
+007574E1 mov r8, qword ptr [rcx]
+007574E4 mov rdx, qword ptr [rax + 0x48]
+007574E8 call qword ptr [r8 + 0x1c0]
+007574EF cmp qword ptr [rdi + 0x70], 0
+007574F4 je 0x757514
+007574F6 mov rcx, qword ptr [rdi + 0x70]
+007574FA test rcx, rcx
+007574FD je 0x757514
+007574FF mov qword ptr [rdi + 0x70], rbp
+00757503 lock xadd dword ptr [rcx + 8], ebx
+00757508 cmp ebx, 1
+0075750B jne 0x757514

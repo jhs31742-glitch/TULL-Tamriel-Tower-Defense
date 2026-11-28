@@ -1,0 +1,22 @@
+[
+  {
+    "formid": "00084D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00084E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00084F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00080D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  }
+]

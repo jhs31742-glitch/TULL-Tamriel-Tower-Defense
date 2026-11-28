@@ -1,0 +1,27 @@
+{
+  "HOLO_REQUEST": 75,
+  "HOLO_EFFECT": 75,
+  "HOLO_FIRST_POSE": 0,
+  "HOLO_POSE_TIMEOUT": 72,
+  "charge": {
+    "ART_REQUEST": 130,
+    "ART_EFFECT": 130,
+    "ART_FIRST_POSE": 0,
+    "ART_TIMEOUT": 34,
+    "ART_POSE_TIMEOUT": 0
+  },
+  "flame": {
+    "ART_REQUEST": 61,
+    "ART_EFFECT": 61,
+    "ART_FIRST_POSE": 60,
+    "ART_TIMEOUT": 0,
+    "ART_POSE_TIMEOUT": 0
+  },
+  "round": {
+    "ART_REQUEST": 133,
+    "ART_EFFECT": 133,
+    "ART_FIRST_POSE": 133,
+    "ART_TIMEOUT": 0,
+    "ART_POSE_TIMEOUT": 0
+  }
+}

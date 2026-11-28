@@ -1,0 +1,26 @@
+[
+  {
+    "file": "FlameSpray.nif",
+    "root": "FireSprayFX01",
+    "shapes": 2,
+    "ddsReferences": 6
+  },
+  {
+    "file": "FrostCharge.nif",
+    "root": "FrostBoltHandFX01",
+    "shapes": 1,
+    "ddsReferences": 4
+  },
+  {
+    "file": "IceLance.nif",
+    "root": "IceProjectile02",
+    "shapes": 5,
+    "ddsReferences": 12
+  },
+  {
+    "file": "MortarOrb.nif",
+    "root": "FireballProjectile01",
+    "shapes": 4,
+    "ddsReferences": 8
+  }
+]

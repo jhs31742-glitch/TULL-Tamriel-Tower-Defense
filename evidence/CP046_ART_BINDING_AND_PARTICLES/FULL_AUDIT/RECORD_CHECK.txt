@@ -1,0 +1,19 @@
+check — derived-findings sweep
+findings= selected, and this response answers for: dangling references, missing masters and parse failures, unbound script properties. It did NOT run: broken dialogue wiring, silent lines and result scripts that will not fire (findings=["dialogue"] seeds=["XXXXXX:Plugin.esp"]), dark-face desyncs between an NPC's baked files and its winning record (findings=["facegen"]) — ask for it with the findings= spelling named beside each.
+1 plugin(s) could not be loaded for this build and are absent from the order this answer describes (Haze_Arsenal_Marksmanship.esp) — this is a load FAILURE, not a reorder; housecarl_load_order_status gives the reason for each.
+[!] archive read failure: The Modern Scrolls - Textures.bsa (loaded by The Modern Scrolls.esp): could not read the archive table — Strings section was not able to be read
+
+[errors] load-order integrity sweep
+scanned 1 plugin · 0 dangling ref(s) · 0 missing master(s) · 0 unscannable record(s) · epoch=e2-2734c3dfe76a8dad · 1 plugin(s) excluded (load failure): Haze_Arsenal_Marksmanship.esp
+
+[accounting: all 0 dangling ref(s) found by this sweep appear above. 0 of 1 plugin(s) that could not be parsed are named above. Raise max_chars= to fit more of what was found.]
+
+[scripts] VMAD script-property binding sweep
+scanned 1 plugin · 4 record(s) with scripts · 0 unbound · 0 bound-but-null · 0 unverifiable · epoch=e2-2734c3dfe76a8dad · 1 plugin(s) excluded (load failure): Haze_Arsenal_Marksmanship.esp
+note: a BSA or a loose mod folder failed to read this build — a '.pex not on disk' below may merely be unscanned, not truly absent (Q3).
+
+[accounting: all 0 record section(s) found by this sweep appear above.]
+
+boundary (errors): checks FormLink resolution, missing masters, and parse failures. Does NOT verify navmesh/terrain spatial integrity (CRC/grid), flag required-but-null fields, list unused-master cleanup, or link-check an owned item's ownership 'variable' word (a rank/global Mutagen can't type on an override); a null FormLink is a legal optional.
+
+boundary (scripts): checks Auto (CK-editable) properties across the extends chain — not code-driven full properties. An unbound object property is the silent-None footgun, but CAN be intentional (filled at runtime) — a finding is a flag to VERIFY. A script whose .pex is not on disk is reported unverifiable, never passed clean.

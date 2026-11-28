@@ -1,0 +1,7 @@
+{
+  "status": "editable 3D proposal; not weapon NIF",
+  "handle": "Skyrim - Meshes1.bsa / meshes/weapons/dwarven/dwarvenmace.nif, faces below localY24.5; original UV retained",
+  "textures": "vanilla DwarvenMace diffuse + normal from Skyrim - Textures7.bsa",
+  "head": "own crescent jaw, boolean-cut access window, continuous helical worm, carrier and contacts",
+  "old": "archive/art/WRENCH_R0_REJECTED"
+}

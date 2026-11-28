@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "changedOld": [
+    "PrismaUI/views/TTTD/images/Heavy.png",
+    "PrismaUI/views/TTTD/images/Howitzer.png",
+    "PrismaUI/views/TTTD/images/LongRange.png",
+    "PrismaUI/views/TTTD/images/Rapid.png",
+    "PrismaUI/views/TTTD/images/Wrench.png",
+    "PrismaUI/views/TTTD/panel-preview.js",
+    "PrismaUI/views/TTTD/panel.html",
+    "PrismaUI/views/TTTD/panel.js",
+    "PrismaUI/views/TTTD/wheel.html",
+    "SKSE/Plugins/TTTDNative.dll",
+    "meshes/TTTD/CP031/Flame.nif",
+    "meshes/TTTD/Weapons/TTTD_Wrench.nif",
+    "meta.ini"
+  ],
+  "added": [
+    "RELEASE_NOTES_CP041_KO.md",
+    "textures/TTTD/CP041/FG_FireHazeGradient.dds",
+    "textures/TTTD/CP041/WrenchLineGlow.dds"
+  ],
+  "ESP": "SHA-identical",
+  "charge": "SHA-identical",
+  "nonTargetNativeInstalledAndProfiles": "SHA-identical"
+}

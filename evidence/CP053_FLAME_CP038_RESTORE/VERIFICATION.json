@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "baseline": "0.6.9-cp038, 2026-11-27 18:27:03",
+  "assets": [
+    {
+      "path": "textures/TTTD/CP038/fxfireanim04loop.dds",
+      "sha256": "3117dd7127e0aa1791ecec1307206de74c453f43497fbb8b10d0860e72aa368d"
+    },
+    {
+      "path": "textures/TTTD/CP038/glowslightflash.dds",
+      "sha256": "e1eda48c34581f836002c5fd3a31e24a4ed658270bd3fb5892874bac69c879ca"
+    },
+    {
+      "path": "textures/TTTD/CP038/gradfirecloak01.dds",
+      "sha256": "b31e5fc6a6a2d9924dd32eb95c99c2e98f1bb641f053d8fa266095f1f1352c11"
+    },
+    {
+      "path": "textures/TTTD/CP038/gradflame01.dds",
+      "sha256": "dee90cb10c5dacc7f00ac7f5bc503ebbe55fd66145b98098f448601764bc829b"
+    },
+    {
+      "path": "textures/TTTD/CP038/vaportile01.dds",
+      "sha256": "66bf24f3ceff0011407b4a4e3d181a4250e48ba021b6a1d745514a3c4bb64418"
+    },
+    {
+      "path": "meshes/TTTD/CP031/Flame.nif",
+      "sha256": "10495b5ba0a0e892c774d7156c29fc98e1837dd6efd2d87be953095d98d9aa74"
+    }
+  ],
+  "reachableADDN": [
+    5,
+    5,
+    34,
+    34,
+    34
+  ],
+  "embedded97": true,
+  "independentShapes": 2,
+  "flameActivation": "exact CP038",
+  "flamePose": "CP038 operations/scales, full model visibility, same resource path",
+  "preserved": "non-flame request/charge/shot/material/shape branches; all other Native files",
+  "nativeChanges": [
+    "CMakeLists.txt",
+    "engine_art_vfx.inl",
+    "plugin.cpp",
+    "progression_panel.inl"
+  ],
+  "runtime": "NOT_LAUNCHED; restoration visible in-game pending"
+}

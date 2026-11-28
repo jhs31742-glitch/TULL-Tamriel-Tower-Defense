@@ -1,0 +1,22 @@
+{
+  "recordCount": 45,
+  "changes": [
+    {
+      "record": [
+        "MGEF",
+        16779300
+      ],
+      "field": "FULL Name",
+      "name": "TTTD 포탑 관리"
+    },
+    {
+      "record": [
+        "SPEL",
+        16779301
+      ],
+      "field": "FULL Name",
+      "name": "TTTD 포탑 관리"
+    }
+  ],
+  "nonTargetRecordBodies": "byte-identical"
+}

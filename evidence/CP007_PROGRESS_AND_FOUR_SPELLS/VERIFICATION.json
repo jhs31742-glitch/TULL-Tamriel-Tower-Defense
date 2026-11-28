@@ -1,0 +1,27 @@
+{
+  "status": "source candidate only; NOT installed",
+  "build_dev": "PASS",
+  "build_public": "PASS",
+  "ctest_dev": "PASS 1/1",
+  "ctest_public": "PASS 1/1",
+  "game_SE": "NOT_RUN",
+  "game_AE": "NOT_RUN",
+  "native_dev_sha256": "67447805ad0a3e16da65f6911338cc9edb643d75b85e5afbf601cad1277cbbc3",
+  "native_public_sha256": "904d47f7741c974da640b9e90d00a1863c64240207d2715dced516e31edf2d76",
+  "live_native_sha256": "95ac63c5b64ca2db687ad88bdda18cea7a6760efc41cf5216e576da4dfa066f5",
+  "live_plugin_sha256": "3b4a1e7e25565a65aeec18211362a42a0d0cc1922a5fb2899f1753a27e2787af",
+  "ui_browser_fixture": "PASS image claims, blueprint-to-actual, locked upgrade list, material/point sample deductions",
+  "wrench_art": "R0/R1 unapproved; 2D proposal approval required before further 3D",
+  "public_debug_token_bytes": {
+    "debug:materials": false,
+    "debug:spells": false,
+    "debug:recall": false,
+    "debug:cooldowns": false
+  },
+  "test_cases": {
+    "SDK_matrix": 4200,
+    "legacy_arc": 15,
+    "limited_lob": 19,
+    "growth": "cap50; high-water; initial1/30; capacity1/2/3; shared/type isolation; claim once; invalid ownership/ledger/NaN; buff overwrite/CD"
+  }
+}

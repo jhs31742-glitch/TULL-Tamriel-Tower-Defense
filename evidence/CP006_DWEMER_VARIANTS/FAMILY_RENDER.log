@@ -1,0 +1,139 @@
+Blender 4.5.1 LTS (hash b0a72b245dcf built 2025-07-29 06:36:07)
+Fra:1 Mem:152.08M (Peak 152.08M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Rune_0.002
+Fra:1 Mem:154.59M (Peak 154.59M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Crystal_0.002
+Fra:1 Mem:154.59M (Peak 154.59M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Copper_0.002
+Fra:1 Mem:154.88M (Peak 154.88M) | Time:00:00.06 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Iron_0.002
+Fra:1 Mem:156.13M (Peak 156.13M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Dark_0.002
+Fra:1 Mem:156.74M (Peak 156.74M) | Time:00:00.07 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Gold_0.002
+Fra:1 Mem:157.16M (Peak 157.16M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | PreviewGround
+Fra:1 Mem:157.16M (Peak 157.16M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:157.16M (Peak 157.16M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fill
+Fra:1 Mem:157.16M (Peak 157.16M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:157.16M (Peak 157.16M) | Time:00:00.10 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Bronze_0
+Fra:1 Mem:159.79M (Peak 159.79M) | Time:00:00.11 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Gold_0
+Fra:1 Mem:165.23M (Peak 166.14M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Dark_0
+Fra:1 Mem:168.20M (Peak 168.62M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Bronze_0.002
+Fra:1 Mem:169.31M (Peak 169.31M) | Time:00:00.13 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Iron_0.002
+Fra:1 Mem:169.52M (Peak 169.52M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Dark_0.002
+Fra:1 Mem:169.69M (Peak 169.69M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Bronze_0.002
+Fra:1 Mem:170.42M (Peak 170.42M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Gold_0.002
+Fra:1 Mem:170.54M (Peak 170.54M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Pale_0
+Fra:1 Mem:171.25M (Peak 171.25M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Dark_0.002
+Fra:1 Mem:171.96M (Peak 171.96M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Gold_1
+Fra:1 Mem:173.41M (Peak 173.41M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Copper_0.002
+Fra:1 Mem:173.82M (Peak 173.82M) | Time:00:00.14 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Pale_0.002
+Fra:1 Mem:174.38M (Peak 174.38M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Rune_0.002
+Fra:1 Mem:174.42M (Peak 174.42M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Iron_0.002
+Fra:1 Mem:174.83M (Peak 174.83M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Gold_0.002
+Fra:1 Mem:175.79M (Peak 175.96M) | Time:00:00.15 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Bronze_0.002
+Fra:1 Mem:177.43M (Peak 177.43M) | Time:00:00.16 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Iron_0.002
+Fra:1 Mem:177.66M (Peak 177.66M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Crystal_0.002
+Fra:1 Mem:181.33M (Peak 181.33M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Dark_2.002
+Fra:1 Mem:181.79M (Peak 181.79M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Gold_2.002
+Fra:1 Mem:184.08M (Peak 184.08M) | Time:00:00.17 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Dark_1
+Fra:1 Mem:192.75M (Peak 192.75M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Dark_1.002
+Fra:1 Mem:195.89M (Peak 195.89M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Crystal_0
+Fra:1 Mem:196.48M (Peak 196.48M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Iron_0
+Fra:1 Mem:196.72M (Peak 196.72M) | Time:00:00.30 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Bronze_0
+Fra:1 Mem:198.13M (Peak 198.13M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Gold_0
+Fra:1 Mem:199.29M (Peak 199.29M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Iron_0
+Fra:1 Mem:205.66M (Peak 205.66M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Rune_0
+Fra:1 Mem:205.70M (Peak 205.70M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Pale_0
+Fra:1 Mem:213.05M (Peak 213.81M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Copper_0
+Fra:1 Mem:212.67M (Peak 213.81M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Dark_0
+Fra:1 Mem:212.28M (Peak 213.81M) | Time:00:00.31 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Gold_0
+Fra:1 Mem:213.85M (Peak 213.86M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Gold_1.002
+Fra:1 Mem:215.37M (Peak 215.37M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Bronze_0
+Fra:1 Mem:216.17M (Peak 216.17M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Dark_0
+Fra:1 Mem:216.39M (Peak 216.39M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Iron_0
+Fra:1 Mem:216.57M (Peak 216.57M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Bronze_0
+Fra:1 Mem:216.93M (Peak 216.93M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Gold_0
+Fra:1 Mem:218.87M (Peak 219.05M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Dark_0
+Fra:1 Mem:218.97M (Peak 219.05M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Iron_0
+Fra:1 Mem:219.69M (Peak 219.69M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Copper_0
+Fra:1 Mem:219.98M (Peak 219.98M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Crystal_0
+Fra:1 Mem:219.98M (Peak 219.98M) | Time:00:00.32 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Rune_0
+Fra:1 Mem:221.47M (Peak 221.47M) | Time:00:00.33 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Bronze_0.001
+Fra:1 Mem:221.97M (Peak 221.97M) | Time:00:00.33 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Gold_0.001
+Fra:1 Mem:228.32M (Peak 228.32M) | Time:00:00.35 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Dark_0.001
+Fra:1 Mem:228.32M (Peak 228.32M) | Time:00:00.36 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Pale_0.002
+Fra:1 Mem:231.10M (Peak 231.10M) | Time:00:00.36 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Dark_0.002
+Fra:1 Mem:231.33M (Peak 231.33M) | Time:00:00.36 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Pale_0.001
+Fra:1 Mem:236.80M (Peak 236.80M) | Time:00:00.37 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Gold_1.001
+Fra:1 Mem:238.17M (Peak 239.09M) | Time:00:00.37 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Dark_1.001
+Fra:1 Mem:243.61M (Peak 244.52M) | Time:00:00.37 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Gold_2.001
+Fra:1 Mem:248.79M (Peak 248.79M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Dark_2.001
+Fra:1 Mem:249.79M (Peak 249.79M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Crystal_0.001
+Fra:1 Mem:250.29M (Peak 250.29M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Iron_0.001
+Fra:1 Mem:252.92M (Peak 252.92M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Bronze_0.001
+Fra:1 Mem:253.88M (Peak 253.88M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Gold_0.001
+Fra:1 Mem:253.97M (Peak 253.97M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Iron_0.001
+Fra:1 Mem:254.53M (Peak 254.53M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Rune_0.001
+Fra:1 Mem:254.58M (Peak 254.58M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Pale_0.001
+Fra:1 Mem:256.44M (Peak 256.55M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Copper_0.001
+Fra:1 Mem:256.35M (Peak 256.55M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Dark_0.001
+Fra:1 Mem:256.89M (Peak 256.89M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTRecoil_Crystal_0
+Fra:1 Mem:256.90M (Peak 256.90M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Gold_0.001
+Fra:1 Mem:257.17M (Peak 257.17M) | Time:00:00.38 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Bronze_0.001
+Fra:1 Mem:260.75M (Peak 260.75M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Dark_0.001
+Fra:1 Mem:261.70M (Peak 261.70M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTPitch_Iron_0.001
+Fra:1 Mem:262.86M (Peak 262.86M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Bronze_0.001
+Fra:1 Mem:262.85M (Peak 262.86M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Gold_0.001
+Fra:1 Mem:264.08M (Peak 264.83M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Dark_0.001
+Fra:1 Mem:265.32M (Peak 265.32M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Iron_0.001
+Fra:1 Mem:265.55M (Peak 265.55M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Copper_0.001
+Fra:1 Mem:265.87M (Peak 265.87M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Crystal_0.001
+Fra:1 Mem:265.88M (Peak 265.88M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTYaw_Rune_0.001
+Fra:1 Mem:266.22M (Peak 266.22M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Bronze_0.002
+Fra:1 Mem:266.33M (Peak 266.33M) | Time:00:00.39 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | HTHoverBase_Gold_0.002
+Fra:1 Mem:285.20M (Peak 285.20M) | Time:00:00.55 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:275.48M (Peak 285.20M) | Time:00:00.56 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:275.48M (Peak 285.20M) | Time:00:00.56 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:275.48M (Peak 285.20M) | Time:00:00.56 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:275.64M (Peak 285.20M) | Time:00:00.56 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:275.64M (Peak 285.20M) | Time:00:00.56 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:275.64M (Peak 285.20M) | Time:00:00.56 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:275.64M (Peak 285.20M) | Time:00:00.56 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:275.64M (Peak 285.20M) | Time:00:00.56 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:275.64M (Peak 285.20M) | Time:00:00.56 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:275.64M (Peak 285.20M) | Time:00:00.56 | Mem:0.08M, Peak:0.08M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:275.66M (Peak 285.20M) | Time:00:00.56 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:275.66M (Peak 285.20M) | Time:00:00.56 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:275.66M (Peak 285.20M) | Time:00:00.56 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:303.41M (Peak 303.41M) | Time:00:01.43 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:303.41M (Peak 303.41M) | Time:00:01.43 | Mem:0.10M, Peak:0.10M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:374.90M (Peak 374.90M) | Time:00:01.50 | Mem:0.12M, Peak:0.12M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:374.88M (Peak 374.90M) | Time:00:01.50 | Mem:71.57M, Peak:71.57M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:374.88M (Peak 374.90M) | Time:00:01.50 | Mem:71.57M, Peak:71.57M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:374.88M (Peak 374.90M) | Time:00:01.50 | Mem:86.37M, Peak:86.37M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:374.88M (Peak 374.90M) | Time:00:01.83 | Mem:104.01M, Peak:118.81M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:374.88M (Peak 374.90M) | Time:00:01.83 | Mem:104.01M, Peak:118.81M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:415.58M (Peak 415.58M) | Time:00:01.86 | Mem:104.01M, Peak:118.81M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:415.58M (Peak 415.58M) | Time:00:01.86 | Mem:144.71M, Peak:144.71M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:415.58M (Peak 415.58M) | Time:00:01.86 | Mem:144.71M, Peak:144.71M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:415.58M (Peak 415.58M) | Time:00:01.86 | Mem:144.71M, Peak:144.71M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:415.58M (Peak 415.58M) | Time:00:01.86 | Mem:144.71M, Peak:144.71M | Scene, ViewLayer | Updating Images | Loading DW_Atlas_g.png
+Fra:1 Mem:419.58M (Peak 419.58M) | Time:00:01.90 | Mem:144.71M, Peak:144.71M | Scene, ViewLayer | Updating Images | Loading DW_Atlas_d.png
+Fra:1 Mem:423.59M (Peak 423.59M) | Time:00:01.92 | Mem:148.71M, Peak:148.71M | Scene, ViewLayer | Updating Images | Loading DW_Atlas_n.png
+Fra:1 Mem:427.59M (Peak 427.59M) | Time:00:02.03 | Mem:156.71M, Peak:156.71M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:427.59M (Peak 427.59M) | Time:00:02.03 | Mem:156.71M, Peak:156.71M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:427.59M (Peak 427.59M) | Time:00:02.03 | Mem:156.80M, Peak:156.80M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:427.59M (Peak 427.59M) | Time:00:02.03 | Mem:156.80M, Peak:156.80M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:430.06M (Peak 431.92M) | Time:00:02.25 | Mem:159.26M, Peak:159.26M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:430.06M (Peak 431.92M) | Time:00:02.25 | Mem:159.26M, Peak:159.26M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:430.06M (Peak 431.92M) | Time:00:02.25 | Mem:159.18M, Peak:159.26M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:430.06M (Peak 431.92M) | Time:00:02.25 | Mem:159.27M, Peak:159.27M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:430.06M (Peak 431.92M) | Time:00:02.25 | Mem:159.27M, Peak:159.27M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:430.07M (Peak 431.92M) | Time:00:02.25 | Mem:159.27M, Peak:159.27M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:430.07M (Peak 431.92M) | Time:00:02.25 | Mem:159.27M, Peak:159.27M | Scene, ViewLayer | Sample 0/24
+Fra:1 Mem:589.65M (Peak 589.65M) | Time:00:07.34 | Remaining:01:56.94 | Mem:318.73M, Peak:318.73M | Scene, ViewLayer | Sample 1/24
+Fra:1 Mem:589.65M (Peak 589.65M) | Time:00:25.62 | Remaining:00:38.94 | Mem:318.73M, Peak:318.73M | Scene, ViewLayer | Sample 9/24
+Fra:1 Mem:589.65M (Peak 589.65M) | Time:00:44.03 | Remaining:00:17.20 | Mem:318.73M, Peak:318.73M | Scene, ViewLayer | Sample 17/24
+Fra:1 Mem:656.79M (Peak 757.51M) | Time:01:26.75 | Mem:318.73M, Peak:318.73M | Scene, ViewLayer | Sample 24/24
+Fra:1 Mem:656.79M (Peak 757.51M) | Time:01:26.75 | Mem:318.73M, Peak:318.73M | Scene, ViewLayer | Finished
+Saved: 'G:\SkyrimDev\TTTD\evidence\CP006_DWEMER_VARIANTS\PREVIEW\FAMILY_NIF.png'
+Time: 01:28.04 (Saving: 00:01.25)
+
+DWEMER_NIF_PREVIEWS_COMPLETE
+
+Blender quit

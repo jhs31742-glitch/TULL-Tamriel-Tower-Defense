@@ -1,0 +1,132 @@
+{
+  "source": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\TTTD_HoverTurret.nif",
+  "sha256": "5508c44e68f7c3d5b551dbb46619c0c4a5fa8d13cc0aefe9461f6a104f3db9e7",
+  "negative_closed_count": 24,
+  "components": [
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -1019.2781907433842
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -59.31589961253424
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -59.31585920680069
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -1019.2782848984341
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -59.315887621957145
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -59.31584721623181
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -1019.2782848984347
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -59.31588762195715
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 192,
+      "volume": -59.31584721623181
+    },
+    {
+      "shape": "HTBarrelSpin_Dark",
+      "triangles": 384,
+      "volume": -2089.6823686267276
+    },
+    {
+      "shape": "HTBarrelSpin_Steel",
+      "triangles": 192,
+      "volume": -2871.567375110305
+    },
+    {
+      "shape": "HTBarrelSpin_Steel",
+      "triangles": 192,
+      "volume": -1743.468623684418
+    },
+    {
+      "shape": "HTBarrelSpin_Steel",
+      "triangles": 192,
+      "volume": -2871.567520922263
+    },
+    {
+      "shape": "HTBarrelSpin_Steel",
+      "triangles": 192,
+      "volume": -1743.468622635812
+    },
+    {
+      "shape": "HTBarrelSpin_Steel",
+      "triangles": 192,
+      "volume": -2871.5675209222622
+    },
+    {
+      "shape": "HTBarrelSpin_Steel",
+      "triangles": 192,
+      "volume": -1743.4686226358128
+    },
+    {
+      "shape": "HTBarrelSpin_Steel",
+      "triangles": 320,
+      "volume": -1251.2822073285472
+    },
+    {
+      "shape": "HTBarrelSpin_Brass",
+      "triangles": 192,
+      "volume": -94.85427693033232
+    },
+    {
+      "shape": "HTBarrelSpin_Brass",
+      "triangles": 192,
+      "volume": -94.85426853706194
+    },
+    {
+      "shape": "HTBarrelSpin_Brass",
+      "triangles": 192,
+      "volume": -94.85426853706196
+    },
+    {
+      "shape": "HTBarrelSpin_Hot",
+      "triangles": 192,
+      "volume": -402.68276826752617
+    },
+    {
+      "shape": "HTBarrelSpin_Hot",
+      "triangles": 192,
+      "volume": -402.68277787706916
+    },
+    {
+      "shape": "HTBarrelSpin_Hot",
+      "triangles": 192,
+      "volume": -402.6827778770694
+    },
+    {
+      "shape": "HTPitch_Brass",
+      "triangles": 320,
+      "volume": -642.274371884426
+    }
+  ],
+  "uv_v_range": [
+    0.037506103515625,
+    0.46240234375
+  ],
+  "uv_contract_evidence": "Installed PyNifly nif/export_nif.py:1636 explicitly converts Blender (u,v) to NIF (u,1-v). The original custom authoring omitted this."
+}

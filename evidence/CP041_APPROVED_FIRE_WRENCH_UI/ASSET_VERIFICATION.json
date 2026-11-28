@@ -1,0 +1,141 @@
+[
+  {
+    "mode": "wrench",
+    "path": "meshes/TTTD/Weapons/TTTD_Wrench.nif",
+    "blocks": 25,
+    "changed": [
+      11,
+      12,
+      17,
+      18,
+      20,
+      21,
+      23,
+      24
+    ],
+    "types": [
+      "BSLightingShaderProperty",
+      "BSShaderTextureSet",
+      "BSLightingShaderProperty",
+      "BSShaderTextureSet",
+      "BSLightingShaderProperty",
+      "BSShaderTextureSet",
+      "BSLightingShaderProperty",
+      "BSShaderTextureSet"
+    ],
+    "discardedWriterChanges": [],
+    "otherBlocks": "byte-identical",
+    "footerAndBlockTypes": "identical",
+    "sha256": "63ce82d8911dffafe786a34d84cc328978464c850a20603294d41e3f7eef69f5"
+  },
+  {
+    "mode": "flame",
+    "path": "meshes/TTTD/CP031/Flame.nif",
+    "blocks": 116,
+    "changed": [
+      15,
+      25,
+      26,
+      45,
+      47,
+      48,
+      67,
+      69,
+      70,
+      97,
+      102,
+      104,
+      106,
+      96,
+      98,
+      99
+    ],
+    "types": [
+      "NiFloatData",
+      "NiFloatData",
+      "NiFloatInterpolator",
+      "NiFloatData",
+      "NiFloatData",
+      "NiFloatInterpolator",
+      "NiFloatData",
+      "NiFloatData",
+      "NiFloatInterpolator",
+      "NiParticleSystem",
+      "NiPSysCylinderEmitter",
+      "BSPSysSimpleColorModifier",
+      "BSPSysScaleModifier",
+      "NiPSysData",
+      "BSEffectShaderProperty",
+      "NiAlphaProperty"
+    ],
+    "discardedWriterChanges": [
+      [
+        5,
+        "NiControllerSequence"
+      ],
+      [
+        16,
+        "NiPSysEmitterLifeSpanCtlr"
+      ],
+      [
+        17,
+        "NiPSysEmitterSpeedCtlr"
+      ],
+      [
+        18,
+        "NiPSysEmitterCtlr"
+      ],
+      [
+        34,
+        "NiTextKeyExtraData"
+      ],
+      [
+        35,
+        "NiControllerSequence"
+      ],
+      [
+        56,
+        "NiTextKeyExtraData"
+      ],
+      [
+        57,
+        "NiControllerSequence"
+      ],
+      [
+        78,
+        "NiTextKeyExtraData"
+      ],
+      [
+        84,
+        "NiNode"
+      ],
+      [
+        88,
+        "BSTriShape"
+      ],
+      [
+        91,
+        "NiNode"
+      ],
+      [
+        93,
+        "NiNode"
+      ],
+      [
+        109,
+        "NiNode"
+      ],
+      [
+        111,
+        "NiNode"
+      ],
+      [
+        113,
+        "NiNode"
+      ]
+    ],
+    "otherBlocks": "byte-identical",
+    "footerAndBlockTypes": "identical",
+    "sha256": "788fe265c5c321a64aa9b302b3528cd5e820412c40fed580fa42f63220ea519f"
+  }
+]

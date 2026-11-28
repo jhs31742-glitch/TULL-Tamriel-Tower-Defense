@@ -1,0 +1,18 @@
+asset status — profile 'TuLED (SL)'  (3 paths selected)
+
+[!] 1 archive(s) could NOT be read this build — an asset present only in these may read as ABSENT below:
+  - The Modern Scrolls - Textures.bsa (loaded by The Modern Scrolls.esp): could not read the archive table — Strings section was not able to be read
+
+textures\TTTD\CP046\Beam_SoftStrip_Neutral.dds
+  WINS: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+
+textures\TTTD\CP046\Blueprint_Rapid_Folded.dds
+  WINS: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+
+textures\TOAM\VFX\Arcana_Beam_SoftStrip_Neutral.dds
+  WINS: "TOAM_1.0.6_SE_AE_Main" (loose)
+  providers (1): "TOAM_1.0.6_SE_AE_Main" (loose)
+
+[accounting] total=3 rendered=3 skipped=0 capped=0 truncated=0 offset=0 remaining=0 notes=0

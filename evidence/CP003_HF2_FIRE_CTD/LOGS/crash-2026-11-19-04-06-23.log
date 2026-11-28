@@ -1,0 +1,2654 @@
+Skyrim SSE v1.5.97
+CrashLoggerSSE v1-15-0-0 Oct 12 2024 11:33:37
+
+Unhandled exception "EXCEPTION_ACCESS_VIOLATION" at 0x7FF65EFB30C4 SkyrimSE.exe+06330C4	mov rdx, [rdi+0x08]
+Exception Flags: 0x00000000
+Number of Parameters: 2
+Access Violation: Tried to read memory at 0x00000000001F
+
+SYSTEM SPECS:
+	OS: Microsoft Windows 11 Home v10.0.22631
+	CPU: AuthenticAMD AMD Ryzen 5 5600X 6-Core Processor             
+	GPU #1: Nvidia NVIDIA GeForce RTX 4070 SUPER
+	GPU #2: Nvidia NVIDIA GeForce RTX 4070 SUPER
+	GPU #3: Microsoft Basic Render Driver
+	PHYSICAL MEMORY: 22.37 GB/31.93 GB
+	GPU MEMORY: 4.97/10.97 GB
+
+PROBABLE CALL STACK:
+	[ 0] 0x7FF65EFB30C4      SkyrimSE.exe+06330C4 -> 37832+0x34	mov rdx, [rdi+0x08]
+	[ 1] 0x7FFC01A924D8    TTTDNative.dll+00224D8
+	[ 2] 0x7FFC01A87F01    TTTDNative.dll+0017F01
+	[ 3] 0x7FFCF951812F skse64_1_5_97.dll+001812F
+	[ 4] 0x7FF65EF344E1      SkyrimSE.exe+05B44E1 -> 35582+0x21	mov rcx, [0x00007FF6618B8978]
+	[ 5] 0x7FF65EFC0E67      SkyrimSE.exe+0640E67 -> 38136+0xB7	nop
+	[ 6] 0x7FF65F5B2A81      SkyrimSE.exe+0C32A81 -> 68010+0xD1	mov ecx, [rbx+0x0C]
+	[ 7] 0x7FF65F5B4C48      SkyrimSE.exe+0C34C48 -> 68058+0x318	mov r15d, eax
+	[ 8] 0x7FF65F58D6BD      SkyrimSE.exe+0C0D6BD -> 67147+0x3D	mov rcx, [0x00007FF6618EB9D8]
+	[ 9] 0x7FFD77D0259D      KERNEL32.DLL+001259D
+	[10] 0x7FFD78B8AF78         ntdll.dll+005AF78
+
+REGISTERS:
+	RAX 0x0                (size_t) [0]
+	RCX 0x35A9A8EC4C070000 (size_t) [3866807487915556864]
+	RDX 0x0                (size_t) [0]
+	RBX 0x282899D8198      (PlayerCharacter*)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "에델"
+		FormID: 0x00000007
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00040408 kInitialized
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+	RSP 0xEB497FEF80       (void*)
+	RBP 0xEB497FEFE8       (void*)
+	RSI 0x2856B8142C0      (NiNode*)
+		Name: "HTMuzzle1"
+		RTTIName: "NiNode"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Full Name: "TTTD 터렛"
+		File: "TTTD\TTTD_HoverTurret.nif"
+		Checking User Data: -----
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking TESObjectREFR: {}
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking Parent: 0
+			Name: "HTBarrelSpin"
+			RTTIName: "NiNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Full Name: "TTTD 터렛"
+			File: "TTTD\TTTD_HoverTurret.nif"
+			Checking User Data: -----
+				Object Reference: 
+				File: "TULL Tamriel Tower Defense.esp"
+				Flags: 0x00000008 kInitialized
+				Name: "TTTD 터렛"
+				FormID: 0xFE4E1800
+				FormType: Activator (24)
+				ParentCell: ---
+					File: "Unnamed Arena.esp"
+					Flags: 0x000C000B 
+					Name: "이름 없는 투기장"
+					EditorID: "aaaUnnamedArena01"
+					FormID: 0xFE344800
+					FormType: Cell (60)
+			Checking TESObjectREFR: {}
+				Object Reference: 
+				File: "TULL Tamriel Tower Defense.esp"
+				Flags: 0x00000008 kInitialized
+				Name: "TTTD 터렛"
+				FormID: 0xFE4E1800
+				FormType: Activator (24)
+				ParentCell: ---
+					File: "Unnamed Arena.esp"
+					Flags: 0x000C000B 
+					Name: "이름 없는 투기장"
+					EditorID: "aaaUnnamedArena01"
+					FormID: 0xFE344800
+					FormType: Cell (60)
+			Checking Parent: 0
+				Name: "HTRecoil"
+				RTTIName: "NiNode"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+				Full Name: "TTTD 터렛"
+				File: "TTTD\TTTD_HoverTurret.nif"
+				Checking User Data: -----
+					Object Reference: 
+					File: "TULL Tamriel Tower Defense.esp"
+					Flags: 0x00000008 kInitialized
+					Name: "TTTD 터렛"
+					FormID: 0xFE4E1800
+					FormType: Activator (24)
+					ParentCell: ---
+						File: "Unnamed Arena.esp"
+						Flags: 0x000C000B 
+						Name: "이름 없는 투기장"
+						EditorID: "aaaUnnamedArena01"
+						FormID: 0xFE344800
+						FormType: Cell (60)
+				Checking TESObjectREFR: {}
+					Object Reference: 
+					File: "TULL Tamriel Tower Defense.esp"
+					Flags: 0x00000008 kInitialized
+					Name: "TTTD 터렛"
+					FormID: 0xFE4E1800
+					FormType: Activator (24)
+					ParentCell: ---
+						File: "Unnamed Arena.esp"
+						Flags: 0x000C000B 
+						Name: "이름 없는 투기장"
+						EditorID: "aaaUnnamedArena01"
+						FormID: 0xFE344800
+						FormType: Cell (60)
+				Checking Parent: 0
+					Name: "HTPitch"
+					RTTIName: "NiNode"
+					Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+					Full Name: "TTTD 터렛"
+					File: "TTTD\TTTD_HoverTurret.nif"
+					Checking User Data: -----
+						Object Reference: 
+						File: "TULL Tamriel Tower Defense.esp"
+						Flags: 0x00000008 kInitialized
+						Name: "TTTD 터렛"
+						FormID: 0xFE4E1800
+						FormType: Activator (24)
+						ParentCell: ---
+							File: "Unnamed Arena.esp"
+							Flags: 0x000C000B 
+							Name: "이름 없는 투기장"
+							EditorID: "aaaUnnamedArena01"
+							FormID: 0xFE344800
+							FormType: Cell (60)
+					Checking TESObjectREFR: {}
+						Object Reference: 
+						File: "TULL Tamriel Tower Defense.esp"
+						Flags: 0x00000008 kInitialized
+						Name: "TTTD 터렛"
+						FormID: 0xFE4E1800
+						FormType: Activator (24)
+						ParentCell: ---
+							File: "Unnamed Arena.esp"
+							Flags: 0x000C000B 
+							Name: "이름 없는 투기장"
+							EditorID: "aaaUnnamedArena01"
+							FormID: 0xFE344800
+							FormType: Cell (60)
+					Checking Parent: 0
+						Name: "HTYaw"
+						RTTIName: "NiNode"
+						Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+						Full Name: "TTTD 터렛"
+						File: "TTTD\TTTD_HoverTurret.nif"
+						Checking User Data: -----
+							Object Reference: 
+							File: "TULL Tamriel Tower Defense.esp"
+							Flags: 0x00000008 kInitialized
+							Name: "TTTD 터렛"
+							FormID: 0xFE4E1800
+							FormType: Activator (24)
+							ParentCell: ---
+								File: "Unnamed Arena.esp"
+								Flags: 0x000C000B 
+								Name: "이름 없는 투기장"
+								EditorID: "aaaUnnamedArena01"
+								FormID: 0xFE344800
+								FormType: Cell (60)
+						Checking TESObjectREFR: {}
+							Object Reference: 
+							File: "TULL Tamriel Tower Defense.esp"
+							Flags: 0x00000008 kInitialized
+							Name: "TTTD 터렛"
+							FormID: 0xFE4E1800
+							FormType: Activator (24)
+							ParentCell: ---
+								File: "Unnamed Arena.esp"
+								Flags: 0x000C000B 
+								Name: "이름 없는 투기장"
+								EditorID: "aaaUnnamedArena01"
+								FormID: 0xFE344800
+								FormType: Cell (60)
+						Checking Parent: 1
+							Name: "HTRoot"
+							RTTIName: "BSFadeNode"
+							Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+							Full Name: "TTTD 터렛"
+							File: "TTTD\TTTD_HoverTurret.nif"
+							Checking User Data: -----
+								Object Reference: 
+								File: "TULL Tamriel Tower Defense.esp"
+								Flags: 0x00000008 kInitialized
+								Name: "TTTD 터렛"
+								FormID: 0xFE4E1800
+								FormType: Activator (24)
+								ParentCell: ---
+									File: "Unnamed Arena.esp"
+									Flags: 0x000C000B 
+									Name: "이름 없는 투기장"
+									EditorID: "aaaUnnamedArena01"
+									FormID: 0xFE344800
+									FormType: Cell (60)
+							Checking TESObjectREFR: {}
+								Object Reference: 
+								File: "TULL Tamriel Tower Defense.esp"
+								Flags: 0x00000008 kInitialized
+								Name: "TTTD 터렛"
+								FormID: 0xFE4E1800
+								FormType: Activator (24)
+								ParentCell: ---
+									File: "Unnamed Arena.esp"
+									Flags: 0x000C000B 
+									Name: "이름 없는 투기장"
+									EditorID: "aaaUnnamedArena01"
+									FormID: 0xFE344800
+									FormType: Cell (60)
+							Checking Parent: 421
+								RTTIName: "NiNode"
+								Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+								Checking Parent: 3
+									RTTIName: "BSMultiBoundNode"
+									Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+									Checking Parent: 2
+										Name: "ObjectLODRoot"
+										RTTIName: "NiNode"
+										Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+										Checking Parent: 3
+											Name: "shadow scene node"
+											RTTIName: "ShadowSceneNode"
+											Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+											Checking Parent: 1
+												Name: "WorldRoot Node"
+												RTTIName: "SceneGraph"
+												Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "HTMuzzle1"
+	RDI 0x17               (size_t) [23]
+	R8  0xEB497FEE98       (void*)
+	R9  0xEB497FEE90       (void*)
+	R10 0xA                (size_t) [10]
+	R11 0x7FF65E980000     (void*)
+	R12 0x7FFC01B02C40     (void* -> TTTDNative.dll+0092C40	vunpckhpd ymm0, ymm4, [rax])
+	R13 0x0                (size_t) [0]
+	R14 0x0                (size_t) [0]
+	R15 0x282899D8100      (PlayerCharacter*)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "에델"
+		FormID: 0x00000007
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00040408 kInitialized
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+
+STACK:
+	[RSP+0   ] 0xAC17EBD8A900     (size_t) [189218741070080]
+	[RSP+8   ] 0x7FF65EA80E5D     (void* -> SkyrimSE.exe+0100E5D	mov r8, [rdi+0x58])
+	[RSP+10  ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+18  ] 0x7FF65FEA3298     (void* -> SkyrimSE.exe+1523298	)
+	[RSP+20  ] 0x0                (size_t) [0]
+	[RSP+28  ] 0x282DFA8F7C0      (void*)
+	[RSP+30  ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+38  ] 0x282DFAA5F00      (SpellItem*)
+		File: "TULL Tamriel Tower Defense.esp"
+		Flags: 0x00000008 kInitialized
+		Name: "TTTD Bullet"
+		FormID: 0xFE4E1807
+		FormType: Spell (22)
+		GetFullName: "TTTD Bullet"
+	[RSP+40  ] 0xEB497FF130       (void*)
+	[RSP+48  ] 0x7FFC01A9991C     (void* -> TTTDNative.dll+002991C	mov [r14+0x90], eax)
+	[RSP+50  ] 0x282DFA9BE60      (void*)
+	[RSP+58  ] 0xEB497FF158       (void*)
+	[RSP+60  ] 0x282899D8100      (PlayerCharacter*)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "에델"
+		FormID: 0x00000007
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00040408 kInitialized
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+	[RSP+68  ] 0x2856B814601      (void*)
+	[RSP+70  ] 0x0                (size_t) [0]
+	[RSP+78  ] 0x2856B795180      (BSFadeNode*)
+		Name: "HTRoot"
+		RTTIName: "BSFadeNode"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Full Name: "TTTD 터렛"
+		File: "TTTD\TTTD_HoverTurret.nif"
+		Checking User Data: -----
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking TESObjectREFR: {}
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking Parent: 421
+			RTTIName: "NiNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Checking Parent: 3
+				RTTIName: "BSMultiBoundNode"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+				Checking Parent: 2
+					Name: "ObjectLODRoot"
+					RTTIName: "NiNode"
+					Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+					Checking Parent: 3
+						Name: "shadow scene node"
+						RTTIName: "ShadowSceneNode"
+						Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+						Checking Parent: 1
+							Name: "WorldRoot Node"
+							RTTIName: "SceneGraph"
+							Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "HTRoot"
+	[RSP+80  ] 0x7FFC01B02C40     (void* -> TTTDNative.dll+0092C40	vunpckhpd ymm0, ymm4, [rax])
+	[RSP+88  ] 0x7FFC             (size_t) [32764]
+	[RSP+90  ] 0x2856B8142C0      (NiNode*)
+		Name: "HTMuzzle1"
+		RTTIName: "NiNode"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Full Name: "TTTD 터렛"
+		File: "TTTD\TTTD_HoverTurret.nif"
+		Checking User Data: -----
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking TESObjectREFR: {}
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking Parent: 0
+			Name: "HTBarrelSpin"
+			RTTIName: "NiNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Full Name: "TTTD 터렛"
+			File: "TTTD\TTTD_HoverTurret.nif"
+			Checking User Data: -----
+				Object Reference: 
+				File: "TULL Tamriel Tower Defense.esp"
+				Flags: 0x00000008 kInitialized
+				Name: "TTTD 터렛"
+				FormID: 0xFE4E1800
+				FormType: Activator (24)
+				ParentCell: ---
+					File: "Unnamed Arena.esp"
+					Flags: 0x000C000B 
+					Name: "이름 없는 투기장"
+					EditorID: "aaaUnnamedArena01"
+					FormID: 0xFE344800
+					FormType: Cell (60)
+			Checking TESObjectREFR: {}
+				Object Reference: 
+				File: "TULL Tamriel Tower Defense.esp"
+				Flags: 0x00000008 kInitialized
+				Name: "TTTD 터렛"
+				FormID: 0xFE4E1800
+				FormType: Activator (24)
+				ParentCell: ---
+					File: "Unnamed Arena.esp"
+					Flags: 0x000C000B 
+					Name: "이름 없는 투기장"
+					EditorID: "aaaUnnamedArena01"
+					FormID: 0xFE344800
+					FormType: Cell (60)
+			Checking Parent: 0
+				Name: "HTRecoil"
+				RTTIName: "NiNode"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+				Full Name: "TTTD 터렛"
+				File: "TTTD\TTTD_HoverTurret.nif"
+				Checking User Data: -----
+					Object Reference: 
+					File: "TULL Tamriel Tower Defense.esp"
+					Flags: 0x00000008 kInitialized
+					Name: "TTTD 터렛"
+					FormID: 0xFE4E1800
+					FormType: Activator (24)
+					ParentCell: ---
+						File: "Unnamed Arena.esp"
+						Flags: 0x000C000B 
+						Name: "이름 없는 투기장"
+						EditorID: "aaaUnnamedArena01"
+						FormID: 0xFE344800
+						FormType: Cell (60)
+				Checking TESObjectREFR: {}
+					Object Reference: 
+					File: "TULL Tamriel Tower Defense.esp"
+					Flags: 0x00000008 kInitialized
+					Name: "TTTD 터렛"
+					FormID: 0xFE4E1800
+					FormType: Activator (24)
+					ParentCell: ---
+						File: "Unnamed Arena.esp"
+						Flags: 0x000C000B 
+						Name: "이름 없는 투기장"
+						EditorID: "aaaUnnamedArena01"
+						FormID: 0xFE344800
+						FormType: Cell (60)
+				Checking Parent: 0
+					Name: "HTPitch"
+					RTTIName: "NiNode"
+					Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+					Full Name: "TTTD 터렛"
+					File: "TTTD\TTTD_HoverTurret.nif"
+					Checking User Data: -----
+						Object Reference: 
+						File: "TULL Tamriel Tower Defense.esp"
+						Flags: 0x00000008 kInitialized
+						Name: "TTTD 터렛"
+						FormID: 0xFE4E1800
+						FormType: Activator (24)
+						ParentCell: ---
+							File: "Unnamed Arena.esp"
+							Flags: 0x000C000B 
+							Name: "이름 없는 투기장"
+							EditorID: "aaaUnnamedArena01"
+							FormID: 0xFE344800
+							FormType: Cell (60)
+					Checking TESObjectREFR: {}
+						Object Reference: 
+						File: "TULL Tamriel Tower Defense.esp"
+						Flags: 0x00000008 kInitialized
+						Name: "TTTD 터렛"
+						FormID: 0xFE4E1800
+						FormType: Activator (24)
+						ParentCell: ---
+							File: "Unnamed Arena.esp"
+							Flags: 0x000C000B 
+							Name: "이름 없는 투기장"
+							EditorID: "aaaUnnamedArena01"
+							FormID: 0xFE344800
+							FormType: Cell (60)
+					Checking Parent: 0
+						Name: "HTYaw"
+						RTTIName: "NiNode"
+						Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+						Full Name: "TTTD 터렛"
+						File: "TTTD\TTTD_HoverTurret.nif"
+						Checking User Data: -----
+							Object Reference: 
+							File: "TULL Tamriel Tower Defense.esp"
+							Flags: 0x00000008 kInitialized
+							Name: "TTTD 터렛"
+							FormID: 0xFE4E1800
+							FormType: Activator (24)
+							ParentCell: ---
+								File: "Unnamed Arena.esp"
+								Flags: 0x000C000B 
+								Name: "이름 없는 투기장"
+								EditorID: "aaaUnnamedArena01"
+								FormID: 0xFE344800
+								FormType: Cell (60)
+						Checking TESObjectREFR: {}
+							Object Reference: 
+							File: "TULL Tamriel Tower Defense.esp"
+							Flags: 0x00000008 kInitialized
+							Name: "TTTD 터렛"
+							FormID: 0xFE4E1800
+							FormType: Activator (24)
+							ParentCell: ---
+								File: "Unnamed Arena.esp"
+								Flags: 0x000C000B 
+								Name: "이름 없는 투기장"
+								EditorID: "aaaUnnamedArena01"
+								FormID: 0xFE344800
+								FormType: Cell (60)
+						Checking Parent: 1
+							Name: "HTRoot"
+							RTTIName: "BSFadeNode"
+							Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+							Full Name: "TTTD 터렛"
+							File: "TTTD\TTTD_HoverTurret.nif"
+							Checking User Data: -----
+								Object Reference: 
+								File: "TULL Tamriel Tower Defense.esp"
+								Flags: 0x00000008 kInitialized
+								Name: "TTTD 터렛"
+								FormID: 0xFE4E1800
+								FormType: Activator (24)
+								ParentCell: ---
+									File: "Unnamed Arena.esp"
+									Flags: 0x000C000B 
+									Name: "이름 없는 투기장"
+									EditorID: "aaaUnnamedArena01"
+									FormID: 0xFE344800
+									FormType: Cell (60)
+							Checking TESObjectREFR: {}
+								Object Reference: 
+								File: "TULL Tamriel Tower Defense.esp"
+								Flags: 0x00000008 kInitialized
+								Name: "TTTD 터렛"
+								FormID: 0xFE4E1800
+								FormType: Activator (24)
+								ParentCell: ---
+									File: "Unnamed Arena.esp"
+									Flags: 0x000C000B 
+									Name: "이름 없는 투기장"
+									EditorID: "aaaUnnamedArena01"
+									FormID: 0xFE344800
+									FormType: Cell (60)
+							Checking Parent: 421
+								RTTIName: "NiNode"
+								Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+								Checking Parent: 3
+									RTTIName: "BSMultiBoundNode"
+									Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+									Checking Parent: 2
+										Name: "ObjectLODRoot"
+										RTTIName: "NiNode"
+										Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+										Checking Parent: 3
+											Name: "shadow scene node"
+											RTTIName: "ShadowSceneNode"
+											Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+											Checking Parent: 1
+												Name: "WorldRoot Node"
+												RTTIName: "SceneGraph"
+												Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "HTMuzzle1"
+	[RSP+98  ] 0x282899D8198      (PlayerCharacter*)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "에델"
+		FormID: 0x00000007
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00040408 kInitialized
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+	[RSP+A0  ] 0xEB497FF130       (void*)
+	[RSP+A8  ] 0x7FFC01A924D8     (void* -> TTTDNative.dll+00224D8	movaps xmm6, xmm0)
+	[RSP+B0  ] 0x7FFC016A001E     (void* -> UAPNG.dll+003001E	movups xmm0, [rsp] |  C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.42.34433\include\format:3729 ??$make_format_args@V?$basic_format_context@V?$back_insert_iterator@V?$_Fmt_buffer@D@std@@@std@@D@std@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@2@IV?$basic_string_view@DU?$char_traits@D@std@@@2@@std@@YA?A_PAEAV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@0@AEAIAEAV?$basic_string_view@DU?$char_traits@D@std@@@0@@Z)
+	[RSP+B8  ] 0xC411A34243CE515E (size_t) [uint: 14128253011038720350 int: -4318491062670831266]
+	[RSP+C0  ] 0x40766383E0000000 (size_t) [4645009483729207296]
+	[RSP+C8  ] 0x407A2C630E17F0F6 (size_t) [4646074769535922422]
+	[RSP+D0  ] 0x282DFAA5F00      (SpellItem*)
+		File: "TULL Tamriel Tower Defense.esp"
+		Flags: 0x00000008 kInitialized
+		Name: "TTTD Bullet"
+		FormID: 0xFE4E1807
+		FormType: Spell (22)
+		GetFullName: "TTTD Bullet"
+	[RSP+D8  ] 0x1FDA836E68DDB3F8 (size_t) [2295291470327690232]
+	[RSP+E0  ] 0xF6B9265B81BE16CD (size_t) [uint: 17778283178482341581 int: -668460895227210035]
+	[RSP+E8  ] 0x18B747776FB077E1 (size_t) [1780970755948836833]
+	[RSP+F0  ] 0xFF0F6A703DDCCF4C (size_t) [uint: 18379025634629046092 int: -67718439080505524]
+	[RSP+F8  ] 0x2856B533E20      (TESObjectREFR*)
+		Object Reference: 
+		File: "TULL Tamriel Tower Defense.esp"
+		Flags: 0x00000008 kInitialized
+		Name: "TTTD 터렛"
+		FormID: 0xFE4E1800
+		FormType: Activator (24)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x0000040A kAltered | kInitialized
+		FormID: 0xFF003194
+		FormType: Reference (61)
+	[RSP+100 ] 0xBDDCCF4C         (size_t) [3185364812]
+	[RSP+108 ] 0x0                (size_t) [0]
+	[RSP+110 ] 0x2856BA2FA00      (Character*)
+		Flags: 0x00000508 
+		Name: "포스원 노획자"
+		FormID: 0xFF003197
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "포스원 노획자"
+		FormID: 0x00044259
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00000508 kInitialized | kMustUpdate
+		FormID: 0xFF003197
+		FormType: ActorCharacter (62)
+	[RSP+118 ] 0x3903B3C200000000 (size_t) [4108324930897051648]
+	[RSP+120 ] 0x28538470E00      (void*)
+	[RSP+128 ] 0x4024BB8E         (size_t) [1076149134]
+	[RSP+130 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+138 ] 0x34               (size_t) [52]
+	[RSP+140 ] 0xEB497FF1B0       (void*)
+	[RSP+148 ] 0x282899D8100      (PlayerCharacter*)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "에델"
+		FormID: 0x00000007
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00040408 kInitialized
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+	[RSP+150 ] 0x2856B814540      (NiNode*)
+		Name: "HTRecoil"
+		RTTIName: "NiNode"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Full Name: "TTTD 터렛"
+		File: "TTTD\TTTD_HoverTurret.nif"
+		Checking User Data: -----
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking TESObjectREFR: {}
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking Parent: 0
+			Name: "HTPitch"
+			RTTIName: "NiNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Full Name: "TTTD 터렛"
+			File: "TTTD\TTTD_HoverTurret.nif"
+			Checking User Data: -----
+				Object Reference: 
+				File: "TULL Tamriel Tower Defense.esp"
+				Flags: 0x00000008 kInitialized
+				Name: "TTTD 터렛"
+				FormID: 0xFE4E1800
+				FormType: Activator (24)
+				ParentCell: ---
+					File: "Unnamed Arena.esp"
+					Flags: 0x000C000B 
+					Name: "이름 없는 투기장"
+					EditorID: "aaaUnnamedArena01"
+					FormID: 0xFE344800
+					FormType: Cell (60)
+			Checking TESObjectREFR: {}
+				Object Reference: 
+				File: "TULL Tamriel Tower Defense.esp"
+				Flags: 0x00000008 kInitialized
+				Name: "TTTD 터렛"
+				FormID: 0xFE4E1800
+				FormType: Activator (24)
+				ParentCell: ---
+					File: "Unnamed Arena.esp"
+					Flags: 0x000C000B 
+					Name: "이름 없는 투기장"
+					EditorID: "aaaUnnamedArena01"
+					FormID: 0xFE344800
+					FormType: Cell (60)
+			Checking Parent: 0
+				Name: "HTYaw"
+				RTTIName: "NiNode"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+				Full Name: "TTTD 터렛"
+				File: "TTTD\TTTD_HoverTurret.nif"
+				Checking User Data: -----
+					Object Reference: 
+					File: "TULL Tamriel Tower Defense.esp"
+					Flags: 0x00000008 kInitialized
+					Name: "TTTD 터렛"
+					FormID: 0xFE4E1800
+					FormType: Activator (24)
+					ParentCell: ---
+						File: "Unnamed Arena.esp"
+						Flags: 0x000C000B 
+						Name: "이름 없는 투기장"
+						EditorID: "aaaUnnamedArena01"
+						FormID: 0xFE344800
+						FormType: Cell (60)
+				Checking TESObjectREFR: {}
+					Object Reference: 
+					File: "TULL Tamriel Tower Defense.esp"
+					Flags: 0x00000008 kInitialized
+					Name: "TTTD 터렛"
+					FormID: 0xFE4E1800
+					FormType: Activator (24)
+					ParentCell: ---
+						File: "Unnamed Arena.esp"
+						Flags: 0x000C000B 
+						Name: "이름 없는 투기장"
+						EditorID: "aaaUnnamedArena01"
+						FormID: 0xFE344800
+						FormType: Cell (60)
+				Checking Parent: 1
+					Name: "HTRoot"
+					RTTIName: "BSFadeNode"
+					Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+					Full Name: "TTTD 터렛"
+					File: "TTTD\TTTD_HoverTurret.nif"
+					Checking User Data: -----
+						Object Reference: 
+						File: "TULL Tamriel Tower Defense.esp"
+						Flags: 0x00000008 kInitialized
+						Name: "TTTD 터렛"
+						FormID: 0xFE4E1800
+						FormType: Activator (24)
+						ParentCell: ---
+							File: "Unnamed Arena.esp"
+							Flags: 0x000C000B 
+							Name: "이름 없는 투기장"
+							EditorID: "aaaUnnamedArena01"
+							FormID: 0xFE344800
+							FormType: Cell (60)
+					Checking TESObjectREFR: {}
+						Object Reference: 
+						File: "TULL Tamriel Tower Defense.esp"
+						Flags: 0x00000008 kInitialized
+						Name: "TTTD 터렛"
+						FormID: 0xFE4E1800
+						FormType: Activator (24)
+						ParentCell: ---
+							File: "Unnamed Arena.esp"
+							Flags: 0x000C000B 
+							Name: "이름 없는 투기장"
+							EditorID: "aaaUnnamedArena01"
+							FormID: 0xFE344800
+							FormType: Cell (60)
+					Checking Parent: 421
+						RTTIName: "NiNode"
+						Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+						Checking Parent: 3
+							RTTIName: "BSMultiBoundNode"
+							Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+							Checking Parent: 2
+								Name: "ObjectLODRoot"
+								RTTIName: "NiNode"
+								Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+								Checking Parent: 3
+									Name: "shadow scene node"
+									RTTIName: "ShadowSceneNode"
+									Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+									Checking Parent: 1
+										Name: "WorldRoot Node"
+										RTTIName: "SceneGraph"
+										Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "HTRecoil"
+	[RSP+158 ] 0xBC51595CBE860A92 (size_t) [uint: 13569725407112333970 int: -4877018666597217646]
+	[RSP+160 ] 0x3DDCCF4C3FBDE44E (size_t) [4457665657583821902]
+	[RSP+168 ] 0x3F2FB6FE54DE5729 (size_t) [4553058951756666665]
+	[RSP+170 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+178 ] 0x2A6F2B945D681B02 (size_t) [3057710588230114050]
+	[RSP+180 ] 0x7FF661977784     (void* -> SkyrimSE.exe+2FF7784	add [rax], al)
+	[RSP+188 ] 0x0                (size_t) [0]
+	[RSP+190 ] 0x0                (size_t) [0]
+	[RSP+198 ] 0x2856B8147C0      (NiNode*)
+		Name: "HTYaw"
+		RTTIName: "NiNode"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Full Name: "TTTD 터렛"
+		File: "TTTD\TTTD_HoverTurret.nif"
+		Checking User Data: -----
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking TESObjectREFR: {}
+			Object Reference: 
+			File: "TULL Tamriel Tower Defense.esp"
+			Flags: 0x00000008 kInitialized
+			Name: "TTTD 터렛"
+			FormID: 0xFE4E1800
+			FormType: Activator (24)
+			ParentCell: ---
+				File: "Unnamed Arena.esp"
+				Flags: 0x000C000B 
+				Name: "이름 없는 투기장"
+				EditorID: "aaaUnnamedArena01"
+				FormID: 0xFE344800
+				FormType: Cell (60)
+		Checking Parent: 1
+			Name: "HTRoot"
+			RTTIName: "BSFadeNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Full Name: "TTTD 터렛"
+			File: "TTTD\TTTD_HoverTurret.nif"
+			Checking User Data: -----
+				Object Reference: 
+				File: "TULL Tamriel Tower Defense.esp"
+				Flags: 0x00000008 kInitialized
+				Name: "TTTD 터렛"
+				FormID: 0xFE4E1800
+				FormType: Activator (24)
+				ParentCell: ---
+					File: "Unnamed Arena.esp"
+					Flags: 0x000C000B 
+					Name: "이름 없는 투기장"
+					EditorID: "aaaUnnamedArena01"
+					FormID: 0xFE344800
+					FormType: Cell (60)
+			Checking TESObjectREFR: {}
+				Object Reference: 
+				File: "TULL Tamriel Tower Defense.esp"
+				Flags: 0x00000008 kInitialized
+				Name: "TTTD 터렛"
+				FormID: 0xFE4E1800
+				FormType: Activator (24)
+				ParentCell: ---
+					File: "Unnamed Arena.esp"
+					Flags: 0x000C000B 
+					Name: "이름 없는 투기장"
+					EditorID: "aaaUnnamedArena01"
+					FormID: 0xFE344800
+					FormType: Cell (60)
+			Checking Parent: 421
+				RTTIName: "NiNode"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+				Checking Parent: 3
+					RTTIName: "BSMultiBoundNode"
+					Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+					Checking Parent: 2
+						Name: "ObjectLODRoot"
+						RTTIName: "NiNode"
+						Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+						Checking Parent: 3
+							Name: "shadow scene node"
+							RTTIName: "ShadowSceneNode"
+							Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+							Checking Parent: 1
+								Name: "WorldRoot Node"
+								RTTIName: "SceneGraph"
+								Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "HTYaw"
+	[RSP+1A0 ] 0x0                (size_t) [0]
+	[RSP+1A8 ] 0x1762069A95938    (size_t) [411356560447800]
+	[RSP+1B0 ] 0xC447DD934259A9F6 (size_t) [uint: 14143516779323435510 int: -4303227294386116106]
+	[RSP+1B8 ] 0xEB42975FFB       (size_t) [1010434531323]
+	[RSP+1C0 ] 0xC411A34243CE515E (size_t) [uint: 14128253011038720350 int: -4318491062670831266]
+	[RSP+1C8 ] 0x43CE515E429993B5 (size_t) [4885932111029703605]
+	[RSP+1D0 ] 0x429993B5C411A342 (size_t) [4799029286827828034]
+	[RSP+1D8 ] 0x3F835E94BB2C4E0D (size_t) [4576605639226969613]
+	[RSP+1E0 ] 0x2807BA26E80      (NiCamera*)
+		Name: "WorldRoot Camera"
+		RTTIName: "NiCamera"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Checking Parent: 0
+			Name: "WorldRoot CameraNode"
+			RTTIName: "NiNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Checking Parent: 0
+				Name: "WorldRoot Node"
+				RTTIName: "SceneGraph"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "WorldRoot Camera"
+	[RSP+1E8 ] 0x437A180443C6135D (size_t) [4862225154295862109]
+	[RSP+1F0 ] 0x280C0BF91A0      (void*)
+	[RSP+1F8 ] 0x4358E94443B31C1F (size_t) [4852885077894568991]
+	[RSP+200 ] 0x3F8CEE80         (size_t) [1066200704]
+	[RSP+208 ] 0x7FF661977784     (void* -> SkyrimSE.exe+2FF7784	add [rax], al)
+	[RSP+210 ] 0x2807BA62F20      (void*)
+	[RSP+218 ] 0x2807BA63300      (void*)
+	[RSP+220 ] 0xEB497FF2A0       (void*)
+	[RSP+228 ] 0x7FFC01ECE966     (void* -> TJDR.dll+001E966	test al, al)
+	[RSP+230 ] 0x0                (size_t) [0]
+	[RSP+238 ] 0x282899D8198      (PlayerCharacter*)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "에델"
+		FormID: 0x00000007
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00040408 kInitialized
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+	[RSP+240 ] 0xC45029434183E00B (size_t) [uint: 14145851798409437195 int: -4300892275300114421]
+	[RSP+248 ] 0x42A58CCF         (size_t) [1118145743]
+	[RSP+250 ] 0xC411A34243CE515E (size_t) [uint: 14128253011038720350 int: -4318491062670831266]
+	[RSP+258 ] 0x7FFD429993B5     (size_t) [140725720814517]
+	[RSP+260 ] 0xC447DD934259A9F6 (size_t) [uint: 14143516779323435510 int: -4303227294386116106]
+	[RSP+268 ] 0x42975FFB         (size_t) [1117216763]
+	[RSP+270 ] 0x7FFC01F30188     (char*) "Console"
+	[RSP+278 ] 0x7                (size_t) [7]
+	[RSP+280 ] 0x7FFC01F301C0     (char*) "RaceSex Menu"
+	[RSP+288 ] 0x7FFD78B6C3A0     (void* -> ntdll.dll+003C3A0	test eax, eax)
+	[RSP+290 ] 0x284540C071F      (void*)
+	[RSP+298 ] 0x7FFC0000015A     (void* -> nvngx_dlss.dll+36E015A	add [rax], al)
+	[RSP+2A0 ] 0x10               (size_t) [16]
+	[RSP+2A8 ] 0x2844F03A9E0      (void*)
+	[RSP+2B0 ] 0x284540BF010      (void*)
+	[RSP+2B8 ] 0x7FFD78B6C3A0     (void* -> ntdll.dll+003C3A0	test eax, eax)
+	[RSP+2C0 ] 0x2843F171C7F      (void*)
+	[RSP+2C8 ] 0x5268E23600000024 (size_t) [5938244830244110372]
+	[RSP+2D0 ] 0xBB0B4703CC0C7795 (size_t) [uint: 13477944391470184341 int: -4968799682239367275]
+	[RSP+2D8 ] 0x2844F03A9A0      (void*)
+	[RSP+2E0 ] 0x2843F171020      (void*)
+	[RSP+2E8 ] 0x7FF6618A57B0     (void* -> SkyrimSE.exe+2F257B0	add [rax], al)
+	[RSP+2F0 ] 0x2845ED6DC5F      (void*)
+	[RSP+2F8 ] 0x857              (size_t) [2135]
+	[RSP+300 ] 0x7FF661977780     (void* -> SkyrimSE.exe+2FF7780	add [rax], al)
+	[RSP+308 ] 0x2844FA49BF0      (void*)
+	[RSP+310 ] 0x2845ED5D020      (void*)
+	[RSP+318 ] 0x7FFD78B6B041     (void* -> ntdll.dll+003B041	mov r9d, eax)
+	[RSP+320 ] 0x7FF661977784     (void* -> SkyrimSE.exe+2FF7784	add [rax], al)
+	[RSP+328 ] 0x1                (size_t) [1]
+	[RSP+330 ] 0x7FF661977780     (void* -> SkyrimSE.exe+2FF7780	add [rax], al)
+	[RSP+338 ] 0x0                (size_t) [0]
+	[RSP+340 ] 0x2843F171C80      (SKSE::TaskInterface::Task*)
+	[RSP+348 ] 0x7FFD78B6B041     (void* -> ntdll.dll+003B041	mov r9d, eax)
+	[RSP+350 ] 0x7FF661977784     (void* -> SkyrimSE.exe+2FF7784	add [rax], al)
+	[RSP+358 ] 0x1                (size_t) [1]
+	[RSP+360 ] 0x7FF661977780     (void* -> SkyrimSE.exe+2FF7780	add [rax], al)
+	[RSP+368 ] 0x0                (size_t) [0]
+	[RSP+370 ] 0x2845ED6DC60      (void*)
+	[RSP+378 ] 0x7FFD78B6B041     (void* -> ntdll.dll+003B041	mov r9d, eax)
+	[RSP+380 ] 0x2845ED6DC50      (void*)
+	[RSP+388 ] 0x28050F20000      (void*)
+	[RSP+390 ] 0xEB497FF470       (void*)
+	[RSP+398 ] 0x0                (size_t) [0]
+	[RSP+3A0 ] 0x0                (size_t) [0]
+	[RSP+3A8 ] 0x2801752CE80      (tjdr::`anonymous namespace'::Runtime*)
+	[RSP+3B0 ] 0x437A180443C6135D (size_t) [4862225154295862109]
+	[RSP+3B8 ] 0x7FFDC0BF91A0     (size_t) [140727837233568]
+	[RSP+3C0 ] 0x0                (size_t) [0]
+	[RSP+3C8 ] 0x2801752CE80      (tjdr::`anonymous namespace'::Runtime*)
+	[RSP+3D0 ] 0x40BDF8F562BD     (size_t) [71184669827773]
+	[RSP+3D8 ] 0x0                (size_t) [0]
+	[RSP+3E0 ] 0x0                (size_t) [0]
+	[RSP+3E8 ] 0x7FFC01ED7120     (void* -> TJDR.dll+0027120	movaps xmm6, [rsp+0x190])
+	[RSP+3F0 ] 0x7FFC01AC9340     (char*) "HTMuzzle1"
+	[RSP+3F8 ] 0x7FFC01AC9350     (char*) "HTMuzzle2"
+	[RSP+400 ] 0x7FFC01AC9360     (char*) "HTMuzzle3"
+	[RSP+408 ] 0x0                (size_t) [0]
+	[RSP+410 ] 0x2803F800000      (void*)
+	[RSP+418 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+420 ] 0x5B               (size_t) [91]
+	[RSP+428 ] 0x0                (size_t) [0]
+	[RSP+430 ] 0x1                (size_t) [1]
+	[RSP+438 ] 0xF                (size_t) [15]
+	[RSP+440 ] 0x7FFC01AC9DA8     (void* -> TTTDNative.dll+0059DA8	xor byte ptr [rdx-0x58], 0x01)
+	[RSP+448 ] 0xEB497FF078       (void*)
+	[RSP+450 ] 0xEB497FF1C0       (void*)
+	[RSP+458 ] 0xEB497FF070       (void*)
+	[RSP+460 ] 0xEB497FF088       (void*)
+	[RSP+468 ] 0x0                (size_t) [0]
+	[RSP+470 ] 0x0                (size_t) [0]
+	[RSP+478 ] 0x0                (size_t) [0]
+	[RSP+480 ] 0x7FFC01ACA8D0     (void* -> TTTDNative.dll+005A8D0	rcr byte ptr [rdx+0x7FFC01A9], 0x01)
+	[RSP+488 ] 0xC447DD934259A9F6 (size_t) [uint: 14143516779323435510 int: -4303227294386116106]
+	[RSP+490 ] 0x42975FFB         (size_t) [1117216763]
+	[RSP+498 ] 0x0                (size_t) [0]
+	[RSP+4A0 ] 0x282DFAEBD80      (BGSProjectile*)
+		File: "TULL Tamriel Tower Defense.esp"
+		Flags: 0x00000008 kInitialized
+		Name: "TTTD Bullet"
+		FormID: 0xFE4E1805
+		FormType: Projectile (50)
+		GetFullName: "TTTD Bullet"
+	[RSP+4A8 ] 0x282899D8100      (PlayerCharacter*)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Flags: 0x00040408 
+		Name: "에델"
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "에델"
+		FormID: 0x00000007
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00040408 kInitialized
+		FormID: 0x00000014
+		FormType: ActorCharacter (62)
+	[RSP+4B0 ] 0x0                (size_t) [0]
+	[RSP+4B8 ] 0x0                (size_t) [0]
+	[RSP+4C0 ] 0x0                (size_t) [0]
+	[RSP+4C8 ] 0xBB2C4E0D3F835E94 (size_t) [uint: 13487240802874908308 int: -4959503270834643308]
+	[RSP+4D0 ] 0x0                (size_t) [0]
+	[RSP+4D8 ] 0x2856BA2FA00      (Character*)
+		Flags: 0x00000508 
+		Name: "포스원 노획자"
+		FormID: 0xFF003197
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		File: "Skyrim.esm"
+		Flags: 0x00040009 kDestructible | kInitialized
+		Name: "포스원 노획자"
+		FormID: 0x00044259
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Unnamed Arena.esp"
+			Flags: 0x000C000B 
+			Name: "이름 없는 투기장"
+			EditorID: "aaaUnnamedArena01"
+			FormID: 0xFE344800
+			FormType: Cell (60)
+		Flags: 0x00000508 kInitialized | kMustUpdate
+		FormID: 0xFF003197
+		FormType: ActorCharacter (62)
+	[RSP+4E0 ] 0x0                (size_t) [0]
+	[RSP+4E8 ] 0x282D1DCA700      (TESObjectCELL*)
+		File: "Unnamed Arena.esp"
+		Flags: 0x000C000B 
+		Name: "이름 없는 투기장"
+		EditorID: "aaaUnnamedArena01"
+		FormID: 0xFE344800
+		FormType: Cell (60)
+		File: "Unnamed Arena.esp"
+		Flags: 0x000C000B kDestructible | kAltered | kInitialized
+		Name: "이름 없는 투기장"
+		EditorID: "aaaUnnamedArena01"
+		FormID: 0xFE344800
+		FormType: Cell (60)
+		GetFullName: "이름 없는 투기장"
+	[RSP+4F0 ] 0x282DFAA5F00      (SpellItem*)
+		File: "TULL Tamriel Tower Defense.esp"
+		Flags: 0x00000008 kInitialized
+		Name: "TTTD Bullet"
+		FormID: 0xFE4E1807
+		FormType: Spell (22)
+		GetFullName: "TTTD Bullet"
+	[RSP+4F8 ] 0x2                (size_t) [2]
+	[RSP+500 ] 0x0                (size_t) [0]
+	[RSP+508 ] 0x0                (size_t) [0]
+	[RSP+510 ] 0x3F80000000000000 (size_t) [4575657221408423936]
+	[RSP+518 ] 0x3F800000         (size_t) [1065353216]
+	[RSP+520 ] 0x2848D000001      (void*)
+	[RSP+528 ] 0x0                (size_t) [0]
+	[RSP+530 ] 0x7FFCF7623260     (void* -> 0_OStrands.dll+0113260	add al, [rcx])
+	[RSP+538 ] 0x1                (size_t) [1]
+	[RSP+540 ] 0xAC17EBD8B7C0     (size_t) [189218741073856]
+	[RSP+548 ] 0x7FFC0000003D     (void* -> nvngx_dlss.dll+36E003D	enter 0x0F, 0x31)
+	[RSP+550 ] 0x0                (size_t) [0]
+	[RSP+558 ] 0x0                (size_t) [0]
+	[RSP+560 ] 0x0                (size_t) [0]
+	[RSP+568 ] 0x0                (size_t) [0]
+	[RSP+570 ] 0x0                (size_t) [0]
+	[RSP+578 ] 0x0                (size_t) [0]
+	[RSP+580 ] 0x0                (size_t) [0]
+	[RSP+588 ] 0x0                (size_t) [0]
+	[RSP+590 ] 0x0                (size_t) [0]
+	[RSP+598 ] 0x0                (size_t) [0]
+	[RSP+5A0 ] 0x0                (size_t) [0]
+	[RSP+5A8 ] 0x0                (size_t) [0]
+	[RSP+5B0 ] 0x0                (size_t) [0]
+	[RSP+5B8 ] 0x0                (size_t) [0]
+	[RSP+5C0 ] 0x0                (size_t) [0]
+	[RSP+5C8 ] 0x0                (size_t) [0]
+	[RSP+5D0 ] 0x0                (size_t) [0]
+	[RSP+5D8 ] 0x0                (size_t) [0]
+	[RSP+5E0 ] 0x0                (size_t) [0]
+	[RSP+5E8 ] 0x0                (size_t) [0]
+	[RSP+5F0 ] 0x0                (size_t) [0]
+	[RSP+5F8 ] 0x7FF661977784     (void* -> SkyrimSE.exe+2FF7784	add [rax], al)
+	[RSP+600 ] 0x1                (size_t) [1]
+	[RSP+608 ] 0x7FF661977780     (void* -> SkyrimSE.exe+2FF7780	add [rax], al)
+	[RSP+610 ] 0x7FF661977788     (void* -> SkyrimSE.exe+2FF7788	add [rax], al)
+	[RSP+618 ] 0x0                (size_t) [0]
+	[RSP+620 ] 0x0                (size_t) [0]
+	[RSP+628 ] 0x282F9AC5590      (SKSE::TaskInterface::Task*)
+	[RSP+630 ] 0x0                (size_t) [0]
+	[RSP+638 ] 0x7FFC01A87F01     (void* -> TTTDNative.dll+0017F01	xor eax, eax)
+	[RSP+640 ] 0x1762069A7947C    (size_t) [411356560331900]
+	[RSP+648 ] 0x28400000000      (void*)
+	[RSP+650 ] 0x0                (size_t) [0]
+	[RSP+658 ] 0x0                (size_t) [0]
+	[RSP+660 ] 0x0                (size_t) [0]
+	[RSP+668 ] 0x7FFCF951812F     (void* -> skse64_1_5_97.dll+001812F	mov rax, [rbx])
+	[RSP+670 ] 0x0                (size_t) [0]
+	[RSP+678 ] 0x2801752CE80      (tjdr::`anonymous namespace'::Runtime*)
+	[RSP+680 ] 0x282F9AC5590      (SKSE::TaskInterface::Task*)
+	[RSP+688 ] 0x0                (size_t) [0]
+	[RSP+690 ] 0x7FF661979768     (void* -> SkyrimSE.exe+2FF9768	mov r14d, edx)
+	[RSP+698 ] 0x7FF65EF344E1     (void* -> SkyrimSE.exe+05B44E1	mov rcx, [0x00007FF6618B8978])
+	[RSP+6A0 ] 0x281F28B4640      (void*)
+	[RSP+6A8 ] 0x0                (size_t) [0]
+	[RSP+6B0 ] 0x7FF661979768     (void* -> SkyrimSE.exe+2FF9768	mov r14d, edx)
+	[RSP+6B8 ] 0x0                (size_t) [0]
+	[RSP+6C0 ] 0x0                (size_t) [0]
+	[RSP+6C8 ] 0x7FF65EFC0E67     (void* -> SkyrimSE.exe+0640E67	nop)
+	[RSP+6D0 ] 0x7FF661979768     (void* -> SkyrimSE.exe+2FF9768	mov r14d, edx)
+	[RSP+6D8 ] 0x7FF65EBF1F5E     (void* -> SkyrimSE.exe+0271F5E	add rsp, 0x28)
+	[RSP+6E0 ] 0xFFFFFFFF00000000 (size_t) [uint: 18446744069414584320 int: -4294967296]
+	[RSP+6E8 ] 0x1F90             (size_t) [8080]
+	[RSP+6F0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+6F8 ] 0x1                (size_t) [1]
+	[RSP+700 ] 0x0                (size_t) [0]
+	[RSP+708 ] 0x7FF65F5B2A81     (void* -> SkyrimSE.exe+0C32A81	mov ecx, [rbx+0x0C])
+	[RSP+710 ] 0x0                (size_t) [0]
+	[RSP+718 ] 0x0                (size_t) [0]
+	[RSP+720 ] 0x0                (size_t) [0]
+	[RSP+728 ] 0x0                (size_t) [0]
+	[RSP+730 ] 0x2                (size_t) [2]
+	[RSP+738 ] 0x7FF661979718     (BSJobs::JobThread*)
+	[RSP+740 ] 0x0                (size_t) [0]
+	[RSP+748 ] 0x281F28B4640      (void*)
+	[RSP+750 ] 0x7FF661979718     (BSJobs::JobThread*)
+	[RSP+758 ] 0x7FF65F5B4C48     (void* -> SkyrimSE.exe+0C34C48	mov r15d, eax)
+	[RSP+760 ] 0x0                (size_t) [0]
+	[RSP+768 ] 0x0                (size_t) [0]
+	[RSP+770 ] 0x0                (size_t) [0]
+	[RSP+778 ] 0x568              (size_t) [1384]
+	[RSP+780 ] 0x0                (size_t) [0]
+	[RSP+788 ] 0x0                (size_t) [0]
+	[RSP+790 ] 0x0                (size_t) [0]
+	[RSP+798 ] 0x0                (size_t) [0]
+	[RSP+7A0 ] 0x0                (size_t) [0]
+	[RSP+7A8 ] 0x0                (size_t) [0]
+	[RSP+7B0 ] 0x7FF661979718     (BSJobs::JobThread*)
+	[RSP+7B8 ] 0x7FF65F58D6BD     (void* -> SkyrimSE.exe+0C0D6BD	mov rcx, [0x00007FF6618EB9D8])
+	[RSP+7C0 ] 0xC4EA             (size_t) [50410]
+	[RSP+7C8 ] 0xC4E9             (size_t) [50409]
+	[RSP+7D0 ] 0x0                (size_t) [0]
+	[RSP+7D8 ] 0x2807BA6CAE8      (void*)
+	[RSP+7E0 ] 0x7FF661979718     (BSJobs::JobThread*)
+	[RSP+7E8 ] 0x0                (size_t) [0]
+	[RSP+7F0 ] 0x0                (size_t) [0]
+	[RSP+7F8 ] 0x7FFD77D0259D     (void* -> KERNEL32.DLL+001259D	mov ecx, eax)
+	[RSP+800 ] 0x0                (size_t) [0]
+	[RSP+808 ] 0x0                (size_t) [0]
+	[RSP+810 ] 0x0                (size_t) [0]
+	[RSP+818 ] 0x0                (size_t) [0]
+	[RSP+820 ] 0x0                (size_t) [0]
+	[RSP+828 ] 0x7FFD78B8AF78     (void* -> ntdll.dll+005AF78	jmp 0x00007FFD78B8AF99)
+	[RSP+830 ] 0x0                (size_t) [0]
+	[RSP+838 ] 0x0                (size_t) [0]
+	[RSP+840 ] 0x0                (size_t) [0]
+	[RSP+848 ] 0x0                (size_t) [0]
+	[RSP+850 ] 0x0                (size_t) [0]
+	[RSP+858 ] 0x0                (size_t) [0]
+	[RSP+860 ] 0x99C52C2600000000 (size_t) [uint: 11080310999935352832 int: -7366433073774198784]
+	[RSP+868 ] 0x0                (size_t) [0]
+	[RSP+870 ] 0x4F0FFFFFB30      (size_t) [5433133628208]
+	[RSP+878 ] 0x7FFD762C1A60     (void* -> KERNELBASE.dll+0181A60	mov [rsp+0x10], rbx)
+	[RSP+880 ] 0xEB497FE0C0       (void*)
+	[RSP+888 ] 0xF7BFA4D9180001FF (size_t) [uint: 17852168700237447679 int: -594575373472103937]
+	[RSP+890 ] 0x7FFDEFE93646     (size_t) [140728628491846]
+	[RSP+898 ] 0xEB497FE0C0       (void*)
+	[RSP+8A0 ] 0x0                (size_t) [0]
+	[RSP+8A8 ] 0x0                (size_t) [0]
+	[RSP+8B0 ] 0x0                (size_t) [0]
+	[RSP+8B8 ] 0x0                (size_t) [0]
+	[RSP+8C0 ] 0x0                (size_t) [0]
+	[RSP+8C8 ] 0x0                (size_t) [0]
+	[RSP+8D0 ] 0x0                (size_t) [0]
+	[RSP+8D8 ] 0x0                (size_t) [0]
+	[RSP+8E0 ] 0x0                (size_t) [0]
+	[RSP+8E8 ] 0x0                (size_t) [0]
+	[RSP+8F0 ] 0x0                (size_t) [0]
+	[RSP+8F8 ] 0x0                (size_t) [0]
+	[RSP+900 ] 0x0                (size_t) [0]
+	[RSP+908 ] 0x0                (size_t) [0]
+	[RSP+910 ] 0x0                (size_t) [0]
+	[RSP+918 ] 0x0                (size_t) [0]
+	[RSP+920 ] 0x0                (size_t) [0]
+	[RSP+928 ] 0x0                (size_t) [0]
+	[RSP+930 ] 0x0                (size_t) [0]
+	[RSP+938 ] 0x0                (size_t) [0]
+	[RSP+940 ] 0x0                (size_t) [0]
+	[RSP+948 ] 0x0                (size_t) [0]
+	[RSP+950 ] 0x0                (size_t) [0]
+	[RSP+958 ] 0x0                (size_t) [0]
+	[RSP+960 ] 0x0                (size_t) [0]
+	[RSP+968 ] 0x0                (size_t) [0]
+	[RSP+970 ] 0x0                (size_t) [0]
+	[RSP+978 ] 0x0                (size_t) [0]
+	[RSP+980 ] 0x0                (size_t) [0]
+	[RSP+988 ] 0x0                (size_t) [0]
+	[RSP+990 ] 0x0                (size_t) [0]
+	[RSP+998 ] 0x0                (size_t) [0]
+	[RSP+9A0 ] 0x0                (size_t) [0]
+	[RSP+9A8 ] 0x0                (size_t) [0]
+	[RSP+9B0 ] 0x0                (size_t) [0]
+	[RSP+9B8 ] 0x0                (size_t) [0]
+	[RSP+9C0 ] 0x0                (size_t) [0]
+	[RSP+9C8 ] 0x0                (size_t) [0]
+	[RSP+9D0 ] 0x0                (size_t) [0]
+	[RSP+9D8 ] 0x0                (size_t) [0]
+	[RSP+9E0 ] 0x0                (size_t) [0]
+	[RSP+9E8 ] 0x0                (size_t) [0]
+	[RSP+9F0 ] 0x0                (size_t) [0]
+	[RSP+9F8 ] 0x0                (size_t) [0]
+	[RSP+A00 ] 0x0                (size_t) [0]
+	[RSP+A08 ] 0x0                (size_t) [0]
+	[RSP+A10 ] 0x0                (size_t) [0]
+	[RSP+A18 ] 0x0                (size_t) [0]
+	[RSP+A20 ] 0x0                (size_t) [0]
+	[RSP+A28 ] 0x0                (size_t) [0]
+	[RSP+A30 ] 0x0                (size_t) [0]
+	[RSP+A38 ] 0x0                (size_t) [0]
+	[RSP+A40 ] 0x0                (size_t) [0]
+	[RSP+A48 ] 0x0                (size_t) [0]
+	[RSP+A50 ] 0x0                (size_t) [0]
+	[RSP+A58 ] 0x0                (size_t) [0]
+	[RSP+A60 ] 0x0                (size_t) [0]
+	[RSP+A68 ] 0x0                (size_t) [0]
+	[RSP+A70 ] 0x0                (size_t) [0]
+	[RSP+A78 ] 0x0                (size_t) [0]
+	[RSP+A80 ] 0x0                (size_t) [0]
+	[RSP+A88 ] 0x0                (size_t) [0]
+	[RSP+A90 ] 0x0                (size_t) [0]
+	[RSP+A98 ] 0x0                (size_t) [0]
+	[RSP+AA0 ] 0x0                (size_t) [0]
+	[RSP+AA8 ] 0x0                (size_t) [0]
+	[RSP+AB0 ] 0x0                (size_t) [0]
+	[RSP+AB8 ] 0x0                (size_t) [0]
+	[RSP+AC0 ] 0x0                (size_t) [0]
+	[RSP+AC8 ] 0x0                (size_t) [0]
+	[RSP+AD0 ] 0x0                (size_t) [0]
+	[RSP+AD8 ] 0x0                (size_t) [0]
+	[RSP+AE0 ] 0x0                (size_t) [0]
+	[RSP+AE8 ] 0x0                (size_t) [0]
+	[RSP+AF0 ] 0x0                (size_t) [0]
+	[RSP+AF8 ] 0x0                (size_t) [0]
+	[RSP+B00 ] 0x0                (size_t) [0]
+	[RSP+B08 ] 0x0                (size_t) [0]
+	[RSP+B10 ] 0x0                (size_t) [0]
+	[RSP+B18 ] 0x0                (size_t) [0]
+	[RSP+B20 ] 0x0                (size_t) [0]
+	[RSP+B28 ] 0x0                (size_t) [0]
+	[RSP+B30 ] 0x0                (size_t) [0]
+	[RSP+B38 ] 0x0                (size_t) [0]
+	[RSP+B40 ] 0x0                (size_t) [0]
+	[RSP+B48 ] 0x0                (size_t) [0]
+	[RSP+B50 ] 0x0                (size_t) [0]
+	[RSP+B58 ] 0x0                (size_t) [0]
+	[RSP+B60 ] 0x0                (size_t) [0]
+	[RSP+B68 ] 0x0                (size_t) [0]
+	[RSP+B70 ] 0x0                (size_t) [0]
+	[RSP+B78 ] 0x0                (size_t) [0]
+	[RSP+B80 ] 0x0                (size_t) [0]
+	[RSP+B88 ] 0x0                (size_t) [0]
+	[RSP+B90 ] 0x0                (size_t) [0]
+	[RSP+B98 ] 0x0                (size_t) [0]
+	[RSP+BA0 ] 0x0                (size_t) [0]
+	[RSP+BA8 ] 0x0                (size_t) [0]
+	[RSP+BB0 ] 0x0                (size_t) [0]
+	[RSP+BB8 ] 0x0                (size_t) [0]
+	[RSP+BC0 ] 0x0                (size_t) [0]
+	[RSP+BC8 ] 0x0                (size_t) [0]
+	[RSP+BD0 ] 0x0                (size_t) [0]
+	[RSP+BD8 ] 0x0                (size_t) [0]
+	[RSP+BE0 ] 0x0                (size_t) [0]
+	[RSP+BE8 ] 0x0                (size_t) [0]
+	[RSP+BF0 ] 0x0                (size_t) [0]
+	[RSP+BF8 ] 0x0                (size_t) [0]
+	[RSP+C00 ] 0x0                (size_t) [0]
+	[RSP+C08 ] 0x0                (size_t) [0]
+	[RSP+C10 ] 0x0                (size_t) [0]
+	[RSP+C18 ] 0x0                (size_t) [0]
+	[RSP+C20 ] 0x0                (size_t) [0]
+	[RSP+C28 ] 0x0                (size_t) [0]
+	[RSP+C30 ] 0x0                (size_t) [0]
+	[RSP+C38 ] 0x0                (size_t) [0]
+	[RSP+C40 ] 0x0                (size_t) [0]
+	[RSP+C48 ] 0x0                (size_t) [0]
+	[RSP+C50 ] 0x0                (size_t) [0]
+	[RSP+C58 ] 0x0                (size_t) [0]
+	[RSP+C60 ] 0x0                (size_t) [0]
+	[RSP+C68 ] 0x0                (size_t) [0]
+	[RSP+C70 ] 0x0                (size_t) [0]
+	[RSP+C78 ] 0x0                (size_t) [0]
+	[RSP+C80 ] 0x0                (size_t) [0]
+	[RSP+C88 ] 0x0                (size_t) [0]
+	[RSP+C90 ] 0x0                (size_t) [0]
+	[RSP+C98 ] 0x0                (size_t) [0]
+	[RSP+CA0 ] 0x0                (size_t) [0]
+	[RSP+CA8 ] 0x0                (size_t) [0]
+	[RSP+CB0 ] 0x0                (size_t) [0]
+	[RSP+CB8 ] 0x0                (size_t) [0]
+	[RSP+CC0 ] 0x0                (size_t) [0]
+	[RSP+CC8 ] 0x0                (size_t) [0]
+	[RSP+CD0 ] 0x0                (size_t) [0]
+	[RSP+CD8 ] 0x0                (size_t) [0]
+	[RSP+CE0 ] 0x0                (size_t) [0]
+	[RSP+CE8 ] 0x0                (size_t) [0]
+	[RSP+CF0 ] 0x0                (size_t) [0]
+	[RSP+CF8 ] 0x0                (size_t) [0]
+	[RSP+D00 ] 0x0                (size_t) [0]
+	[RSP+D08 ] 0x0                (size_t) [0]
+	[RSP+D10 ] 0x0                (size_t) [0]
+	[RSP+D18 ] 0x0                (size_t) [0]
+	[RSP+D20 ] 0x0                (size_t) [0]
+	[RSP+D28 ] 0x0                (size_t) [0]
+	[RSP+D30 ] 0x0                (size_t) [0]
+	[RSP+D38 ] 0x0                (size_t) [0]
+	[RSP+D40 ] 0x0                (size_t) [0]
+	[RSP+D48 ] 0x0                (size_t) [0]
+	[RSP+D50 ] 0x0                (size_t) [0]
+	[RSP+D58 ] 0x0                (size_t) [0]
+	[RSP+D60 ] 0x0                (size_t) [0]
+	[RSP+D68 ] 0x0                (size_t) [0]
+	[RSP+D70 ] 0x0                (size_t) [0]
+	[RSP+D78 ] 0x0                (size_t) [0]
+	[RSP+D80 ] 0x0                (size_t) [0]
+	[RSP+D88 ] 0x0                (size_t) [0]
+	[RSP+D90 ] 0x0                (size_t) [0]
+	[RSP+D98 ] 0x0                (size_t) [0]
+	[RSP+DA0 ] 0x0                (size_t) [0]
+	[RSP+DA8 ] 0x0                (size_t) [0]
+	[RSP+DB0 ] 0x0                (size_t) [0]
+	[RSP+DB8 ] 0x0                (size_t) [0]
+	[RSP+DC0 ] 0x0                (size_t) [0]
+	[RSP+DC8 ] 0x0                (size_t) [0]
+	[RSP+DD0 ] 0x0                (size_t) [0]
+	[RSP+DD8 ] 0x0                (size_t) [0]
+	[RSP+DE0 ] 0x0                (size_t) [0]
+	[RSP+DE8 ] 0x0                (size_t) [0]
+	[RSP+DF0 ] 0x0                (size_t) [0]
+	[RSP+DF8 ] 0x0                (size_t) [0]
+	[RSP+E00 ] 0x0                (size_t) [0]
+	[RSP+E08 ] 0x0                (size_t) [0]
+	[RSP+E10 ] 0x0                (size_t) [0]
+	[RSP+E18 ] 0x0                (size_t) [0]
+	[RSP+E20 ] 0x0                (size_t) [0]
+	[RSP+E28 ] 0x0                (size_t) [0]
+	[RSP+E30 ] 0x0                (size_t) [0]
+	[RSP+E38 ] 0x0                (size_t) [0]
+	[RSP+E40 ] 0x0                (size_t) [0]
+	[RSP+E48 ] 0x0                (size_t) [0]
+	[RSP+E50 ] 0x0                (size_t) [0]
+	[RSP+E58 ] 0x0                (size_t) [0]
+	[RSP+E60 ] 0x0                (size_t) [0]
+	[RSP+E68 ] 0x0                (size_t) [0]
+	[RSP+E70 ] 0x0                (size_t) [0]
+	[RSP+E78 ] 0x0                (size_t) [0]
+	[RSP+E80 ] 0x0                (size_t) [0]
+	[RSP+E88 ] 0x0                (size_t) [0]
+	[RSP+E90 ] 0x0                (size_t) [0]
+	[RSP+E98 ] 0x0                (size_t) [0]
+	[RSP+EA0 ] 0x0                (size_t) [0]
+	[RSP+EA8 ] 0x0                (size_t) [0]
+	[RSP+EB0 ] 0x0                (size_t) [0]
+	[RSP+EB8 ] 0x0                (size_t) [0]
+	[RSP+EC0 ] 0x0                (size_t) [0]
+	[RSP+EC8 ] 0x0                (size_t) [0]
+	[RSP+ED0 ] 0x0                (size_t) [0]
+	[RSP+ED8 ] 0x0                (size_t) [0]
+	[RSP+EE0 ] 0x0                (size_t) [0]
+	[RSP+EE8 ] 0x0                (size_t) [0]
+	[RSP+EF0 ] 0x0                (size_t) [0]
+	[RSP+EF8 ] 0x0                (size_t) [0]
+	[RSP+F00 ] 0x0                (size_t) [0]
+	[RSP+F08 ] 0x0                (size_t) [0]
+	[RSP+F10 ] 0x0                (size_t) [0]
+	[RSP+F18 ] 0x0                (size_t) [0]
+	[RSP+F20 ] 0x0                (size_t) [0]
+	[RSP+F28 ] 0x0                (size_t) [0]
+	[RSP+F30 ] 0x0                (size_t) [0]
+	[RSP+F38 ] 0x0                (size_t) [0]
+	[RSP+F40 ] 0x0                (size_t) [0]
+	[RSP+F48 ] 0x0                (size_t) [0]
+	[RSP+F50 ] 0x0                (size_t) [0]
+	[RSP+F58 ] 0x0                (size_t) [0]
+	[RSP+F60 ] 0x0                (size_t) [0]
+	[RSP+F68 ] 0x0                (size_t) [0]
+	[RSP+F70 ] 0x0                (size_t) [0]
+	[RSP+F78 ] 0x0                (size_t) [0]
+	[RSP+F80 ] 0x0                (size_t) [0]
+	[RSP+F88 ] 0x0                (size_t) [0]
+	[RSP+F90 ] 0x0                (size_t) [0]
+	[RSP+F98 ] 0x0                (size_t) [0]
+	[RSP+FA0 ] 0x0                (size_t) [0]
+	[RSP+FA8 ] 0x0                (size_t) [0]
+	[RSP+FB0 ] 0x0                (size_t) [0]
+	[RSP+FB8 ] 0x0                (size_t) [0]
+	[RSP+FC0 ] 0x0                (size_t) [0]
+	[RSP+FC8 ] 0x0                (size_t) [0]
+	[RSP+FD0 ] 0x0                (size_t) [0]
+	[RSP+FD8 ] 0x0                (size_t) [0]
+	[RSP+FE0 ] 0x0                (size_t) [0]
+	[RSP+FE8 ] 0x0                (size_t) [0]
+	[RSP+FF0 ] 0x0                (size_t) [0]
+	[RSP+FF8 ] 0x0                (size_t) [0]
+	[RSP+1000] 0x0                (size_t) [0]
+	[RSP+1008] 0x0                (size_t) [0]
+	[RSP+1010] 0x0                (size_t) [0]
+	[RSP+1018] 0x0                (size_t) [0]
+	[RSP+1020] 0x0                (size_t) [0]
+	[RSP+1028] 0x0                (size_t) [0]
+	[RSP+1030] 0x0                (size_t) [0]
+	[RSP+1038] 0x0                (size_t) [0]
+	[RSP+1040] 0x0                (size_t) [0]
+	[RSP+1048] 0x0                (size_t) [0]
+	[RSP+1050] 0x0                (size_t) [0]
+	[RSP+1058] 0x0                (size_t) [0]
+	[RSP+1060] 0x0                (size_t) [0]
+	[RSP+1068] 0x0                (size_t) [0]
+	[RSP+1070] 0x0                (size_t) [0]
+	[RSP+1078] 0x0                (size_t) [0]
+
+MODULES:
+	steam_api64.dll                                  0x00006E1C0000
+	X3DAudio1_7.dll                                  0x00006E200000
+	binkw64.dll                                      0x000180000000
+	Paraglider.dll                                   0x028050AA0000
+	ShadowBoxing.dll                                 0x0280B6100000
+	sl.common.dll                                    0x0280E5720000
+	NvTelemetryAPI64.dll                             0x02818E3A0000
+	SkyrimSE.exe                                     0x7FF65E980000
+	nvngx_dlssnr.dll                                 0x7FFBEFE30000
+	FormListManipulator.dll                          0x7FFBF9C80000
+	MSAudDecMFT.dll                                  0x7FFBFB350000
+	mfmp4srcsnk.dll                                  0x7FFBFB440000
+	XAudio2_7.dll                                    0x7FFBFB650000
+	sl.reflex.dll                                    0x7FFBFB6E0000
+	sl.pcl.dll                                       0x7FFBFB740000
+	nvngx_dlssg.dll                                  0x7FFBFB7A0000
+	sl.dlss_g.dll                                    0x7FFBFBEF0000
+	sl.common.dll                                    0x7FFBFBF90000
+	sl.interposer.dll                                0x7FFBFC070000
+	sl.reflex.dll                                    0x7FFBFC120000
+	sl.pcl.dll                                       0x7FFBFC180000
+	nvngx_dlssg.dll                                  0x7FFBFC1E0000
+	nvngx_dlss.dll                                   0x7FFBFC920000
+	_nvngx.dll                                       0x7FFC00180000
+	sl.dlss.dll                                      0x7FFC00300000
+	sl.interposer.dll                                0x7FFC00450000
+	gameoverlayrenderer64.dll                        0x7FFC00500000
+	zzzz_TypeMode.dll                                0x7FFC006E0000
+	wheeler.dll                                      0x7FFC007D0000
+	Weightless.dll                                   0x7FFC00B60000
+	WadeInWater.dll                                  0x7FFC00C80000
+	valhallaCombat.dll                               0x7FFC00CE0000
+	UnstackStolenItems.dll                           0x7FFC00D80000
+	UniversalHotkeyManager.dll                       0x7FFC00E60000
+	UFGNative.dll                                    0x7FFC013F0000
+	UAPNG.dll                                        0x7FFC01670000
+	TweenMenuOverhaul.dll                            0x7FFC01910000
+	tullmagickablade.dll                             0x7FFC019D0000
+	TTTDNative.dll                                   0x7FFC01A70000
+	TrueHUD.dll                                      0x7FFC01B10000
+	TrueDirectionalMovement.dll                      0x7FFC01BD0000
+	TOAM.dll                                         0x7FFC01CE0000
+	TK_Dodge_RE.dll                                  0x7FFC01E50000
+	TJDR.dll                                         0x7FFC01EB0000
+	StormLightning.dll                               0x7FFC01F80000
+	STB_Widgets.dll                                  0x7FFC01FE0000
+	StayAtSystemPageSE.dll                           0x7FFC02120000
+	StaggerEffectFix.dll                             0x7FFC021B0000
+	SSMT_Fix.dll                                     0x7FFC02290000
+	SSEDisplayTweaks.dll                             0x7FFC02300000
+	SprintCancelsSneak.dll                           0x7FFC023A0000
+	SoundRecordDistributor.dll                       0x7FFC02480000
+	SmoothCam.dll                                    0x7FFC02560000
+	SmartTalk.dll                                    0x7FFC026D0000
+	SLHandGuard.dll                                  0x7FFC02920000
+	SlaveTatsNG.dll                                  0x7FFC02A00000
+	SkyrimTransmogUI.dll                             0x7FFC02C20000
+	SkyrimInputMethod.dll                            0x7FFC02CD0000
+	SkyrimDiag.dll                                   0x7FFC02EA0000
+	SkyPatcher.dll                                   0x7FFC03090000
+	SkyParkourNG.dll                                 0x7FFC032D0000
+	skee64.dll                                       0x7FFC03390000
+	skee64-memleak-patch.dll                         0x7FFC03580000
+	SimpleDualSheath.dll                             0x7FFC035D0000
+	SimpleBeheading.dll                              0x7FFC03660000
+	ShowPlayerInMenus.dll                            0x7FFC03830000
+	ShadowSceneNodeCrashFix.dll                      0x7FFC038A0000
+	SexLabUtil.dll                                   0x7FFC03AB0000
+	SexLabLifetimeProgression.dll                    0x7FFC03B80000
+	ScriptEffectArchetypeCrashFix.dll                0x7FFC03CA0000
+	ScrambledBugs.dll                                0x7FFC03D20000
+	ScrabsPapyrusExtender.dll                        0x7FFC03D80000
+	scattered-object-solution.dll                    0x7FFC03F10000
+	SCAR.dll                                         0x7FFC04020000
+	ScaleformTranslationPP.dll                       0x7FFC041F0000
+	SanguineSymphony.dll                             0x7FFC04300000
+	samrim.dll                                       0x7FFC04520000
+	RimLightingFix.dll                               0x7FFC04880000
+	RicochetFramework.dll                            0x7FFC048F0000
+	RemoveAllItemsFix.dll                            0x7FFC04B80000
+	RecursionFPSFix.dll                              0x7FFC04C10000
+	RecoilingBuns.dll                                0x7FFC04CF0000
+	RaceMenuPlayerRotation.dll                       0x7FFC04E30000
+	race-compatibility.dll                           0x7FFC04F00000
+	QuickLootEE.dll                                  0x7FFC04FA0000
+	QUI.dll                                          0x7FFC05080000
+	QuestJournalOverhaul.dll                         0x7FFC051E0000
+	AppCore.dll                                      0x7FFC052B0000
+	Ultralight.dll                                   0x7FFC05310000
+	WebCore.dll                                      0x7FFC053A0000
+	UltralightCore.dll                               0x7FFC07E90000
+	PrismaUI.dll                                     0x7FFC08160000
+	Precision.dll                                    0x7FFC08330000
+	po3_Tweaks.dll                                   0x7FFC08510000
+	po3_SplashesOfSkyrim.dll                         0x7FFC08610000
+	po3_SpellPerkItemDistributor.dll                 0x7FFC086D0000
+	po3_SandboxWhenIdle.dll                          0x7FFC08890000
+	po3_PhotoMode.dll                                0x7FFC08950000
+	po3_PapyrusExtender.dll                          0x7FFC08D30000
+	po3_MainMenuVideo.dll                            0x7FFC09030000
+	po3_LockVariations.dll                           0x7FFC094B0000
+	po3_LightPlacer.dll                              0x7FFC095E0000
+	po3_KeywordItemDistributor.dll                   0x7FFC09790000
+	po3_ItemEquipRestrictor.dll                      0x7FFC09930000
+	po3_FloatingSubtitles.dll                        0x7FFC09A60000
+	po3_FavoriteMiscItems.dll                        0x7FFC09CF0000
+	po3_EnhancedReanimation.dll                      0x7FFC09DA0000
+	po3_EnhancedInvisibility.dll                     0x7FFC09E40000
+	po3_DynamicLocationPopups.dll                    0x7FFC09EF0000
+	po3_DualCastingFix.dll                           0x7FFC09FC0000
+	po3_ConsolePlusPlus.dll                          0x7FFC0A060000
+	po3_BaseObjectSwapper.dll                        0x7FFC0A110000
+	po3_AnimObjectSwapper.dll                        0x7FFC0A260000
+	PersistentFavorites.dll                          0x7FFC0A310000
+	PerkEntryPointExtender.dll                       0x7FFC0A400000
+	PayloadFramework.dll                             0x7FFC0A580000
+	pathoftullbung.dll                               0x7FFC0A620000
+	PassiveWeaponEnchantmentRecharging.dll           0x7FFC0A7D0000
+	ParryingRPG.dll                                  0x7FFC0A820000
+	PapyrusUtil.dll                                  0x7FFC0A950000
+	PapyrusTweaks.dll                                0x7FFC0AAE0000
+	PairedAnimationImprovements.dll                  0x7FFC0ABE0000
+	oxygenMeter2.dll                                 0x7FFC0AC50000
+	OverlayFix.dll                                   0x7FFC0AD40000
+	OStrandsPPABridge.dll                            0x7FFC0AE00000
+	OSLAroused.dll                                   0x7FFC0AF30000
+	OpenAnimationReplacer.dll                        0x7FFC0AFE0000
+	OpenAnimationReplacer-IEDConditionExtensions.dll 0x7FFC0B390000
+	OpenAnimationReplacer-DetectionPlugin.dll        0x7FFC0B4B0000
+	OneClickPowerAttack.dll                          0x7FFC0B590000
+	OBody.dll                                        0x7FFC0B600000
+	NPCWaterAIFix.dll                                0x7FFC0B6F0000
+	NPCsUsePotions.dll                               0x7FFC0B770000
+	NoFurnitureCamera.dll                            0x7FFC0B9B0000
+	NoEnchantmentRestrictionRemake.dll               0x7FFC0BA10000
+	NGIO-NG.dll                                      0x7FFC0BAC0000
+	NextGenDecapitations.dll                         0x7FFC0BCB0000
+	NativeEditorIDFix.dll                            0x7FFC0BEE0000
+	MuSkeletonEditor.dll                             0x7FFC0BF40000
+	MusicTypeDistributor.dll                         0x7FFC0C030000
+	MumsTheWord.dll                                  0x7FFC0C0F0000
+	MuJointFix.dll                                   0x7FFC0C1A0000
+	MuImpactFramework.dll                            0x7FFC0C270000
+	MuFacialExpressionExtended.dll                   0x7FFC0C340000
+	CONCRT140.dll                                    0x7FFC0C430000
+	MuErinRace.dll                                   0x7FFC0C490000
+	MRCrashFix.dll                                   0x7FFC0C790000
+	MoreInformativeConsole.dll                       0x7FFC0C7F0000
+	mfgfix.dll                                       0x7FFC0C920000
+	MergeMapper.dll                                  0x7FFC0CA20000
+	MediaKeysFix.dll                                 0x7FFC0CB00000
+	MCO.dll                                          0x7FFC0CB70000
+	MCMMemory.dll                                    0x7FFC0CC00000
+	MCMHelper.dll                                    0x7FFC0D070000
+	MaxsuIFrame.dll                                  0x7FFC0D150000
+	MaxsuDetectionMeter.dll                          0x7FFC0D260000
+	MaxsuCombatEscape.dll                            0x7FFC0D470000
+	MaxsuAIProcessFix.dll                            0x7FFC0D4D0000
+	MapMarkerFramework.dll                           0x7FFC0D540000
+	loki_DynamicAnimationCasting.dll                 0x7FFC0D610000
+	LocalMapUpgrade.dll                              0x7FFC0D7B0000
+	LoadingMenuOverhaul.dll                          0x7FFC0D980000
+	LoadAccel.dll                                    0x7FFC0DA20000
+	LightingUtil.dll                                 0x7FFC0DC50000
+	Lacrima.dll                                      0x7FFC0DD40000
+	KreatE.dll                                       0x7FFC0DEA0000
+	KillmoveParalysisFix.dll                         0x7FFC0E050000
+	JContainers64.dll                                0x7FFC0E0F0000
+	InventoryInjector.dll                            0x7FFC0E430000
+	IntuitiveDragonRideControl.dll                   0x7FFC0E4E0000
+	InstantlySkipDialogueNG.dll                      0x7FFC0E5D0000
+	InfinityUI.dll                                   0x7FFC0E680000
+	Inertia.dll                                      0x7FFC0E7E0000
+	IncrementalInjuries.dll                          0x7FFC0E9C0000
+	ImprovedCameraSE.dll                             0x7FFC0EA60000
+	ImmersiveEquipmentDisplays.dll                   0x7FFC0EBA0000
+	HorsePower.dll                                   0x7FFC0F130000
+	HitMarker.dll                                    0x7FFC0F1D0000
+	hdtsmp64.dll                                     0x7FFC0F240000
+	HazeSmoothCamCrosshair.dll                       0x7FFC0F470000
+	HairPositionerUI.dll                             0x7FFC0F550000
+	HairPositioner.dll                               0x7FFC0F5F0000
+	GrassCacheHelperNG.dll                           0x7FFC0F6F0000
+	gotobed.dll                                      0x7FFC0F7B0000
+	GearSpreader.dll                                 0x7FFC0F820000
+	Experience.dll                                   0x7FFC0F890000
+	Fuz Ro D'oh.dll                                  0x7FFC24680000
+	FreeFlyCam SSE.dll                               0x7FFC246F0000
+	FireHurtsRE.dll                                  0x7FFC24740000
+	FavoritesMenuEffectsDescription.dll              0x7FFC247D0000
+	DynamicInventoryIconInjector.dll                 0x7FFC24870000
+	CommunityShaders.dll                             0x7FFC24B90000
+	FixToggleWalkRun.dll                             0x7FFC2B860000
+	FastDecompressSkyrim.dll                         0x7FFC2B8B0000
+	FaceGenFixes.dll                                 0x7FFC2B940000
+	EquipEnchantmentFix.dll                          0x7FFC2B9D0000
+	DynDOLOD.DLL                                     0x7FFC2BA50000
+	DynamicArmorVariants.dll                         0x7FFC2BB40000
+	DualWieldParryingSKSE.dll                        0x7FFC2E910000
+	DtryKeyUtil.dll                                  0x7FFC2E980000
+	DragonbornsBestiary.dll                          0x7FFC2EA20000
+	dmenu.dll                                        0x7FFC2EB00000
+	DovahRiderCamera.dll                             0x7FFC30150000
+	DKAF.dll                                         0x7FFC301B0000
+	DismemberingFramework.dll                        0x7FFC30230000
+	DescriptionFramework.dll                         0x7FFC304D0000
+	CustomSkills.dll                                 0x7FFC305E0000
+	CrosshairRefEventsFix.dll                        0x7FFC30720000
+	CRDW.dll                                         0x7FFC307B0000
+	CrashLogger.dll                                  0x7FFC31C90000
+	CoreImpactFramework.dll                          0x7FFC31F80000
+	ContextualCrosshair.dll                          0x7FFC32220000
+	DodgeFramework.dll                               0x7FFC368C0000
+	ConsoleUtilSSE.dll                               0x7FFC36CC0000
+	ComprehensiveAttackRatePatch.dll                 0x7FFC36E20000
+	DisableFollowerCollision.dll                     0x7FFC38930000
+	ContainerItemDistributor.dll                     0x7FFC38990000
+	CompassNavigationOverhaul.dll                    0x7FFC38A40000
+	CombatMusicFixNG.dll                             0x7FFC38C10000
+	CollisionSentinel.dll                            0x7FFC38CB0000
+	Cinema.dll                                       0x7FFC38D50000
+	CCExtender.dll                                   0x7FFC39240000
+	cbp.dll                                          0x7FFC392C0000
+	BetterThirdPersonSelection.dll                   0x7FFC393E0000
+	WINHTTP.dll                                      0x7FFC39690000
+	boundarrowctdfix.dll                             0x7FFC472E0000
+	BGSWaterCollisionCrashFix.dll                    0x7FFC48440000
+	BehaviorDataInjector.dll                         0x7FFC48580000
+	CameraController.dll                             0x7FFC5D940000
+	BeardMaskFix.dll                                 0x7FFC5D9A0000
+	SKSEMenuFramework.dll                            0x7FFC5FD50000
+	BugFixesSSE.dll                                  0x7FFC61760000
+	AnimationMotionRevolution.dll                    0x7FFC617C0000
+	BetterJumpingSE.dll                              0x7FFC625A0000
+	BackportedESLSupport.dll                         0x7FFC62B10000
+	AttackAnimationFlingFixNG.dll                    0x7FFC65CE0000
+	AnimationInjector.dll                            0x7FFC65DC0000
+	AudioSwitch.dll                                  0x7FFC67B80000
+	ArcheryTechniques.dll                            0x7FFC75E20000
+	ClassicSprinting.dll                             0x7FFC776D0000
+	AuroraFix.dll                                    0x7FFC77720000
+	ArcheryLocationalDamage.dll                      0x7FFC77B00000
+	AnimSpeedSE.dll                                  0x7FFC9F820000
+	AnimationLedgeBlockNG.dll                        0x7FFC9F8A0000
+	AltTabFix.dll                                    0x7FFC9F990000
+	AlphaBloodBlendingBug-Fix-NG.dll                 0x7FFC9FA40000
+	mfperfhelper.dll                                 0x7FFCA57C0000
+	msmpeg2vdec.dll                                  0x7FFCA58F0000
+	steamclient64.dll                                0x7FFCA6990000
+	tier0_s64.dll                                    0x7FFCACCB0000
+	MFReadWrite.dll                                  0x7FFCB0DE0000
+	MFCORE.DLL                                       0x7FFCB3580000
+	msvproc.dll                                      0x7FFCEF300000
+	usvfs_x64.dll                                    0x7FFCEFFF0000
+	d3d12.dll                                        0x7FFCF0CD0000
+	AnimationQueueFix.dll                            0x7FFCF1DB0000
+	AccuratePenetration.dll                          0x7FFCF3E70000
+	AnimatedStaticReload.dll                         0x7FFCF4730000
+	AHZmoreHUDPlugin.dll                             0x7FFCF4800000
+	EngineFixes.dll                                  0x7FFCF4890000
+	AlternateConversationCamera.dll                  0x7FFCF61C0000
+	MSVCP140_2.dll                                   0x7FFCF6FE0000
+	0_OStrands.dll                                   0x7FFCF7510000
+	DUI70.dll                                        0x7FFCF8020000
+	skse64_1_5_97.dll                                0x7FFCF9500000
+	AHZmoreHUDInventory.dll                          0x7FFCFEE40000
+	D3D12Core.dll                                    0x7FFCFF030000
+	AddItemMenuSE.dll                                0x7FFCFFD00000
+	nvspcap64.dll                                    0x7FFD02F40000
+	imjkapi.dll                                      0x7FFD04480000
+	imetip.dll                                       0x7FFD044D0000
+	imkrtip.dll                                      0x7FFD045F0000
+	ActorLimitFix.dll                                0x7FFD04850000
+	ACDNative.dll                                    0x7FFD048B0000
+	imkrapi.dll                                      0x7FFD052C0000
+	colorcnv.dll                                     0x7FFD0C3D0000
+	DINPUT8.dll                                      0x7FFD11860000
+	SkyrimUncapper.dll                               0x7FFD11E20000
+	aaaa_TypeMode.dll                                0x7FFD12B20000
+	PriorityMod.dll                                  0x7FFD144C0000
+	mzinFunctionModule.dll                           0x7FFD150D0000
+	fiss.dll                                         0x7FFD15280000
+	BarterLimitFix.dll                               0x7FFD16070000
+	_SplashScreen.dll                                0x7FFD160B0000
+	MF.dll                                           0x7FFD183B0000
+	diskCacheEnabler.dll                             0x7FFD1BE30000
+	winmmbase.dll                                    0x7FFD1C300000
+	MSVCP140_ATOMIC_WAIT.dll                         0x7FFD1C750000
+	skse64_steam_loader.dll                          0x7FFD21ED0000
+	VCOMP140.DLL                                     0x7FFD21F10000
+	nvobjectloader64.dll                             0x7FFD240B0000
+	nvcuda64.dll                                     0x7FFD25650000
+	VoltekLib.Detours.dll                            0x7FFD27D20000
+	VoltekLib.RelocationDatabase.dll                 0x7FFD28400000
+	MSVCP140_1.dll                                   0x7FFD2C3C0000
+	VoltekLib.MemoryManager.dll                      0x7FFD2C430000
+	Windows.Media.dll                                0x7FFD2CD20000
+	MFPlat.DLL                                       0x7FFD2D4C0000
+	vstdlib_s64.dll                                  0x7FFD2DD80000
+	VoltekLib.UnicodeConverter.dll                   0x7FFD2DF40000
+	XINPUT1_3.dll                                    0x7FFD2DF70000
+	nvdiagclt64.dll                                  0x7FFD32130000
+	ResampleDmo.DLL                                  0x7FFD38660000
+	DSOUND.DLL                                       0x7FFD38720000
+	D3DSCache.dll                                    0x7FFD3B6B0000
+	d3dx9_42.dll                                     0x7FFD3BC50000
+	WSOCK32.dll                                      0x7FFD3D600000
+	icu.dll                                          0x7FFD3D960000
+	textinputframework.dll                           0x7FFD3F230000
+	Windows.ApplicationModel.dll                     0x7FFD47AA0000
+	Windows.StateRepositoryPS.dll                    0x7FFD47D10000
+	nvppex.dll                                       0x7FFD48F30000
+	COMCTL32.dll                                     0x7FFD4B9B0000
+	nvwgf2umx.dll                                    0x7FFD4E610000
+	nvdxgdmal64.dll                                  0x7FFD53F80000
+	inputhost.dll                                    0x7FFD54890000
+	MSVCP140.dll                                     0x7FFD54CD0000
+	xinput1_4.dll                                    0x7FFD55B80000
+	NvMemMapStoragex.dll                             0x7FFD56880000
+	VCRUNTIME140.dll                                 0x7FFD580F0000
+	VCRUNTIME140_1.dll                               0x7FFD58120000
+	NvTelemetryBridge64.dll                          0x7FFD58210000
+	large_sector_fix.dll                             0x7FFD58360000
+	Save&LoadAcceleratorForSKSECosaves.dll           0x7FFD586C0000
+	dbgcore.DLL                                      0x7FFD588B0000
+	gdiplus.dll                                      0x7FFD589C0000
+	MPR.dll                                          0x7FFD5B660000
+	OLEACC.dll                                       0x7FFD5C6F0000
+	MSIMG32.dll                                      0x7FFD5DB40000
+	msdmo.dll                                        0x7FFD5F840000
+	nvgpucomp64.dll                                  0x7FFD5F980000
+	nvldumdx.dll                                     0x7FFD673E0000
+	NvMessageBus.dll                                 0x7FFD67900000
+	RTWorkQ.DLL                                      0x7FFD67DC0000
+	Windows.UI.dll                                   0x7FFD68030000
+	CoreUIComponents.dll                             0x7FFD68D60000
+	twinapi.appcore.dll                              0x7FFD69990000
+	directxdatabasehelper.dll                        0x7FFD69E60000
+	nvapi64_impl.dll                                 0x7FFD6A350000
+	nvapi64.dll                                      0x7FFD6A9B0000
+	AUDIOSES.DLL                                     0x7FFD6ABA0000
+	CompPkgSup.DLL                                   0x7FFD6AD90000
+	WINMM.dll                                        0x7FFD6B9A0000
+	D3DCOMPILER_47.dll                               0x7FFD6CA40000
+	dcomp.dll                                        0x7FFD6CE30000
+	windows.staterepositoryclient.dll                0x7FFD6D4B0000
+	CoreMessaging.dll                                0x7FFD6D6D0000
+	apphelp.dll                                      0x7FFD6E250000
+	windows.staterepositorycore.dll                  0x7FFD6E2F0000
+	WindowsCodecs.dll                                0x7FFD6F0E0000
+	MMDevApi.dll                                     0x7FFD6F2F0000
+	fwpuclnt.dll                                     0x7FFD6FB20000
+	drvstore.dll                                     0x7FFD6FBB0000
+	cryptnet.dll                                     0x7FFD6FF00000
+	VERSION.dll                                      0x7FFD6FF40000
+	wevtapi.dll                                      0x7FFD70280000
+	WINHTTP.DLL                                      0x7FFD70950000
+	AppXDeploymentClient.dll                         0x7FFD70B10000
+	rasadhlp.dll                                     0x7FFD712F0000
+	msvcp110_win.dll                                 0x7FFD71C20000
+	PROPSYS.dll                                      0x7FFD71EA0000
+	policymanager.dll                                0x7FFD72030000
+	UxTheme.dll                                      0x7FFD72420000
+	dwmapi.dll                                       0x7FFD72700000
+	dxcore.dll                                       0x7FFD72740000
+	DWrite.dll                                       0x7FFD72D70000
+	resourcepolicyclient.dll                         0x7FFD730A0000
+	dbghelp.dll                                      0x7FFD733A0000
+	d3d11.dll                                        0x7FFD73600000
+	dxgi.dll                                         0x7FFD73860000
+	avrt.dll                                         0x7FFD73960000
+	windows.storage.dll                              0x7FFD739D0000
+	HID.DLL                                          0x7FFD74700000
+	IPHLPAPI.DLL                                     0x7FFD74730000
+	DNSAPI.dll                                       0x7FFD747B0000
+	UMPDC.dll                                        0x7FFD74A70000
+	POWRPROF.dll                                     0x7FFD74A90000
+	Secur32.dll                                      0x7FFD74B00000
+	rsaenh.dll                                       0x7FFD74C70000
+	kernel.appcore.dll                               0x7FFD74D10000
+	ntmarta.dll                                      0x7FFD74E20000
+	SSPICLI.DLL                                      0x7FFD74F70000
+	MSWSOCK.dll                                      0x7FFD751F0000
+	gpapi.dll                                        0x7FFD75280000
+	USERENV.dll                                      0x7FFD752E0000
+	CRYPTBASE.DLL                                    0x7FFD75440000
+	CRYPTSP.dll                                      0x7FFD75450000
+	msasn1.dll                                       0x7FFD754A0000
+	wldp.dll                                         0x7FFD75510000
+	devobj.dll                                       0x7FFD75900000
+	cfgmgr32.DLL                                     0x7FFD75930000
+	profapi.dll                                      0x7FFD75B70000
+	win32u.dll                                       0x7FFD75C40000
+	bcryptPrimitives.dll                             0x7FFD75C70000
+	wintrust.dll                                     0x7FFD75CF0000
+	ucrtbase.dll                                     0x7FFD75D70000
+	CRYPT32.dll                                      0x7FFD75E90000
+	wintypes.dll                                     0x7FFD76000000
+	KERNELBASE.dll                                   0x7FFD76140000
+	bcrypt.dll                                       0x7FFD76520000
+	msvcp_win.dll                                    0x7FFD76610000
+	gdi32full.dll                                    0x7FFD766B0000
+	SETUPAPI.dll                                     0x7FFD767D0000
+	USER32.dll                                       0x7FFD76C50000
+	RPCRT4.dll                                       0x7FFD76EB0000
+	WS2_32.dll                                       0x7FFD76FD0000
+	NSI.dll                                          0x7FFD77050000
+	msvcrt.dll                                       0x7FFD77060000
+	PSAPI.DLL                                        0x7FFD77110000
+	OLEAUT32.dll                                     0x7FFD77120000
+	GDI32.dll                                        0x7FFD77200000
+	MSCTF.dll                                        0x7FFD77230000
+	ADVAPI32.dll                                     0x7FFD77390000
+	SHELL32.dll                                      0x7FFD77450000
+	KERNEL32.DLL                                     0x7FFD77CF0000
+	IMM32.dll                                        0x7FFD77DC0000
+	shcore.dll                                       0x7FFD77E70000
+	COMDLG32.dll                                     0x7FFD77FE0000
+	ole32.dll                                        0x7FFD78140000
+	combase.dll                                      0x7FFD782F0000
+	SHLWAPI.dll                                      0x7FFD786C0000
+	sechost.dll                                      0x7FFD788F0000
+	clbcatq.dll                                      0x7FFD78A20000
+	imagehlp.dll                                     0x7FFD78AD0000
+	ntdll.dll                                        0x7FFD78B30000
+
+SKSE PLUGINS:
+	0_OStrands.dll
+	_SplashScreen.dll v1.0.1
+	aaaa_TypeMode.dll v0.1
+	AccuratePenetration.dll
+	ACDNative.dll
+	ActorLimitFix.dll
+	AddItemMenuSE.dll
+	AHZmoreHUDInventory.dll v0.1.0.20
+	AHZmoreHUDPlugin.dll v4.1.2
+	AlphaBloodBlendingBug-Fix-NG.dll v1
+	AlternateConversationCamera.dll v2.4.6
+	AltTabFix.dll v2.0.1
+	AnimatedStaticReload.dll v1.0.1
+	AnimationInjector.dll v1.0.7
+	AnimationLedgeBlockNG.dll
+	AnimationMotionRevolution.dll
+	AnimationQueueFix.dll v1.0.1
+	AnimSpeedSE.dll
+	ArcheryLocationalDamage.dll v2.1
+	ArcheryTechniques.dll
+	AttackAnimationFlingFixNG.dll
+	AudioSwitch.dll
+	AuroraFix.dll v1
+	BackportedESLSupport.dll
+	BarterLimitFix.dll
+	BeardMaskFix.dll v1.0.1
+	BehaviorDataInjector.dll v0.1.3
+	BetterJumpingSE.dll
+	BetterThirdPersonSelection.dll v1
+	BGSWaterCollisionCrashFix.dll
+	boundarrowctdfix.dll v1
+	BugFixesSSE.dll
+	CameraController.dll
+	cbp.dll
+	CCExtender.dll v1.8
+	Cinema.dll
+	ClassicSprinting.dll
+	CollisionSentinel.dll
+	CombatMusicFixNG.dll v1.1
+	CommunityShaders.dll v2.10.1
+	CompassNavigationOverhaul.dll
+	ComprehensiveAttackRatePatch.dll v1.1.2.8
+	ConsoleUtilSSE.dll v1.5.1
+	ContainerItemDistributor.dll v2.1.3
+	ContextualCrosshair.dll v1.3.1
+	CoreImpactFramework.dll v1.2.8
+	CrashLogger.dll v1.15
+	CRDW.dll v1.1.4
+	CrosshairRefEventsFix.dll
+	CustomSkills.dll v3.1.1
+	DescriptionFramework.dll v3
+	DisableFollowerCollision.dll v1
+	diskCacheEnabler.dll
+	DismemberingFramework.dll v1.2.2
+	DKAF.dll v1
+	dmenu.dll v1.2.2
+	DodgeFramework.dll v1
+	DovahRiderCamera.dll
+	DragonbornsBestiary.dll
+	DtryKeyUtil.dll v1
+	DualWieldParryingSKSE.dll v1.7
+	DynamicArmorVariants.dll v1.0.5
+	DynamicInventoryIconInjector.dll
+	DynDOLOD.DLL v3.0.41
+	EngineFixes.dll v7.0.20
+	EquipEnchantmentFix.dll v1.3.6
+	Experience.dll v3.7
+	FaceGenFixes.dll v1.0.1
+	FastDecompressSkyrim.dll
+	FavoritesMenuEffectsDescription.dll
+	FireHurtsRE.dll v1.0.2
+	fiss.dll
+	FixToggleWalkRun.dll v1
+	FormListManipulator.dll v1.8.1
+	FreeFlyCam SSE.dll
+	Fuz Ro D'oh.dll v1.7.12.1123
+	GearSpreader.dll v0.6
+	gotobed.dll v2.0.7
+	GrassCacheHelperNG.dll v1.0.1
+	HairPositioner.dll
+	HairPositionerUI.dll v1
+	HazeSmoothCamCrosshair.dll
+	hdtsmp64.dll v3.1.1
+	HitMarker.dll
+	HorsePower.dll v1
+	ImmersiveEquipmentDisplays.dll v1.7.4
+	ImprovedCameraSE.dll
+	IncrementalInjuries.dll v0.0.1
+	Inertia.dll v1.1
+	InfinityUI.dll v2.0.3
+	InstantlySkipDialogueNG.dll v1.1.1
+	IntuitiveDragonRideControl.dll
+	InventoryInjector.dll v1.1
+	JContainers64.dll v4.1.13
+	KillmoveParalysisFix.dll v1
+	KreatE.dll v1.3.3
+	Lacrima.dll v0.4
+	large_sector_fix.dll
+	LightingUtil.dll
+	LoadAccel.dll
+	LoadingMenuOverhaul.dll
+	LocalMapUpgrade.dll v3.1
+	loki_DynamicAnimationCasting.dll v3.2.3
+	MapMarkerFramework.dll v2.2.1
+	MaxsuAIProcessFix.dll v1
+	MaxsuCombatEscape.dll v1
+	MaxsuDetectionMeter.dll v1.1.1
+	MaxsuIFrame.dll v1.0.3
+	MCMHelper.dll v1.4
+	MCMMemory.dll
+	MCO.dll v1
+	MediaKeysFix.dll v1.0.1
+	MergeMapper.dll v1.5
+	mfgfix.dll v1
+	MoreInformativeConsole.dll v1.2.2
+	MRCrashFix.dll
+	MuErinRace.dll v1.4.18
+	MuFacialExpressionExtended.dll v0.4.2
+	MuImpactFramework.dll v0.9
+	MuJointFix.dll v2.1.2
+	MumsTheWord.dll v1.2.1
+	MusicTypeDistributor.dll v1.4
+	MuSkeletonEditor.dll v0.6.3
+	mzinFunctionModule.dll
+	NativeEditorIDFix.dll v1.2.2
+	NextGenDecapitations.dll v1.4.3
+	NGIO-NG.dll v1.5.11
+	NoEnchantmentRestrictionRemake.dll v3.0.1
+	NoFurnitureCamera.dll v1
+	NPCsUsePotions.dll v4.1.1
+	NPCWaterAIFix.dll
+	OBody.dll v4.3.7
+	OneClickPowerAttack.dll v1
+	OpenAnimationReplacer-DetectionPlugin.dll v2.1.2
+	OpenAnimationReplacer-IEDConditionExtensions.dll v1.0.2
+	OpenAnimationReplacer.dll v3.0.2
+	OSLAroused.dll v2.7.1
+	OStrandsPPABridge.dll
+	OverlayFix.dll v0.0.1
+	oxygenMeter2.dll v1.0.7
+	PairedAnimationImprovements.dll v1.0.2
+	PapyrusTweaks.dll v4.1.1
+	PapyrusUtil.dll
+	Paraglider.dll v1
+	ParryingRPG.dll v2.0.1
+	PassiveWeaponEnchantmentRecharging.dll
+	pathoftullbung.dll v1.0.5
+	PayloadFramework.dll v1
+	PerkEntryPointExtender.dll v1
+	PersistentFavorites.dll v0.3.1
+	po3_AnimObjectSwapper.dll v1.1
+	po3_BaseObjectSwapper.dll v3.4.1
+	po3_ConsolePlusPlus.dll v1.4
+	po3_DualCastingFix.dll v1
+	po3_DynamicLocationPopups.dll v1.0.1
+	po3_EnhancedInvisibility.dll v1.3
+	po3_EnhancedReanimation.dll v1.5.1
+	po3_FavoriteMiscItems.dll v3.7.1
+	po3_FloatingSubtitles.dll v3.1.1
+	po3_ItemEquipRestrictor.dll v1.4
+	po3_KeywordItemDistributor.dll v3.4
+	po3_LightPlacer.dll v4.2
+	po3_LockVariations.dll v4
+	po3_MainMenuVideo.dll v1.3.1
+	po3_PapyrusExtender.dll v6.5.2
+	po3_PhotoMode.dll v2.0.2
+	po3_SandboxWhenIdle.dll v1.3.1
+	po3_SpellPerkItemDistributor.dll v7.1.3
+	po3_SplashesOfSkyrim.dll v1.4
+	po3_Tweaks.dll v1.14.1
+	Precision.dll v2.0.4
+	PriorityMod.dll
+	PrismaUI.dll
+	QuestJournalOverhaul.dll
+	QUI.dll v0.3.2
+	QuickLootEE.dll v1.1
+	race-compatibility.dll
+	RaceMenuPlayerRotation.dll v1.2.1
+	RecoilingBuns.dll
+	RecursionFPSFix.dll v1.1
+	RemoveAllItemsFix.dll v1.1
+	RicochetFramework.dll v1.0.2
+	RimLightingFix.dll v1
+	samrim.dll
+	SanguineSymphony.dll v1.2.1
+	ScaleformTranslationPP.dll v1.8
+	SCAR.dll v1.0.6
+	scattered-object-solution.dll v1.1.1
+	ScrabsPapyrusExtender.dll v2.1.5
+	ScrambledBugs.dll
+	ScriptEffectArchetypeCrashFix.dll
+	SexLabLifetimeProgression.dll v1.0.6
+	SexLabUtil.dll
+	ShadowBoxing.dll
+	ShadowSceneNodeCrashFix.dll v1.1
+	ShowPlayerInMenus.dll v2.0.2
+	SimpleBeheading.dll v1.0.5
+	SimpleDualSheath.dll v1.5.7
+	skee64-memleak-patch.dll v1
+	skee64.dll
+	SKSEMenuFramework.dll v3.14
+	SkyParkourNG.dll v3.4
+	SkyPatcher.dll v1
+	SkyrimDiag.dll v0.2.76
+	SkyrimInputMethod.dll v1.1.3
+	SkyrimTransmogUI.dll
+	SkyrimUncapper.dll
+	SlaveTatsNG.dll v0.8.1
+	SLHandGuard.dll
+	SmartTalk.dll v1.0.5
+	SmoothCam.dll
+	SoundRecordDistributor.dll v1.5
+	SprintCancelsSneak.dll v1.2
+	SSEDisplayTweaks.dll v0.5.16
+	SSMT_Fix.dll v1.1.2
+	StaggerEffectFix.dll v1.0.1
+	StayAtSystemPageSE.dll v1.5
+	STB_Widgets.dll v1
+	StormLightning.dll
+	TJDR.dll
+	TK_Dodge_RE.dll
+	TOAM.dll v1.0.6
+	TrueDirectionalMovement.dll v2.2.6
+	TrueHUD.dll v1.1.9
+	TTTDNative.dll
+	tullmagickablade.dll v1
+	TweenMenuOverhaul.dll
+	UAPNG.dll v2.8
+	UFGNative.dll
+	UniversalHotkeyManager.dll v1.1.2
+	UnstackStolenItems.dll
+	valhallaCombat.dll v1
+	WadeInWater.dll v1
+	Weightless.dll v1.3
+	wheeler.dll v1.3.3
+	zzzz_TypeMode.dll v0.1
+
+PLUGINS:
+	Light: 226	Regular: 174	Total: 400
+	[ 0]     Skyrim.esm
+	[ 1]     Update.esm
+	[ 2]     Dawnguard.esm
+	[ 3]     HearthFires.esm
+	[ 4]     Dragonborn.esm
+	[ 5]     ccBGSSSE001-Fish.esm
+	[ 6]     Heels Sound.esm
+	[ 7]     Campfire.esm
+	[ 8]     Unofficial Skyrim Special Edition Patch.esp
+	[ 9]     Unofficial Skyrim Modders Patch.esp
+	[ A]     Grand Solitude - The Walls of High King Erling.esp
+	[ B]     Embers XD.esm
+	[ C]     LegacyoftheDragonborn.esm
+	[ D]     LOTD_HUB.esp
+	[ E]     RaceCompatibility.esm
+	[ F]     Schlongs of Skyrim - Core.esm
+	[10]     High Poly Head.esm
+	[11]     ErinRace.esm
+	[12]     SGHairPackBase.esm
+	[13]     Sailable Ship.esm
+	[14]     SexLab.esm
+	[15]     SexLabAroused.esm
+	[16]     ZaZAnimationPack.esm
+	[17]     CreatureFramework.esm
+	[18]     Better Dynamic Snow SE - DisableRefs.esm
+	[19]     GKBWavesReborn.esp
+	[1A]     Obsidian Mountain Fogs.esm
+	[1B]     Natural Waterfalls.esp
+	[1C]     Vigilant.esm
+	[1D]     Unslaad.esm
+	[1E]     DAc0da.esm
+	[1F]     AKSkyrimUnderground.esm
+	[20]     FISS.esp
+	[21]     FO4WastelandWorld.esp
+	[22]     DynDOLOD.esm
+	[23]     True Light - Shadows and Ambient.esp
+	[24]     UIExtensions.esp
+	[25]     AHZmoreHUD.esp
+	[26]     PC Head Tracking - MCM.esp
+	[27]     PC Head Tracking - Patch.esp
+	[28]     Audio Overhaul Skyrim.esp
+	[29]     Immersive Sounds - Compendium.esp
+	[2A]     RaceCompatibilityUSKPOverride.esp
+	[2B]     Schlongs of Skyrim.esp
+	[2C]     SOS - Smurf Average Addon.esp
+	[2D]     SOS - VectorPlexus Regular Addon.esp
+	[2E]     SOS - VectorPlexus Muscular Addon.esp
+	[2F]     SOS - ERF - Futanari CBBE - Addon.esp
+	[30]     SGHairPackAIO.esp
+	[31]     KS Hairdo's.esp
+	[32]     Tullius Eyes.esp
+	[33]     LM's Vanilla Eyes Overhaul.esp
+	[34]     Ashe - Fire and Blood.esp
+	[35]     k101Daegon.esp
+	[36]     DU01DagothUrFollower.esp
+	[37]     Inigo.esp
+	[38]     0Kaidan.esp
+	[39]     BWB - Kaidan 2 Extra Dialogue.esp
+	[3A]     Kaidan - Immersive Features.esp
+	[3B]     018Auri.esp
+	[3C]     018InigoBanterPatch.esp
+	[3D]     018AuriVIGILANTpatch.esp
+	[3E]     018AuriKaidanBanter.esp
+	[3F]     BPUFXelzazFollower.esp
+	[40]     Full Random NPC Pack.esp
+	[41]     Paragliding.esp
+	[42]     HotKeySkill.esp
+	[43]     Attack_DXP.esp
+	[44]     ImmersiveInteractions.esp
+	[45]     TaberuAnimation.esp
+	[46]     GomaPeroLand.esp
+	[47]     Malignis Sound FX.esp
+	[48]     The Modern Scrolls.esp
+	[49]     GostedDimensionalRift.esp
+	[4A]     SLSO.esp
+	[4B]     IntelligentVoicedDirtyTalk.esp
+	[4C]     SLACS.esp
+	[4D]     RapeTattoos.esp
+	[4E]     Missives.esp
+	[4F]     SLAnimLoader.esp
+	[50]     SexLabDefeat.esp
+	[51]     SexLab Romance.esp
+	[52]     Cumshot.esp
+	[53]     FurnitureMarkerSex.esp
+	[54]     SexLab_Solutions.esp
+	[55]     sr_FillHerUp.esp
+	[56]     SexLabHorribleHarassment.esp
+	[57]     SexLab Approach.esp
+	[58]     BaboInteractiveDia.esp
+	[59]     AnubAnimObj.esp
+	[5A]     FlufyFoxAnimObjects.esp
+	[5B]     Landscape Fixes For Grass Mods.esp
+	[5C]     SMIM-SE-Merged-All.esp
+	[5D]     Northern Roads.esp
+	[5E]     ICRFixes.esp
+	[5F]     Footprints.esp
+	[60]     Nature of the Wild Lands.esp
+	[61]     XPMSE.esp
+	[62]     MoreNastyCritters.esp
+	[63]     mihailspiderdaedra.esp
+	[64]     RedBag's Falkreath.esp
+	[65]     RedBag's Morthal.esp
+	[66]     Whiterun Forest Borealis Lightweight.esp
+	[67]     Thuldor's Ivarstead.esp
+	[68]     Althir Arelion Bridged Riverwood.esp
+	[69]     RedBag's Rorikstead.esp
+	[6A]     Riften Expansion.esp
+	[6B]     Obsidian Weathers.esp
+	[6C]     Apocalypse - Magic of Skyrim.esp
+	[6D]     Odin - Skyrim Magic Overhaul.esp
+	[6E]     ForgottenMagic_Redone.esp
+	[6F]     Electromancer Hogwarts addon.esp
+	[70]     StrangeRunes.esp
+	[71]     The Amazing World of Bikini Armors REMASTERED.esp
+	[72]     NewArmoury.esp
+	[73]     [Dint999] BDOr_Guardian_WinterMGS.esp
+	[74]     AetheriumSwordsnArmor.esp
+	[75]     icebladeofthemonarch.esp
+	[76]     WZOblivionArtifacts.esp
+	[77]     PrvtIRoyalArmory.esp
+	[78]     Billyro's Weapons.esp
+	[79]     BDE_Armor.esp
+	[7A]     CVDNMaster.esp
+	[7B]     ShadowofMereth v 0.1.esp
+	[7C]     SekiroCombat_II.esp
+	[7D]     nwsFollowerFramework.esp
+	[7E]     I5K Treasure Hunt.esp
+	[7F]     Honeypopcorn Skyrim Overhaul.esp
+	[80]     HoneyPopcorn_Data_Addon(HDA).esp
+	[81]     HoneyPopcorn_Data_Addon(HDA)_Expansion.esp
+	[82]     The Adventurer's Guild.esp
+	[83]     VindictusGift1.esp
+	[84]     AzuraHouse.esp
+	[85]     ElysiumEstate.esp
+	[86]     NotEnoughAttackEffect.esp
+	[87]     ESouls.esp
+	[88]     AKSkyrimUnderground_AddOn.esp
+	[89]     AKSkyrimUnderGround_CF.esp
+	[8A]     Ordinator - Perks of Skyrim.esp
+	[8B]     Stances - Dynamic Weapon Movesets SE.esp
+	[8C]     ValhallaCombat.esp
+	[8D]     iNeed.esp
+	[8E]     KvSweets.esp
+	[8F]     DragonlingEggs.esp
+	[90]     NarrativeLoot Complete.esp
+	[91]     ForgottenArt.esp
+	[92]     UnreadBooksGlow.esp
+	[93]     DBM_RelicNotifications.esp
+	[94]     DBM_HUB_Vigilant_Patch.esp
+	[95]     AlternatePerspective.esp
+	[96]     Embers XD.esp
+	[97]     Window Shadows Ultimate.esp
+	[98]     Water for ENB (Shades of Skyrim).esp
+	[99]     WSU TuLED Patch.esp
+	[9A]     TuLED Solitude.esp
+	[9B]     Poser Hotkeys.esp
+	[9C]     The Hitchhiker's Guide to Skyrim.esp
+	[9D]     DM&SG.esp
+	[9E]     SexLabMatchMaker.esp
+	[9F]     TPSSkip.esp
+	[A0]     RM_AnimatedOverlays.esp
+	[A1]     CrownHelmetsRedux_Replacer.esp
+	[A2]     Skrub's Gun and Guns.esp
+	[A3]     SisterLacrima.esp
+	[A4]     starcraft_marine.esp
+	[A5]     FO4WastelandWorldComp.esp
+	[A6]     Haze_Arsenal.esp
+	[A7]     LED_Hoodu_Statues.esp
+	[A8]     LED-Ruins.esp
+	[A9]     NR-TuLED Patch.esp
+	[AA]     Synthesis - Patch.esp
+	[AB]     Synthesis - Patch2.esp
+	[AC]     DynDOLOD.esp
+	[AD]     SummonerOutfit.esp
+	[FE:  0] _ResourcePack.esl
+	[FE:  1] Navigator-NavFixes.esl
+	[FE:  2] ScriptFixesCompilation.esp
+	[FE:  3] RMB SPID - Core Definitions.esp
+	[FE:  4] Vanilla Script MicroOptimizations.esl
+	[FE:  5] TrueHUD.esl
+	[FE:  6] PenaltyMeters.esl
+	[FE:  7] skymojibase.esl
+	[FE:  8] OCF.esp
+	[FE:  9] SmoothCam.esl
+	[FE:  A] iWant Widgets.esl
+	[FE:  B] TES4WaitMenu.esl
+	[FE:  C] ECE Sliders for Racemenu.esl
+	[FE:  D] Expressive Facegen Morphs.esl
+	[FE:  E] kcf.esm
+	[FE:  F] Smooth Weapon.esm
+	[FE: 10] EVGAnimatedTraversal.esl
+	[FE: 11] OCPA.esl
+	[FE: 12] Dodge_MCO-DXP.esl
+	[FE: 13] DodgeFramework.esl
+	[FE: 14] Astral.esl
+	[FE: 15] Shockwave.esl
+	[FE: 16] 1NGarmor.esl
+	[FE: 17] 1WR.esl
+	[FE: 18] 1FlutedArmor.esl
+	[FE: 19] 1Markynaz.esl
+	[FE: 1A] RihadSwordsmanSet.esl
+	[FE: 1B] 1YsmirArmorSE.esl
+	[FE: 1C] 1FS.esl
+	[FE: 1D] WoodlandWizardRobe.esl
+	[FE: 1E] 1AncientImperial.esl
+	[FE: 1F] RunemasterMagic.esl
+	[FE: 20] Dismembering Framework.esm
+	[FE: 21] AegisAnuad.esl
+	[FE: 22] ColovianPrince.esl
+	[FE: 23] Dark Dreams.esl
+	[FE: 24] EastholdTotemicSet.esl
+	[FE: 25] FerrumNibenis.esl
+	[FE: 26] KvetchiMercenary.esl
+	[FE: 27] Peacekeeper Armour.esl
+	[FE: 28] RegalPaladinArmor.esl
+	[FE: 29] RiverWatchSet.esl
+	[FE: 2A] Seascale.esl
+	[FE: 2B] WayrestSellswordSet.esl
+	[FE: 2C] AncientBloodII.esl
+	[FE: 2D] Aero.esl
+	[FE: 2E] KittySpellPack02.esl
+	[FE: 2F] KittySpellPack01.esl
+	[FE: 30] Supernova.esl
+	[FE: 31] WildwakerMagic.esl
+	[FE: 32] StormCalling.esl
+	[FE: 33] WishMagic.esl
+	[FE: 34] Whiterun Has Walls.esm
+	[FE: 35] Whiterun Has Walls - Navmeshed.esm
+	[FE: 36] HSResources.esl
+	[FE: 37] KLBZazFixerSEClean.esl
+	[FE: 38] PGPatcher.esp
+	[FE: 39] ATLM.esp
+	[FE: 3A] ATLM - Level.esp
+	[FE: 3B] RocksDensityVanilla.esl
+	[FE: 3C] IcyFixesLite.esl
+	[FE: 3D] IceShaderDisabled.esl
+	[FE: 3E] IceLOD.esl
+	[FE: 3F] IMRPatchForVanillaAndBDS.esl
+	[FE: 40] Animated Ice Floes.esp
+	[FE: 41] Cathedral - 3D Mountain Flowers.esp
+	[FE: 42] Interesting Roads.esp
+	[FE: 43] Praedys_Soulcairn.esm
+	[FE: 44] Kanjs - AIO Books Patch.esl
+	[FE: 45] Kanjs - AIO Soup and Stew.esl
+	[FE: 46] AnimatedShips.esl
+	[FE: 47] Natural Waterfalls - Dawnguard.esp
+	[FE: 48] Natural Waterfalls - Dragonborn.esp
+	[FE: 49] SandboxWhenIdle.esp
+	[FE: 4A] Robber's Gorge Fixes.esp
+	[FE: 4B] FishingMapMarkers.esp
+	[FE: 4C] First Person Camera Height Fix.esp
+	[FE: 4D] Disable Havok Script Tweak Resource - Exclusions.esp
+	[FE: 4E] Hearthfires Houses Building Fix.esp
+	[FE: 4F] allowProgressBugFix.esp
+	[FE: 50] Proving Honor Companions Quest Progression Fix.esp
+	[FE: 51] Rock Traps Trigger Fixes.esp
+	[FE: 52] ATLM - Dungeons.esp
+	[FE: 53] bleedoutFix.esp
+	[FE: 54] College of Winterhold Quest Start Fixes.esp
+	[FE: 55] FormList-Patch-Collection_ITMs.esp
+	[FE: 56] HeelsFix.esp
+	[FE: 57] NPCInfiniteBlockFix.esp
+	[FE: 58] NIBF_SkyPatcher.esp
+	[FE: 59] BeardMaskFix.esp
+	[FE: 5A] defaultCubemapFix.esp
+	[FE: 5B] SeranaEyeFix.esp
+	[FE: 5C] zeroBountyHostilityFix.esp
+	[FE: 5D] Whiterun Imperial Camp Fixes.esp
+	[FE: 5E] dunPOISoldiersRaidOnStartTweak.esp
+	[FE: 5F] Dustmans Cairn Farkas Scene Fix.esp
+	[FE: 60] Unaggressive Dragon Priests Fix.esp
+	[FE: 61] NoBSAIProjectileDodge.esp
+	[FE: 62] HorseFix.esp
+	[FE: 63] Some Collision Camera.esp
+	[FE: 64] noCamColl_2_SE.esp
+	[FE: 65] DisableCinematicKills.esp
+	[FE: 66] CameraSwitchDuringDialogue.esp
+	[FE: 67] MuJointFixToggleSLandOstim.esp
+	[FE: 68] LegacyoftheDragonborn0.esp
+	[FE: 69] Fast Travel Crash Fix - Another way.esp
+	[FE: 6A] Dwarven Centurion Invulnerability Fix.esp
+	[FE: 6B] Imperial Thalmor Stormcloak Patrols Fixes.esp
+	[FE: 6C] SkyUI_SE.esp
+	[FE: 6D] MCMHelper.esp
+	[FE: 6E] McmRecorder.esp
+	[FE: 6F] JaxonzMCMKicker.esp
+	[FE: 70] BetterThirdPersonSelection.esp
+	[FE: 71] empitificator.esp
+	[FE: 72] skymoji.esp
+	[FE: 73] Soul-Cairn Objects Secured.esp
+	[FE: 74] WA_BathWidget.esp
+	[FE: 75] I4IconAddon.esp
+	[FE: 76] KIT.esp
+	[FE: 77] I4WeaponIconsOverhaul.esp
+	[FE: 78] I4ShoutIconsOverhaul.esp
+	[FE: 79] I4ArmorIconsOverhaul.esp
+	[FE: 7A] Diseases - I4.esp
+	[FE: 7B] BOOBIES_ImmersiveIcons.esp
+	[FE: 7C] ASS_IconsAddon.esp
+	[FE: 7D] PENIS_IconsAddon.esp
+	[FE: 7E] Standing Stones - I4.esp
+	[FE: 7F] ImprovedAlternateConversationCamera.esp
+	[FE: 80] EchoesofTamriel.esp
+	[FE: 81] PhotoMode.esp
+	[FE: 82] UntarnishedUI_Subtitle.esp
+	[FE: 83] UltimateImmersionToggle.esp
+	[FE: 84] FloatingSubtitles.esp
+	[FE: 85] Smart Talk - MCM.esp
+	[FE: 86] AddItemMenuSE.esp
+	[FE: 87] Dragonborns Bestiary.esp
+	[FE: 88] SkyInteract.esp
+	[FE: 89] b612.esp
+	[FE: 8A] FSMPM - The FSMP MCM.esp
+	[FE: 8B] HotkeyReminder.esp
+	[FE: 8C] Hotkey Reminder Prompt.esp
+	[FE: 8D] AOS_ISC_Integration.esp
+	[FE: 8E] Reverb Interior Sounds Expansion.esp
+	[FE: 8F] Reverb Interior Sounds Expansion_VolumeSlider_Rain.esp
+	[FE: 90] Reverb Interior Sounds Expansion_VolumeSlider_Thunder.esp
+	[FE: 91] Regional Sounds Expansion.esp
+	[FE: 92] BA_BardSongs_AIO.esp
+	[FE: 93] aptrgangr.esp
+	[FE: 94] Echolocating Falmer.esp
+	[FE: 95] Werewolf Footstep FX.esp
+	[FE: 96] IHSS.esp
+	[FE: 97] Revenant Spirits of the Soul Cairn.esp
+	[FE: 98] Murmurs and Mead.esp
+	[FE: 99] WhalesOffTheCoast.esp
+	[FE: 9A] WildwoodEchoes.esp
+	[FE: 9B] MurderOfSongbirds.esp
+	[FE: 9C] BlackreachEerieAmbience.esp
+	[FE: 9D] Crimson Nirnroot Sound Replacer.esp
+	[FE: 9E] Nordic Winds.esp
+	[FE: 9F] Ambient Warfare.esp
+	[FE: A0] Whispering Tomes of Apocrypha.esp
+	[FE: A1] RibbitRemix.esp
+	[FE: A2] Solstheim Exterior Soundscapes.esp
+	[FE: A3] Solstheim Exterior Soundscapes - All Maker Stones.esp
+	[FE: A4] Distant Rolling Thunder.esp
+	[FE: A5] DistantDragonRoars.esp
+	[FE: A6] VolkiharSoundscapeOverhaul.esp
+	[FE: A7] The Standing Sound Stones.esp
+	[FE: A8] Sounds of Towns and Cities.esp
+	[FE: A9] Yggdrasil Music.esp
+	[FE: AA] LORKHAN - UI Sound Effects.esp
+	[FE: AB] Nyghtfall_Combat_Only.esp
+	[FE: AC] Chapter II - Soundtrack mod by Dreyma Music.esp
+	[FE: AD] Heels Sound Volume.esp
+	[FE: AE] Cataphract - Armored Footsteps Rework -.esp
+	[FE: AF] RaceMenu.esp
+	[FE: B0] RaceMenuPlugin.esp
+	[FE: B1] RaceMenuMorphsCBBE.esp
+	[FE: B2] RaceMenuErinEarsPlugin.esp
+	[FE: B3] CBBE.esp
+	[FE: B4] 3BBB.esp
+	[FE: B5] HIMBO.esp
+	[FE: B6] RaceMenuMorphsHIMBO.esp
+	[FE: B7] OBody.esp
+	[FE: B8] BodyChange.esp
+	[FE: B9] SOSPhysicsManager.esp
+	[FE: BA] High Poly Head Vampire Fix.esp
+	[FE: BB] KSHairdosSMP.esp
+	[FE: BC] Tullius Hair 3 SMP.esp
+	[FE: BD] Tullius Hair 3 SMP2.esp
+	[FE: BE] Tullius Hair 3 SMP3.esp
+	[FE: BF] [Dint999] BDOr_Hairstyles.esp
+	[FE: C0] [Dint999] BDOr_Hairstyles Addons.esp
+	[FE: C1] [Stella]WigPackforErin.esp
+	[FE: C2] [Stella]Wigpackforerin2.esp
+	[FE: C3] [Stella]WigpackforErin3.esp
+	[FE: C4] [Stella]WigPackforErin4.esp
+	[FE: C5] [Stella]WigPackforErin5.esp
+	[FE: C6] SGEyebrows.esp
+	[FE: C7] ECE Brows.esp
+	[FE: C8] NiniBrows.esp
+	[FE: C9] ZhizhenBrows.esp
+	[FE: CA] Kyoe BanginBrows.esp
+	[FE: CB] HiPoly Pretty Face and Darker Eyebrows Standalone.esp
+	[FE: CC] Even More Brows HPH.esp
+	[FE: CD] KaliliesBrows.esp
+	[FE: CE] Tullius Eyes2.esp
+	[FE: CF] NiniEyes.esp
+	[FE: D0] zhizheneyes.esp
+	[FE: D1] TheEyesOfBeauty.esp
+	[FE: D2] MikanEyes All in one SE.esp
+	[FE: D3] Kala_Eyes.esp
+	[FE: D4] ErinEyes.esp
+	[FE: D5] FMS_FemaleMakeupSuite.esp
+	[FE: D6] Koralina's Makeup Tweaks.esp
+	[FE: D7] (SDZ21) Lovely Makeup.esp
+	[FE: D8] (SDZ21) Lovely Makeup 2.esp
+	[FE: D9] (SDZ21) Lovely Makeup 3.esp
+	[FE: DA] HavoksLipPatterns.esp
+	[FE: DB] LM's Vanilla Eyes - Artsick Meshes.esp
+	[FE: DC] Ashe - SMP_Hair.esp
+	[FE: DD] Ashe_Replacer.esp
+	[FE: DE] DaegonReplacerSmaffs.esp
+	[FE: DF] VindictorArmor.esp
+	[FE: E0] Niel_Follower.esp
+	[FE: E1] [Stella]PussycatSashaFollower.esp

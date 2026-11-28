@@ -1,0 +1,47 @@
+[
+  {
+    "file": "meshes\\TTTD_HoverTurret.nif",
+    "sha256": "e30fb736ca10cb85c80349f5c9d7d6e350e5eb6573d0a582b6b6df0f9f9f3e5b",
+    "bytes": 3355258
+  },
+  {
+    "file": "PREVIEW.png",
+    "sha256": "e44ee4841961fb4645e17f31833d0a4253fbd7ab393a7be2ddf423bfbb28f17d",
+    "bytes": 1182214
+  },
+  {
+    "file": "README_KO.md",
+    "sha256": "5aba0b2ed4713f7ac0599b35680b122583c1f1640472154b0a9f0030a6a474ed",
+    "bytes": 694
+  },
+  {
+    "file": "source\\build_hover_turret.py",
+    "sha256": "ec2638cde4b83daa9ca61bcd2d232c3d4e631f31c121b91eb9073f277746ea44",
+    "bytes": 22256
+  },
+  {
+    "file": "source\\HT_HoverTurret_R6.blend",
+    "sha256": "e4ab915e39ef78ab4387739ad4392d47609be156f68c459da7cb0efe4e2398cc",
+    "bytes": 3657397
+  },
+  {
+    "file": "textures\\HT_Atlas_d.dds",
+    "sha256": "8c183256dccc33157bae056f02c81b2dc11c4087ecbb12d5a9145a88ae211a3c",
+    "bytes": 1398256
+  },
+  {
+    "file": "textures\\HT_Atlas_g.dds",
+    "sha256": "7db2b0f6471941261e8575f22b225119f7142d3be3124a4c0c42d34203622fd7",
+    "bytes": 1398256
+  },
+  {
+    "file": "textures\\HT_Atlas_n.dds",
+    "sha256": "8e462cd767b69ad266f0427df014c5913992c1dabfdc397e27b09f1273caf988",
+    "bytes": 1398256
+  },
+  {
+    "file": "textures\\TTTD_Flash_d.dds",
+    "sha256": "50e9a49e6691f95046911cc1b0b0fe4a42816fca55f4d267656d86af8583a6ac",
+    "bytes": 176
+  }
+]

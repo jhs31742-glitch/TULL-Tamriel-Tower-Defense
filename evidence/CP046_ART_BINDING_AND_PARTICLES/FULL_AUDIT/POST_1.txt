@@ -1,0 +1,14 @@
+native pairing audit — filter 'TTTD' — 1 class(es) match [profile 'TuLED (SL)']
+
+TTTDNative  (Scripts\TTTDNative.pex)
+  provenance: third-party, paired to its own provider (TULL Tamriel Tower Defense - DEV)
+  provider: TULL Tamriel Tower Defense - DEV (loose)
+  [LOADS] TTTDNative.dll  "TTTDNative" v0.6.14 (SKSE manifest) — version-independent (Address Library)
+  native functions (8): GetVersion, OpenPanel, SyncProgress, BuffAll, Remaining, Detach, Attach, AcceptCombatProxy
+
+[!] a BSA or a loose mod folder failed to read this build, so a script present only in it may be missing from this audit (Q3).
+[!] archive read failure: The Modern Scrolls - Textures.bsa (loaded by The Modern Scrolls.esp): could not read the archive table — Strings section was not able to be read
+
+[accounting] total=1 rendered=1 skipped=0 capped=0 truncated=0 offset=0 remaining=0 notes=2
+
+(this call ran findings='pairing'. NOT run: findings='inventory' (the DLL and config layer, with each plugin's static manifest); findings='config' (the form references SKSE configs declare vs your load order).)

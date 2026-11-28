@@ -1,0 +1,12 @@
+{
+  "legendary_and_perk_reset": "PASS_USER_RUNTIME",
+  "wrench_hit_improved": "PASS_USER_RUNTIME",
+  "economy_and_specs": "USER_OBSERVED",
+  "flame_area_taunt": "USER_OBSERVED",
+  "magic_vfx": "FAIL_USER_RUNTIME",
+  "rapid_bullet_visibility": "FAIL_USER_RUNTIME",
+  "wrench_fixed_damage_applied1_count": 13,
+  "taunt_true_count": 67,
+  "taunt_false_count": 31,
+  "scope": "User reports and captured CP025 log; no new game execution."
+}

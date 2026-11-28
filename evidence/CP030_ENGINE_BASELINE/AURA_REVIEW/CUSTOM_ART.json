@@ -1,0 +1,13 @@
+{
+  "atlasSize": [
+    1024,
+    1024
+  ],
+  "SVG": "TTTD_Engineering_Flow.svg",
+  "art": "original geometric gear/circuit/chevron atlas; no POT glyph pixels",
+  "mips": 11,
+  "rootScaleBefore": 1.7000000476837158,
+  "rootScaleAfter": 1.7,
+  "riseSpan": "1.7x donor motion",
+  "DDSsha256": "b0067dbee39ff9e532658040babb89a81be46b65557880dacfa3f7441bfa80e0"
+}

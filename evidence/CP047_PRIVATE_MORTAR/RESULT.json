@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "candidate": "CP047 asset patch on CP046",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "installedFiles": 201,
+  "privateADDN": {
+    "000854": 1001,
+    "000855": 1002,
+    "000856": 1003
+  },
+  "meshes": 4,
+  "textures": 4,
+  "DLL": "unchanged CP046; no rebuild",
+  "preserved": "all non-target installed hashes including DLL/UI/INI/layout/PEX; profile text files; all copied external source files",
+  "ESP": "67b40b7a26a2ed8cbd2440ba93390406a026bad444f5a3e7b3cd57add77f18f6",
+  "game": "NOT_LAUNCHED; RUNTIME_UNVERIFIED",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.14-cp047 DEV Local Update Candidate.zip",
+      "sha256": "25149ac8e7b17da15f682f679670d2d145a8f6bcfdb23b7e0b90aebe44322445"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.14-cp047 PUBLIC Local Update Candidate.zip",
+      "sha256": "a2d1a3420fea1314d071be996d7695973aa1a0a2682ed30ff4011a892e5a0b63"
+    }
+  ],
+  "postInstall": "PASS:8/8 asset winners TTTD DEV;3 unique ADDN; all reachable file paths TTTD and present;0 record/script findings",
+  "reachableTextureRefs": 12
+}

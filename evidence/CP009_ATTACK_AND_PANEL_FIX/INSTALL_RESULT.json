@@ -1,0 +1,69 @@
+{
+  "version": "0.4.2-cp009",
+  "destination": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "files": [
+    {
+      "relative": "TULL Tamriel Tower Defense.esp",
+      "sha256": "52363b08997e5e6a8e15f0a1793bf5d38d45cc0db9074c5cb397a918d9634879",
+      "verified": true
+    },
+    {
+      "relative": "SKSE/Plugins/TTTDNative.dll",
+      "sha256": "8dfefda5f4d07bf5b1c58a0456b27fc8549b6159d6f6d0fe5787ebc9c694ea0e",
+      "verified": true
+    },
+    {
+      "relative": "meshes/TTTD/Weapons/TTTD_Wrench.nif",
+      "sha256": "8acf9ed3f089cdbb2c55c3c377b574d3ff4f402e0e8bb27ba9d6993119e2543f",
+      "verified": true
+    },
+    {
+      "relative": "README_TTTD_KO.md",
+      "sha256": "77f601e67a59450fae2aa77d60357e1d294f0317f86f4aab390075a82e1db854",
+      "verified": true
+    },
+    {
+      "relative": "PrismaUI/views/TTTD/panel.html",
+      "sha256": "d504478b9ee863e0ac457057277f0ab5d3a5890d355b2506327ad47f86cb79c2",
+      "verified": true
+    },
+    {
+      "relative": "PrismaUI/views/TTTD/panel-claims.css",
+      "sha256": "20e26e863ca0b81eb7031f70baf4e4073c40a7931527d17765c7553a3b1c1678",
+      "verified": true
+    },
+    {
+      "relative": "PrismaUI/views/TTTD/images/Rapid_Blueprint.svg",
+      "sha256": "ea73f8e424c4df476e885ab4305cd72bc716b72675408deccea6cd92d0326e57",
+      "verified": true
+    },
+    {
+      "relative": "PrismaUI/views/TTTD/images/Heavy_Blueprint.svg",
+      "sha256": "cfdf40ac16058c4748bdfc08af179a4d23d44645958b501670d4391f7e94acb0",
+      "verified": true
+    },
+    {
+      "relative": "PrismaUI/views/TTTD/images/LongRange_Blueprint.svg",
+      "sha256": "85d79ec6d7ad3aaafaca177bd1e441ac7a242fb0c343904516d6f97ffa2e1797",
+      "verified": true
+    },
+    {
+      "relative": "PrismaUI/views/TTTD/images/Howitzer_Blueprint.svg",
+      "sha256": "c785056fe45b40d3b8c099d16284a83c625beb0f922d60951f499c2dae4d05e0",
+      "verified": true
+    },
+    {
+      "relative": "TTTD_ART_STATE_KO.md",
+      "sha256": "902ed8d9614313349109f9137cd2eeb7c71fca9aea1663fe5d8046f896b2b93b",
+      "verified": true
+    },
+    {
+      "relative": "PrismaUI/views/TTTD/panel.js",
+      "sha256": "79d06cebe2ddbe82f15b5cb4c5f126c1ab418094a691b1374a3e14c0969b8243",
+      "verified": true
+    }
+  ],
+  "profile_enablement": "unchanged, disabled",
+  "runtime": "NOT_RETESTED",
+  "meta_sha256": "647cd21a8f6c87d6abf066a0b7e28262f93c75754b56c1cd02ae28ff1091d33b"
+}

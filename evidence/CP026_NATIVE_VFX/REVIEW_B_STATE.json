@@ -1,0 +1,11 @@
+{
+  "previous_buff_design": "REJECTED_USER",
+  "new_buff_design": "SURFACE_FLOW_REVIEW_PENDING",
+  "new_buff_implementation": "Blender procedural surface shader only; Skyrim shader/native integration not implemented",
+  "attacks": "Actual candidate meshes rendered in illustrative slowed trajectories; not engine footage",
+  "frames_each": 32,
+  "frame_duration_ms": 90,
+  "runtime": "NOT_RUN",
+  "installed_writes": false,
+  "changes_between_buff_frames": 9.571714285714286
+}

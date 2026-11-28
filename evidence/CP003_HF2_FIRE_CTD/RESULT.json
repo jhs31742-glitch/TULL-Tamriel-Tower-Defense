@@ -1,0 +1,45 @@
+{
+  "version": "0.2.0-hf2",
+  "installed_folder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "payload_files": 25,
+  "all_installed_payload_hashes_match": true,
+  "release": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.2.0-hf2 Combat Candidate.zip",
+  "release_sha256": "766cf71f3b04e455b55f924e98a242b159ede475c0fdc0e497d6f460c4a516d9",
+  "cpp_release_build": "PASS_HF2",
+  "papyrus": "UNCHANGED_FROM_0.2.0_PASS",
+  "native_tests": "PASS 4200 matrix cases; adjusted AV receiver; null/NaN guards; scalar audio call",
+  "engine_source_regression": "PASS old bad paths rejected",
+  "nif_and_texture_dependencies": "PASS",
+  "rear_removal": {
+    "named_objects": 30,
+    "triangles": 9504,
+    "retained_triangle_attributes": "exact match"
+  },
+  "generated_glow_shader_regression": "PASS",
+  "normal_map": "UNCHANGED_HF1_1K_BC3_11_MIPS",
+  "exports": "Query, Version, Load",
+  "live_esp_records": 8,
+  "runtime_game_validation": {
+    "HF1_SE1597": "3 spawns/ATTACH and target acquisition confirmed; crashed at first skill read before shot",
+    "HF2_SE1597": "PENDING_RETEST",
+    "AE1170": "NOT_RUN",
+    "combat_damage": "NOT_RUN",
+    "kill_credit": "NOT_RUN",
+    "character_XP_change": "NOT_RUN"
+  },
+  "profiles": {
+    "Rapid": "ACTIVE",
+    "Heavy": "PROTOTYPE_NOT_ENABLED",
+    "LongRange": "PROTOTYPE_NOT_ENABLED",
+    "Howitzer": "PROTOTYPE_NOT_ENABLED"
+  },
+  "art": "SF archived; Dwemer concepts pending user approval; no Dwemer assets deployed",
+  "elemental_hit_and_conversion": "FUTURE_CP004_NOT_IMPLEMENTED",
+  "dependencies_read_only": {
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\README.md": "d4ef86c88d9032b86821680acb41392e366d87d480cb8ecd0c8935a223c32646",
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\include\\RE\\P\\Projectile.h": "fc7a4f4887114c55c596999333ca95f61896a092a9a868fdae15f14b7d9eceae",
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\include\\RE\\P\\PlayerCharacter.h": "0e11e9791df7f50559dc1b4b9935fed56772a4a88f48e6a466fac55d935ea89f",
+    "G:\\SkyrimDev\\BasicAttackMagic\\build\\msvc\\commonlibsse-ng\\CommonLibSSE.lib": "86078c09f8cbe4748f85efb4f3d6154e2a5e5b90f13a0b81dee199048d6f9233",
+    "G:\\SkyrimDev\\TTTD\\Source\\Native\\PrismaUI_API.h": "073d8ef2ce374297ccf6d822956296609cc15db598b018df27f0840c98f33cff"
+  }
+}

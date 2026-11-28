@@ -1,0 +1,29 @@
+{
+  "scope": "UI_DRAFT_ONLY",
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TTTD_UI_Layout_Editor_0.3.0_UI_Draft.zip",
+  "packageFiles": 18,
+  "sha256": "3c854d6d038a0b6470ca0233cded119c0dee6d257a98666ccff5ed998af627a5",
+  "installedGameFilesChanged": false,
+  "nativeChanged": false,
+  "runtimeUISourceChanged": false,
+  "userInput": "G:\\SkyrimDev\\TTTD\\.work\\내 TTTD 수정안 2차수정.json",
+  "independentAnnotations": [
+    "caption",
+    "imageAction",
+    "stageStatus",
+    "badge",
+    "plateCode"
+  ],
+  "numericDescriptions": "all numeric upgrades; current value green underline; stage values on hover/focus",
+  "durabilityUpgrade": "shared only",
+  "browserVerified": [
+    "maintenance 3/3 description90%",
+    "tooltip30%/60%/90%, current3",
+    "rgb131,228,172 and underline",
+    "numeric tooltip inside panel",
+    "independent annotation positions and JSON export",
+    "flame card list excludes durability",
+    "consistent flame description no overflow"
+  ],
+  "gameplayImplementation": "DEFERRED_BY_USER"
+}

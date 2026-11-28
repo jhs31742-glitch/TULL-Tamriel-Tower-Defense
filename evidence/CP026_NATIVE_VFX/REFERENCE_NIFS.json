@@ -1,0 +1,370 @@
+[
+  {
+    "path": "G:\\SkyrimDev\\PathOfTULLBUNG\\evidence\\STAGE_EVIDENCE\\S20_DEV09_090_POLISH_20261108_041916_411\\GITHUB_SNAPSHOT\\mod\\meshes\\PathOfTULLBUNG\\Stage15\\Barrier\\TULL_Barrier_GlyphRise.nif",
+    "sha256": "edba53d0389586730b635bbc2f963459a4f6f349456707ce4fddf27d65bf6a21",
+    "root": "TULL_Barrier_GlyphRise",
+    "shapes": [
+      {
+        "name": "GlyphColumn_00",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_01",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_02",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_03",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_04",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_05",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_06",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_07",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_08",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_09",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_10",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_11",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      }
+    ],
+    "scope": "Offline reference only; not evidence of runtime visibility."
+  },
+  {
+    "path": "G:\\SkyrimDev\\SexLabLifetimeProgression\\evidence\\CHECKPOINTS\\TDS_CP008_QA008_R1\\package\\meshes\\TDS\\Aura\\aura_00.nif",
+    "sha256": "0f1aaa4db3ab1f6b1da623def160ae1e5976677d1efe9e83c204e3359e29915f",
+    "root": "TULL_Barrier_GlyphRise",
+    "shapes": [
+      {
+        "name": "GlyphColumn_00",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_01",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_02",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_03",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_04",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_05",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_06",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_07",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_08",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_09",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_10",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "GlyphColumn_11",
+        "vertices": 4,
+        "triangles": 2,
+        "textures": {
+          "Diffuse": "textures\\tds\\aura\\aura_00_rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr.dds",
+          "Greyscale": "",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      }
+    ],
+    "scope": "Offline reference only; not evidence of runtime visibility."
+  },
+  {
+    "path": "G:\\SkyrimDev\\TTTD\\evidence\\CP026_NATIVE_VFX\\VANILLA_EXPLOSION\\meshes\\magic\\fireballexp01.nif",
+    "sha256": "768e49eba268c43edd6ef01ed3547166f79dcd3d4a7141f45976b7784b67c7b0",
+    "root": "FireBallExp01",
+    "shapes": [
+      {
+        "name": "emitFireBall:0",
+        "vertices": 49,
+        "triangles": 76,
+        "textures": {}
+      },
+      {
+        "name": "Flash02:0",
+        "vertices": 26,
+        "triangles": 16,
+        "textures": {
+          "Diffuse": "textures\\effects\\FXGlowSpotLinear.dds",
+          "Greyscale": "textures\\effects\\gradients\\GradFlame01.dds",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      },
+      {
+        "name": "Torus01:0",
+        "vertices": 350,
+        "triangles": 576,
+        "textures": {
+          "Diffuse": "textures\\effects\\DarkSwirls.dds",
+          "Greyscale": "textures\\effects\\gradients\\GradFireExplosion.dds",
+          "EnvMap": "",
+          "Normal": "",
+          "EnvMapMask": "",
+          "EmitGradient": ""
+        }
+      }
+    ],
+    "scope": "Offline reference only; not evidence of runtime visibility."
+  }
+]

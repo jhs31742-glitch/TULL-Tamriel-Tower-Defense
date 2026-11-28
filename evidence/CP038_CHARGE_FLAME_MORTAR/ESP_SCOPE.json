@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "records": 81,
+  "changed": [
+    {
+      "type": "PROJ",
+      "id": "00080D",
+      "field": "Model.File"
+    },
+    {
+      "type": "ARTO",
+      "id": "00084D",
+      "field": "Model.File"
+    },
+    {
+      "type": "ARTO",
+      "id": "00084E",
+      "field": "Model.File"
+    },
+    {
+      "type": "ARTO",
+      "id": "00084F",
+      "field": "Model.File"
+    }
+  ],
+  "otherPayloads": "byte-identical after decompress",
+  "mastersFlagsIds": "unchanged"
+}

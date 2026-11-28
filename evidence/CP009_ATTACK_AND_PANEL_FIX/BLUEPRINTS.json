@@ -1,0 +1,46 @@
+[
+  {
+    "kind": "Rapid",
+    "views": 3,
+    "visible_line_sections": [
+      12913,
+      10294,
+      9641
+    ],
+    "source": "actual NIF surface BVH occlusion, orthographic",
+    "dimensions": "unscaled NIF reference units"
+  },
+  {
+    "kind": "Heavy",
+    "views": 3,
+    "visible_line_sections": [
+      11345,
+      9511,
+      9772
+    ],
+    "source": "actual NIF surface BVH occlusion, orthographic",
+    "dimensions": "unscaled NIF reference units"
+  },
+  {
+    "kind": "LongRange",
+    "views": 3,
+    "visible_line_sections": [
+      10512,
+      10917,
+      11319
+    ],
+    "source": "actual NIF surface BVH occlusion, orthographic",
+    "dimensions": "unscaled NIF reference units"
+  },
+  {
+    "kind": "Howitzer",
+    "views": 3,
+    "visible_line_sections": [
+      10109,
+      8952,
+      7550
+    ],
+    "source": "actual NIF surface BVH occlusion, orthographic",
+    "dimensions": "unscaled NIF reference units"
+  }
+]

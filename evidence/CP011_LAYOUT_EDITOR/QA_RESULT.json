@@ -1,0 +1,28 @@
+{
+  "tool_version": "0.1.0",
+  "source_panel": "CP009 actual HTML/CSS/JS with browser-only fixture",
+  "editable_blocks": 13,
+  "verified": [
+    "node syntax: editor and both embedded panel scripts",
+    "actual number input: image width690->640",
+    "mouse drag x182/y228->224/256 with snap",
+    "resize handle width690->728 height274->288",
+    "undo following resize",
+    "JSON download valid format/schema/13 blocks",
+    "JSON import restored width640",
+    "schema99 rejected with visible error",
+    "locked/unlocked tower and common tab switching",
+    "1600x900 and1920x1080 design viewport options",
+    "no individual life upgrade cards in fixture",
+    "ZIP reopen and byte equality"
+  ],
+  "runtime_installation": "12 CP009 deployment hashes unchanged",
+  "not_verified": [
+    "game renderer compatibility of final user layout",
+    "native gameplay changes requested for later",
+    "offline file URL on external Chrome/Edge not launched in this test"
+  ],
+  "zip": "G:\\SkyrimDev\\TTTD\\releases\\TTTD_UI_Layout_Editor_0.1.0.zip",
+  "files": 16,
+  "sha256": "686eebeb213f8331c9b6f5d795d6196de8d442df94d2f90dc006618567364bf5"
+}

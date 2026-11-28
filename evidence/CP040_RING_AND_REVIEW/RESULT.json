@@ -1,0 +1,26 @@
+{
+  "version": "0.6.10-cp040",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "3861c443a68341632cb044f8b8b22f6c24cc8d2f84dfb3ce4c31d9b6a5e8f1db",
+  "ESP": "7a42ab108ea27266e88e70b5f2125c32da543e364be75baaaf135c646d9865f1",
+  "chargeModel": "8cce64fd0f268127ade96938301e34c6c073f967449f3fde2fc51a976937d3e0",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "3/3 each",
+  "game": "NOT_LAUNCHED_OR_OPERATED",
+  "runtime": "USER_TEST_PENDING",
+  "charge": "C-B approved; installed",
+  "flame": "rejected previous options; revised concept only",
+  "wrench": "all linework gold revised concept only; NOT entire surfaces",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.10-cp040 DEV Update Candidate.zip",
+      "sha256": "961fe13cb2b50057bfb1a31f971279add06c7eb833207e9df72ca5999b8246a6"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.10-cp040 PUBLIC Update Candidate.zip",
+      "sha256": "05212a854c45b65dfb8b08f4a3e4c8a11f9449248e2cef96b3ffe5ca42d65c17"
+    }
+  ]
+}

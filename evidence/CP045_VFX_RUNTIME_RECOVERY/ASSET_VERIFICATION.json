@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "reports": [
+    {
+      "path": "meshes/TTTD/CP040/ChargeRing.nif",
+      "sha256": "47c3fbeb6592c2a787377d9457665863535b052b935ab703486269e1178f2068",
+      "method": "original TOAM XYZ/bounds/descriptor/topology exact; panel UV/shader only; charge entire file byte-identical to proven donor",
+      "rootCause": "custom geometry load failure narrowed; exact engine rejection unconfirmed"
+    },
+    {
+      "path": "meshes/TTTD/CP044/Hologram_Rapid.nif",
+      "sha256": "57a9943ef510ad251ab75221973add42cb8b644923f6cbc68758a82c217cf923",
+      "method": "original TOAM XYZ/bounds/descriptor/topology exact; panel UV/shader only; charge entire file byte-identical to proven donor",
+      "rootCause": "custom geometry load failure narrowed; exact engine rejection unconfirmed"
+    },
+    {
+      "path": "meshes/TTTD/CP044/Hologram_Heavy.nif",
+      "sha256": "afef26e6f4c795eeaa4be43fdafb36689fe941934cee0b7b172bfed90a98836d",
+      "method": "original TOAM XYZ/bounds/descriptor/topology exact; panel UV/shader only; charge entire file byte-identical to proven donor",
+      "rootCause": "custom geometry load failure narrowed; exact engine rejection unconfirmed"
+    },
+    {
+      "path": "meshes/TTTD/CP044/Hologram_LongRange.nif",
+      "sha256": "9cb60c16f47e279e44dad8a67baab89796627e9d5a676589af6db887b5d4e77a",
+      "method": "original TOAM XYZ/bounds/descriptor/topology exact; panel UV/shader only; charge entire file byte-identical to proven donor",
+      "rootCause": "custom geometry load failure narrowed; exact engine rejection unconfirmed"
+    },
+    {
+      "path": "meshes/TTTD/CP044/Hologram_Howitzer.nif",
+      "sha256": "3ad84a62818101f25488a14f991d7a865a967ffb9be11a1c4c826868005027f1",
+      "method": "original TOAM XYZ/bounds/descriptor/topology exact; panel UV/shader only; charge entire file byte-identical to proven donor",
+      "rootCause": "custom geometry load failure narrowed; exact engine rejection unconfirmed"
+    },
+    {
+      "path": "meshes/TTTD/CP031/Meteor.nif",
+      "sha256": "804220ad781b39a11d76db2c97dff46a6b5d8906798ca7ae8ee13a39f5d25825",
+      "hiddenStaticStrips": [
+        77,
+        84
+      ],
+      "otherBlocks": "byte-identical"
+    }
+  ],
+  "game": "NOT_LAUNCHED"
+}

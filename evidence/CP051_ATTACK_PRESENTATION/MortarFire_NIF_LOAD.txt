@@ -1,0 +1,42 @@
+0 BSMasterParticleSystem
+1 NiNode
+2 BSXFlags
+3 NiNode
+4 NiStringExtraData
+5 NiPSysData
+6 NiParticleSystem
+7 BSPSysMultiTargetEmitterCtlr flags=72 time=0,3.33333 freq=1 phase=0 target=6 next=8 visibility=10
+8 NiPSysUpdateCtlr flags=76 time=0,0 freq=1 phase=0 target=6 next=4294967295
+9 NiFloatInterpolator value=80 data=4294967295
+10 NiBoolInterpolator value=1 data=4294967295
+11 NiBoolData
+12 BSEffectShaderProperty
+13 NiAlphaProperty
+14 NiPSysAgeDeathModifier
+15 BSPSysLODModifier
+16 NiPSysCylinderEmitter speed=0 variation=0 decl=0,0 angle=0,6.28319 radius=12,2 life=0.12,0.02 cylinder=0.5,1
+17 NiPSysSpawnModifier
+18 BSPSysSimpleColorModifier
+19 NiPSysRotationModifier
+20 BSPSysSubTexModifier
+21 BSPSysScaleModifier
+22 NiPSysPositionModifier
+23 NiPSysBoundUpdateModifier
+24 NiNode
+25 NiStringExtraData
+26 NiParticleSystem
+27 BSPSysMultiTargetEmitterCtlr flags=72 time=0,0.2 freq=0.48 phase=0.1 target=26 next=28 visibility=30
+28 NiPSysUpdateCtlr flags=76 time=0,0 freq=1 phase=0 target=26 next=4294967295
+29 NiFloatInterpolator value=30 data=4294967295
+30 NiBoolInterpolator value=2 data=31
+31 NiBoolData
+32 BSEffectShaderProperty
+33 NiAlphaProperty
+34 NiPSysData
+35 NiPSysAgeDeathModifier
+36 NiPSysSpawnModifier
+37 BSPSysLODModifier
+38 NiPSysBoxEmitter speed=1 variation=0 decl=0,0 angle=0,0 radius=100,10 life=1,0
+39 BSPSysSimpleColorModifier
+40 NiPSysPositionModifier
+41 NiPSysBoundUpdateModifier

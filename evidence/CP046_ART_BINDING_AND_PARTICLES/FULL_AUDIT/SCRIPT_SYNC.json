@@ -1,0 +1,35 @@
+{
+  "canonical": [
+    {
+      "path": "TTTDController.psc",
+      "sha256": "61d5597381f25eee1dd2029a719f8cd9660ff595c5277206496c9592bab4e82d",
+      "packagedMatches": true
+    },
+    {
+      "path": "TTTDDeployEffect.psc",
+      "sha256": "6ff749c8bca504100f4739f6458ae0b7a0c2a27b7f58fe0d659abd8361a0de95",
+      "packagedMatches": true
+    },
+    {
+      "path": "TTTDNative.psc",
+      "sha256": "cfe144c808df3920360ff1293a6b010e7f550af2e086fad6cd0c2a0bdae106be",
+      "packagedMatches": true
+    },
+    {
+      "path": "TTTDOverdriveEffect.psc",
+      "sha256": "f64837e45234b66a3d8857f4d9251c17cb55a1de4c198cca897780c7ed41d2be",
+      "packagedMatches": true
+    },
+    {
+      "path": "TTTDPanelEffect.psc",
+      "sha256": "61b78b30815a1a464cc4b1d863ee7d61aa9770d8b9ef906b05f07f2c05cc5cce",
+      "packagedMatches": true
+    },
+    {
+      "path": "TTTDPlayerAlias.psc",
+      "sha256": "5b6a6d641184db7f44b9a77d8176ad820cf72f1a3ca8bb7acd7c4ac69046fae7",
+      "packagedMatches": true
+    }
+  ],
+  "compiledPEX": "unchanged; native pairing8/8 confirmed through houseCARL"
+}

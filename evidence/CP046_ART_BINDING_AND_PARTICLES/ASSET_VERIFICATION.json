@@ -1,0 +1,124 @@
+{
+  "status": "PASS",
+  "reports": [
+    {
+      "path": "meshes/TTTD/CP031/Flame.nif",
+      "sha256": "842a6ac676926776ffb683e0ca5deb9dc5985c86a104073787b425475f50d126",
+      "changedBlocks": [
+        91,
+        93,
+        98,
+        109,
+        111,
+        113
+      ],
+      "detail": {
+        "primaryFireGradient": "restored CP038 hot gradient; no haze substitution",
+        "externalAddonBranchesRemoved": [
+          92,
+          94,
+          110,
+          112,
+          114
+        ],
+        "emitterAndControllerBlocks": "byte-identical"
+      }
+    },
+    {
+      "path": "meshes/TTTD/CP031/Meteor.nif",
+      "sha256": "015e0f784ca08448104b60a96499bd15646e00c54a66537b96b7d8af06e97f9a",
+      "changedBlocks": [
+        72,
+        78,
+        82,
+        85,
+        87
+      ],
+      "detail": {
+        "attachment": 87,
+        "composedEmitterDirection": "local -Y instead of -Z",
+        "offset": "Y -27.567",
+        "directTextures": "existing private TTTD vanilla copies",
+        "textureRemaps": [
+          "textures\\TTTD\\VFX\\effects\\FXGlowSpotLinearAlpha.dds",
+          "textures\\TTTD\\VFX\\effects\\gradients\\GradFireExplosion.dds",
+          "textures\\TTTD\\VFX\\effects\\FireWave01.dds",
+          "textures\\TTTD\\VFX\\effects\\gradients\\GradFireExplosion.dds",
+          "textures\\TTTD\\VFX\\effects\\VaporTile01.dds",
+          "textures\\TTTD\\VFX\\effects\\gradients\\GradFireCloak01.dds",
+          "textures\\TTTD\\VFX\\effects\\VaporTile01.dds",
+          "textures\\TTTD\\VFX\\effects\\gradients\\GradFireCloak01.dds"
+        ]
+      }
+    },
+    {
+      "path": "meshes/TTTD/CP031/Beam.nif",
+      "sha256": "31c698858d54c3825f54144e7aab1cc0bfd71d2fe53381a21fb91f7e4e640cec",
+      "changedBlocks": [
+        4,
+        8,
+        11,
+        15
+      ],
+      "detail": {
+        "geometryNodesDescriptorsBounds": "byte-identical",
+        "only": "4 neutral DDS sized strings; model path unchanged"
+      }
+    },
+    {
+      "path": "textures/TTTD/CP046/Beam_SoftStrip_Neutral.dds",
+      "sha256": "bc7dd6a1bbca6e5a58700eb7e81feff240f677cfabf2d832079462d197354d81",
+      "detail": "SHA-identical neutral DDS; private namespace"
+    },
+    {
+      "path": "textures/TTTD/CP046/Blueprint_Heavy_Folded.dds",
+      "sha256": "92f8839af14b7990cb03f644be800bc76216a859b1fe6c76abf563d645632700",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Blueprint_Heavy_Glow_Folded.dds",
+      "sha256": "8fb9daae5fb828d131524d7b5edb7864af5199495ee023927e9071adad6f9861",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Blueprint_Howitzer_Folded.dds",
+      "sha256": "52ab17a5b8cc19e03a6cd58a1622e39be633abf43c90d667b5222e84f14807ef",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Blueprint_Howitzer_Glow_Folded.dds",
+      "sha256": "32964fdd2d6ac81807fcdef2cf355a6facae3d0e39ed82eda92d308520f3b85f",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Blueprint_LongRange_Folded.dds",
+      "sha256": "feec0fe80792a87272f0c6d7872422182aad8f763b629de755febf916ec61990",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Blueprint_LongRange_Glow_Folded.dds",
+      "sha256": "c598c075e1e638c8ad594ebf45effa7554ae3e3e1409aa804ef51c7aae574116",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Blueprint_Rapid_Folded.dds",
+      "sha256": "7a3c44c25ae091363547c85664ef4005f374e51e3fa6312e6db71d4754f97f7c",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Blueprint_Rapid_Glow_Folded.dds",
+      "sha256": "960e495a3f93f17d7892cd9863383ded2b0945f77f44e2fc13095e693b1b5a4e",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Frame_Folded.dds",
+      "sha256": "46875c41603fcaa69389d22ccc4da1b7eb1cc80adcf954fff2af011cb19e96b3",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    },
+    {
+      "path": "textures/TTTD/CP046/Scan_Folded.dds",
+      "sha256": "1cf794e9c00b682483abbcd8bc5349ee4f2bbbcef696b9dab083357dc62a92d0",
+      "detail": "prewarped for unchanged TOAM UV; BC3 full mip"
+    }
+  ]
+}

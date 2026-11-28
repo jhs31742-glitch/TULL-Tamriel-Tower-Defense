@@ -1,0 +1,131 @@
+--- before/art_materials.inl
++++ after/art_materials.inl
+@@ -19,17 +19,18 @@
+  if(auto* n=object->AsNode())for(auto& c:n->GetChildren())if(c&&!collect(c.get(),plan,color,gain,depth+1))return false;
+  return true;
+ }
+-void apply(State& state,RE::ModelReferenceEffect* effect,RE::NiColor color,float gain){
++void apply(State& state,RE::ModelReferenceEffect* effect,RE::NiColor color,float gain,unsigned slot){
+  if(!state.attempted){state.attempted=true;auto* root=effect?effect->Get3D():nullptr;if(!root)return;
+   unsigned edges=0;if(root->parent)for(auto& c:root->parent->GetChildren())if(c.get()==root)++edges;
+   unsigned expected=1u+unsigned(root->parent!=nullptr)+unsigned(effect->hitEffectArtData.attachedArt.get()==root)+unsigned(effect->hitEffectArtData.current3DRoot.get()==root);
+   std::vector<Entry> plan;
+-  if(effect->artObject3D.get()!=root||edges!=unsigned(root->parent!=nullptr)||root->GetRefCount()!=expected||!collect(root,plan,color,gain)||plan.empty()){SKSE::log::warn("ART_MATERIAL_PRIVATE_REJECT original_retained=true");return;}
++  const char* reason=effect->artObject3D.get()!=root?"effect_root":edges!=unsigned(root->parent!=nullptr)?"parent_edge":root->GetRefCount()!=expected?"root_refs":!collect(root,plan,color,gain)?"child_or_material_clone":plan.empty()?"no_effect_shader":nullptr;
++  if(reason){SKSE::log::warn("ART_MATERIAL_PRIVATE_REJECT slot={} reason={} original_retained=true",slot,reason);return;}
+   for(auto& e:plan)if(e.geometry->GetGeometryRuntimeData().shaderProperty.get()!=e.original.get())return;
+   std::size_t assigned=0;bool ok=true;
+   for(auto& e:plan){e.geometry->GetGeometryRuntimeData().shaderProperty=e.replacement;++assigned;if(!e.replacement->SetupGeometry(e.geometry)){ok=false;break;}}
+   if(!ok){for(std::size_t i=0;i<assigned;++i)plan[i].geometry->GetGeometryRuntimeData().shaderProperty=plan[i].original;return;}
+-  state.entries=std::move(plan);SKSE::log::info("ART_MATERIAL_PRIVATE_READY properties={} pixels=UNVERIFIED",state.entries.size());
++  state.entries=std::move(plan);SKSE::log::info("ART_MATERIAL_PRIVATE_READY slot={} properties={} pixels=UNVERIFIED",slot,state.entries.size());
+  }
+  for(auto& e:state.entries)if(e.geometry->GetGeometryRuntimeData().shaderProperty.get()==e.replacement.get())static_cast<RE::BSEffectShaderProperty*>(e.replacement.get())->GetMaterial()->baseColorScale=e.gain;
+ }
+--- before/CMakeLists.txt
++++ after/CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required(VERSION 3.24)
+-project(TTTDNative VERSION 0.6.9 LANGUAGES CXX)
++project(TTTDNative VERSION 0.6.10 LANGUAGES CXX)
+ set(CMAKE_CXX_STANDARD 23)
+ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreadedDLL")
+ set(SDK "G:/SkyrimDev/BasicAttackMagic/lib/commonlibsse-ng" CACHE PATH "Read-only alandtse NG SDK")
+--- before/engine_art_vfx.inl
++++ after/engine_art_vfx.inl
+@@ -36,10 +36,10 @@
+  const float n=length(direction);s.position=point;s.direction=n>.001f?direction*(1/n):RE::NiPoint3{0,1,0};s.span=std::max(1.f,span);s.refresh=.2f;
+ }
+ void buff(Slot& slot,unsigned i,float dt){maintenanceA::buff(slot,i,dt);}
+-void charge(Slot& slot,unsigned i,RE::NiPoint3 point,bool active,float){
++void charge(Slot& slot,unsigned i,RE::NiPoint3 point,RE::NiPoint3 direction,bool active,float){
+  if(i>=3)return;auto& s=leases[27+i];if(s.released)return;if(!active||!slot.charged||slot.cooldown>.6f){cancel(s);return;}
+  const bool cold=slot.kind==tttd::TurretKind::LongRange;
+- request(27+i,slot.turret,Mode::Charge,point,{0,1,0},1);if(s.active){s.cold=cold;s.progress=std::clamp(1.f-slot.cooldown/.6f,0.f,1.f);shine(i,slot.turret,point,cold);}
++ request(27+i,slot.turret,Mode::Charge,point,direction,1);if(s.active){s.cold=cold;s.progress=std::clamp(1.f-slot.cooldown/.6f,0.f,1.f);shine(i,slot.turret,point,cold);}
+ }
+ void flame(Slot& slot,unsigned i,RE::NiPoint3 point,RE::NiPoint3 direction,float range,bool active,float){if(i>=3)return;if(!active){cancel(leases[24+i]);return;}request(24+i,slot.turret,Mode::Flame,point,direction,range);shine(i,slot.turret,point+leases[24+i].direction*75.f,false);}
+ void shot(RE::TESObjectREFR* owner,RE::ProjectileHandle projectile,tttd::TurretKind kind,RE::NiPoint3 from,RE::NiPoint3 to){
+@@ -73,18 +73,20 @@
+  RE::NiTransform desired;desired.translate=s.position;desired.rotate=frame(s.direction);desired.scale=1.f;
+  if(s.mode==Mode::Round){auto pulse=tttd::pulsePose(s.span,s.visibleAge,s.duration,s.cold);desired.translate=s.from+s.direction*pulse.travel;
+   for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=s.cold?1.f:.45f;desired.rotate.entry[r][1]*=pulse.length/512.f;desired.rotate.entry[r][2]*=s.cold?1.f:.45f;}
+- }else if(s.mode==Mode::Charge){const float diameter=12+20*s.progress,width=6+8*s.progress;desired.translate=s.position-s.direction*(diameter*.5f);
+-  for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=width;desired.rotate.entry[r][1]*=diameter/512.f;desired.rotate.entry[r][2]*=width;}}
++ }else if(s.mode==Mode::Charge){
++  // Authored rings/core use real game units. Uniform growth preserves circles
++  // for every turret yaw/pitch; never compress a 512-unit beam into a charge.
++  desired.translate=s.position+s.direction*9.f;desired.scale=.65f+.35f*std::clamp(s.progress,0.f,1.f);}
+  else if(s.mode==Mode::Flame){for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=1.15f;desired.rotate.entry[r][1]*=s.span/512.f;desired.rotate.entry[r][2]*=1.15f;}}
+  else if(s.mode==Mode::Meteor){desired.scale=.9f;}
+  auto local=tttd::artLocalPose(axis->parent->world,desired);if(!local)return false;axis->local=*local;
+  float opacity=1.f;if(s.mode==Mode::Charge&&s.released)opacity=std::max(0.f,1-s.tailAge/.12f);if(s.mode==Mode::Meteor&&s.ended)opacity=std::max(0.f,1-s.tailAge/.5f);
+  alpha(root,opacity);
+  // Suppress the original fireball's long authored strips, not its native particles.
+- // The compact frost glow is used for both charges: no fireball tail at the muzzle.
++ // ChargeRing has no travelling strip or fireball particle emitter.
+  if(s.mode==Mode::Meteor){alpha(node(s,"FlameSide:0"),0);alpha(node(s,"Cylinder02:0"),0);}
+  RE::NiColor color=s.cold?RE::NiColor{.24f,.72f,1.f}:RE::NiColor{1.f,.52f,.09f};
+- if(s.mode!=Mode::Flame)artMaterials::apply(s.materials,s.effect.get(),color,s.mode==Mode::Meteor?2.5f:1.5f);
++ if(s.mode!=Mode::Flame)artMaterials::apply(s.materials,s.effect.get(),color,s.mode==Mode::Meteor?2.5f:1.5f,unsigned(&s-leases.data()));
+  root->Update(update);root->UpdateWorldBound();return true;
+ }
+ void tick(float dt,RE::NiCamera* cam){
+@@ -97,19 +99,19 @@
+   if(s.mode==Mode::Charge&&s.released){s.tailAge+=dt;if(s.tailAge>.12f){cancel(s);continue;}}else if((s.mode==Mode::Aura||s.mode==Mode::Charge||s.mode==Mode::Flame)&&s.refresh<=0){cancel(s);continue;}
+   if(s.mode==Mode::Meteor){auto projectile=s.projectile.get();if(!projectile){s.ended=true;s.tailAge+=dt;if(s.tailAge>.5f){cancel(s);continue;}}else{auto* model=projectile->Get3D();s.position=model?model->world.translate:projectile->GetPosition();s.direction=unit(projectile->GetProjectileRuntimeData().linearVelocity,s.direction);history(s,s.position);}}
+   if(!s.effect||!s.effect->Get3D()){if(s.wait>=1.8f){SKSE::log::warn("ART_TIMEOUT slot={} model={}",i,s.form?s.form->GetModel():"null");cancel(s);}continue;}s.effect->lifetime=s.effect->age+2.f;
+-  if(!pose(s,cam)){if(s.wait>=1.8f){SKSE::log::warn("ART_POSE_TIMEOUT slot={}",i);cancel(s);}continue;}if(!s.posed){s.posed=true;SKSE::log::info("ART_FIRST_POSE slot={} wait={} model={} pixels=UNVERIFIED",i,s.wait,s.form->GetModel());}s.visibleAge+=dt;if(s.mode==Mode::Round&&s.visibleAge>s.duration)finish(s);
++  if(!pose(s,cam)){if(s.wait>=1.8f){SKSE::log::warn("ART_POSE_TIMEOUT slot={}",i);cancel(s);}continue;}if(!s.posed){s.posed=true;SKSE::log::info("ART_FIRST_POSE slot={} wait={} model={} pixels=UNVERIFIED",i,s.wait,s.form->GetModel());if(s.mode==Mode::Charge)SKSE::log::info("CHARGE_RING_POSE slot={} owner={:08X} progress={} axis={},{},{} muzzle={},{},{}",i,s.owner.get()?s.owner.get()->GetFormID():0,s.progress,s.direction.x,s.direction.y,s.direction.z,s.position.x,s.position.y,s.position.z);}s.visibleAge+=dt;if(s.mode==Mode::Round&&s.visibleAge>s.duration)finish(s);
+  }
+ }
+ void resolve(RE::TESDataHandler* data){
+  std::unordered_map<std::string,bool> checked;
+  for(unsigned i=0;i<attackArts.size();++i){auto* form=data->LookupForm<RE::BGSArtObject>(0x832+i,plugin);attackArts[i]=form;if(!form)continue;
+-  const std::string expected=i<16?"TTTD\\CP031\\Beam.nif":i<24?"TTTD\\CP031\\Meteor.nif":i<27?"TTTD\\CP031\\Flame.nif":"TTTD\\CP031\\Beam.nif";
++  const std::string expected=i<16?"TTTD\\CP031\\Beam.nif":i<24?"TTTD\\CP031\\Meteor.nif":i<27?"TTTD\\CP031\\Flame.nif":"TTTD\\CP040\\ChargeRing.nif";
+   const char* model=form->GetModel();if(!model||expected!=model){SKSE::log::error("ART_MODEL_RECORD_MISMATCH slot={} expected={} actual={}",i,expected,model?model:"null");continue;}
+   const std::string path=std::string("meshes\\")+model;if(checked.contains(path))continue;checked.emplace(path,true);
+   RE::BSResourceNiBinaryStream stream(path.c_str());std::uint64_t hash=14695981039346656037ull;unsigned bytes=0;std::array<unsigned char,4096> buffer{};
+   for(unsigned block=0;block<128;++block){auto prior=stream.tell();bool full=stream.read(buffer.data(),unsigned(buffer.size()));unsigned count=std::min<unsigned>(stream.tell()-prior,unsigned(buffer.size()));for(unsigned k=0;k<count;++k){hash^=buffer[k];hash*=1099511628211ull;}bytes+=count;if(!full)break;}
+   SKSE::log::info("ART_RESOURCE_BYTES path={} bytes={} fnv64={:016X} streamError={} modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED",path,bytes,hash,int(stream.lastError));
+  }
+- SKSE::log::info("ART_FORMS_CP038 forms={} charge=STATIC_BEAM meteor=NATIVE_PROJECTILE probeBlocking=false runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));
++ SKSE::log::info("ART_FORMS_CP040 forms={} charge=MUZZLE_AXIS_RING meteor=NATIVE_PROJECTILE probeBlocking=false runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));
+ }
+ }
+--- before/plugin.cpp
++++ after/plugin.cpp
+@@ -382,8 +382,9 @@
+    if(s.kind==tttd::TurretKind::Rapid&&muzzle&&spin->parent){auto point=spin->world.rotate.Transpose()*(muzzle->world.translate-spin->world.translate);point={0,point.y,std::hypot(point.x,point.z)};firePoint=spin->world.translate+spin->parent->world.rotate*point;}
+    if(s.kind==tttd::TurretKind::Heavy&&aligned)s.flamePhase=std::fmod(s.flamePhase+dt,3.5f);
+    if(s.kind==tttd::TurretKind::LongRange||s.kind==tttd::TurretKind::Howitzer){
+-    if(!aligned)s.charged=false;
+-    else{if(!s.charged&&s.cooldown<=.6f){s.charged=true;if(s.cooldown<=0)s.cooldown=.6f;}approvedVfx::charge(s,static_cast<unsigned>(idx),firePoint,true,dt);}
++    RE::NiPoint3 chargeAxis{muzzle?muzzle->world.rotate.entry[0][1]:0.f,muzzle?muzzle->world.rotate.entry[1][1]:1.f,muzzle?muzzle->world.rotate.entry[2][1]:0.f};
++    if(!aligned){s.charged=false;approvedVfx::charge(s,static_cast<unsigned>(idx),firePoint,chargeAxis,false,dt);}
++    else{if(!s.charged&&s.cooldown<=.6f){s.charged=true;if(s.cooldown<=0)s.cooldown=.6f;}approvedVfx::charge(s,static_cast<unsigned>(idx),firePoint,chargeAxis,true,dt);}
+    }
+    if(aligned&&muzzle&&bullet&&(profile.trajectory==tttd::Trajectory::HighArc||clear(t.get(),firePoint,predicted))) {
+     firing=s.kind!=tttd::TurretKind::Heavy||tttd::growth::flameActive(s.flamePhase);
+@@ -535,9 +536,9 @@
+ }
+ bool supported(REL::Version v){return tttd::supportsRuntime(v);}
+ }
+-extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,9,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
++extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,10,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSE::QueryInterface* s,SKSE::PluginInfo* i) {
+- i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,9,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
++ i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,10,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
+ }
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* s) {
+  if(s->IsEditor()||!supported(s->RuntimeVersion()))return false;
+@@ -550,7 +551,7 @@
+   else if(!ec){auto owner=panelSettingsPath;panelSettingsPath=path->parent_path()/"TTTDSettings.ini";loadPanelSettings();panelSettingsPath=owner;if(!savePanelSettings())SKSE::log::error("PANEL_SETTINGS initial write failed");}
+   const auto utf8=panelSettingsPath.u8string();SKSE::log::info("PANEL_SETTINGS file={}",std::string_view(reinterpret_cast<const char*>(utf8.data()),utf8.size()));
+  }
+- SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.9-cp038 runtime={}",s->RuntimeVersion().string());
++ SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.10-cp040 runtime={}",s->RuntimeVersion().string());
+  if(!SKSE::GetTaskInterface()||!SKSE::GetMessagingInterface()||!SKSE::GetPapyrusInterface())return false;
+  SKSE::GetMessagingInterface()->RegisterListener(message);SKSE::GetPapyrusInterface()->Register(bind);
+  if(auto* serialization=SKSE::GetSerializationInterface()){

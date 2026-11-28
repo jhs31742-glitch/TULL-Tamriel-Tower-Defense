@@ -1,0 +1,127 @@
+nif inspect — profile 'TuLED (SL)'  (3 meshes)
+
+[!] 1 archive(s) could NOT be read this build — a mesh present only in these may read as ABSENT below:
+  - The Modern Scrolls - Textures.bsa (loaded by The Modern Scrolls.esp): could not read the archive table — Strings section was not able to be read
+
+meshes/TTTD/CP026_Fire.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 4 — BSEffectShaderProperty x1, BSTriShape x1, NiAlphaProperty x1, NiNode x1
+  unknown blocks: none
+  shapes (1): 'CP026_Fire'
+  nodes: 1  (pass sections=nodes for the tree)
+
+--- alpha ---
+  'CP026_Fire': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+
+--- paths (embedded texture-set slots; material/.tri/physics-xml refs appear under sections=strings) ---
+  (no embedded texture paths)
+
+--- shader (per shape; slot names above come from these type+flags) ---
+  'CP026_Fire': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+
+meshes/TTTD/CP026_Rapid.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 7 — BSEffectShaderProperty x2, BSTriShape x2, NiAlphaProperty x2, NiNode x1
+  unknown blocks: none
+  shapes (2): 'Rapid_AmberEnvelope', 'Rapid_WhiteCore'
+  nodes: 1  (pass sections=nodes for the tree)
+
+--- alpha ---
+  'Rapid_AmberEnvelope': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Rapid_WhiteCore': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+
+--- paths (embedded texture-set slots; material/.tri/physics-xml refs appear under sections=strings) ---
+  (no embedded texture paths)
+
+--- shader (per shape; slot names above come from these type+flags) ---
+  'Rapid_AmberEnvelope': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Rapid_WhiteCore': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+
+meshes/TTTD/CP026_Meteor.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 37 — BSEffectShaderProperty x12, BSTriShape x12, NiAlphaProperty x12, NiNode x1
+  unknown blocks: none
+  shapes (12): 'Meteor_MoltenInterior', 'Meteor_Crust_0', 'Meteor_Crust_1', 'Meteor_Crust_2', 'Meteor_Crust_3', 'Meteor_Crust_4', 'Meteor_Crust_5', 'Meteor_Crust_6', 'Meteor_Crust_7', 'Meteor_Crust_8', 'Meteor_Crust_9', 'Meteor_Crust_10'
+  nodes: 1  (pass sections=nodes for the tree)
+
+--- alpha ---
+  'Meteor_MoltenInterior': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_0': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_1': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_2': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_3': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_4': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_5': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_6': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_7': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_8': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_9': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+  'Meteor_Crust_10': flags 0x100D  blend=True (SRC_ALPHA -> ONE)  test=False (TEST_GREATER)  threshold 0
+
+--- paths (embedded texture-set slots; material/.tri/physics-xml refs appear under sections=strings) ---
+  (no embedded texture paths)
+
+--- shader (per shape; slot names above come from these type+flags) ---
+  'Meteor_MoltenInterior': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_0': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_1': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_2': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_3': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_4': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_5': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_6': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_7': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_8': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_9': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.
+  'Meteor_Crust_10': BSEffectShaderProperty  (no shader type on this block)  [SK layout]
+    SLSF1 0x80000000: ZBuffer_Test
+    SLSF2 0x00000010: Double_Sided
+    NOT READ by this NiflySharp version — its accessor returns a constant for these, so houseCARL reports nothing rather than a wrong number: emissive colour, emissive multiple, glossiness, specular strength, specular colour, alpha. Where this block carries them, NifSkope shows the real values.

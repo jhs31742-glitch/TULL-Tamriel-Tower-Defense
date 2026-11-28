@@ -1,0 +1,1 @@
+PASS actual HUD entrypoint: 3 timers/HP; transparent full-canvas clear before each draw; valid/invalid ring; removal/resize clear; no filled preview; invalid payload guards. In-game rendering/FG ghosting remain QA.

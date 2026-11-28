@@ -1,0 +1,543 @@
+INFO:pynifly:PyNifly 27.0.0 registered
+Blender 4.5.1 LTS (hash b0a72b245dcf built 2025-07-29 06:36:07)
+Warning: Path 'C:\Program Files\Blender Foundation\Blender 4.5\4.5\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Dots Stroke'
+Warning: Path 'C:\Program Files\Blender Foundation\Blender 4.5\4.5\datafiles\assets\brushes\essentials_brushes-gp_draw.blend' cannot be made relative for Material 'Material'
+Fra:1 Mem:17.30M (Peak 17.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Continuous forged wrench body
+Fra:1 Mem:17.30M (Peak 17.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hanging ring forged pommel
+Fra:1 Mem:17.30M (Peak 17.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pommel worn rim
+Fra:1 Mem:17.33M (Peak 17.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay
+Fra:1 Mem:17.45M (Peak 17.45M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.003
+Fra:1 Mem:17.77M (Peak 17.77M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.004
+Fra:1 Mem:17.85M (Peak 17.85M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.006
+Fra:1 Mem:17.86M (Peak 17.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.009
+Fra:1 Mem:17.89M (Peak 17.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.010
+Fra:1 Mem:17.93M (Peak 17.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.012
+Fra:1 Mem:17.94M (Peak 17.94M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border
+Fra:1 Mem:18.03M (Peak 18.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.001
+Fra:1 Mem:18.08M (Peak 18.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed grip panel.001
+Fra:1 Mem:18.11M (Peak 18.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.014
+Fra:1 Mem:18.13M (Peak 18.13M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.016
+Fra:1 Mem:18.17M (Peak 18.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.017
+Fra:1 Mem:18.20M (Peak 18.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.018
+Fra:1 Mem:18.27M (Peak 18.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.019
+Fra:1 Mem:18.32M (Peak 18.32M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.020
+Fra:1 Mem:18.39M (Peak 18.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.021
+Fra:1 Mem:18.48M (Peak 18.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.022
+Fra:1 Mem:18.51M (Peak 18.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.023
+Fra:1 Mem:18.52M (Peak 18.52M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.025
+Fra:1 Mem:18.56M (Peak 18.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.026
+Fra:1 Mem:18.58M (Peak 18.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.027
+Fra:1 Mem:18.65M (Peak 18.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.002
+Fra:1 Mem:18.65M (Peak 18.65M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.003
+Fra:1 Mem:18.69M (Peak 18.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Load bearing grip collar
+Fra:1 Mem:18.69M (Peak 18.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sliding left jaw
+Fra:1 Mem:18.71M (Peak 18.71M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Jaw slide rail
+Fra:1 Mem:18.72M (Peak 18.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth
+Fra:1 Mem:18.73M (Peak 18.73M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.001
+Fra:1 Mem:18.77M (Peak 18.77M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.002
+Fra:1 Mem:18.77M (Peak 18.77M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.003
+Fra:1 Mem:18.82M (Peak 18.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.004
+Fra:1 Mem:18.82M (Peak 18.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.005
+Fra:1 Mem:18.85M (Peak 18.85M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.006
+Fra:1 Mem:18.86M (Peak 18.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.007
+Fra:1 Mem:18.89M (Peak 18.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.008
+Fra:1 Mem:18.89M (Peak 18.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.009
+Fra:1 Mem:18.91M (Peak 18.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Adjustment axle
+Fra:1 Mem:18.93M (Peak 18.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Helical adjustment screw
+Fra:1 Mem:18.95M (Peak 18.95M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fixed jaw tool steel facing
+Fra:1 Mem:19.02M (Peak 19.02M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.001
+Fra:1 Mem:19.18M (Peak 19.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.002
+Fra:1 Mem:19.36M (Peak 19.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.003
+Fra:1 Mem:19.37M (Peak 19.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.004
+Fra:1 Mem:19.38M (Peak 19.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed crystal seat
+Fra:1 Mem:19.42M (Peak 19.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel
+Fra:1 Mem:19.49M (Peak 19.49M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Small flush crystal
+Fra:1 Mem:19.54M (Peak 19.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:19.58M (Peak 19.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune
+Fra:1 Mem:19.58M (Peak 19.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fill
+Fra:1 Mem:19.61M (Peak 19.61M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.001
+Fra:1 Mem:19.62M (Peak 19.62M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin
+Fra:1 Mem:19.64M (Peak 19.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.003
+Fra:1 Mem:19.68M (Peak 19.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.006
+Fra:1 Mem:19.70M (Peak 19.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.007
+Fra:1 Mem:19.72M (Peak 19.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.008
+Fra:1 Mem:19.74M (Peak 19.74M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.009
+Fra:1 Mem:19.80M (Peak 19.80M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.010
+Fra:1 Mem:19.82M (Peak 19.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.002
+Fra:1 Mem:19.89M (Peak 19.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.011
+Fra:1 Mem:19.89M (Peak 19.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed crystal seat.001
+Fra:1 Mem:19.96M (Peak 19.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel.001
+Fra:1 Mem:19.96M (Peak 19.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Small flush crystal.001
+Fra:1 Mem:19.99M (Peak 19.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.003
+Fra:1 Mem:20.02M (Peak 20.02M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.002
+Fra:1 Mem:20.20M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:17.41M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:1.45M, Peak:1.45M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.26M, Peak:4.34M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Sample 0/40
+Fra:1 Mem:106.64M (Peak 106.64M) | Time:00:00.12 | Remaining:00:04.13 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 1/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:08.59 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 40/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:08.59 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Finished
+Saved: 'G:\SkyrimDev\TTTD\evidence\CP007_PROGRESS_AND_FOUR_SPELLS\WRENCH_B\AERIAL.png'
+Time: 00:08.82 (Saving: 00:00.23)
+
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Continuous forged wrench body
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pommel worn rim
+Fra:1 Mem:18.68M (Peak 18.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed grip panel
+Fra:1 Mem:18.87M (Peak 18.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay
+Fra:1 Mem:18.87M (Peak 18.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.001
+Fra:1 Mem:18.89M (Peak 18.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.002
+Fra:1 Mem:18.92M (Peak 18.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.004
+Fra:1 Mem:18.93M (Peak 18.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.005
+Fra:1 Mem:18.94M (Peak 18.94M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.006
+Fra:1 Mem:18.97M (Peak 18.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.009
+Fra:1 Mem:18.98M (Peak 18.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.010
+Fra:1 Mem:19.03M (Peak 19.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.011
+Fra:1 Mem:19.05M (Peak 19.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.012
+Fra:1 Mem:19.07M (Peak 19.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.013
+Fra:1 Mem:19.09M (Peak 19.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.001
+Fra:1 Mem:19.11M (Peak 19.11M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed grip panel.001
+Fra:1 Mem:19.16M (Peak 19.16M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.014
+Fra:1 Mem:19.16M (Peak 19.16M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.015
+Fra:1 Mem:19.20M (Peak 19.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.016
+Fra:1 Mem:19.21M (Peak 19.21M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.019
+Fra:1 Mem:19.23M (Peak 19.23M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.020
+Fra:1 Mem:19.25M (Peak 19.25M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.018
+Fra:1 Mem:19.25M (Peak 19.25M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.021
+Fra:1 Mem:19.31M (Peak 19.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.022
+Fra:1 Mem:19.31M (Peak 19.31M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.024
+Fra:1 Mem:19.35M (Peak 19.35M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.025
+Fra:1 Mem:19.39M (Peak 19.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.026
+Fra:1 Mem:19.40M (Peak 19.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.027
+Fra:1 Mem:19.42M (Peak 19.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.002
+Fra:1 Mem:19.43M (Peak 19.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.003
+Fra:1 Mem:19.44M (Peak 19.44M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Load bearing grip collar
+Fra:1 Mem:19.45M (Peak 19.45M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Load bearing grip collar.001
+Fra:1 Mem:19.46M (Peak 19.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sliding left jaw
+Fra:1 Mem:19.46M (Peak 19.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Jaw slide rail
+Fra:1 Mem:19.48M (Peak 19.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth
+Fra:1 Mem:19.48M (Peak 19.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.003
+Fra:1 Mem:19.48M (Peak 19.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.004
+Fra:1 Mem:19.51M (Peak 19.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.005
+Fra:1 Mem:19.51M (Peak 19.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.007
+Fra:1 Mem:19.53M (Peak 19.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.009
+Fra:1 Mem:19.53M (Peak 19.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Helical adjustment screw
+Fra:1 Mem:19.54M (Peak 19.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fixed jaw tool steel facing
+Fra:1 Mem:19.56M (Peak 19.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.002
+Fra:1 Mem:19.81M (Peak 19.81M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.003
+Fra:1 Mem:19.81M (Peak 19.81M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.004
+Fra:1 Mem:19.85M (Peak 19.85M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.005
+Fra:1 Mem:19.86M (Peak 19.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed crystal seat
+Fra:1 Mem:19.87M (Peak 19.87M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel
+Fra:1 Mem:19.90M (Peak 19.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Small flush crystal
+Fra:1 Mem:19.90M (Peak 19.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune
+Fra:1 Mem:19.92M (Peak 19.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.001
+Fra:1 Mem:19.92M (Peak 19.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.001
+Fra:1 Mem:19.95M (Peak 19.96M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.006
+Fra:1 Mem:19.96M (Peak 19.96M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.008
+Fra:1 Mem:19.99M (Peak 19.99M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.009
+Fra:1 Mem:20.02M (Peak 20.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.010
+Fra:1 Mem:20.01M (Peak 20.02M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.011
+Fra:1 Mem:20.04M (Peak 20.04M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed crystal seat.001
+Fra:1 Mem:20.07M (Peak 20.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel.001
+Fra:1 Mem:20.09M (Peak 20.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Small flush crystal.001
+Fra:1 Mem:20.11M (Peak 20.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.002
+Fra:1 Mem:20.10M (Peak 20.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.003
+Fra:1 Mem:20.16M (Peak 20.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.002
+Fra:1 Mem:20.18M (Peak 20.18M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.003
+Fra:1 Mem:20.19M (Peak 20.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:20.20M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:20.20M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fill
+Fra:1 Mem:20.20M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:17.41M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:1.45M, Peak:1.45M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.26M, Peak:4.34M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Sample 0/40
+Fra:1 Mem:106.64M (Peak 106.64M) | Time:00:00.13 | Remaining:00:04.59 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 1/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:08.92 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 40/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:08.92 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Finished
+Saved: 'G:\SkyrimDev\TTTD\assets\Data\PrismaUI\views\TTTD\images\Wrench.png'
+Time: 00:09.00 (Saving: 00:00.07)
+
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Continuous forged wrench body
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pommel worn rim
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed grip panel
+Fra:1 Mem:18.78M (Peak 18.78M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.001
+Fra:1 Mem:18.82M (Peak 18.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.002
+Fra:1 Mem:18.88M (Peak 18.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.003
+Fra:1 Mem:18.90M (Peak 18.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.004
+Fra:1 Mem:18.94M (Peak 18.94M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.005
+Fra:1 Mem:18.97M (Peak 18.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.006
+Fra:1 Mem:19.01M (Peak 19.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.007
+Fra:1 Mem:19.01M (Peak 19.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.008
+Fra:1 Mem:19.03M (Peak 19.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.010
+Fra:1 Mem:19.05M (Peak 19.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.011
+Fra:1 Mem:19.06M (Peak 19.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.012
+Fra:1 Mem:19.10M (Peak 19.10M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.013
+Fra:1 Mem:19.14M (Peak 19.14M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border
+Fra:1 Mem:19.15M (Peak 19.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.001
+Fra:1 Mem:19.15M (Peak 19.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.014
+Fra:1 Mem:19.19M (Peak 19.19M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.015
+Fra:1 Mem:19.19M (Peak 19.19M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.016
+Fra:1 Mem:19.21M (Peak 19.21M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.018
+Fra:1 Mem:19.27M (Peak 19.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.019
+Fra:1 Mem:19.27M (Peak 19.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.020
+Fra:1 Mem:19.30M (Peak 19.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.021
+Fra:1 Mem:19.32M (Peak 19.32M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.022
+Fra:1 Mem:19.32M (Peak 19.32M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.023
+Fra:1 Mem:19.36M (Peak 19.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.024
+Fra:1 Mem:19.36M (Peak 19.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.025
+Fra:1 Mem:19.37M (Peak 19.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.026
+Fra:1 Mem:19.39M (Peak 19.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.027
+Fra:1 Mem:19.42M (Peak 19.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.002
+Fra:1 Mem:19.44M (Peak 19.44M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.003
+Fra:1 Mem:19.45M (Peak 19.45M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Load bearing grip collar
+Fra:1 Mem:19.45M (Peak 19.45M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Load bearing grip collar.001
+Fra:1 Mem:19.47M (Peak 19.47M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sliding left jaw
+Fra:1 Mem:19.47M (Peak 19.47M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Jaw slide rail
+Fra:1 Mem:19.48M (Peak 19.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth
+Fra:1 Mem:19.49M (Peak 19.49M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.001
+Fra:1 Mem:19.50M (Peak 19.50M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.002
+Fra:1 Mem:19.50M (Peak 19.50M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.003
+Fra:1 Mem:19.51M (Peak 19.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.005
+Fra:1 Mem:19.53M (Peak 19.53M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.006
+Fra:1 Mem:19.54M (Peak 19.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.007
+Fra:1 Mem:19.54M (Peak 19.54M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.008
+Fra:1 Mem:19.56M (Peak 19.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.009
+Fra:1 Mem:19.56M (Peak 19.56M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Adjustment axle
+Fra:1 Mem:19.58M (Peak 19.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Helical adjustment screw
+Fra:1 Mem:19.58M (Peak 19.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.002
+Fra:1 Mem:19.60M (Peak 19.60M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.003
+Fra:1 Mem:19.72M (Peak 19.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.004
+Fra:1 Mem:19.75M (Peak 19.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.005
+Fra:1 Mem:19.81M (Peak 19.81M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed crystal seat
+Fra:1 Mem:19.86M (Peak 19.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel
+Fra:1 Mem:19.90M (Peak 19.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune
+Fra:1 Mem:19.92M (Peak 19.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.001
+Fra:1 Mem:19.93M (Peak 19.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin
+Fra:1 Mem:19.97M (Peak 19.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.001
+Fra:1 Mem:19.97M (Peak 19.97M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.006
+Fra:1 Mem:19.98M (Peak 19.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.008
+Fra:1 Mem:20.01M (Peak 20.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.009
+Fra:1 Mem:20.02M (Peak 20.02M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.010
+Fra:1 Mem:20.04M (Peak 20.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.011
+Fra:1 Mem:20.09M (Peak 20.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed crystal seat.001
+Fra:1 Mem:20.08M (Peak 20.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Small flush crystal.001
+Fra:1 Mem:20.12M (Peak 20.12M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.002
+Fra:1 Mem:20.15M (Peak 20.15M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.003
+Fra:1 Mem:20.16M (Peak 20.16M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.002
+Fra:1 Mem:20.17M (Peak 20.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.003
+Fra:1 Mem:20.19M (Peak 20.19M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:20.20M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:20.20M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:17.41M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.00 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.00 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.00 | Mem:1.45M, Peak:1.45M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.26M, Peak:4.34M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Sample 0/40
+Fra:1 Mem:106.64M (Peak 106.64M) | Time:00:00.12 | Remaining:00:04.20 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 1/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:08.46 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 40/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:08.46 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Finished
+Saved: 'G:\SkyrimDev\TTTD\evidence\CP007_PROGRESS_AND_FOUR_SPELLS\WRENCH_B\FRONT.png'
+Time: 00:08.55 (Saving: 00:00.08)
+
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Continuous forged wrench body
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Hanging ring forged pommel
+Fra:1 Mem:18.68M (Peak 18.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pommel worn rim.001
+Fra:1 Mem:18.75M (Peak 18.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay
+Fra:1 Mem:18.81M (Peak 18.81M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.002
+Fra:1 Mem:18.86M (Peak 18.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.004
+Fra:1 Mem:18.88M (Peak 18.88M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.006
+Fra:1 Mem:18.90M (Peak 18.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.007
+Fra:1 Mem:18.92M (Peak 18.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.009
+Fra:1 Mem:18.94M (Peak 18.94M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.011
+Fra:1 Mem:18.95M (Peak 18.95M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.012
+Fra:1 Mem:19.01M (Peak 19.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border
+Fra:1 Mem:19.03M (Peak 19.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.001
+Fra:1 Mem:19.04M (Peak 19.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed grip panel.001
+Fra:1 Mem:19.07M (Peak 19.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.015
+Fra:1 Mem:19.08M (Peak 19.08M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.017
+Fra:1 Mem:19.09M (Peak 19.09M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.018
+Fra:1 Mem:19.14M (Peak 19.14M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.019
+Fra:1 Mem:19.17M (Peak 19.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.020
+Fra:1 Mem:19.17M (Peak 19.17M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.022
+Fra:1 Mem:19.20M (Peak 19.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.023
+Fra:1 Mem:19.21M (Peak 19.21M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.024
+Fra:1 Mem:19.22M (Peak 19.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.025
+Fra:1 Mem:19.27M (Peak 19.27M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.026
+Fra:1 Mem:19.28M (Peak 19.28M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.027
+Fra:1 Mem:19.32M (Peak 19.32M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.002
+Fra:1 Mem:19.33M (Peak 19.33M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Load bearing grip collar
+Fra:1 Mem:19.35M (Peak 19.35M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Load bearing grip collar.001
+Fra:1 Mem:19.36M (Peak 19.36M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sliding left jaw
+Fra:1 Mem:19.37M (Peak 19.37M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Jaw slide rail
+Fra:1 Mem:19.38M (Peak 19.38M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.001
+Fra:1 Mem:19.39M (Peak 19.39M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.002
+Fra:1 Mem:19.40M (Peak 19.40M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.003
+Fra:1 Mem:19.42M (Peak 19.42M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.004
+Fra:1 Mem:19.43M (Peak 19.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.005
+Fra:1 Mem:19.43M (Peak 19.43M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.008
+Fra:1 Mem:19.46M (Peak 19.46M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.009
+Fra:1 Mem:19.48M (Peak 19.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Adjustment axle
+Fra:1 Mem:19.48M (Peak 19.48M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fixed jaw tool steel facing
+Fra:1 Mem:19.50M (Peak 19.50M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border
+Fra:1 Mem:19.51M (Peak 19.51M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.001
+Fra:1 Mem:19.55M (Peak 19.55M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.003
+Fra:1 Mem:19.57M (Peak 19.57M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.004
+Fra:1 Mem:19.59M (Peak 19.59M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel
+Fra:1 Mem:19.70M (Peak 19.70M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Small flush crystal
+Fra:1 Mem:19.81M (Peak 19.81M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune
+Fra:1 Mem:19.82M (Peak 19.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin
+Fra:1 Mem:19.84M (Peak 19.84M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.001
+Fra:1 Mem:19.86M (Peak 19.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.006
+Fra:1 Mem:19.90M (Peak 19.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.008
+Fra:1 Mem:19.91M (Peak 19.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.009
+Fra:1 Mem:19.92M (Peak 19.92M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.010
+Fra:1 Mem:19.94M (Peak 19.94M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:19.96M (Peak 19.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel.001
+Fra:1 Mem:19.96M (Peak 19.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Small flush crystal.001
+Fra:1 Mem:20.01M (Peak 20.01M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.002
+Fra:1 Mem:20.04M (Peak 20.04M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.003
+Fra:1 Mem:20.05M (Peak 20.05M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.003
+Fra:1 Mem:20.06M (Peak 20.06M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:20.20M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.00 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:17.41M (Peak 20.20M) | Time:00:00.00 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.00 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.00 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.00 | Mem:1.45M, Peak:1.45M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.26M, Peak:4.34M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.01 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Sample 0/40
+Fra:1 Mem:106.64M (Peak 106.64M) | Time:00:00.10 | Remaining:00:03.34 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 1/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:07.08 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 40/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:07.08 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Finished
+Saved: 'G:\SkyrimDev\TTTD\evidence\CP007_PROGRESS_AND_FOUR_SPELLS\WRENCH_B\SIDE.png'
+Time: 00:07.16 (Saving: 00:00.07)
+
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Continuous forged wrench body
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Pommel worn rim
+Fra:1 Mem:18.66M (Peak 18.66M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay
+Fra:1 Mem:18.72M (Peak 18.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.001
+Fra:1 Mem:18.79M (Peak 18.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.002
+Fra:1 Mem:18.93M (Peak 18.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.004
+Fra:1 Mem:18.94M (Peak 18.94M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.007
+Fra:1 Mem:18.96M (Peak 18.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.009
+Fra:1 Mem:18.98M (Peak 18.98M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.010
+Fra:1 Mem:18.99M (Peak 18.99M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.013
+Fra:1 Mem:19.01M (Peak 19.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed grip panel.001
+Fra:1 Mem:19.08M (Peak 19.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.014
+Fra:1 Mem:19.10M (Peak 19.10M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.015
+Fra:1 Mem:19.13M (Peak 19.13M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.016
+Fra:1 Mem:19.14M (Peak 19.14M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.018
+Fra:1 Mem:19.15M (Peak 19.15M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.019
+Fra:1 Mem:19.15M (Peak 19.16M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.021
+Fra:1 Mem:19.17M (Peak 19.17M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.022
+Fra:1 Mem:19.19M (Peak 19.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.023
+Fra:1 Mem:19.24M (Peak 19.24M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.024
+Fra:1 Mem:19.29M (Peak 19.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.026
+Fra:1 Mem:19.33M (Peak 19.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Dwemer grip inlay.027
+Fra:1 Mem:19.36M (Peak 19.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Grip panel transverse border.003
+Fra:1 Mem:19.36M (Peak 19.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Load bearing grip collar.001
+Fra:1 Mem:19.40M (Peak 19.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Sliding left jaw
+Fra:1 Mem:19.42M (Peak 19.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.002
+Fra:1 Mem:19.42M (Peak 19.42M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.003
+Fra:1 Mem:19.43M (Peak 19.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.004
+Fra:1 Mem:19.48M (Peak 19.48M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.005
+Fra:1 Mem:19.53M (Peak 19.53M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.006
+Fra:1 Mem:19.54M (Peak 19.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.007
+Fra:1 Mem:19.54M (Peak 19.54M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Meshing rack tooth.009
+Fra:1 Mem:19.55M (Peak 19.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Adjustment axle
+Fra:1 Mem:19.56M (Peak 19.56M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fixed jaw tool steel facing
+Fra:1 Mem:19.58M (Peak 19.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border
+Fra:1 Mem:19.58M (Peak 19.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.002
+Fra:1 Mem:19.63M (Peak 19.63M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.003
+Fra:1 Mem:19.75M (Peak 19.75M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.004
+Fra:1 Mem:19.86M (Peak 19.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.005
+Fra:1 Mem:19.86M (Peak 19.86M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed crystal seat
+Fra:1 Mem:19.90M (Peak 19.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel
+Fra:1 Mem:19.90M (Peak 19.90M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.001
+Fra:1 Mem:19.92M (Peak 19.92M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin
+Fra:1 Mem:19.93M (Peak 19.93M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.006
+Fra:1 Mem:19.95M (Peak 19.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.008
+Fra:1 Mem:19.95M (Peak 19.95M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.009
+Fra:1 Mem:19.97M (Peak 19.97M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.010
+Fra:1 Mem:19.99M (Peak 19.99M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shoulder stepped border.011
+Fra:1 Mem:20.01M (Peak 20.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crystal bronze bezel.001
+Fra:1 Mem:20.03M (Peak 20.03M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.002
+Fra:1 Mem:20.04M (Peak 20.04M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Faint maintenance rune.003
+Fra:1 Mem:20.06M (Peak 20.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.002
+Fra:1 Mem:20.08M (Peak 20.08M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Recessed shoulder pin.003
+Fra:1 Mem:20.09M (Peak 20.09M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Key
+Fra:1 Mem:20.11M (Peak 20.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Fill
+Fra:1 Mem:20.11M (Peak 20.11M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Rim
+Fra:1 Mem:20.20M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:17.05M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:17.15M (Peak 20.20M) | Time:00:00.01 | Mem:0.02M, Peak:0.02M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:17.17M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:17.41M (Peak 20.20M) | Time:00:00.01 | Mem:0.04M, Peak:0.04M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:0.27M, Peak:0.27M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:1.45M, Peak:1.45M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:17.40M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:2.85M, Peak:4.03M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.89M, Peak:4.03M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:18.44M (Peak 20.20M) | Time:00:00.01 | Mem:3.97M, Peak:4.03M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.26M, Peak:4.34M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:18.81M (Peak 20.20M) | Time:00:00.02 | Mem:4.34M, Peak:4.34M | Scene, ViewLayer | Sample 0/40
+Fra:1 Mem:106.64M (Peak 106.64M) | Time:00:00.11 | Remaining:00:03.84 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 1/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:07.88 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Sample 40/40
+Fra:1 Mem:143.57M (Peak 198.96M) | Time:00:07.88 | Mem:92.04M, Peak:92.04M | Scene, ViewLayer | Finished
+Saved: 'G:\SkyrimDev\TTTD\evidence\CP007_PROGRESS_AND_FOUR_SPELLS\WRENCH_B\REAR.png'
+Time: 00:07.97 (Saving: 00:00.08)
+
+Info: Saved as "DW_Wrench_B.blend"
+WRENCH_B_MODEL_COMPLETE
+
+Blender quit

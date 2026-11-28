@@ -1,0 +1,71 @@
+[
+  {
+    "file": "meshes\\TTTD\\VFX\\FlameSpray.nif",
+    "shapes": 5,
+    "triangles": 200,
+    "textureReferences": 10,
+    "cores": [
+      {
+        "name": "TTTDFlameRibbon0",
+        "alpha": 0.3499999940395355,
+        "triangles": 2
+      },
+      {
+        "name": "TTTDFlameRibbon1",
+        "alpha": 0.3499999940395355,
+        "triangles": 2
+      },
+      {
+        "name": "TTTDFlameRibbon2",
+        "alpha": 0.3499999940395355,
+        "triangles": 2
+      }
+    ]
+  },
+  {
+    "file": "meshes\\TTTD\\VFX\\FrostCharge.nif",
+    "shapes": 2,
+    "triangles": 240,
+    "textureReferences": 4,
+    "cores": [
+      {
+        "name": "TTTDVisibleCore",
+        "alpha": 1.0,
+        "triangles": 224
+      }
+    ]
+  },
+  {
+    "file": "meshes\\TTTD\\VFX\\IceLance.nif",
+    "shapes": 6,
+    "triangles": 788,
+    "textureReferences": 13,
+    "cores": [
+      {
+        "name": "TTTDVisibleCore",
+        "alpha": 1.0,
+        "triangles": 224
+      }
+    ]
+  },
+  {
+    "file": "meshes\\TTTD\\VFX\\MortarOrb.nif",
+    "shapes": 5,
+    "triangles": 526,
+    "textureReferences": 10,
+    "cores": [
+      {
+        "name": "TTTDVisibleCore",
+        "alpha": 1.0,
+        "triangles": 224
+      }
+    ]
+  },
+  {
+    "file": "meshes\\TTTD\\Weapons\\TTTD_Wrench.nif",
+    "shapes": 6,
+    "triangles": 38676,
+    "textureReferences": 14,
+    "cores": []
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "common_A_chassis_identical": "NOT_COMPARED_SINGLE_PROTOTYPE",
+  "reports": [
+    {
+      "kind": "Heavy",
+      "shapes": 31,
+      "triangles": 163252,
+      "negative_closed_components": [],
+      "zero_uv_triangles": 0,
+      "sha256": "3ff658be9ddcd72e2f82dee42b15d9ffa9f5bb0089fb144104a405716a54115a"
+    }
+  ],
+  "game_validation": "NOT_RUN"
+}

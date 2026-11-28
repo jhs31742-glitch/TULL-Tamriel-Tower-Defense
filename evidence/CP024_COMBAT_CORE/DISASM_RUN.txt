@@ -1,0 +1,101 @@
+{
+  "Demand": 13824544,
+  "GenericLoad": 2685840,
+  "DemandEntry": 13823968,
+  "ProjectileLoad3D": 7651984,
+  "AssignRoot": 1691200,
+  "Launch": 7647600,
+  "Initialize": 7687616,
+  "ManagerAdd": 7641744,
+  "ProjectileSet3D": 7652272
+}
+=== Demand 00D2F220 size=181 ===
+00D2F220 push rdi
+00D2F222 sub rsp, 0x30
+00D2F226 mov qword ptr [rsp + 0x28], 0xfffffffffffffffe
+00D2F22F mov qword ptr [rsp + 0x40], rbx
+00D2F234 mov rbx, rdx
+00D2F237 mov qword ptr [rsp + 0x20], 0
+00D2F240 lea rdx, [rsp + 0x20]
+00D2F245 call 0x7ff69c0aefe0
+00D2F24A mov edi, eax
+00D2F24C test eax, eax
+00D2F24E jne 0x7ff69c0af288
+00D2F250 mov rcx, qword ptr [rsp + 0x20]
+00D2F255 mov rdx, qword ptr [rbx]
+00D2F258 mov r8, qword ptr [rcx + 0x28]
+00D2F25C cmp rdx, r8
+00D2F25F je 0x7ff69c0af2ab
+00D2F261 test r8, r8
+00D2F264 je 0x7ff69c0af26b
+00D2F266 lock inc dword ptr [r8 + 8]
+00D2F26B mov qword ptr [rbx], r8
+00D2F26E test rdx, rdx
+00D2F271 je 0x7ff69c0af2ab
+00D2F273 or eax, 0xffffffff
+00D2F276 lock xadd dword ptr [rdx + 8], eax
+00D2F27B cmp eax, 1
+00D2F27E jne 0x7ff69c0af2ab
+00D2F280 mov rax, qword ptr [rdx]
+00D2F283 mov rcx, rdx
+00D2F286 jmp 0x7ff69c0af2a7
+00D2F288 mov rcx, qword ptr [rbx]
+00D2F28B test rcx, rcx
+00D2F28E je 0x7ff69c0af2ab
+00D2F290 mov qword ptr [rbx], 0
+00D2F297 or eax, 0xffffffff
+00D2F29A lock xadd dword ptr [rcx + 8], eax
+00D2F29F cmp eax, 1
+00D2F2A2 jne 0x7ff69c0af2ab
+00D2F2A4 mov rax, qword ptr [rcx]
+00D2F2A7 call qword ptr [rax + 8]
+00D2F2AA nop 
+00D2F2AB mov rdx, qword ptr [rsp + 0x20]
+00D2F2B0 test rdx, rdx
+00D2F2B3 je 0x7ff69c0af2c8
+00D2F2B5 mov rcx, qword ptr [rip + 0x118f18c]
+00D2F2BC add rcx, 0xd0
+00D2F2C3 call 0x7ff69b4836a0
+00D2F2C8 mov eax, edi
+00D2F2CA mov rbx, qword ptr [rsp + 0x40]
+00D2F2CF add rsp, 0x30
+00D2F2D3 pop rdi
+00D2F2D4 ret 
+=== GenericLoad 0028FB90 size=2490 ===
+0028FB90 mov rax, rsp
+0028FB93 mov byte ptr [rax + 0x10], dl
+0028FB96 push rbp
+0028FB97 push rbx
+0028FB98 push rsi
+0028FB99 push rdi
+0028FB9A push r12
+0028FB9C push r13
+0028FB9E push r14
+0028FBA0 push r15
+0028FBA2 lea rbp, [rax - 0x5f]
+0028FBA6 sub rsp, 0xb8
+0028FBAD mov qword ptr [rbp - 0x61], 0xfffffffffffffffe
+0028FBB5 movaps xmmword ptr [rax - 0x58], xmm6
+0028FBB9 movaps xmmword ptr [rax - 0x68], xmm7
+0028FBBD movaps xmmword ptr [rax - 0x78], xmm8
+0028FBC2 movzx r15d, dl
+0028FBC6 mov rsi, rcx
+0028FBC9 mov eax, dword ptr [rcx + 0x10]
+0028FBCC mov ecx, eax
+0028FBCE shr ecx, 0xb
+0028FBD1 and cl, 1
+0028FBD4 shr eax, 5
+0028FBD7 test al, 1
+0028FBD9 jne 0x7ff69b610521
+0028FBDF test cl, cl
+0028FBE1 jne 0x7ff69b610521
+0028FBE7 mov rax, qword ptr [rsi]
+0028FBEA mov rcx, rsi
+0028FBED call qword ptr [rax + 0x150]
+0028FBF3 test al, al
+0028FBF5 je 0x7ff69b60fc03
+0028FBF7 mov rcx, qword ptr [rip + 0x2c96f22]
+0028FBFE call 0x7ff69b4db210
+0028FC03 mov rcx, rsi
+0028FC06 call 0x7ff69b61bd30
+0028FC0B xor r14d, r14d

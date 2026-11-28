@@ -1,0 +1,8 @@
+[2026-11-19 13:01:53.526] [TTTD] [info] [plugin.cpp:239] TTTDNative 0.2.0 runtime=1-5-97-0
+[2026-11-19 13:05:03.855] [TTTD] [info] [plugin.cpp:221] DATA_LOADED bullet=true sound=true prisma=true
+[2026-11-19 13:05:57.979] [TTTD] [info] [plugin.cpp:193] ATTACH FF003194 lifetime=30
+[2026-11-19 13:06:06.114] [TTTD] [info] [plugin.cpp:193] ATTACH FF003195 lifetime=30
+[2026-11-19 13:06:09.788] [TTTD] [info] [plugin.cpp:193] ATTACH FF003196 lifetime=30
+[2026-11-19 13:06:16.825] [TTTD] [info] [plugin.cpp:136] TARGET turret=FF003194 actor=FF003197
+[2026-11-19 13:06:16.825] [TTTD] [info] [plugin.cpp:136] TARGET turret=FF003195 actor=FF003197
+[2026-11-19 13:06:16.826] [TTTD] [info] [plugin.cpp:136] TARGET turret=FF003196 actor=FF003197

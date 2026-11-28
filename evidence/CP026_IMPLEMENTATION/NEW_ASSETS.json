@@ -1,0 +1,66 @@
+[
+  {
+    "file": "CP026_Fire.nif",
+    "shapes": 1,
+    "triangles": 2,
+    "sha256": "b75180f0751cb27360f7de4af39f9f28ecc6354d6863f233b1a930e5089a954e",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "CP026_ColdCharge.nif",
+    "shapes": 1,
+    "triangles": 2,
+    "sha256": "f5cce516c6533e9d8742f6b7bdc992c0a48788026a83efbb5ac92aa98162dfa7",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "CP026_WarmCharge.nif",
+    "shapes": 1,
+    "triangles": 2,
+    "sha256": "a693964b10b6625a56e7547f544d2e08f3ed38b16bf2f8367dab173a4d63d0a3",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "CP026_Muzzle.nif",
+    "shapes": 1,
+    "triangles": 2,
+    "sha256": "b736657a84db281bcaaf42f62a25d8e367eff2b7bfca0a3e4187cc57f56e0b1c",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "CP026_Smoke.nif",
+    "shapes": 1,
+    "triangles": 2,
+    "sha256": "0b4181655c4859681f1b2b9aaaef2dbbb6c25b42f0ffcda63106dcefb3408761",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "CP026_Rapid.nif",
+    "shapes": 2,
+    "triangles": 448,
+    "sha256": "312125e8d4aae342abc64c90327de8516ba3f2df6f6a1e94af0eabf9e1535183",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "CP026_Ice.nif",
+    "shapes": 2,
+    "triangles": 232,
+    "sha256": "a75f7c0626426bffb35cf10b390a8eafda2719a4b52fca4f4f85b9af86f01e1a",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  },
+  {
+    "file": "CP026_Meteor.nif",
+    "shapes": 12,
+    "triangles": 760,
+    "sha256": "f564e32967ab3e16eb4c84c7d3b50818a896d1ecdcd60c5d20e8617c0d4e0754",
+    "runtime": "NOT_RUN",
+    "approval": "PENDING"
+  }
+]

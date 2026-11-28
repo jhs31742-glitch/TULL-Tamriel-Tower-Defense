@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "remaining_geometry_winding_uv_normals": "exact retained triangle match to CP002 except approved named rear objects",
+  "removed_triangles": 9504,
+  "removed_objects": 30,
+  "flash_parenting": "3/3 correct; hidden by default",
+  "shader_texture_dependencies": "all present",
+  "flash_dds": "DXT5 full 3 mips",
+  "original_call_to_arms_muzzle": "byte identical",
+  "actual_render": "NOT_TESTED_IN_GAME"
+}

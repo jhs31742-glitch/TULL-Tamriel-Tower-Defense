@@ -1,0 +1,8 @@
+[2026-11-20 21:28:06.845] [TTTD] [info] [plugin.cpp:427] TTTDNative 0.5.1 runtime=1-5-97-0
+[2026-11-20 21:30:50.627] [TTTD] [info] [plugin.cpp:404] DATA_PROFILE kind=0 shot=true base=true deployProjectile=true
+[2026-11-20 21:30:50.627] [TTTD] [info] [plugin.cpp:404] DATA_PROFILE kind=1 shot=true base=true deployProjectile=true
+[2026-11-20 21:30:50.627] [TTTD] [info] [plugin.cpp:404] DATA_PROFILE kind=2 shot=true base=true deployProjectile=true
+[2026-11-20 21:30:50.627] [TTTD] [info] [plugin.cpp:404] DATA_PROFILE kind=3 shot=true base=true deployProjectile=true
+[2026-11-20 21:30:50.627] [TTTD] [info] [collision_runtime.hpp:32] COLLISION_HOOK pair filter installed SE/AE, prior=true
+[2026-11-20 21:30:50.627] [TTTD] [info] [placement_hook.hpp:65] DEPLOY_HOOK installed missile AddImpact slot=BD; chained previous=true
+[2026-11-20 21:30:50.627] [TTTD] [info] [plugin.cpp:407] DATA_LOADED sound=true prisma=true

@@ -1,0 +1,8 @@
+{
+  "input": "G:\\SkyrimDev\\TTTD\\evidence\\CP002_MESH_RENDER_FIX\\candidate\\Data\\meshes\\TTTD\\TTTD_HoverTurret.nif",
+  "input_sha256": "881fa1bd79cf66af510a32e30f098b4c1433a39f90e4f9c4bb699e708397cd90",
+  "output_sha256": "ed2c0e2306c1eca6ba4b81d6b04ed0229b645061b7508387e429afebbedcd3f1",
+  "removed_rear_triangles": 9504,
+  "flash_nodes": 3,
+  "runtime": "NOT_TESTED"
+}

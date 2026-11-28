@@ -1,0 +1,12 @@
+TOAM_NATIVE_CLONE_PASS shapes=2 groups=1 root=BSFadeNode uniqueParents=true
+TOAM_NATIVE_CLONE_PASS shapes=3 groups=2 root=BSFadeNode uniqueParents=true
+TOAM_NATIVE_CLONE_PASS shapes=84 groups=73 root=BSFadeNode uniqueParents=true
+TOAM_NATIVE_CLONE_PASS shapes=53 groups=53 root=BSFadeNode uniqueParents=true
+TOAM_NATIVE_CLONE_PASS shapes=40 groups=40 root=BSFadeNode uniqueParents=true
+BUFF_A_AUTHORED original=36 added=12
+BUFF_A_AUTHORED original=32 added=11
+BUFF_A_AUTHORED original=33 added=12
+BUFF_A_AUTHORED original=32 added=11
+ATTACK_TREE_REGRESSION_5_FAIL_BEFORE_5_PASS_AFTER
+ASSET_VERIFICATION_PASS 4
+VIDEO_SAMPLED 17

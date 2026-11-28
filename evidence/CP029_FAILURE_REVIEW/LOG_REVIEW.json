@@ -1,0 +1,89 @@
+{
+  "animation_frames": 389,
+  "samples": {
+    "0": {
+      "total": 97,
+      "unchanged": 61,
+      "decreased": 28,
+      "increased": 8
+    },
+    "1": {
+      "total": 35,
+      "unchanged": 4,
+      "decreased": 26,
+      "increased": 5
+    },
+    "2": {
+      "total": 2,
+      "unchanged": 0,
+      "decreased": 2,
+      "increased": 0
+    },
+    "3": {
+      "total": 18,
+      "unchanged": 17,
+      "decreased": 1,
+      "increased": 0
+    }
+  },
+  "attribution": "0.5s samples do not prove per-shot hit, miss, or cause",
+  "vfx_resource": [
+    [
+      "5",
+      "true",
+      "true",
+      "1",
+      "false"
+    ],
+    [
+      "0",
+      "true",
+      "true",
+      "1",
+      "false"
+    ],
+    [
+      "1",
+      "true",
+      "true",
+      "1",
+      "false"
+    ],
+    [
+      "2",
+      "true",
+      "true",
+      "1",
+      "false"
+    ],
+    [
+      "3",
+      "true",
+      "true",
+      "1",
+      "false"
+    ],
+    [
+      "4",
+      "true",
+      "true",
+      "1",
+      "false"
+    ],
+    [
+      "6",
+      "true",
+      "true",
+      "1",
+      "false"
+    ],
+    [
+      "7",
+      "true",
+      "true",
+      "1",
+      "false"
+    ]
+  ],
+  "noProductionChanges": true
+}

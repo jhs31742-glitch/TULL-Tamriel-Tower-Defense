@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "installedFiles": 275,
+  "unchangedPreviousFiles": 240,
+  "newFrames": 32,
+  "NIF_ESP_INI_UI": "unchanged",
+  "profile": "unchanged",
+  "winners": "TULL Tamriel Tower Defense - DEV",
+  "runtime": "NOT_RUN; continuous FG stability pending"
+}

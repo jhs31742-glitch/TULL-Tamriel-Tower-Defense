@@ -1,0 +1,20 @@
+{
+  "status": "COMPLETED_WITH_RUNTIME_AND_CONDITIONAL_LIMITS",
+  "version": "0.6.14-cp046",
+  "nativeIncludedFiles": 39,
+  "papyrusSources": 6,
+  "nativePairing": "8/8",
+  "recordIntegrity": "0 dangling/0 missing masters/0 unscannable/0 unbound",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "4/4 each; includes20 flight frames",
+  "ui": "ten layout views plus four repair ranks PASS",
+  "assets": "14 PASS; original Beam geometry; private direct DDS; own flame emitter reachable",
+  "installedFilesVerified": 193,
+  "remaining": [
+    "mortar ADDN5/6/35 environment dependencies",
+    "actual SE/AE display/damage/XP/focus unverified",
+    "historical placement-policy document discrepancy",
+    "DEV skill command changes real AV/history"
+  ],
+  "game": "NOT_LAUNCHED_OR_OPERATED"
+}

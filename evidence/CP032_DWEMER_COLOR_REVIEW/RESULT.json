@@ -1,0 +1,61 @@
+{
+  "status": "PREVIEW_ONLY_NOT_INSTALLED",
+  "preserved": {
+    "G:\\SkyrimDev\\TTTD\\evidence\\CP031_ARCANA_REPLACEMENT\\TEXTURE_OPTIONS\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_d.dds": "724e32f8b1eae6277fdbf1fe7457cd723f7663b016a7a6361274a4909853559c",
+    "G:\\SkyrimDev\\TTTD\\evidence\\CP031_ARCANA_REPLACEMENT\\TEXTURE_OPTIONS\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_g.dds": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+    "G:\\SkyrimDev\\TTTD\\evidence\\CP031_ARCANA_REPLACEMENT\\TEXTURE_OPTIONS\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_n.dds": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075",
+    "G:\\SkyrimDev\\TTTD\\evidence\\CP031_ARCANA_REPLACEMENT\\TEXTURE_OPTIONS\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_d.dds": "4f9bf48e6f8949765a7306a08e8702085f84d75b7c9985ed44c32c1dd57f1838",
+    "G:\\SkyrimDev\\TTTD\\evidence\\CP031_ARCANA_REPLACEMENT\\TEXTURE_OPTIONS\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_g.dds": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+    "G:\\SkyrimDev\\TTTD\\evidence\\CP031_ARCANA_REPLACEMENT\\TEXTURE_OPTIONS\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_n.dds": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075"
+  },
+  "candidate": "G:\\SkyrimDev\\TTTD\\evidence\\CP032_DWEMER_COLOR_REVIEW\\VARIANTS\\C_Researcher_Patina\\Data\\textures\\TTTD",
+  "palette": {
+    "(0, 3)": [
+      95,
+      98,
+      86
+    ],
+    "(1, 3)": [
+      147,
+      132,
+      96
+    ],
+    "(2, 3)": [
+      32,
+      38,
+      39
+    ],
+    "(3, 3)": [
+      75,
+      65,
+      53
+    ],
+    "(2, 2)": [
+      17,
+      22,
+      23
+    ],
+    "(3, 2)": [
+      146,
+      141,
+      119
+    ],
+    "(0, 2)": [
+      36,
+      91,
+      82
+    ],
+    "(1, 2)": [
+      133,
+      108,
+      60
+    ]
+  },
+  "scope": "shared tower and wrench diffuse only; original normal/glow/NIF/gameplay unchanged",
+  "reference": "Dwemer Researcher dr_dwarven armor: cool aged metal, pale brass trim, restrained green-blue accent",
+  "mipCount": 11,
+  "sha256": "b60b38cc0895bab4a1d6616c7158f5e8e4ff9d8731d5efff1ff2af1bc0a73bb2",
+  "installedProtected": "3 atlas DDS, DLL and wrench NIF match CP031 installed baseline",
+  "preview": "G:\\SkyrimDev\\TTTD\\evidence\\CP032_DWEMER_COLOR_REVIEW\\TOWER_WRENCH_COMPARISON.png",
+  "acceptance": "PENDING USER APPROVAL; no install"
+}

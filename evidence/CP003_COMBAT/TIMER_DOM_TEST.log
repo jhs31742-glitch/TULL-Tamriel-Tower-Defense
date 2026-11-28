@@ -1,0 +1,1 @@
+PASS timer DOM: three slots, projection coordinates, SVG sectors, seconds, cleanup, invalid JSON. Browser/Prisma rendering is NOT tested.

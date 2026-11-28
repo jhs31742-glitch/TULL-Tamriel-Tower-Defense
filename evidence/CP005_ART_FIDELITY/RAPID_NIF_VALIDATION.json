@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "common_A_chassis_identical": "NOT_COMPARED_SINGLE_PROTOTYPE",
+  "reports": [
+    {
+      "kind": "Rapid",
+      "shapes": 35,
+      "triangles": 164880,
+      "negative_closed_components": [],
+      "zero_uv_triangles": 0,
+      "sha256": "271e160939c404b8a4de89ac115e7ae67a28d671e654cd62bab25dff795147da"
+    }
+  ],
+  "game_validation": "NOT_RUN"
+}

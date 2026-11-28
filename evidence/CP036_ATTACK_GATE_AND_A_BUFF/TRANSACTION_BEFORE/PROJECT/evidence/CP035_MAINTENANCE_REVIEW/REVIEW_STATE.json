@@ -1,0 +1,23 @@
+{
+  "status": "AWAITING_USER_APPROVAL",
+  "concepts": [
+    [
+      "A",
+      "표면 통전",
+      "접점 섬광 → 금속 테두리·배관으로 확산"
+    ],
+    [
+      "B",
+      "유도 코일",
+      "기계부 발광 + 총열 주변 청백색 코일"
+    ],
+    [
+      "C",
+      "과충전 점화",
+      "접점 점화 → 붉은 기계부·짧은 분출 불티"
+    ]
+  ],
+  "installed": false,
+  "gameRuntime": false,
+  "scope": "maintenance art review only; attack normalization remains highest priority"
+}

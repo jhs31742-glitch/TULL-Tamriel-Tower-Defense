@@ -1,0 +1,152 @@
+[
+  {
+    "formid": "000832:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000833:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000834:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000835:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000836:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000837:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000838:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000839:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00083A:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00083B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00083C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00083D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00083E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "00083F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000840:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000841:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Beam.nif"
+  },
+  {
+    "formid": "000842:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  },
+  {
+    "formid": "000843:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  },
+  {
+    "formid": "000844:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  },
+  {
+    "formid": "000845:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  },
+  {
+    "formid": "000846:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  },
+  {
+    "formid": "000847:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  },
+  {
+    "formid": "000848:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  },
+  {
+    "formid": "000849:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Meteor.nif"
+  },
+  {
+    "formid": "00084A:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Flame.nif"
+  },
+  {
+    "formid": "00084B:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Flame.nif"
+  },
+  {
+    "formid": "00084C:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Flame.nif"
+  },
+  {
+    "formid": "00084D:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Charge.nif"
+  },
+  {
+    "formid": "00084E:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Charge.nif"
+  },
+  {
+    "formid": "00084F:TULL Tamriel Tower Defense.esp",
+    "field_path": "Model.File",
+    "value": "TTTD\\CP031\\Charge.nif"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "finite_geometry": true,
+  "valid_indices": true,
+  "zero_uv_triangles": 0,
+  "texture_paths_exist": true,
+  "collision_mass": 4,
+  "head_node": true,
+  "game_grip_test": "NOT_RUN"
+}

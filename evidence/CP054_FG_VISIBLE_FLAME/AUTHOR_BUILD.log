@@ -1,0 +1,7 @@
+msbuild 버전 18.10.1-1.26427.6+3cd27c13e(.NET Framework용)
+
+  1>Checking Build System
+  Building Custom Rule G:/SkyrimDev/TTTD/evidence/CP054_FG_VISIBLE_FLAME/CMakeLists.txt
+  atlas_audit.cpp
+  atlas_audit.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP054_FG_VISIBLE_FLAME\AUTHOR_BUILD\Release\atlas_audit.exe
+  Building Custom Rule G:/SkyrimDev/TTTD/evidence/CP054_FG_VISIBLE_FLAME/CMakeLists.txt

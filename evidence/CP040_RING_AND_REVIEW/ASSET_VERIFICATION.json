@@ -1,0 +1,108 @@
+{
+  "changedBlocks": [
+    3,
+    7,
+    10,
+    14
+  ],
+  "writerDiffs": [
+    [
+      3,
+      "BSTriShape"
+    ],
+    [
+      7,
+      "BSTriShape"
+    ],
+    [
+      10,
+      "BSTriShape"
+    ],
+    [
+      14,
+      "BSTriShape"
+    ]
+  ],
+  "nonGeometryBlocks": "byte-identical",
+  "headerFooter": "byte-identical",
+  "topologyUVShaderTransforms": "unchanged",
+  "sha256": "8cce64fd0f268127ade96938301e34c6c073f967449f3fde2fc51a976937d3e0",
+  "shapes": [
+    {
+      "name": "BEAM_Core_Mesh",
+      "vertices": 1105,
+      "triangles": 2048,
+      "bounds": [
+        [
+          -8.5,
+          8.5
+        ],
+        [
+          -8.499504089355469,
+          8.499504089355469
+        ],
+        [
+          -8.5,
+          8.5
+        ]
+      ]
+    },
+    {
+      "name": "BEAM_GlowIn_Mesh",
+      "vertices": 1105,
+      "triangles": 2048,
+      "bounds": [
+        [
+          -17.850000381469727,
+          17.850000381469727
+        ],
+        [
+          -3.3499999046325684,
+          -1.649999976158142
+        ],
+        [
+          -17.850000381469727,
+          17.850000381469727
+        ]
+      ]
+    },
+    {
+      "name": "BEAM_GlowShell_Mesh",
+      "vertices": 1105,
+      "triangles": 2048,
+      "bounds": [
+        [
+          -20.600000381469727,
+          20.600000381469727
+        ],
+        [
+          1.899999976158142,
+          3.0999999046325684
+        ],
+        [
+          -20.600000381469727,
+          20.600000381469727
+        ]
+      ]
+    },
+    {
+      "name": "BEAM_Halo_Mesh",
+      "vertices": 1105,
+      "triangles": 2048,
+      "bounds": [
+        [
+          -12.0,
+          12.0
+        ],
+        [
+          -11.999300003051758,
+          11.999300003051758
+        ],
+        [
+          -12.0,
+          12.0
+        ]
+      ]
+    }
+  ]
+}

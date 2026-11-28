@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "views": 7,
+  "images": [
+    {
+      "view": "workbench",
+      "name": "Rapid",
+      "src": "images/Rapid.png?v=0.6.11-cp041"
+    },
+    {
+      "view": "workbench",
+      "name": "Heavy",
+      "src": "images/Heavy.png?v=0.6.11-cp041"
+    },
+    {
+      "view": "workbench",
+      "name": "LongRange",
+      "src": "images/LongRange.png?v=0.6.11-cp041"
+    },
+    {
+      "view": "workbench",
+      "name": "Howitzer",
+      "src": "images/Howitzer.png?v=0.6.11-cp041"
+    },
+    {
+      "view": "workbench-global",
+      "name": "Wrench"
+    },
+    {
+      "view": "workbench-management",
+      "name": "Wrench"
+    },
+    {
+      "src": "images/Rapid.png?v=0.6.11-cp041",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "images/LongRange.png?v=0.6.11-cp041",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "images/Howitzer.png?v=0.6.11-cp041",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "images/Heavy.png?v=0.6.11-cp041",
+      "w": 900,
+      "h": 900
+    },
+    {
+      "src": "images/Wrench.png?v=0.6.11-cp041",
+      "w": 1100,
+      "h": 1100
+    }
+  ],
+  "errors": [],
+  "verification": "Headless Chromium preview; Skyrim not launched"
+}

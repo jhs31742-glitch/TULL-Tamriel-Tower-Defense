@@ -1,0 +1,116 @@
+0 BSFadeNode
+1 BSXFlags
+2 BSBehaviorGraphExtraData
+3 NiControllerManager flags=76 time=3.40282e+38,-3.40282e+38 freq=1 phase=0 target=0 next=4
+4 NiMultiTargetTransformController flags=108 time=3.40282e+38,-3.40282e+38 freq=1 phase=0 target=0 next=4294967295
+5 NiControllerSequence
+6 NiFloatInterpolator value=-3.40282e+38 data=7
+7 NiFloatData
+8 BSEffectShaderPropertyFloatController flags=108 time=0,3.33333 freq=1 phase=0 target=89 next=9
+9 BSEffectShaderPropertyFloatController flags=108 time=0,0.0666667 freq=1 phase=0 target=89 next=4294967295
+10 NiBlendFloatInterpolator
+11 NiBlendFloatInterpolator
+12 NiFloatInterpolator value=-3.40282e+38 data=13
+13 NiFloatData
+14 NiFloatInterpolator value=-3.40282e+38 data=15
+15 NiFloatData
+16 NiPSysEmitterLifeSpanCtlr flags=108 time=0,3.33333 freq=1 phase=0 target=97 next=17
+17 NiPSysEmitterSpeedCtlr flags=108 time=0,3.33333 freq=1 phase=0 target=97 next=18
+18 NiPSysEmitterCtlr flags=104 time=0,5 freq=1 phase=82.284 target=97 next=19 visibility=21
+19 NiPSysUpdateCtlr flags=76 time=0,0 freq=1 phase=0 target=97 next=4294967295
+20 NiBlendFloatInterpolator
+21 NiBlendBoolInterpolator
+22 NiBlendFloatInterpolator
+23 NiBlendFloatInterpolator
+24 NiFloatInterpolator value=-3.40282e+38 data=25
+25 NiFloatData
+26 NiFloatInterpolator value=76.5 data=4294967295
+27 NiBoolInterpolator value=1 data=4294967295
+28 NiTransformInterpolator
+29 NiTransformData
+30 NiTransformInterpolator
+31 NiTransformData
+32 NiTransformInterpolator
+33 NiTransformData
+34 NiTextKeyExtraData
+35 NiControllerSequence
+36 NiTransformInterpolator
+37 NiTransformData
+38 NiFloatInterpolator value=-3.40282e+38 data=39
+39 NiFloatData
+40 NiTransformInterpolator
+41 NiTransformData
+42 NiTransformInterpolator
+43 NiTransformData
+44 NiFloatInterpolator value=-3.40282e+38 data=45
+45 NiFloatData
+46 NiFloatInterpolator value=-3.40282e+38 data=47
+47 NiFloatData
+48 NiFloatInterpolator value=76.5 data=4294967295
+49 NiBoolInterpolator value=1 data=4294967295
+50 NiTransformInterpolator
+51 NiTransformData
+52 NiTransformInterpolator
+53 NiTransformData
+54 NiTransformInterpolator
+55 NiTransformData
+56 NiTextKeyExtraData
+57 NiControllerSequence
+58 NiTransformInterpolator
+59 NiTransformData
+60 NiFloatInterpolator value=-3.40282e+38 data=61
+61 NiFloatData
+62 NiTransformInterpolator
+63 NiTransformData
+64 NiTransformInterpolator
+65 NiTransformData
+66 NiFloatInterpolator value=-3.40282e+38 data=67
+67 NiFloatData
+68 NiFloatInterpolator value=-3.40282e+38 data=69
+69 NiFloatData
+70 NiFloatInterpolator value=76.5 data=4294967295
+71 NiBoolInterpolator value=1 data=4294967295
+72 NiTransformInterpolator
+73 NiTransformData
+74 NiTransformInterpolator
+75 NiTransformData
+76 NiTransformInterpolator
+77 NiTransformData
+78 NiTextKeyExtraData
+79 NiDefaultAVObjectPalette
+80 NiBillboardNode
+81 BSTriShape
+82 BSEffectShaderProperty
+83 NiAlphaProperty
+84 NiNode
+85 NiNode
+86 BSLagBoneController flags=76 time=3.40282e+38,-3.40282e+38 freq=1 phase=0 target=85 next=4294967295
+87 NiNode
+88 BSTriShape
+89 BSEffectShaderProperty
+90 NiAlphaProperty
+91 NiNode
+92 BSValueNode
+93 NiNode
+94 BSValueNode
+95 NiNode
+96 NiPSysData
+97 NiParticleSystem
+98 BSEffectShaderProperty
+99 NiAlphaProperty
+100 NiPSysAgeDeathModifier
+101 BSPSysLODModifier
+102 NiPSysCylinderEmitter speed=1500 variation=30 decl=0,0.0628319 angle=0,0.125664 radius=14,1.4 life=0.1,0.0666667 cylinder=0.5,16.9454
+103 NiPSysSpawnModifier
+104 BSPSysSimpleColorModifier
+105 BSPSysSubTexModifier
+106 BSPSysScaleModifier
+107 NiPSysPositionModifier
+108 NiPSysBoundUpdateModifier
+109 NiNode
+110 BSValueNode
+111 NiNode
+112 BSValueNode
+113 NiNode
+114 BSValueNode
+115 NiNode

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "textures\\TOAM\\VFX\\Arcana_Beam_SoftStrip_Neutral.dds",
+    "winner": "TULL Tamriel Tower Defense - DEV",
+    "kind": "loose",
+    "exists": true
+  },
+  {
+    "path": "textures\\effects\\FXGlowSpotLinearAlpha.dds",
+    "winner": "Particle Patch",
+    "kind": "loose",
+    "exists": true
+  },
+  {
+    "path": "textures\\effects\\gradients\\GradFireCloak01.dds",
+    "winner": "Glorious Gradients",
+    "kind": "loose",
+    "exists": true
+  },
+  {
+    "path": "textures\\effects\\gradients\\GradFireExplosion.dds",
+    "winner": "Glorious Gradients",
+    "kind": "loose",
+    "exists": true
+  },
+  {
+    "path": "textures\\effects\\VaporTile01.dds",
+    "winner": "[LED]1.Basic Special Effects Pack",
+    "kind": "loose",
+    "exists": true
+  }
+]

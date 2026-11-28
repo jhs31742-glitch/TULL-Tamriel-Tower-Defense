@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "assetCount": 14,
+  "mortarAxis": [
+    -0.0,
+    -0.9999999403953552,
+    -1.1920928955078125e-07
+  ],
+  "MPSsha": "9ab4ff2bb3575c0a8bed555fcfc22747eb741f4d952fff8b31b81ba1c5412251",
+  "scope": [
+    {
+      "name": "Beam",
+      "changedBlocks": [
+        4,
+        8,
+        11,
+        15
+      ]
+    },
+    {
+      "name": "Flame",
+      "changedBlocks": [
+        91,
+        93,
+        98,
+        109,
+        111,
+        113
+      ]
+    },
+    {
+      "name": "Meteor",
+      "changedBlocks": [
+        72,
+        78,
+        82,
+        85,
+        87
+      ]
+    }
+  ],
+  "activeDirectVFXTextures": "TTTD namespace only",
+  "flame": "own emitter reachable; external ADDN branches unreachable",
+  "originalUVProjection": "1105 grid vertices matched",
+  "nativeDeclarations": "8/8; packaged sources synchronized",
+  "engine": "UNTESTED"
+}

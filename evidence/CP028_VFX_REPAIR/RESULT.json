@@ -1,0 +1,29 @@
+{
+  "version": "0.6.2-cp028",
+  "source": "IMPLEMENTED",
+  "static": "PASS 8 NIF/DDS/actual TOAM and POT comparison",
+  "build": "DEV and PUBLIC PASS",
+  "tests": "3/3 each",
+  "deploy": "DEV installed; all targeted files match package/source",
+  "nonTargetFiles": "SHA identical including existing personal settings",
+  "ESP": "47 records; 43 identical; 4 changed / 6 fields",
+  "userPreviousRuntime": "CP026 no CTD/freeze in this run; attack VFX FAIL; maintenance appearance FAIL",
+  "runtime": "CP028 NOT_RUN; not a visual or gameplay PASS",
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.2-cp028 DEV Candidate.zip",
+  "packageSHA256": "4b10a211d6ff91316413241d61982dabaed713252c1ce1dafb319491eb62b782",
+  "installedDLLSHA256": "3cb7eb5a0bae13cdeaba96af702812ff5fbffa34ba48041094f36e7067ba6150",
+  "targets": [
+    "TULL Tamriel Tower Defense.esp",
+    "SKSE/Plugins/TTTDNative.dll",
+    "textures/TTTD/CP026/MaintenanceFlow.dds",
+    "RELEASE_NOTES_CP028_KO.md",
+    "meshes/TTTD/CP026_Fire.nif",
+    "meshes/TTTD/CP026_ColdCharge.nif",
+    "meshes/TTTD/CP026_WarmCharge.nif",
+    "meshes/TTTD/CP026_Muzzle.nif",
+    "meshes/TTTD/CP026_Smoke.nif",
+    "meshes/TTTD/CP026_Rapid.nif",
+    "meshes/TTTD/CP026_Ice.nif",
+    "meshes/TTTD/CP026_Meteor.nif"
+  ]
+}

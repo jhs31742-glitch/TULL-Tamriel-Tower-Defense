@@ -1,0 +1,29 @@
+{
+  "version": "0.5.6-cp020",
+  "buildDev": "PASS",
+  "buildPublic": "PASS",
+  "exports": "PASS",
+  "deploy": "PASS",
+  "packageReadback": "PASS",
+  "release": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.5.6-cp020 DEV Candidate.zip",
+  "sha256": "a2284e6477dd57dcfcdb909bcf024b6438773bb8ea82b02025b0b2380ba55e38",
+  "files": 83,
+  "modified": [
+    "meta.ini",
+    "TULL Tamriel Tower Defense.esp",
+    "SKSE/Plugins/TTTDNative.dll",
+    "PrismaUI/views/TTTD/index.html",
+    "PrismaUI/views/TTTD/panel-preview.js",
+    "PrismaUI/views/TTTD/panel.html",
+    "PrismaUI/views/TTTD/panel.js",
+    "meshes/TTTD/VFX/FlameSpray.nif",
+    "meshes/TTTD/VFX/FrostCharge.nif",
+    "meshes/TTTD/VFX/IceLance.nif",
+    "meshes/TTTD/VFX/MortarOrb.nif",
+    "meshes/TTTD/Weapons/TTTD_Wrench.nif"
+  ],
+  "protectedBeforeFilesUnchangedExceptAllowlist": true,
+  "runtime": "NOT_RUN",
+  "legendaryRuntime": "NOT_RUN",
+  "artAcceptance": "PENDING_USER_GAME_QA"
+}

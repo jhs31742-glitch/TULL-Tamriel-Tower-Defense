@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "sameRecordIds": 81,
+  "onlyModelFileChangedOn30Arts": true,
+  "otherPayloads": "byte-identical after decompress",
+  "mastersAndFlags": "unchanged"
+}

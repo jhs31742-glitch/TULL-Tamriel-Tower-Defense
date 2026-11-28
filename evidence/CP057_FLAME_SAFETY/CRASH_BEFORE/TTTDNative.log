@@ -1,0 +1,583 @@
+[2026-11-29 00:11:43.961] [TTTD] [info] [plugin.cpp:558] PANEL_SETTINGS file=H:\Modding 2\File Mod Skyrim SE\mods\TULL Tamriel Tower Defense - DEV\SKSE\Plugins\TTTDSettings.ini
+[2026-11-29 00:11:43.961] [TTTD] [info] [plugin.cpp:560] TTTDNative 0.6.22-cp056 runtime=1-5-97-0
+[2026-11-29 00:15:31.954] [TTTD] [info] [plugin.cpp:522] AURA_ART_FORMS ready=true
+[2026-11-29 00:15:31.955] [TTTD] [info] [engine_art_vfx.inl:158] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Beam.nif bytes=174873 fnv64=65BE9C4481A56759 streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-29 00:15:31.956] [TTTD] [info] [engine_art_vfx.inl:158] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Meteor.nif bytes=17770 fnv64=2C1BF871E40CCF84 streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-29 00:15:31.956] [TTTD] [info] [engine_art_vfx.inl:158] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Flame.nif bytes=16900 fnv64=14A18D8E14E0A631 streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-29 00:15:31.956] [TTTD] [info] [engine_art_vfx.inl:160] ART_FORMS_CP046 forms=true charge=PROVEN_PATH_INSTANCE_RING meteor=NATIVE_PROJECTILE probeBlocking=false runtime=UNVERIFIED
+[2026-11-29 00:15:31.956] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=0 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-29 00:15:31.956] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=1 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-29 00:15:31.956] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=2 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-29 00:15:31.956] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=3 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-29 00:15:31.957] [TTTD] [info] [hologram_runtime.inl:11] HOLO_LAYOUT_ACCEPT first=-28,45,105 third=-19,26,109 width=44 height=62
+[2026-11-29 00:15:31.957] [TTTD] [info] [plugin.cpp:531] DATA_PROFILE kind=0 shot=true base=true deployProjectile=true
+[2026-11-29 00:15:31.957] [TTTD] [info] [plugin.cpp:531] DATA_PROFILE kind=1 shot=true base=true deployProjectile=true
+[2026-11-29 00:15:31.958] [TTTD] [info] [plugin.cpp:531] DATA_PROFILE kind=2 shot=true base=true deployProjectile=true
+[2026-11-29 00:15:31.958] [TTTD] [info] [plugin.cpp:531] DATA_PROFILE kind=3 shot=true base=true deployProjectile=true
+[2026-11-29 00:15:31.958] [TTTD] [info] [placement_hook.hpp:37] ARROW_SAFETY AddImpact slot=BD ABI=ImpactData*; prior=true
+[2026-11-29 00:15:31.958] [TTTD] [info] [wrench_runtime.inl:86] WRENCH_DAMAGE_GUARD Character slot=104 ABI=void(actor,attacker,float) SE/AE prior=true
+[2026-11-29 00:15:31.958] [TTTD] [info] [wrench_hit_scope.inl:37] WRENCH_HIT_SCOPE SE37633+16A/AE38586+FA runtimeAE=false predecessor=7FF7DC3850FA
+[2026-11-29 00:15:31.958] [TTTD] [info] [collision_runtime.hpp:57] COLLISION_HOOK ABI=result-buffer/4-registers; loading=pass-through; SE/AE prior=true
+[2026-11-29 00:15:31.959] [TTTD] [info] [placement_hook.hpp:129] DEPLOY_HOOK installed missile AddImpact slot=BD; chained previous=true
+[2026-11-29 00:15:31.959] [TTTD] [info] [placement_hook.hpp:68] CONTACT_SAFETY slot=BE ABI=bool(projectile,collector*); scoped all own shots/deploy; prior chains preserved
+[2026-11-29 00:15:31.959] [TTTD] [info] [plugin.cpp:534] DATA_LOADED sound=true prisma=true
+[2026-11-29 00:17:22.306] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=true panel=false
+[2026-11-29 00:17:22.306] [TTTD] [info] [plugin.cpp:328] TICK_GAP elapsed=338.34647 paused=true uiPending=false
+[2026-11-29 00:17:26.331] [TTTD] [info] [plugin.cpp:328] TICK_GAP elapsed=2.0295808 paused=true uiPending=false
+[2026-11-29 00:17:59.694] [TTTD] [info] [plugin.cpp:143] SKILL_HISTORY_LOAD restored=false smithing=0 enchanting=0
+[2026-11-29 00:17:59.694] [TTTD] [info] [plugin.cpp:144] GROWTH_LOAD restored=false earned=0 spent=0 capacity=1
+[2026-11-29 00:18:03.757] [TTTD] [info] [selection_wheel.inl:17] WHEEL_RESET selected=0 session-only
+[2026-11-29 00:18:03.757] [TTTD] [info] [plugin.cpp:313] WORLD_RESET epoch=3 resumed=true collisionActive=false
+[2026-11-29 00:18:03.876] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=false panel=false
+[2026-11-29 00:18:03.876] [TTTD] [info] [plugin.cpp:335] CORE_BOOTSTRAP workshop=true level=46 capacity=1
+[2026-11-29 00:18:08.962] [TTTD] [info] [plugin.cpp:328] TICK_GAP elapsed=1.8992944 paused=false uiPending=false
+[2026-11-29 00:18:10.482] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=true panel=false
+[2026-11-29 00:18:11.552] [TTTD] [info] [plugin.cpp:328] TICK_GAP elapsed=0.2638104 paused=true uiPending=false
+[2026-11-29 00:18:17.370] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=false panel=false
+[2026-11-29 00:18:17.972] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=refresh visible=true ready=true
+[2026-11-29 00:18:18.139] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=true panel=true
+[2026-11-29 00:18:19.029] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=claim:rapid visible=true ready=true
+[2026-11-29 00:18:20.505] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=claim:wrench visible=true ready=true
+[2026-11-29 00:18:24.123] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=debug:kit visible=true ready=true
+[2026-11-29 00:18:24.861] [TTTD] [info] [progression_panel.inl:94] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-29 00:18:24.875] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=false panel=false
+[2026-11-29 00:18:26.918] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=true panel=false
+[2026-11-29 00:18:27.780] [TTTD] [info] [plugin.cpp:328] TICK_GAP elapsed=0.330904 paused=true uiPending=false
+[2026-11-29 00:18:35.274] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=false panel=false
+[2026-11-29 00:18:35.614] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-29 00:18:35.720] [TTTD] [info] [selection_wheel.inl:77] WHEEL_OPEN editor=false view=14740500830349339784
+[2026-11-29 00:18:35.931] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=true panel=false
+[2026-11-29 00:18:36.374] [TTTD] [info] [selection_wheel.inl:53] WHEEL_SELECT kind=1 projectile=FE4EE815
+[2026-11-29 00:18:36.387] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=false panel=false
+[2026-11-29 00:18:37.047] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=1
+[2026-11-29 00:18:37.047] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=1 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-29 00:18:37.054] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=1 has3D=false
+[2026-11-29 00:18:37.106] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=1 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-29 00:18:37.106] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=1 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-29 00:18:37.107] [TTTD] [info] [plugin.cpp:319] TICK_COST milliseconds=10.6186
+[2026-11-29 00:18:39.347] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0027DC base=FE4EE815 target=000F2A65 actor=false point=(1272.2112,-204.91194,333.8769) priorChain=preserved damage=UNVERIFIED
+[2026-11-29 00:18:39.347] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=1 accepted=false handle=0015E149 reason=ground_slope point=(1272.2112,-204.91194,333.8769)
+[2026-11-29 00:18:40.926] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0027DC base=FE4EE815 target=000F2A65 actor=false point=(1277.1315,-174.27357,340.9418) priorChain=preserved damage=UNVERIFIED
+[2026-11-29 00:18:40.926] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=1 accepted=false handle=0015E14B reason=ground_slope point=(1277.1315,-174.27357,340.9418)
+[2026-11-29 00:18:42.746] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0027DC base=FE4EE815 target=00021183 actor=false point=(1401.2653,-694.2892,473.90732) priorChain=preserved damage=UNVERIFIED
+[2026-11-29 00:18:42.747] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=1 accepted=true handle=0015E14D reason=OK point=(1401.2653,-694.2892,473.90732)
+[2026-11-29 00:18:42.757] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0027DC queued=true
+[2026-11-29 00:18:42.757] [TTTD] [info] [plugin.cpp:281] DEPLOYED kind=1 ref=FF0027DC point=(1401.2653,-694.2892,473.90732)
+[2026-11-29 00:18:42.914] [TTTD] [info] [proxy_guard.inl:36] PROXY_MAGIC_GUARD Character MagicTarget[4] slot=1 SE/AE verified
+[2026-11-29 00:18:42.914] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF002F87 visual=FF0027DC
+[2026-11-29 00:18:42.937] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=12.266418 residual=0
+[2026-11-29 00:18:42.937] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-29 00:18:42.937] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF002F87 hp=1200 scale=0.75 position=(1401.2653,-694.2892,473.90732)
+[2026-11-29 00:18:44.531] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=0 friendlyProjectilesSkipped=0
+[2026-11-29 00:18:45.159] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=true panel=false
+[2026-11-29 00:18:46.572] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=false panel=false
+[2026-11-29 00:18:46.572] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=1
+[2026-11-29 00:18:46.572] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=1 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-29 00:18:46.591] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=1 has3D=false
+[2026-11-29 00:18:46.689] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=1 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-29 00:18:46.690] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=1 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-29 00:18:46.846] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF004793 turretPtr=0x24384519300 actorPtr=0x2439c654700
+[2026-11-29 00:18:47.345] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=5 radius=900 independentOfFireCone=true
+[2026-11-29 00:18:47.680] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:47.680] [TTTD] [info] [plugin.cpp:427] FIRE_BEGIN turret=FF0027DC target=FF004793 smithing=16 enchanting=93 power=1 muzzle=(1402.5522,-629.7378,547.8029)
+[2026-11-29 00:18:47.684] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=4 phase=0.0525655 damageRange=900
+[2026-11-29 00:18:47.684] [TTTD] [info] [plugin.cpp:449] FIRST_SHOT turret=FF0027DC target=FF004793 power=1 playerXP=519
+[2026-11-29 00:18:47.706] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=false
+[2026-11-29 00:18:47.761] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:47.762] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:47.762] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:47.762] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:47.762] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0562346 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:47.762] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:47.763] [TTTD] [info] [plugin.cpp:319] TICK_COST milliseconds=27.0943
+[2026-11-29 00:18:47.808] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.4633377
+[2026-11-29 00:18:47.808] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=false delay=0.4633377
+[2026-11-29 00:18:47.808] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.4633377
+[2026-11-29 00:18:47.808] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.4633377
+[2026-11-29 00:18:47.808] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=false delay=0.4633377
+[2026-11-29 00:18:47.903] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.17200601 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:48.405] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CA turretPtr=0x24384519300 actorPtr=0x2438cd79600
+[2026-11-29 00:18:48.516] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:48.540] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:48.540] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:48.541] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:48.541] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:48.541] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:48.541] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0242219 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:48.541] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:48.702] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.1585298 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:48.978] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=0 friendlyDenied=3 friendlyProjectilesSkipped=0
+[2026-11-29 00:18:49.447] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-29 00:18:49.868] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.42045084
+[2026-11-29 00:18:50.446] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=2.3103187 residual=0
+[2026-11-29 00:18:50.502] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-29 00:18:50.934] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.4326678
+[2026-11-29 00:18:51.041] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=3 radius=900 independentOfFireCone=true
+[2026-11-29 00:18:51.225] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:51.226] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.015091896 damageRange=900
+[2026-11-29 00:18:51.279] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:51.279] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:51.280] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:51.280] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:51.280] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:51.280] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.053778 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:51.280] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:51.413] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.1570555 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:51.441] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=false delay=0.40076676
+[2026-11-29 00:18:51.441] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.40076676
+[2026-11-29 00:18:51.441] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=true delay=0.40076676
+[2026-11-29 00:18:52.004] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=4 friendlyDenied=20 friendlyProjectilesSkipped=0
+[2026-11-29 00:18:52.589] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-29 00:18:52.892] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=3.2380009 residual=0
+[2026-11-29 00:18:52.991] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.4030015
+[2026-11-29 00:18:53.115] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-29 00:18:53.520] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.405727
+[2026-11-29 00:18:53.633] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047A7 turretPtr=0x24384519300 actorPtr=0x2439c657400
+[2026-11-29 00:18:53.828] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:53.861] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:53.861] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:53.862] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:53.862] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:53.863] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:53.863] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0327938 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:53.863] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:54.055] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.1704732 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:54.141] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CA turretPtr=0x24384519300 actorPtr=0x2438cd79600
+[2026-11-29 00:18:54.287] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:54.309] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:54.309] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:54.310] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:54.310] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:54.310] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:54.310] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0225598 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:54.310] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:54.427] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1200 after=1185.1896 max=1200
+[2026-11-29 00:18:54.477] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=6.2506113 residual=0
+[2026-11-29 00:18:54.647] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047A7 turretPtr=0x24384519300 actorPtr=0x2439c657400
+[2026-11-29 00:18:55.037] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=17 friendlyDenied=48 friendlyProjectilesSkipped=0
+[2026-11-29 00:18:55.167] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CC turretPtr=0x24384519300 actorPtr=0x2438cd79900
+[2026-11-29 00:18:55.453] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1185.1896 after=1163.0481 max=1200
+[2026-11-29 00:18:55.478] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=2.573322 residual=0
+[2026-11-29 00:18:55.508] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1163.0481 after=1153.7915 max=1200
+[2026-11-29 00:18:55.683] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CA turretPtr=0x24384519300 actorPtr=0x2438cd79600
+[2026-11-29 00:18:56.182] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1153.7915 after=1144.535 max=1200
+[2026-11-29 00:18:56.214] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:56.250] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:56.250] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:56.251] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:56.251] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:56.251] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:56.251] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0357906 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:56.251] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:56.417] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.1774696 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:56.471] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:56.472] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=2.8489513 damageRange=900
+[2026-11-29 00:18:56.521] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:56.521] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:56.522] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:56.522] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:56.522] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:56.522] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0500032 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:56.522] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:56.576] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=2.071286 residual=0
+[2026-11-29 00:18:56.576] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1144.535 after=1129.7246 max=1200
+[2026-11-29 00:18:56.737] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CC turretPtr=0x24384519300 actorPtr=0x2438cd79900
+[2026-11-29 00:18:56.957] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1129.7246 after=1115.8862 max=1200
+[2026-11-29 00:18:57.026] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0047D6 base=FE4EE815 target=0007B0B7 actor=false point=(1310.4421,-751.39294,464.1044) priorChain=preserved damage=UNVERIFIED
+[2026-11-29 00:18:57.026] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=1 accepted=true handle=0015E15A reason=OK point=(1310.4421,-751.39294,464.1044)
+[2026-11-29 00:18:57.040] [TTTD] [info] [plugin.cpp:270] DEPLOY_REJECT no adjacent ground replacing=false slot=1
+[2026-11-29 00:18:57.240] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CA turretPtr=0x24384519300 actorPtr=0x2438cd79600
+[2026-11-29 00:18:57.390] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1115.8862 after=1101.0758 max=1200
+[2026-11-29 00:18:57.725] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1101.0758 after=1091.8193 max=1200
+[2026-11-29 00:18:57.746] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CC turretPtr=0x24384519300 actorPtr=0x2438cd79900
+[2026-11-29 00:18:57.769] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=2.123784 residual=0
+[2026-11-29 00:18:58.058] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=20 friendlyDenied=76 friendlyProjectilesSkipped=0
+[2026-11-29 00:18:58.080] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1091.8193 after=1082.5627 max=1200
+[2026-11-29 00:18:58.279] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:58.313] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:58.314] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:58.314] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:58.314] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:58.314] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:58.314] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0339903 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:58.314] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:58.476] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.1688507 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:58.596] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1082.5627 after=1068.7244 max=1200
+[2026-11-29 00:18:58.778] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=2.4995193 residual=0
+[2026-11-29 00:18:58.778] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CA turretPtr=0x24384519300 actorPtr=0x2438cd79600
+[2026-11-29 00:18:58.811] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1068.7244 after=1059.4678 max=1200
+[2026-11-29 00:18:59.016] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:59.044] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:59.045] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:59.046] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:59.046] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:59.046] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:59.046] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.02833 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:59.046] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:59.203] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.16138911 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:59.219] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF0047D9 base=FE4EE815 target=0007B0B7 actor=false point=(1319.6515,-835.1383,505.6992) priorChain=preserved damage=UNVERIFIED
+[2026-11-29 00:18:59.219] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=1 accepted=true handle=0015E15D reason=OK point=(1319.6515,-835.1383,505.6992)
+[2026-11-29 00:18:59.241] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF0047D9 queued=true
+[2026-11-29 00:18:59.241] [TTTD] [info] [plugin.cpp:281] DEPLOYED kind=1 ref=FF0047D9 point=(1319.6515,-835.1383,505.6992)
+[2026-11-29 00:18:59.241] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1059.4678 after=1045.6294 max=1200
+[2026-11-29 00:18:59.293] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047CA turretPtr=0x2438ccf6340 actorPtr=0x2438cd79600
+[2026-11-29 00:18:59.348] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1045.6294 after=1036.3728 max=1200
+[2026-11-29 00:18:59.414] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF0047DB visual=FF0047D9
+[2026-11-29 00:18:59.439] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1036.3728 after=1027.1163 max=1200
+[2026-11-29 00:18:59.440] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=114.60988 residual=0
+[2026-11-29 00:18:59.440] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-29 00:18:59.440] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF0047DB hp=1200 scale=0.75 position=(1319.6515,-835.1383,505.6992)
+[2026-11-29 00:18:59.528] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:18:59.528] [TTTD] [info] [plugin.cpp:427] FIRE_BEGIN turret=FF0047D9 target=FF0047CA smithing=16 enchanting=93 power=1 muzzle=(1335.9208,-774.7658,564.6373)
+[2026-11-29 00:18:59.532] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=5 phase=0.0547297 damageRange=900
+[2026-11-29 00:18:59.532] [TTTD] [info] [plugin.cpp:449] FIRST_SHOT turret=FF0047D9 target=FF0047CA power=1 playerXP=519
+[2026-11-29 00:18:59.556] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:18:59.556] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:59.556] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:59.556] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:59.556] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:59.556] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0279833 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:59.556] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:59.595] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:18:59.626] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:18:59.627] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:18:59.627] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:18:59.627] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:18:59.627] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:18:59.627] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0314652 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:18:59.627] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:18:59.708] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0047D9 age=0.1540868 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:59.831] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.17390239 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:18:59.832] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CC turretPtr=0x24384519300 actorPtr=0x2438cd79900
+[2026-11-29 00:18:59.832] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=5 radius=900 independentOfFireCone=true
+[2026-11-29 00:18:59.879] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=2.1772332 residual=0
+[2026-11-29 00:18:59.879] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1027.1163 after=1012.3059 max=1200
+[2026-11-29 00:19:00.076] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:00.105] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:19:00.105] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:00.106] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:00.106] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:00.106] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:00.106] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0287534 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:00.106] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:00.220] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:00.252] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.420139
+[2026-11-29 00:19:00.252] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.420139
+[2026-11-29 00:19:00.252] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.420139
+[2026-11-29 00:19:00.252] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.420139
+[2026-11-29 00:19:00.252] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=true delay=0.420139
+[2026-11-29 00:19:00.252] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:19:00.252] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:00.252] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:00.252] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:00.252] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:00.253] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0313543 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:00.253] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:00.285] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.17556071 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:00.346] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047A7 turretPtr=0x2438ccf6340 actorPtr=0x2439c657400
+[2026-11-29 00:19:00.428] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0047D9 age=0.1534274 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:00.626] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=3.8317993 residual=0
+[2026-11-29 00:19:00.849] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047CA turretPtr=0x2438ccf6340 actorPtr=0x2438cd79600
+[2026-11-29 00:19:00.849] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:00.876] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:19:00.876] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:00.877] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:00.877] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:00.877] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:00.877] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0277079 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:00.877] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:01.044] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0047D9 age=0.1689028 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:01.071] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=20 friendlyDenied=81 friendlyProjectilesSkipped=0
+[2026-11-29 00:19:01.350] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047A7 turretPtr=0x24384519300 actorPtr=0x2439c657400
+[2026-11-29 00:19:01.692] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=3.0659142 residual=0
+[2026-11-29 00:19:01.859] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=5 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:01.860] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CA turretPtr=0x24384519300 actorPtr=0x2438cd79600
+[2026-11-29 00:19:01.860] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:01.860] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047CC turretPtr=0x2438ccf6340 actorPtr=0x2438cd79900
+[2026-11-29 00:19:01.885] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:19:01.885] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:01.885] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:01.885] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:01.885] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:01.885] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0254206 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:01.885] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:02.040] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.155038 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:02.137] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=2.7797744 damageRange=900
+[2026-11-29 00:19:02.262] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.4031632
+[2026-11-29 00:19:02.262] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.4031632
+[2026-11-29 00:19:02.262] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.4031632
+[2026-11-29 00:19:02.262] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.4031632
+[2026-11-29 00:19:02.262] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=false delay=0.4031632
+[2026-11-29 00:19:02.764] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=2.0996602 residual=0
+[2026-11-29 00:19:02.890] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:02.927] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:19:02.927] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:02.928] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:02.928] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:02.928] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:02.928] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0372782 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:02.928] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:03.081] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.1593872 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:03.432] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:03.434] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.019906044 damageRange=900
+[2026-11-29 00:19:03.464] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:19:03.464] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:03.464] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:03.464] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:03.464] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:03.464] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0321515 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:03.464] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:03.625] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0047D9 age=0.1648395 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:03.931] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=3.1974847 residual=0
+[2026-11-29 00:19:03.932] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=5 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:04.099] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=36 friendlyDenied=81 friendlyProjectilesSkipped=0
+[2026-11-29 00:19:04.347] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.41651243
+[2026-11-29 00:19:04.347] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.41651243
+[2026-11-29 00:19:04.347] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.41651243
+[2026-11-29 00:19:04.347] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.41651243
+[2026-11-29 00:19:04.347] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=false delay=0.41651243
+[2026-11-29 00:19:04.447] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047A7 turretPtr=0x24384519300 actorPtr=0x2439c657400
+[2026-11-29 00:19:04.997] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=2.913327 residual=0
+[2026-11-29 00:19:05.093] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:05.121] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:19:05.121] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:05.121] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:05.121] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:05.121] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:05.121] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0284416 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:05.121] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:05.291] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.1667047 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:05.465] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0027DC actor=FF0047CC turretPtr=0x24384519300 actorPtr=0x2438cd79900
+[2026-11-29 00:19:05.465] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF004793 turretPtr=0x2438ccf6340 actorPtr=0x2439c654700
+[2026-11-29 00:19:05.494] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:05.518] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:19:05.518] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:05.518] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:05.518] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:05.518] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:05.518] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0236079 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:05.518] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:05.556] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:05.556] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF0047DB before=1200 after=1186.1615 max=1200
+[2026-11-29 00:19:05.605] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:19:05.605] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:05.605] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:05.605] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:05.605] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:05.605] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0488901 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:05.605] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:05.679] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0047D9 age=0.1556183 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:05.768] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.1550671 cards=48 nonzeroOpacity=14 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:05.926] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=2.3409102 residual=0
+[2026-11-29 00:19:05.926] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1012.3059 after=998.46747 max=1200
+[2026-11-29 00:19:05.991] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=5 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:06.056] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=2.0082402 residual=0
+[2026-11-29 00:19:06.418] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.4269933
+[2026-11-29 00:19:06.418] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.4269933
+[2026-11-29 00:19:06.418] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.4269933
+[2026-11-29 00:19:06.418] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=false delay=0.4269933
+[2026-11-29 00:19:06.418] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=false delay=0.4269933
+[2026-11-29 00:19:06.418] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=2.9024322 damageRange=900
+[2026-11-29 00:19:07.072] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:07.072] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=2.8807647 residual=0
+[2026-11-29 00:19:07.073] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047CC turretPtr=0x2438ccf6340 actorPtr=0x2438cd79900
+[2026-11-29 00:19:07.105] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:19:07.105] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:07.105] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:07.105] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:07.105] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:07.105] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0329463 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:07.106] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:07.106] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=40 friendlyDenied=199 friendlyProjectilesSkipped=1
+[2026-11-29 00:19:07.239] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:07.239] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=2 phase=0.040198088 damageRange=900
+[2026-11-29 00:19:07.266] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:19:07.266] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.16702339 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:07.267] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:07.267] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:07.267] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:07.267] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:07.267] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0275908 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:07.267] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:07.419] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0047D9 age=0.1505421 cards=48 nonzeroOpacity=13 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:07.510] [TTTD] [info] [placement_hook.hpp:100] OWN_PROJECTILE_IMPACT projectile=FF004833 base=FE4EE815 target=00021184 actor=false point=(1360.0537,-3.5997586,348.91928) priorChain=preserved damage=UNVERIFIED
+[2026-11-29 00:19:07.510] [TTTD] [info] [placement_hook.hpp:114] DEPLOY_IMPACT kind=1 accepted=true handle=0015E16A reason=OK point=(1360.0537,-3.5997586,348.91928)
+[2026-11-29 00:19:07.527] [TTTD] [info] [combat_runtime.inl:12] PROXY_REQUEST visual=FF004833 queued=true
+[2026-11-29 00:19:07.527] [TTTD] [info] [plugin.cpp:281] DEPLOYED kind=1 ref=FF004833 point=(1360.0537,-3.5997586,348.91928)
+[2026-11-29 00:19:07.549] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF004833 actor=FF0047CA turretPtr=0x243847fe980 actorPtr=0x2438cd79600
+[2026-11-29 00:19:07.708] [TTTD] [info] [combat_runtime.inl:17] PROXY_ACCEPT actor=FF004846 visual=FF004833
+[2026-11-29 00:19:07.745] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF004846 drift=15.610321 residual=0
+[2026-11-29 00:19:07.745] [TTTD] [info] [combat_runtime.inl:30] PROXY_GEOMETRY offset=0 extents=(28.749783,28.749783,48.874886) center=(2.8610227e-06,-2.8610227e-06,50.624664)
+[2026-11-29 00:19:07.745] [TTTD] [info] [combat_runtime.inl:30] PROXY_READY actor=FF004846 hp=1200 scale=0.75 position=(1360.0537,-3.5997586,348.91928)
+[2026-11-29 00:19:08.051] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=5 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:08.052] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF004833 actor=FF0047BF turretPtr=0x243847fe980 actorPtr=0x2438cd79000
+[2026-11-29 00:19:08.111] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=4.0315523 residual=0
+[2026-11-29 00:19:08.111] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047A7 turretPtr=0x2438ccf6340 actorPtr=0x2439c657400
+[2026-11-29 00:19:08.279] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:08.339] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:19:08.339] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:08.339] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:08.339] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:08.339] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:08.339] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0598344 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:08.339] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:08.456] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.40476486
+[2026-11-29 00:19:08.456] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.40476486
+[2026-11-29 00:19:08.456] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.40476486
+[2026-11-29 00:19:08.456] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.40476486
+[2026-11-29 00:19:08.456] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=false delay=0.40476486
+[2026-11-29 00:19:08.483] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0047D9 age=0.17723791 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:08.664] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=26 form=FE4EE84C mode=2 owner=FF004833 returnStatus=DISCARDED
+[2026-11-29 00:19:08.665] [TTTD] [info] [plugin.cpp:427] FIRE_BEGIN turret=FF004833 target=FF0047BF smithing=16 enchanting=93 power=1 muzzle=(1390.3285,-60.428226,428.88275)
+[2026-11-29 00:19:08.665] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.0299392 damageRange=900
+[2026-11-29 00:19:08.665] [TTTD] [info] [plugin.cpp:449] FIRST_SHOT turret=FF004833 target=FF0047BF power=1 playerXP=519
+[2026-11-29 00:19:08.697] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=26 cancelled=false has3D=true
+[2026-11-29 00:19:08.697] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:08.698] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:08.698] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:08.698] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:08.698] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=26 wait=0.0330665 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:08.698] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=26 span=900 owner=FF004833 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:08.868] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF004833 age=0.1748995 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:09.140] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=4.2897277 residual=0
+[2026-11-29 00:19:09.650] [TTTD] [info] [selection_wheel.inl:61] WHEEL_REQUEST editor=false ready=true prisma=true visible=false blocked=
+[2026-11-29 00:19:09.671] [TTTD] [info] [selection_wheel.inl:73] WHEEL_OPEN editor=false view=14740500830349339784
+[2026-11-29 00:19:09.776] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=true panel=false
+[2026-11-29 00:19:10.592] [TTTD] [info] [combat_runtime.inl:38] MAINTENANCE_REPAIR actor=FF002F87 before=998.46747 after=1118.4675 fraction=0.1
+[2026-11-29 00:19:10.593] [TTTD] [info] [combat_runtime.inl:38] MAINTENANCE_REPAIR actor=FF0047DB before=1186.1615 after=1200 fraction=0.1
+[2026-11-29 00:19:10.593] [TTTD] [info] [combat_runtime.inl:38] MAINTENANCE_REPAIR actor=FF004846 before=1200 after=1200 fraction=0.1
+[2026-11-29 00:19:10.593] [TTTD] [info] [progression_panel.inl:202] FLEET_OVERDRIVE damageBonus=0.3 duration=20
+[2026-11-29 00:19:10.628] [TTTD] [info] [plugin.cpp:327] TICK_PAUSE paused=false panel=false
+[2026-11-29 00:19:10.628] [TTTD] [info] [hologram_runtime.inl:33] HOLO_CAMERA firstPerson=false kind=1
+[2026-11-29 00:19:10.628] [TTTD] [info] [hologram_runtime.inl:39] HOLO_REQUEST kind=1 firstPerson=false scope=PLAYER_PRESENTATION
+[2026-11-29 00:19:10.628] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=998.46747 after=1118.4675 max=1200
+[2026-11-29 00:19:10.628] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF0027DC surfaces=10 contact=true flow=true pixels=UNVERIFIED
+[2026-11-29 00:19:10.629] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF0047DB before=1186.1615 after=1200 max=1200
+[2026-11-29 00:19:10.629] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF0047D9 surfaces=10 contact=true flow=true pixels=UNVERIFIED
+[2026-11-29 00:19:10.629] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF004833 surfaces=10 contact=true flow=true pixels=UNVERIFIED
+[2026-11-29 00:19:10.681] [TTTD] [info] [hologram_runtime.inl:37] HOLO_EFFECT kind=1 has3D=true
+[2026-11-29 00:19:10.681] [TTTD] [info] [blueprint_surface.inl:59] HOLO_SURFACE_READY kind=1 path=CP031_Beam privateBranches=true foldedTextures=4 pixels=UNVERIFIED
+[2026-11-29 00:19:10.681] [TTTD] [info] [hologram_runtime.inl:38] HOLO_FIRST_POSE kind=1 firstPerson=false local=-19,26,109 scale=0.61 width=44 height=62 pixels=UNVERIFIED
+[2026-11-29 00:19:10.907] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=2.9996958 damageRange=900
+[2026-11-29 00:19:11.026] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=45 friendlyDenied=305 friendlyProjectilesSkipped=1
+[2026-11-29 00:19:11.075] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=5 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:11.075] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=3.351754 residual=0
+[2026-11-29 00:19:11.430] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:11.458] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=true
+[2026-11-29 00:19:11.459] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:11.459] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:11.459] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:11.459] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:11.459] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=24 wait=0.0290126 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:11.459] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=24 span=900 owner=FF0027DC style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:11.498] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.42355317
+[2026-11-29 00:19:11.498] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.42355317
+[2026-11-29 00:19:11.498] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=false delay=0.42355317
+[2026-11-29 00:19:11.498] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.42355317
+[2026-11-29 00:19:11.498] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=true delay=0.42355317
+[2026-11-29 00:19:11.625] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0027DC age=0.170415 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:11.940] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:11.940] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.014345169 damageRange=900
+[2026-11-29 00:19:11.960] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:19:11.960] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:11.960] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:11.960] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:11.960] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:11.961] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0203446 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:11.961] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:12.076] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=4.4863105 residual=0
+[2026-11-29 00:19:12.076] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047CC turretPtr=0x2438ccf6340 actorPtr=0x2438cd79900
+[2026-11-29 00:19:12.342] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:12.365] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=true
+[2026-11-29 00:19:12.365] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:12.365] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:12.365] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:12.365] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:12.365] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=25 wait=0.0233188 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:12.365] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=25 span=900 owner=FF0047D9 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:12.524] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF0047D9 age=0.15043849 cards=48 nonzeroOpacity=13 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:12.968] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF004846 drift=2.2812407 residual=0
+[2026-11-29 00:19:13.029] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=26 form=FE4EE84C mode=2 owner=FF004833 returnStatus=DISCARDED
+[2026-11-29 00:19:13.031] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.003796339 damageRange=900
+[2026-11-29 00:19:13.063] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=26 cancelled=false has3D=true
+[2026-11-29 00:19:13.064] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:13.064] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:13.064] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:13.064] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:13.064] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=26 wait=0.0343128 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:13.064] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=26 span=900 owner=FF004833 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:13.139] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:13.139] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=2.166314 residual=0
+[2026-11-29 00:19:13.139] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=4 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:13.140] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047A7 turretPtr=0x2438ccf6340 actorPtr=0x2439c657400
+[2026-11-29 00:19:13.236] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF004833 age=0.17467059 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:13.265] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=26 form=FE4EE84C mode=2 owner=FF004833 returnStatus=DISCARDED
+[2026-11-29 00:19:13.294] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=26 cancelled=false has3D=true
+[2026-11-29 00:19:13.295] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:13.295] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:13.295] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:13.295] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:13.295] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=26 wait=0.0300926 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:13.295] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=26 span=900 owner=FF004833 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:13.330] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=26 form=FE4EE84C mode=2 owner=FF004833 returnStatus=DISCARDED
+[2026-11-29 00:19:13.363] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=26 cancelled=false has3D=true
+[2026-11-29 00:19:13.364] [TTTD] [info] [flame_surface.inl:35] FG_ALPHA_READY strategy=ENGINE_DEEP_COPY distinctFromSource=true fire=SRC_ALPHA_INV_SRC_ALPHA haze=SRC_ALPHA_INV_SRC_ALPHA immutablePerEffect=true
+[2026-11-29 00:19:13.364] [TTTD] [info] [flame_surface.inl:51] FG_FRAME_READY sources=32 standaloneFrames=true identityUV=true blend=STANDARD_ALPHA
+[2026-11-29 00:19:13.364] [TTTD] [info] [flame_surface.inl:51] FG_SURFACE_READY cards=48 fire=40 haze=8 independentMaterials=true nativeEmissionDependency=false pixels=UNVERIFIED
+[2026-11-29 00:19:13.364] [TTTD] [info] [engine_art_vfx.inl:93] FG_INSTANCE_COMMITTED cards=48 attached=true sourceHiddenRequested=true elapsed=0 pixels=UNVERIFIED
+[2026-11-29 00:19:13.364] [TTTD] [info] [engine_art_vfx.inl:147] ART_FIRST_POSE slot=26 wait=0.0340375 model=TTTD\CP031\Flame.nif pixels=UNVERIFIED
+[2026-11-29 00:19:13.364] [TTTD] [info] [engine_art_vfx.inl:147] FLAME_FG_SPRITES_POSE slot=26 span=900 owner=FF004833 style=FG fire=40 haze=8 cylinder09=DETACHED
+[2026-11-29 00:19:13.364] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:13.395] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=false
+[2026-11-29 00:19:13.464] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:13.496] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=false
+[2026-11-29 00:19:13.532] [TTTD] [info] [engine_art_vfx.inl:92] FG_DRAW_STATE owner=FF004833 age=0.1671342 cards=48 nonzeroOpacity=15 holderAttached=true pixels=UNVERIFIED
+[2026-11-29 00:19:13.565] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.42604998
+[2026-11-29 00:19:13.565] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.42604998
+[2026-11-29 00:19:13.565] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.42604998
+[2026-11-29 00:19:13.565] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.42604998
+[2026-11-29 00:19:13.565] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=false delay=0.42604998
+[2026-11-29 00:19:14.074] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=54 friendlyDenied=407 friendlyProjectilesSkipped=1
+[2026-11-29 00:19:14.193] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=2.7463055 residual=0
+[2026-11-29 00:19:14.194] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047CC turretPtr=0x2438ccf6340 actorPtr=0x2438cd79900
+[2026-11-29 00:19:14.343] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=2.9353125 damageRange=900
+[2026-11-29 00:19:14.421] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:14.468] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=false
+[2026-11-29 00:19:18.838] [TTTD] [info] [plugin.cpp:328] TICK_GAP elapsed=4.3417826 paused=false uiPending=false
+[2026-11-29 00:19:18.839] [TTTD] [info] [plugin.cpp:473] COLLISION_PAIRS hostileAllowed=60 friendlyDenied=422 friendlyProjectilesSkipped=1
+[2026-11-29 00:19:18.890] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=3.643252 residual=0
+[2026-11-29 00:19:18.965] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=4 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:18.965] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:19.199] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:19.225] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=false
+[2026-11-29 00:19:19.377] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF004793 actualTargetMatched=true delay=0.412656
+[2026-11-29 00:19:19.377] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047A7 actualTargetMatched=true delay=0.412656
+[2026-11-29 00:19:19.377] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047BF actualTargetMatched=true delay=0.412656
+[2026-11-29 00:19:19.377] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CA actualTargetMatched=true delay=0.412656
+[2026-11-29 00:19:19.377] [TTTD] [info] [combat_runtime.inl:42] TAUNT_RESULT enemy=FF0047CC actualTargetMatched=false delay=0.412656
+[2026-11-29 00:19:19.443] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:19.483] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=false
+[2026-11-29 00:19:19.917] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=3.6515796 residual=0
+[2026-11-29 00:19:20.011] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047A7 turretPtr=0x2438ccf6340 actorPtr=0x2439c657400
+[2026-11-29 00:19:20.193] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:20.218] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=false
+[2026-11-29 00:19:20.245] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF0047DB before=1200 after=1186.1615 max=1200
+[2026-11-29 00:19:20.362] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF002F87 drift=2.467045 residual=0
+[2026-11-29 00:19:20.362] [TTTD] [info] [combat_runtime.inl:34] TURRET_HP actor=FF002F87 before=1118.4675 after=1109.2109 max=1200
+[2026-11-29 00:19:20.518] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047CC turretPtr=0x2438ccf6340 actorPtr=0x2438cd79900
+[2026-11-29 00:19:20.737] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:20.795] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=false
+[2026-11-29 00:19:20.844] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=26 form=FE4EE84C mode=2 owner=FF004833 returnStatus=DISCARDED
+[2026-11-29 00:19:20.845] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=1 phase=0.014336109 damageRange=900
+[2026-11-29 00:19:20.896] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=26 cancelled=false has3D=false
+[2026-11-29 00:19:20.992] [TTTD] [info] [combat_runtime.inl:28] PROXY_REANCHOR actor=FF0047DB drift=3.4177368 residual=0
+[2026-11-29 00:19:20.993] [TTTD] [info] [combat_runtime.inl:59] FLAME_PULSE hits=2 phase=2.3857896 damageRange=900
+[2026-11-29 00:19:21.020] [TTTD] [warning] [engine_art_vfx.inl:146] ART_TIMEOUT slot=24 model=TTTD\CP031\Flame.nif
+[2026-11-29 00:19:21.020] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=2 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:21.020] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=24 form=FE4EE84A mode=2 owner=FF0027DC returnStatus=DISCARDED
+[2026-11-29 00:19:21.020] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=2 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:21.021] [TTTD] [info] [plugin.cpp:368] TARGET turret=FF0047D9 actor=FF0047A7 turretPtr=0x2438ccf6340 actorPtr=0x2439c657400
+[2026-11-29 00:19:21.021] [TTTD] [info] [combat_runtime.inl:52] TAUNT_REQUEST count=1 radius=900 independentOfFireCone=true
+[2026-11-29 00:19:21.040] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=24 cancelled=false has3D=false
+[2026-11-29 00:19:21.221] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=25 form=FE4EE84B mode=2 owner=FF0047D9 returnStatus=DISCARDED
+[2026-11-29 00:19:21.252] [TTTD] [info] [engine_art_vfx.inl:139] ART_EFFECT slot=25 cancelled=false has3D=false

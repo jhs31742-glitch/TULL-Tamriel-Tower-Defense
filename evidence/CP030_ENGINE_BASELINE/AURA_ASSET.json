@@ -1,0 +1,24 @@
+{
+  "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\[TULL] Path of TULLBUNG 1.0.5\\meshes\\PathOfTULLBUNG\\Stage15\\Barrier\\TULL_Barrier_GlyphRise.nif",
+  "candidate": "G:\\SkyrimDev\\TTTD\\evidence\\CP030_ENGINE_BASELINE\\AURA_REVIEW\\Data\\meshes\\TTTD\\CP030_MaintenanceAura.nif",
+  "blocks": 241,
+  "changedShaderBlocks": [
+    184,
+    189,
+    194,
+    199,
+    204,
+    209,
+    214,
+    219,
+    224,
+    229,
+    234,
+    239
+  ],
+  "unchangedBlocks": 229,
+  "preserved": "all geometry, controller graphs, billboard nodes and original timing",
+  "approval": "PENDING; isolated preview only",
+  "runtime": "NOT_RUN",
+  "sha256": "d587b0c4f41473a21ec2c7be0c34fb121591c560b6d9b702ca100b40e78c2c14"
+}

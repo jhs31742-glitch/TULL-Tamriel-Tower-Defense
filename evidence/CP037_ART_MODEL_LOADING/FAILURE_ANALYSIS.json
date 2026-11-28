@@ -1,0 +1,181 @@
+{
+  "events": {
+    "ART_REQUEST": {
+      "count": 171,
+      "examples": [
+        "[2026-11-27 16:59:42.850] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=0 form=FE4EB832 mode=0 owner=FF004800 returnStatus=DISCARDED",
+        "[2026-11-27 16:59:43.033] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=1 form=FE4EB833 mode=0 owner=FF004800 returnStatus=DISCARDED",
+        "[2026-11-27 16:59:43.206] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=2 form=FE4EB834 mode=0 owner=FF004800 returnStatus=DISCARDED",
+        "[2026-11-27 16:59:43.409] [TTTD] [info] [engine_art_vfx.inl:35] ART_REQUEST slot=3 form=FE4EB835 mode=0 owner=FF004800 returnStatus=DISCARDED"
+      ]
+    },
+    "ART_EFFECT": {
+      "count": 171,
+      "examples": [
+        "[2026-11-27 16:59:42.874] [TTTD] [info] [engine_art_vfx.inl:94] ART_EFFECT slot=0 cancelled=false has3D=false",
+        "[2026-11-27 16:59:43.061] [TTTD] [info] [engine_art_vfx.inl:94] ART_EFFECT slot=1 cancelled=false has3D=false",
+        "[2026-11-27 16:59:43.233] [TTTD] [info] [engine_art_vfx.inl:94] ART_EFFECT slot=2 cancelled=false has3D=false",
+        "[2026-11-27 16:59:43.440] [TTTD] [info] [engine_art_vfx.inl:94] ART_EFFECT slot=3 cancelled=false has3D=false"
+      ]
+    },
+    "ART_FIRST_POSE": {
+      "count": 0,
+      "examples": []
+    },
+    "ART_TIMEOUT": {
+      "count": 115,
+      "examples": [
+        "[2026-11-27 16:59:44.652] [TTTD] [warning] [engine_art_vfx.inl:98] ART_TIMEOUT slot=0 model=TTTD\\CP035\\Rapid.nif",
+        "[2026-11-27 16:59:44.880] [TTTD] [warning] [engine_art_vfx.inl:98] ART_TIMEOUT slot=1 model=TTTD\\CP035\\Rapid.nif",
+        "[2026-11-27 16:59:45.050] [TTTD] [warning] [engine_art_vfx.inl:98] ART_TIMEOUT slot=2 model=TTTD\\CP035\\Rapid.nif",
+        "[2026-11-27 16:59:45.234] [TTTD] [warning] [engine_art_vfx.inl:98] ART_TIMEOUT slot=3 model=TTTD\\CP035\\Rapid.nif"
+      ]
+    },
+    "ART_POSE_TIMEOUT": {
+      "count": 0,
+      "examples": []
+    },
+    "BUFF_A_READY": {
+      "count": 8,
+      "examples": [
+        "[2026-11-27 16:59:26.729] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF0027DC surfaces=11 contact=true flow=true pixels=UNVERIFIED",
+        "[2026-11-27 16:59:55.123] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF004800 surfaces=11 contact=true flow=true pixels=UNVERIFIED",
+        "[2026-11-27 17:00:39.741] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF0048B5 surfaces=10 contact=true flow=true pixels=UNVERIFIED",
+        "[2026-11-27 17:00:57.784] [TTTD] [info] [maintenance_a.inl:20] BUFF_A_READY owner=FF0048D4 surfaces=11 contact=true flow=true pixels=UNVERIFIED"
+      ]
+    }
+  },
+  "rawModels": [
+    {
+      "path": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP031\\Beam.nif",
+      "sha256": "47c3fbeb6592c2a787377d9457665863535b052b935ab703486269e1178f2068",
+      "root": "0000000000000000ffffffff0e0000000000000000000000000000000000803f0000000000000000000000000000803f0000000000000000000000000000803f0000803fffffffff010000000100000000000000",
+      "footer": "0100000000000000",
+      "textures": [
+        "textures\\TOAM\\VFX\\Arcana_Beam_SoftStrip_Neutral.dds",
+        "textures\\TOAM\\VFX\\Arcana_Beam_SoftStrip_Neutral.dds",
+        "textures\\TOAM\\VFX\\Arcana_Beam_SoftStrip_Neutral.dds",
+        "textures\\TOAM\\VFX\\Arcana_Beam_SoftStrip_Neutral.dds"
+      ]
+    },
+    {
+      "path": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP035\\Rapid.nif",
+      "sha256": "5b825313937fe2a9dbc0a7488fe4d9446d3ec075ef92b73b6210b2fb20ea29c8",
+      "root": "0000000000000000ffffffff0e0000000000000000000000000000000000803f0000000000000000000000000000803f0000000000000000000000000000803f0000803fffffffff02000000010000000500000000000000",
+      "footer": "0100000000000000",
+      "textures": [
+        "textures\\TTTD\\CP026\\White.dds",
+        "textures\\TTTD\\CP026\\White.dds"
+      ]
+    },
+    {
+      "path": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP035\\Flame.nif",
+      "sha256": "f780fe0015bcfd9f78c1455e4671b62bb32ead10dc3a2e0a6655f5ae58451c04",
+      "root": "0000000000000000ffffffff0e0000000000000000000000000000000000803f0000000000000000000000000000803f0000000000000000000000000000803f0000803fffffffff02000000010000000500000000000000",
+      "footer": "0100000000000000",
+      "textures": [
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds"
+      ]
+    },
+    {
+      "path": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP035\\Charge.nif",
+      "sha256": "9e69225d627f47cbff22327fd580cf2fc94448aecc7f89a97f59b0d33d71ab53",
+      "root": "0000000000000000ffffffff0e0000000000000000000000000000000000803f0000000000000000000000000000803f0000000000000000000000000000803f0000803fffffffff02000000010000000500000000000000",
+      "footer": "0100000000000000",
+      "textures": [
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds",
+        "textures\\TTTD\\CP026\\NeutralGlow.dds"
+      ]
+    }
+  ]
+}

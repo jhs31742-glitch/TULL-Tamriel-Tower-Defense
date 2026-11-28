@@ -1,0 +1,32 @@
+{
+  "version": "0.6.5-cp034",
+  "date": "2026-11-27",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "3/3 each",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "da210c6a130338c51fd5d729d6a0b9ee027a8157fb8385e491d790fd3aaf9936",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.5-cp034 DEV Update Candidate.zip",
+      "sha256": "265f493f42f9bd95e5b25cc1ef481fdfdc9760be3ef07f984109cebeaa685874"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.5-cp034 PUBLIC Update Candidate.zip",
+      "sha256": "9c41a960a7a0e42bb5b20e5df54aa35dce00fe134218807ba8cd025d94edde6e"
+    }
+  ],
+  "nonTargetInstalledPreserved": 129,
+  "profileHashesPreserved": {
+    "modlist.txt": "b6f05cc55f3f4947213aeab1efe76ce87f901e847058018d261bbbaf8eecb718",
+    "plugins.txt": "32e5a34ffbb4a5c5f819e581f15b250e7d3b0fd719106d3558b82f556d3bd29b",
+    "loadorder.txt": "9ad8f12fbeee8020a88b854abe177bb6bfd55228c4f6c98606ec619b1411ad92"
+  },
+  "ESP": "unchanged",
+  "personalSettings": "unchanged",
+  "defaultDTextures": "unchanged",
+  "runtime": "NOT_RUN; visibility/art acceptance and damage normalization UNVERIFIED",
+  "report": "G:\\SkyrimDev\\TTTD\\evidence\\CP034_ART_COMBAT_REFINEMENT\\AUDIT_KO.md",
+  "installedNifInspection": "houseCARL: all 6 models resolve solely from existing DEV; SSE header; no unknown blocks"
+}

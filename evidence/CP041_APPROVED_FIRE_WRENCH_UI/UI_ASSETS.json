@@ -1,0 +1,72 @@
+[
+  {
+    "kind": "Rapid",
+    "size": [
+      900,
+      900
+    ],
+    "bounds": [
+      195,
+      192,
+      625,
+      707
+    ],
+    "source": "current actual NIF + D bronze DDS + approved W-C NIF shaders"
+  },
+  {
+    "kind": "Heavy",
+    "size": [
+      900,
+      900
+    ],
+    "bounds": [
+      194,
+      200,
+      657,
+      707
+    ],
+    "source": "current actual NIF + D bronze DDS + approved W-C NIF shaders"
+  },
+  {
+    "kind": "LongRange",
+    "size": [
+      900,
+      900
+    ],
+    "bounds": [
+      191,
+      165,
+      739,
+      707
+    ],
+    "source": "current actual NIF + D bronze DDS + approved W-C NIF shaders"
+  },
+  {
+    "kind": "Howitzer",
+    "size": [
+      900,
+      900
+    ],
+    "bounds": [
+      189,
+      115,
+      623,
+      707
+    ],
+    "source": "current actual NIF + D bronze DDS + approved W-C NIF shaders"
+  },
+  {
+    "kind": "Wrench",
+    "size": [
+      1100,
+      1100
+    ],
+    "bounds": [
+      420,
+      94,
+      700,
+      1033
+    ],
+    "source": "current actual NIF + D bronze DDS + approved W-C NIF shaders"
+  }
+]

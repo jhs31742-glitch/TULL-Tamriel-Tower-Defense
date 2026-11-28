@@ -1,0 +1,88 @@
+[
+  {
+    "kind": "Rapid",
+    "originalShapes": 36,
+    "added": [
+      "HTBuffA0Geometry",
+      "HTBuffA1Geometry",
+      "HTBuffA2Geometry",
+      "HTBuffA3Geometry",
+      "HTBuffA4Geometry",
+      "HTBuffA5Geometry",
+      "HTBuffA6Geometry",
+      "HTBuffA7Geometry",
+      "HTBuffA8Geometry",
+      "HTBuffA9Geometry",
+      "HTBuffAFlowGeometry",
+      "HTBuffAContactGeometry"
+    ],
+    "sha256": "73cac043038d99a291d6997b10318054754bfed3f2077a0e9bb02cabd8986342",
+    "originalGeometry": "IDENTICAL",
+    "originalNodeTransforms": "IDENTICAL",
+    "runtime": "USER_TEST_PENDING"
+  },
+  {
+    "kind": "Heavy",
+    "originalShapes": 32,
+    "added": [
+      "HTBuffA0Geometry",
+      "HTBuffA1Geometry",
+      "HTBuffA2Geometry",
+      "HTBuffA3Geometry",
+      "HTBuffA4Geometry",
+      "HTBuffA5Geometry",
+      "HTBuffA6Geometry",
+      "HTBuffA7Geometry",
+      "HTBuffA8Geometry",
+      "HTBuffAFlowGeometry",
+      "HTBuffAContactGeometry"
+    ],
+    "sha256": "b336b086293d9387d11e10c69999cea27a1209a4f0c3a8baf583dbea6baf9f9a",
+    "originalGeometry": "IDENTICAL",
+    "originalNodeTransforms": "IDENTICAL",
+    "runtime": "USER_TEST_PENDING"
+  },
+  {
+    "kind": "LongRange",
+    "originalShapes": 33,
+    "added": [
+      "HTBuffA0Geometry",
+      "HTBuffA1Geometry",
+      "HTBuffA2Geometry",
+      "HTBuffA3Geometry",
+      "HTBuffA4Geometry",
+      "HTBuffA5Geometry",
+      "HTBuffA6Geometry",
+      "HTBuffA7Geometry",
+      "HTBuffA8Geometry",
+      "HTBuffA9Geometry",
+      "HTBuffAFlowGeometry",
+      "HTBuffAContactGeometry"
+    ],
+    "sha256": "9fd3e06c4a4759c708f543ef8731610a87efd1eab01ddd1efdb678385e68351d",
+    "originalGeometry": "IDENTICAL",
+    "originalNodeTransforms": "IDENTICAL",
+    "runtime": "USER_TEST_PENDING"
+  },
+  {
+    "kind": "Howitzer",
+    "originalShapes": 32,
+    "added": [
+      "HTBuffA0Geometry",
+      "HTBuffA1Geometry",
+      "HTBuffA2Geometry",
+      "HTBuffA3Geometry",
+      "HTBuffA4Geometry",
+      "HTBuffA5Geometry",
+      "HTBuffA6Geometry",
+      "HTBuffA7Geometry",
+      "HTBuffA8Geometry",
+      "HTBuffAFlowGeometry",
+      "HTBuffAContactGeometry"
+    ],
+    "sha256": "474045ccca17df64d21d625f41b12ff0218456127315b6e3466808811f574da9",
+    "originalGeometry": "IDENTICAL",
+    "originalNodeTransforms": "IDENTICAL",
+    "runtime": "USER_TEST_PENDING"
+  }
+]

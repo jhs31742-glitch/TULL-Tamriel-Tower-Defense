@@ -1,0 +1,269 @@
+SkyrimDiag 리포트
+빠른 답
+  게임이 튕겼습니다(CTD). 의심되는 모드: SLHandGuard.dll — 가능성 낮음
+  해볼 일: SLHandGuard.dll 모드를 끄거나 업데이트한 뒤 다시 플레이해 보세요.
+  확실하지 않은 이유: 튕긴 곳은 다른 파일이고 단서가 이 모드를 가리키지만, 확신할 만큼 강하지는 않습니다.
+  어떻게 튕겼나: 이미 사라졌거나 만들어진 적 없는 오브젝트를 쓰다가 튕겼습니다(null 포인터).
+
+자세한 분석
+덤프: <redacted>\SkyrimDiag_Crash_20261120_213108_422.dmp
+결론: 알려진 크래시 메커니즘 [ACCESS_VIOLATION_NULL]: 접근 위반의 대상 주소가 NULL 근처입니다. 초기화 누락, 해제 후 접근 등 구체적인 근본 원인은 추가 후보 근거가 필요합니다. (패턴 일치 신뢰도: 중간). 근본 원인 후보 판단: 크래시 위치가 게임 본체(EXE)이며, 실행 우선 후보는 SLHandGuard.dll 입니다. (스택 분석, 신뢰도: 낮음)
+세이브: Save109_D0828366_0_EC97 (불러오는 중, 4.8초째)
+경로 마스킹 적용: 1
+온라인 심볼 소스 허용: 0
+온라인 심볼 소스 사용: 0
+DbgHelp 경로: <redacted>\dbghelp.dll
+DbgHelp 버전: 6.2.22621.5471
+DIA 사용 가능: 1
+DIA 경로: <redacted>\msdia140.dll
+심볼 캐시 준비: 1
+심볼 런타임 저하: 0
+IncidentId: crash_20261120_213108_422_pid103080
+CaptureKind: crash
+CaptureProfileBaseMode: default
+CaptureProfileCodeSegments: 1 (game_and_stacks)
+CaptureProfileProcessThreadData: 1
+CaptureProfileFullMemoryInfo: 1
+CaptureProfileModuleHeaders: 0
+CaptureProfileIndirectMemory: 0
+CaptureProfileIgnoreInaccessibleMemory: 0
+CaptureProfileFullMemory: 0
+RecaptureTriggered: 0
+RecaptureTargetProfile: none
+RecaptureReasons: 
+Incident manifest: <redacted>\SkyrimDiag_Incident_Crash_20261120_213108_422.json
+크래시 버킷 키: CTD3-fff8701e00ad62c2
+크래시 버킷 버전: 3
+플러그인 스캔: 1
+SKSE 로그: status=matched skse=2.0.20 checked=238 loaded=236 not_loaded=0 time_checked=1
+
+ExceptionCode: 0xc0000005
+ExceptionAddress: 0x7ff7d4c37595
+ThreadId: 101980
+Module+Offset: SkyrimSE.exe+0xb27595
+예외 명령어: cmp byte ptr [rax] (80 38 00), read 0x20, rax=0x20 -> null_pointer
+덤프 오브젝트:
+  RSI: bhkCollisionFilter (SkyrimSE.exe)
+  RSP+1A8: TESObjectREFR [0xFE449805] MONSTERaider - Personal Quarter.esp (base TESObjectSTAT [0xFE449804] MONSTERaider - Personal Quarter.esp)
+  R12: BSFadeNode (SkyrimSE.exe)
+  R15: bhkWorld (SkyrimSE.exe)
+  RSP+668: TESObjectREFR "현상수배" [0xFF004686] (base TESObjectBOOK [0x00095129] Skyrim.esm -> Book Covers Skyrim.esp)
+  RSP+10: ahkpWorld (SkyrimSE.exe)
+  RSP+18: hkpRigidBody (SkyrimSE.exe)
+  RSP+500: TESObjectCELL "개인 숙소" [0xFE4498FF] MONSTERaider - Personal Quarter.esp
+  RSP+150: bhkRigidBody (SkyrimSE.exe)
+  RSP+1E0: bhkCollisionObject (SkyrimSE.exe)
+  RSP+470: BSMultiBoundNode (SkyrimSE.exe)
+  RSP+4F8: QueuedReference (SkyrimSE.exe)
+  RSP+568: ?$SynchronizedPriorityQueue@V?$NiPointer@VIOTask@@@@ (SkyrimSE.exe)
+  RSP+5A8: IOManager (SkyrimSE.exe)
+  RSP+6B0: ScrapHeap (SkyrimSE.exe)
+  RSP+750: Win32FileType@?A0x28df0b97 (SkyrimSE.exe)
+NextAction: 약한 단서 하나가 SLHandGuard.dll을(를) 가리킵니다(근거: 스택 분석). 확인은 하되 이것만으로 원인이라고 단정하지 마세요.
+StateFlags: 7
+HasBlackbox: 1
+HasWCT: 0
+메모리: 사용 가능 RAM 16.5/31.9 GB, 커밋 54.5/71.0 GB (77%), 게임 커밋 11.34 GB, 워킹셋 1.89 GB
+GPU: NVIDIA GeForce RTX 4070 SUPER, VRAM 2.94/10.97 GB(예산 대비 27%), 공유 메모리 0.08 GB
+그래픽 드라이버 기록: 게임 시작 이후 없음
+후보 개수: 2
+콜스택 기반 후보: 1
+
+행동 우선 후보:
+  * SLHandGuard.dll [낮음]
+
+근거:
+- [중간] 알려진 크래시 메커니즘: ACCESS_VIOLATION_NULL
+  접근 위반의 대상 주소가 NULL 근처입니다. 초기화 누락, 해제 후 접근 등 구체적인 근본 원인은 추가 후보 근거가 필요합니다.
+- [높음] 예외 파라미터 분석
+  접근 위반: 읽기 주소=0x20
+- [높음] 예외를 낸 명령어가 한 일(덤프에서 해독)
+  SkyrimSE.exe+0xb27595의 명령어(cmp)가 [rax]에서 1바이트를 읽으려 했는데 rax가 0에 가까운 0x20였습니다. 이미 사라졌거나 만들어진 적 없는 오브젝트를 썼다는 뜻입니다(null 포인터).
+- [낮음] 크래시 당시 레지스터·스택이 가리킨 오브젝트(덤프에서 읽음)
+  RSI: bhkCollisionFilter (SkyrimSE.exe) | RSP+1A8: TESObjectREFR [0xFE449805] MONSTERaider - Personal Quarter.esp (base TESObjectSTAT [0xFE449804] MONSTERaider - Personal Quarter.esp) | R12: BSFadeNode (SkyrimSE.exe) | R15: bhkWorld (SkyrimSE.exe) | RSP+668: TESObjectREFR "현상수배" [0xFF004686] (base TESObjectBOOK [0x00095129] Skyrim.esm -> Book Covers Skyrim.esp)
+- [낮음] 콜스택(대표 스레드) 첫 모드 프레임 주변
+  tid=101980: SkyrimSE.exe+0x57ab84 | SkyrimSE.exe+0x57daba | skse64_1_5_97.dll+0x1051b | SkyrimSE.exe+0x58b0a1 | ...
+- [낮음] 콜스택 기반 유력 후보
+  SLHandGuard.dll, hdtsmp64.dll
+- [중간] 최근 로드된 리소스(메쉬/애니) 기록
+  [nif] meshes\sky\stars.nif (providers: [LED]Realistic Galaxy, [LED]Praedy's Sky AIO - SE, Picta Series - Improved Sky Meshes), [nif] meshes\mps\mpsfirewallsparks.nif (providers: FYX - Sparks of Fire reacts to the Wind - Ember XD, [LED]Embers XD), [nif] meshes\mps\mpslightglow04.nif, [nif] meshes\mps\mx_mpscandlesmoke01.nif
+- [낮음] 크래시 직전/직후 로드된 리소스(메쉬/애니) 추정
+  -35ms [nif] meshes\mps\mx_mpscandlesmoke01.nif | -36ms [nif] meshes\mps\mpslightglow04.nif | -37ms [nif] meshes\mps\mpsfirewallsparks.nif (providers: FYX - Sparks of Fire reacts to the Wind - Ember XD, [LED]Embers XD) | -148ms [nif] meshes\sky\stars.nif (providers: [LED]Realistic Galaxy, [LED]Praedy's Sky AIO - SE, Picta Series - Improved Sky Meshes)
+- [중간] 시점 근처 리소스가 여러 모드에 존재(충돌 가능)
+  -37ms [nif] meshes\mps\mpsfirewallsparks.nif (providers: FYX - Sparks of Fire reacts to the Wind - Ember XD, [LED]Embers XD) | -148ms [nif] meshes\sky\stars.nif (providers: [LED]Realistic Galaxy, [LED]Praedy's Sky AIO - SE, Picta Series - Improved Sky Meshes) | -149ms [nif] meshes\furniture\noble\nobleendtable03.nif (providers: [SL FIX]PG_Output, [LED]Rally's Noble Furniture 2K, [LED]Halffaces - Noble End Tables - AiO 2K, [LED]HFs - Noble End Tables - Remodel - 2K, ...)
+- [낮음] 시점 근처 리소스를 제공한 모드(상관분석)
+  Smoking Torches and Candles SSE (2), [SL FIX]PG_Output (2), [LED]Embers XD (2), Vanilla Complex Parallax - Clutter and Furniture (2), Extravagant Interiors - Solitude (2)
+- [낮음] 캡처 당시 메모리
+  사용 가능 RAM 16.5/31.9 GB, 커밋 54.5/71.0 GB (77%), 게임 커밋 11.34 GB, 워킹셋 1.89 GB | NVIDIA GeForce RTX 4070 SUPER, VRAM 2.94/10.97 GB(예산 대비 27%), 공유 메모리 0.08 GB
+- [중간] 끊김/프레임 드랍(히치) 감지
+  count=4, max=26402ms, p95=5667ms
+- [중간] 최근 구간 히치 통계(전체 통계와 분리)
+  캡처 기준 -10초~+0.3초, count=2, max=5667ms, p95=1679ms (전체 max=26402ms)
+- [중간] 프리징/큰 히치 직전 상황
+  MenuOpen(resistWidget) → MenuOpen(goldWidget) → MenuOpen(shoutWidget) → MenuOpen(equipWidget_STB) → MenuOpen(weightWidget) → PerfHitch(hitch=5.6s flags=InMenu interval=100ms)
+- [중간] 캡처 당시 로딩 상태로 추정
+  state_flags에 Loading 플래그가 설정되어 있습니다. (메쉬/텍스처/스크립트 초기화 단계일 수 있음)
+- [낮음] 캡처 당시 세이브를 불러오는 중
+  Save109_D0828366_0_EC97: 불러오기를 시작한 지 4.8초 뒤, 불러오기가 끝나기 전에 튕겼습니다.
+- [중간] 크래시 이력 패턴
+  CommunityShaders.dll: 14회 중 4회 등장, 1위 4회
+  SexLabLifetimeProgression.dll: 14회 중 2회 등장, 1위 2회
+  EngineFixes.dll: 14회 중 3회 등장, 1위 1회
+
+권장 조치(체크리스트):
+- [모드 점검] 유력 후보 모드를 업데이트/재설치하고 재현 여부를 확인하세요.
+- [로드 순서] 모드 의존성 충돌 가능성이 있으니 LOOT으로 로드 순서를 정리하세요.
+- [기본] ExceptionCode=0xC0000005(접근 위반)입니다. 보통 DLL 후킹/메모리 접근 문제로 발생합니다.
+- [행동 우선 후보] 약한 단서 하나가 SLHandGuard.dll을(를) 가리킵니다(근거: 스택 분석). 확인은 하되 이것만으로 원인이라고 단정하지 마세요.
+- [메쉬/애니] 이 덤프에는 최근 로드된 리소스(.nif/.hkx/.tri) 기록이 포함되어 있습니다. '최근 로드된 리소스' 항목을 확인하세요.
+- [충돌] 같은 파일을 제공하는 모드가 2개 이상이면 충돌 가능성이 큽니다. MO2에서 우선순위(모드 순서) 조정/비활성화로 재현 여부 확인
+- [점검] 크래시 위치가 게임 본체(EXE)입니다. 이것만으로는 원인을 가릴 수 없습니다. 엔진이 처리하던 플러그인 데이터(ESP/ESM·메시) 문제일 수도, Address Library/SKSE 버전 불일치나 DLL 훅 문제일 수도 있습니다.
+- [점검] 최근 추가/업데이트한 SKSE 플러그인(DLL)부터 하나씩 제외하며 재현 여부 확인
+- [로딩 중] 로딩 화면/세이브 로드 직후 크래시는 애니메이션/메쉬/텍스처/스켈레톤/스크립트 초기화 쪽이 흔합니다.
+- [로딩 중] 해당 시점에 개입하는 모드(애니메이션/스켈레톤/바디/물리/프리캐시)를 우선 점검
+- [세이브] 세이브(Save109_D0828366_0_EC97)를 불러오다 튕겼습니다. 같은 세이브에서 또 그러면 그보다 먼저 만든 세이브를 불러와 보세요. 그 세이브가 열리면, 문제가 이 세이브에서만 반복되는지 확인해 보세요.
+- [트러블슈팅] 이 크래시 유형에 대한 단계별 체크리스트(5단계)를 확인하세요.
+
+콜스택(대표, tid=101980):
+  SkyrimSE.exe+0xb27595
+  SkyrimSE.exe+0xa7f839
+  SkyrimSE.exe+0xa763e1
+  SkyrimSE.exe+0xda577e
+  ... 프레임 12개 생략
+  SkyrimSE.exe+0x57ab84
+  SkyrimSE.exe+0x57daba
+  skse64_1_5_97.dll+0x1051b
+  SkyrimSE.exe+0x58b0a1
+  SkyrimSE.exe+0x589d20
+  skse64_1_5_97.dll+0x106e8
+  SkyrimSE.exe+0x5b3074
+  SLHandGuard.dll+0x3ff6a
+  hdtsmp64.dll!Hooks::MainHooks::Update+0x1e [Hooks.cpp:206]
+  SkyrimSE.exe+0x5af4f4
+  SkyrimSE.exe+0x5acc05
+  SkyrimSE.exe+0x134b17a
+
+후보(callstack):
+- [낮음] SLHandGuard.dll score=1
+  콜스택 상위 프레임에서 가중치=1, 최초 깊이=23
+  path=<redacted>\SLHandGuard.dll
+- [낮음] hdtsmp64.dll score=1
+  콜스택 상위 프레임에서 가중치=1, 최초 깊이=24
+  path=<redacted>\hdtsmp64.dll
+
+최근 리소스(.nif/.hkx/.tri):
+  providers: 크래시 당시의 MO2 프로필 기준 (TuLED (SL))
+  (마지막 40개 / 전체 120개. 전체 목록은 *_SkyrimDiagSummary.json에 있습니다)
+- t_ms=181531 tid=93696 [nif] meshes\architecture\solitude\interiors\ws_smdbwinsol01.nif providers=PG_Output, Window Shadows Ultimate 1.4.4 (conflict)
+- t_ms=181546 tid=93696 [nif] meshes\dlc02\clutter\karstaagskull.nif providers=Vanilla Complex Parallax - Dragonborn
+- t_ms=181549 tid=93696 [nif] meshes\dungeons\mines\ore\ingotobsidian.nif providers=PG_Output
+- t_ms=181553 tid=93696 [nif] meshes\architecture\sovengarde\sovngardeinterior\sovdrapery02.nif providers=PG_Output, Vanilla Complex Parallax - Minor Architecture, Vanilla Complex Parallax - Dungeons, OSHA - Compliant Sovengarde Mesh Fixes - Parallax (conflict)
+- t_ms=181572 tid=93696 [nif] meshes\clutter\books\note03.nif providers=Vanilla Complex Parallax - Clutter and Furniture
+- t_ms=181577 tid=93696 [nif] meshes\weapons\steel\steelwaraxe.nif providers=PG_Output, IED Mesh Fixs, Believable Weapons (conflict)
+- t_ms=181585 tid=93696 [nif] meshes\architecture\solitude\interiors\smdaflocon02.nif providers=Extravagant Interiors - Solitude, Vanilla Complex Parallax - Solitude (conflict)
+- t_ms=181585 tid=93696 [nif] meshes\clutter\silver\silverbowl02.nif providers=Medieval Silverworks, Silver Objects SMIMed - Silver - Sovngarde - Thieves Guild - Vampire, High Poly Project, Ruins Clutter Improved (conflict)
+- t_ms=181590 tid=93696 [nif] meshes\clutter\books\book02mg03lowpoly.nif providers=PG_Output, Kanjs - Books All In One (conflict)
+- t_ms=181604 tid=93696 [nif] meshes\clutter\bones\trollskull.nif providers=PG_Output, WiZkiD Hagraven Clutter and Bones, Forgotten Retex Project, Vanilla Complex Parallax - Clutter and Furniture (conflict)
+- t_ms=181613 tid=93696 [nif] meshes\clutter\weaponrack\wrplaqueshield01.nif providers=Skyrim 3D Furniture, Rally's Weapon Racks, Vanilla Complex Parallax - Clutter and Furniture, Vanilla Complex Parallax - Dungeons (conflict)
+- t_ms=181616 tid=93696 [nif] meshes\furniture\noble\nobletableraound01.nif providers=PG_Output, Rally's Noble Furniture 2K, Skyrim 3D Furniture, Vanilla Table Replacers, Vanilla Complex Parallax - Clutter and Furniture (conflict)
+- t_ms=181617 tid=93696 [nif] meshes\dungeons\imperial\door\impbutton01.nif providers=PG_Output, Vanilla Complex Parallax - Dungeons (conflict)
+- t_ms=181628 tid=93696 [nif] meshes\landscape\plants\alaxisnaturing\yellow rabbitbrush01.nif providers=Shrubbery Symphony - Enhanced Greenery
+- t_ms=181635 tid=93696 [nif] meshes\effects\ambient\ws_fxambbeamdust_dim03.nif providers=Window Shadows Ultimate 1.4.4
+- t_ms=181636 tid=93696 [nif] meshes\clutter\dwemer\dwefork.nif providers=Golden Dwemer Pipeworks Redone - Patches, JS Dwemer Kitchenware SE - GDPR Patch, JS Dwemer Kitchenware SE, Vanilla Complex Parallax - Dungeons, Static Mesh Improvement Mod (conflict)
+- t_ms=181636 tid=93696 [nif] meshes\clutter\dining set\basicknife01.nif providers=Basic Dining Set Replacer
+- t_ms=181643 tid=93696 [nif] meshes\dungeons\caves\green\dirtmound\cavegdirtmound02.nif providers=PG_Output, Vanilla Complex Parallax - Dungeons, Unofficial Material Fix (conflict)
+- t_ms=181652 tid=93696 [nif] meshes\furniture\smallcookingpotnohandle.nif providers=Skyrim 3D Cooking, Vanilla Complex Parallax - Clutter and Furniture, Unofficial Material Fix (conflict)
+- t_ms=181666 tid=93696 [nif] meshes\clutter\container\gm_safewithlockb.nif providers=PG_Output, Snazzy Safes - ElSopa - JS Patch, Snazzy Safes - Base Object Swapper (conflict)
+- t_ms=181687 tid=93696 [nif] meshes\furniture\noble\noblewallshelf02.nif providers=PG_Output, Rally's Noble Furniture 2K, Skyrim 3D Furniture, Vanilla Complex Parallax - Clutter and Furniture (conflict)
+- t_ms=181687 tid=93696 [nif] meshes\clutter\silver\silverplatter01idlecups.nif providers=Medieval Silverworks, Silver Objects SMIMed - Silver - Sovngarde - Thieves Guild - Vampire, High Poly Project, Vanilla Complex Parallax - Clutter and Furniture, Ruins Clutter Improved - Complex Parallax Addon, Ruins Clutter Improved (conflict)
+- t_ms=181690 tid=93696 [nif] meshes\_byoh\plants\byohhouseingrddragontongue01.nif providers=Cathedral - 3D Dragons Tongue
+- t_ms=181699 tid=93696 [nif] meshes\armor\nordplate\gauntlets_go.nif providers=PG_Output
+- t_ms=181708 tid=93696 [nif] meshes\clutter\dining set\basicwoodenplate01.nif providers=Basic Dining Set Replacer, Ruins Clutter Improved - Complex Parallax Addon, Ruins Clutter Improved (conflict)
+- t_ms=181713 tid=93696 [nif] meshes\clutter\statues\tg01dibellastatue.nif providers=PG_Output, Iconic Statues (conflict)
+- t_ms=181719 tid=93696 [nif] meshes\architecture\farmhouse\ivy02_var3.nif providers=High Quality Ivy
+- t_ms=181720 tid=93696 [nif] meshes\clutter\weaponrack\wrplaqueleft01.nif providers=Skyrim 3D Furniture, Rally's Weapon Racks, Vanilla Complex Parallax - Clutter and Furniture, Vanilla Complex Parallax - Dungeons (conflict)
+- t_ms=181720 tid=93696 [nif] meshes\clutter\warhorns\nordwarhorn.nif providers=PG_Output, Rally's Nord War Horns (conflict)
+- t_ms=181727 tid=93696 [nif] meshes\_byoh\architecture\byohhouse\byohbyohtrophypedistal02.nif providers=PG_Output
+- t_ms=181749 tid=93696 [nif] meshes\landscape\trees\aspen_dwarf_cluster01_summer.nif providers=Nature of the Wild Lands - Animations MESHES, Nature of the Wild Lands (conflict)
+- t_ms=181759 tid=93696 [nif] meshes\weapons\iron\irondagger.nif providers=PG_Output, IED Mesh Fixs (conflict)
+- t_ms=181773 tid=93696 [nif] meshes\architecture\solitude\interiors\smdaflocon01.nif providers=Extravagant Interiors - Solitude, Vanilla Complex Parallax - Solitude (conflict)
+- t_ms=181778 tid=93696 [nif] meshes\clutter\glazedcandles01.nif providers=PG_Output, Smoking Torches and Candles SSE, Skyrim Objects SMIMed - Glazed and Nordic Pottery, Vanilla Complex Parallax - Clutter and Furniture, Vanilla Complex Parallax - Dungeons, Ruins Clutter Improved - Complex Parallax Addon, Ruins Clutter Improved, Particle Patch (conflict)
+- t_ms=181779 tid=93696 [nif] meshes\architecture\solitude\interiors\smdaflosol03.nif providers=Extravagant Interiors - Solitude, Vanilla Complex Parallax - Solitude (conflict)
+- t_ms=181783 tid=93696 [nif] meshes\furniture\noble\nobleendtable03.nif providers=PG_Output, Rally's Noble Furniture 2K, Halffaces - Noble End Tables - AiO 2K, HFs - Noble End Tables - Remodel - 2K, Skyrim 3D Furniture, Vanilla Complex Parallax - Clutter and Furniture (conflict)
+- t_ms=181783 tid=93696 [nif] meshes\sky\stars.nif providers=Realistic Galaxy, Praedy's Sky AIO - SE, Picta Series - Improved Sky Meshes (conflict)
+- t_ms=181895 tid=93696 [nif] meshes\mps\mpsfirewallsparks.nif providers=FYX - Sparks of Fire reacts to the Wind - Ember XD, Embers XD (conflict)
+- t_ms=181896 tid=93696 [nif] meshes\mps\mpslightglow04.nif providers=Embers XD
+- t_ms=181896 tid=93696 [nif] meshes\mps\mx_mpscandlesmoke01.nif providers=Smoking Torches and Candles SSE
+
+설치 환경 메모(이번 사고보다 설치에 관한 것이라 매번 나올 수 있음):
+- [중간] 캡처 프로필 메타데이터
+  이 덤프는 crash 캡처 프로필로 수집되었습니다 (base_mode=default, code_segments=1, process_thread_data=1, full_memory_info=1, full_memory=0).
+- [중간] 동일 파일을 여러 모드가 제공(충돌 가능)
+  meshes\clutter\books\basicbook04.nif <= [SL FIX]PG_Output, Kanjs - Books All In One | meshes\furniture\clutter\blacksmithsharpeningwheelanimating.nif <= [SL FIX]PG_Output, [LED]Legacy of the Dragonborn V6.10.1 resourse patch, ElSopa - HD Grindstone Redone SE - Improved Sparks 10x, ElSopa - HD Grindstone Redone SE, Assorted Mesh Fixes | meshes\kl\high poly head\faceparts\femalebrows.nif <= LDD - Morph and Export errors patch for HPH, Resource Female Replacing | meshes\actors\character\character assets\eyesfemale.nif <= (69) 더함_9999_커마) EDEL 3.0, SUEMR SSE, LDD - Morph and Export errors patch for HPH
+
+이벤트: 428개, 181.9초 (ThreadCreate 224, ModuleLoad 70, MenuClose 47, ThreadExit 38, MenuOpen 36, PerfHitch 4, Heartbeat 3, SessionStart 1, Note 1, LoadEnd 1, SaveLoadStart 1, LoadStart 1, Crash 1)
+
+최근 이벤트(최신이 마지막):
+  (마지막 60개 / 전체 428개. 전체 목록은 *_SkyrimDiagBlackbox.jsonl에 있습니다)
+[368] t_ms=172546.0 tid=101980 PerfHitch | hitch=5.6s flags=InMenu interval=100ms
+[369] t_ms=177110.1 tid=101980 SaveLoadStart | save=Save109_D0828366_0_EC97
+[370] t_ms=177140.5 tid=101980 MenuOpen | LoadWaitSpinner
+[371] t_ms=177140.8 tid=101980 MenuClose | LoadWaitSpinner
+[372] t_ms=177141.7 tid=101980 MenuOpen | LoadWaitSpinner
+[373] t_ms=177142.0 tid=101980 MenuClose | LoadWaitSpinner
+[374] t_ms=177142.2 tid=101980 MenuClose | BTPS Menu
+[375] t_ms=177153.9 tid=101980 MenuClose | Main Menu
+[376] t_ms=177154.3 tid=101980 MenuClose | BTPS Ovelay Menu
+[377] t_ms=177154.5 tid=101980 MenuClose | Fader Menu
+[378] t_ms=177154.8 tid=101980 MenuClose | oxygenMeter2
+[379] t_ms=177155.0 tid=101980 MenuClose | LoadWaitSpinner
+[380] t_ms=177155.2 tid=101980 MenuClose | resistWidget
+[381] t_ms=177155.3 tid=101980 MenuClose | equipWidget_STB
+[382] t_ms=177155.9 tid=101980 MenuClose | Cursor Menu
+[383] t_ms=177156.1 tid=101980 MenuClose | gametimeWidget
+[384] t_ms=177156.4 tid=101980 MenuClose | TrueHUD
+[385] t_ms=177156.5 tid=101980 MenuClose | CinemaLetterbox
+[386] t_ms=177156.7 tid=101980 MenuClose | BestiaryWidget
+[387] t_ms=177156.9 tid=101980 MenuClose | lvlWidget
+[388] t_ms=177157.1 tid=101980 MenuClose | goldWidget
+[389] t_ms=177157.3 tid=101980 MenuClose | shoutWidget
+[390] t_ms=177157.5 tid=101980 MenuClose | weightWidget
+[391] t_ms=177157.7 tid=101980 MenuClose | playtimeWidget
+[392] t_ms=177163.2 tid=101980 MenuOpen | Loading Menu
+[393] t_ms=177163.2 tid=101980 LoadStart a=9719290054706693066 b=2334956330749620044 c=1970169165 d=0
+[394] t_ms=177163.9 tid=101980 MenuOpen | resistWidget
+[395] t_ms=177164.1 tid=101980 MenuOpen | goldWidget
+[396] t_ms=177164.3 tid=101980 MenuOpen | weightWidget
+[397] t_ms=177164.5 tid=101980 MenuOpen | lvlWidget
+[398] t_ms=177164.7 tid=101980 MenuOpen | shoutWidget
+[399] t_ms=177164.9 tid=101980 MenuOpen | playtimeWidget
+[400] t_ms=177165.0 tid=101980 MenuOpen | gametimeWidget
+[401] t_ms=177165.2 tid=101980 MenuOpen | equipWidget_STB
+[402] t_ms=177165.4 tid=101980 MenuClose | oxygenMeter2
+[403] t_ms=177165.6 tid=101980 MenuOpen | TrueHUD
+[404] t_ms=177166.9 tid=101980 MenuOpen | BestiaryWidget
+[405] t_ms=177167.2 tid=101980 MenuOpen | Fader Menu
+[406] t_ms=177167.5 tid=101980 MenuClose | resistWidget
+[407] t_ms=177167.7 tid=101980 MenuClose | goldWidget
+[408] t_ms=177168.0 tid=101980 MenuClose | weightWidget
+[409] t_ms=177168.3 tid=101980 MenuClose | lvlWidget
+[410] t_ms=177168.5 tid=101980 MenuClose | shoutWidget
+[411] t_ms=177168.7 tid=101980 MenuClose | playtimeWidget
+[412] t_ms=177168.9 tid=101980 MenuClose | gametimeWidget
+[413] t_ms=177169.1 tid=101980 MenuClose | equipWidget_STB
+[414] t_ms=177169.3 tid=101980 MenuOpen | oxygenMeter2
+[415] t_ms=177169.5 tid=101980 MenuClose | resistWidget
+[416] t_ms=177169.8 tid=101980 MenuClose | goldWidget
+[417] t_ms=177170.1 tid=101980 MenuClose | weightWidget
+[418] t_ms=177170.3 tid=101980 MenuClose | lvlWidget
+[419] t_ms=177170.5 tid=101980 MenuClose | shoutWidget
+[420] t_ms=177170.7 tid=101980 MenuClose | playtimeWidget
+[421] t_ms=177170.9 tid=101980 MenuClose | gametimeWidget
+[422] t_ms=177171.1 tid=101980 MenuClose | equipWidget_STB
+[423] t_ms=177171.1 tid=101980 PerfHitch | hitch=1.6s flags=Loading|InMenu interval=100ms
+[424] t_ms=178333.6 tid=93420 ThreadCreate | tid=103488 active=542 flags=Loading|InMenu
+[425-426] t_ms=178333.6-178333.6 ThreadExit x2
+[427] t_ms=181931.4 tid=101980 Crash a=3221225477 b=140702403229077 c=0 d=0
+
+진단 로그:
+  [Data] address_db/skyrimse_functions.json has no entry for game_version 1.0.0.0

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "version": "0.6.13-cp045",
+  "uiCache": "cp045-ui1",
+  "changed": [
+    "PrismaUI/views/TTTD/panel.css",
+    "PrismaUI/views/TTTD/panel.html",
+    "PrismaUI/views/TTTD/panel.js"
+  ],
+  "added": [
+    "RELEASE_NOTES_CP045_UI_KO.md"
+  ],
+  "DLLandESP": "SHA-identical to CP045 VFX candidate",
+  "game": "NOT_LAUNCHED"
+}

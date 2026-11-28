@@ -1,0 +1,25 @@
+{
+  "version": "0.6.11-cp041",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "448f7eba91842225307bf9cb39ea2b24568cb7ce1f18d8dafd103a44397bae3c",
+  "ESP": "7a42ab108ea27266e88e70b5f2125c32da543e364be75baaaf135c646d9865f1",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "3/3 each",
+  "ui": "7 preview views PASS; 5 images decoded and cache version verified",
+  "flame": "F-G implemented using existing native particles; USER_GAME_TEST_PENDING",
+  "wrench": "W-C entire linework gold glow; bronze/iron surface shaders unchanged",
+  "game": "NOT_LAUNCHED_OR_OPERATED",
+  "UIImages": "current D bronze assets; W-C glow; corrected wrench icon lighting",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.11-cp041 DEV Update Candidate.zip",
+      "sha256": "02abd5788f0d2dc93e8e7e3d42458d749870876b541b21b648fd8cb39d042bf7"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.11-cp041 PUBLIC Update Candidate.zip",
+      "sha256": "bedddc1f644a0e54195f8cf0b919ed6752cdf5a09813ed1ed4c4e81ec7b1f9ce"
+    }
+  ]
+}

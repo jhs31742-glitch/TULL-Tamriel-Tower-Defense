@@ -1,0 +1,799 @@
+{"a":98968,"b":0,"c":0,"d":0,"i":0,"t_ms":0.0024,"tid":67956,"type":1,"type_name":"SessionStart"}
+{"a":6000293695718379057,"b":0,"c":0,"d":0,"i":1,"t_ms":0.0055,"tid":67956,"type":40,"type_name":"Note"}
+{"a":16527398703199117072,"b":7450195507558896723,"c":30518475016598629,"d":0,"detail":"STB_Widgets.dll","i":2,"t_ms":1108.9159,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":263960467490953213,"b":6011007397872758357,"c":7310548833625993076,"d":119212793033581,"detail":"UnstackStolenItems.dll","i":3,"t_ms":1108.9182,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":9666824286907678240,"b":7598805460062590036,"c":119212793030006,"d":0,"detail":"TTTDNative.dll","i":4,"t_ms":1108.9196,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":8767122977454433719,"b":7813872249441964883,"c":8316848225291368801,"d":1819042862,"detail":"SSEDisplayTweaks.dll","i":5,"t_ms":1108.9202,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":5072757743568908556,"b":3333883393589211732,"c":7105636,"d":0,"detail":"TrueHUD.dll","i":6,"t_ms":1108.9234,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":1932091022396000831,"b":8104601773483391610,"c":7810418666778873189,"d":108,"detail":"zzzz_TypeMode.dll","i":7,"t_ms":1108.9245999999998,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":14666480773234436193,"b":3346848989321717879,"c":7105636,"d":0,"detail":"wheeler.dll","i":8,"t_ms":1108.9252000000001,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":11544891987732867842,"b":7014196206165582167,"c":30518475016529268,"d":0,"detail":"WadeInWater.dll","i":9,"t_ms":1108.9267,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":4204435538172702465,"b":8742459126214390867,"c":7306915918492562547,"d":119212793021779,"detail":"StayAtSystemPageSE.dll","i":10,"t_ms":1108.9271,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":8820335799764166678,"b":8532478930304058965,"c":465674972773,"d":0,"detail":"UFGNative.dll","i":11,"t_ms":1108.9288,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":3576050467318259860,"b":7020105084783321462,"c":7218835214333472579,"d":27756,"detail":"valhallaCombat.dll","i":12,"t_ms":1108.9293,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":13633537936217001345,"b":8238329918027033427,"c":5284243466064457313,"d":1819042862,"detail":"SkyrimTransmogUI.dll","i":13,"t_ms":1108.9295,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":104272,"b":56,"c":2,"d":0,"detail":"tid=104272 active=56 flags=Loading","i":14,"t_ms":1108.9316000000001,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100984,"b":56,"c":2,"d":0,"detail":"tid=100984 active=56 flags=Loading","i":15,"t_ms":1108.9317,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":5890259128306648518,"b":8243124913786675559,"c":7306085877493096812,"d":28198299457709426,"detail":"gameoverlayrenderer64.d","i":16,"t_ms":3119.1632,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":98892,"b":67,"c":2,"d":0,"detail":"tid=98892 active=67 flags=Loading","i":17,"t_ms":8180.406599999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":52440,"b":67,"c":2,"d":0,"detail":"tid=52440 active=67 flags=Loading","i":18,"t_ms":8180.4074,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102776,"b":67,"c":2,"d":0,"detail":"tid=102776 active=67 flags=Loading","i":19,"t_ms":8180.407799999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101824,"b":67,"c":2,"d":0,"detail":"tid=101824 active=67 flags=Loading","i":20,"t_ms":8180.408699999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103048,"b":67,"c":2,"d":0,"detail":"tid=103048 active=67 flags=Loading","i":21,"t_ms":8180.4088,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101872,"b":67,"c":2,"d":0,"detail":"tid=101872 active=67 flags=Loading","i":22,"t_ms":8180.408899999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95620,"b":67,"c":2,"d":0,"detail":"tid=95620 active=67 flags=Loading","i":23,"t_ms":8180.408899999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102736,"b":67,"c":2,"d":0,"detail":"tid=102736 active=67 flags=Loading","i":24,"t_ms":8180.408999999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105932,"b":67,"c":2,"d":0,"detail":"tid=105932 active=67 flags=Loading","i":25,"t_ms":8180.408999999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102212,"b":67,"c":2,"d":0,"detail":"tid=102212 active=67 flags=Loading","i":26,"t_ms":8180.409100000001,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":82784,"b":67,"c":2,"d":0,"detail":"tid=82784 active=67 flags=Loading","i":27,"t_ms":8180.4092,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100836,"b":67,"c":2,"d":0,"detail":"tid=100836 active=67 flags=Loading","i":28,"t_ms":8180.4092,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95420,"b":67,"c":2,"d":0,"detail":"tid=95420 active=67 flags=Loading","i":29,"t_ms":8180.409600000001,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":6740295885453698891,"b":7239664371250653540,"c":7522545614691857505,"d":28198566534081637,"detail":"directxdatabasehelper.d","i":30,"t_ms":11226.65,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":13929870756953125585,"b":8243122710531435635,"c":7810418722630496112,"d":108,"detail":"sl.interposer.dll","i":31,"t_ms":11226.6503,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":101396,"b":68,"c":2,"d":0,"detail":"tid=101396 active=68 flags=Loading","i":32,"t_ms":11226.6587,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":16292299423562950320,"b":3347145857440836723,"c":7105636,"d":0,"detail":"sl.dlss.dll","i":33,"t_ms":12365.811000000002,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":13144718244334452856,"b":7218822076078060402,"c":27756,"d":0,"detail":"rsaenh.dll","i":34,"t_ms":12365.8194,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":4794542116603916908,"b":7810418684159160423,"c":108,"d":0,"detail":"gpapi.dll","i":35,"t_ms":12365.8247,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":6439428170065789027,"b":8391179665161480567,"c":1819042862,"d":0,"detail":"wintrust.dll","i":36,"t_ms":12365.8341,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":537630017302122919,"b":8029194035844246643,"c":465674972782,"d":0,"detail":"sl.common.dll","i":37,"t_ms":12365.834400000002,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":13236418043298083961,"b":7218839638351703647,"c":27756,"d":0,"detail":"_nvngx.dll","i":38,"t_ms":12365.8346,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":5114973633905929979,"b":7810472624503289454,"c":119212793033587,"d":0,"detail":"nvngx_dlss.dll","i":39,"t_ms":12365.8348,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":82368,"b":71,"c":2,"d":0,"detail":"tid=82368 active=71 flags=Loading","i":40,"t_ms":12365.8505,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":81292,"b":71,"c":2,"d":0,"detail":"tid=81292 active=71 flags=Loading","i":41,"t_ms":12365.8506,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103416,"b":71,"c":2,"d":0,"detail":"tid=103416 active=71 flags=Loading","i":42,"t_ms":12365.8506,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":12997539446706999784,"b":7810472624503289454,"c":30518475015811955,"d":0,"detail":"nvngx_dlssg.dll","i":43,"t_ms":13372.2993,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":11954942797846077177,"b":6877967965299305587,"c":119212793033326,"d":0,"detail":"sl.dlss_nr.dll","i":44,"t_ms":13372.2997,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":82368,"b":70,"c":2,"d":0,"detail":"tid=82368 active=70 flags=Loading","i":45,"t_ms":13372.3165,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":17288685786319644625,"b":7218826427061136499,"c":27756,"d":0,"detail":"sl.pcl.dll","i":46,"t_ms":14372.4317,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":13002615802067536032,"b":7308328881208847475,"c":465674972792,"d":0,"detail":"sl.reflex.dll","i":47,"t_ms":14372.4319,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":1724951638931434594,"b":6877967965299305587,"c":465674972775,"d":0,"detail":"sl.dlss_g.dll","i":48,"t_ms":14372.432,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":11954942797846077177,"b":6877967965299305587,"c":119212793033326,"d":0,"detail":"sl.dlss_nr.dll","i":49,"t_ms":14372.439999999999,"tid":104160,"type":61,"type_name":"ModuleUnload"}
+{"a":105304,"b":74,"c":2,"d":0,"detail":"tid=105304 active=74 flags=Loading","i":50,"t_ms":14372.4437,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106296,"b":74,"c":2,"d":0,"detail":"tid=106296 active=74 flags=Loading","i":51,"t_ms":14372.4437,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":16312,"b":74,"c":2,"d":0,"detail":"tid=16312 active=74 flags=Loading","i":52,"t_ms":14372.4438,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":23536,"b":74,"c":2,"d":0,"detail":"tid=23536 active=74 flags=Loading","i":53,"t_ms":14372.4439,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":17103927239044286489,"b":8097838737235211854,"c":8675453925428524115,"d":1819042862,"detail":"NvMemMapStoragex.dll","i":54,"t_ms":15373.7849,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":9167268506871182638,"b":8245883325592646468,"c":465674972773,"d":0,"detail":"D3D12Core.dll","i":55,"t_ms":15373.786900000001,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":3680567032332716833,"b":8675179133185848942,"c":1819042862,"d":0,"detail":"nvldumdx.dll","i":56,"t_ms":15373.788700000001,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":4665737577408102094,"b":3922742355155973742,"c":465674972724,"d":0,"detail":"nvspcap64.dll","i":57,"t_ms":15373.7896,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":3324330024071260378,"b":7810418520211082581,"c":108,"d":0,"detail":"UMPDC.dll","i":58,"t_ms":15373.7901,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":11988340968182930688,"b":5066358610747412304,"c":1819042862,"d":0,"detail":"POWRPROF.dll","i":59,"t_ms":15373.7942,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":6785653527122152007,"b":7521962744426541892,"c":465674972773,"d":0,"detail":"D3DSCache.dll","i":60,"t_ms":15373.7959,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":559098111272418154,"b":7810418714174514020,"c":108,"d":0,"detail":"dcomp.dll","i":61,"t_ms":15373.8009,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":10372538524149786826,"b":7885630828597180014,"c":30518475012454000,"d":0,"detail":"nvgpucomp64.dll","i":62,"t_ms":15373.8034,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":5123005903190375352,"b":7449362198105519694,"c":7812729604249305701,"d":0,"detail":"NvMessageBus.dll","i":63,"t_ms":15373.8035,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":221132684967881825,"b":7887265737813227118,"c":465674972792,"d":0,"detail":"nvwgf2umx.dll","i":64,"t_ms":15373.803600000001,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":12787742386738324858,"b":7218839629794932334,"c":27756,"d":0,"detail":"nvppex.dll","i":65,"t_ms":15373.8037,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":72132,"b":113,"c":2,"d":0,"detail":"tid=72132 active=113 flags=Loading","i":66,"t_ms":15373.8042,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100016,"b":113,"c":2,"d":0,"detail":"tid=100016 active=113 flags=Loading","i":67,"t_ms":15373.8047,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":76308,"b":113,"c":2,"d":0,"detail":"tid=76308 active=113 flags=Loading","i":68,"t_ms":15373.8048,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106468,"b":113,"c":2,"d":0,"detail":"tid=106468 active=113 flags=Loading","i":69,"t_ms":15373.8051,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104720,"b":113,"c":2,"d":0,"detail":"tid=104720 active=113 flags=Loading","i":70,"t_ms":15373.8062,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":25624,"b":113,"c":2,"d":0,"detail":"tid=25624 active=113 flags=Loading","i":71,"t_ms":15373.8065,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98252,"b":113,"c":2,"d":0,"detail":"tid=98252 active=113 flags=Loading","i":72,"t_ms":15373.8065,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105632,"b":113,"c":2,"d":0,"detail":"tid=105632 active=113 flags=Loading","i":73,"t_ms":15373.8068,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104944,"b":113,"c":2,"d":0,"detail":"tid=104944 active=113 flags=Loading","i":74,"t_ms":15373.8076,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105940,"b":113,"c":2,"d":0,"detail":"tid=105940 active=113 flags=Loading","i":75,"t_ms":15373.807700000001,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97524,"b":113,"c":2,"d":0,"detail":"tid=97524 active=113 flags=Loading","i":76,"t_ms":15373.8078,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":78968,"b":113,"c":2,"d":0,"detail":"tid=78968 active=113 flags=Loading","i":77,"t_ms":15373.8078,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":92316,"b":113,"c":2,"d":0,"detail":"tid=92316 active=113 flags=Loading","i":78,"t_ms":15373.8078,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":81524,"b":113,"c":2,"d":0,"detail":"tid=81524 active=113 flags=Loading","i":79,"t_ms":15373.8079,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":76012,"b":113,"c":2,"d":0,"detail":"tid=76012 active=113 flags=Loading","i":80,"t_ms":15373.8079,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":49892,"b":113,"c":2,"d":0,"detail":"tid=49892 active=113 flags=Loading","i":81,"t_ms":15373.8079,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":376202853623968998,"b":3762301622808704622,"c":1819042862,"d":0,"detail":"nvcuda64.dll","i":82,"t_ms":16382.363000000001,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":9736935441427539912,"b":7308609286523090510,"c":3762275147759317620,"d":1819042862,"detail":"NvTelemetryAPI64.dll","i":83,"t_ms":16382.3651,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":74440,"b":114,"c":2,"d":0,"detail":"tid=74440 active=114 flags=Loading","i":84,"t_ms":16382.3775,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":9222895960833973111,"b":7810199846868252270,"c":30518475012454004,"d":0,"detail":"nvdiagclt64.dll","i":85,"t_ms":17382.7882,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":14550809333182494365,"b":8386658438686406254,"c":3762320318515998572,"d":1819042862,"detail":"nvobjectloader64.dll","i":86,"t_ms":17382.7911,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":16989808481950147709,"b":7308609286523090510,"c":7450195623040086644,"d":30518475012453989,"detail":"NvTelemetryBridge64.dll","i":87,"t_ms":17382.800199999998,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":636281661119728768,"b":7020377789704730222,"c":30518475012453996,"d":0,"detail":"nvdxgdmal64.dll","i":88,"t_ms":17382.8003,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":101816,"b":121,"c":2,"d":0,"detail":"tid=101816 active=121 flags=Loading","i":89,"t_ms":17382.8086,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104268,"b":121,"c":2,"d":0,"detail":"tid=104268 active=121 flags=Loading","i":90,"t_ms":17382.8109,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105164,"b":121,"c":2,"d":0,"detail":"tid=105164 active=121 flags=Loading","i":91,"t_ms":17382.8113,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":82436,"b":121,"c":2,"d":0,"detail":"tid=82436 active=121 flags=Loading","i":92,"t_ms":17382.8115,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104792,"b":121,"c":2,"d":0,"detail":"tid=104792 active=121 flags=Loading","i":93,"t_ms":17382.811700000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":19400,"b":121,"c":2,"d":0,"detail":"tid=19400 active=121 flags=Loading","i":94,"t_ms":17382.811700000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101884,"b":121,"c":2,"d":0,"detail":"tid=101884 active=121 flags=Loading","i":95,"t_ms":17382.8118,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105764,"b":123,"c":2,"d":0,"detail":"tid=105764 active=123 flags=Loading","i":96,"t_ms":18477.8399,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103864,"b":123,"c":2,"d":0,"detail":"tid=103864 active=123 flags=Loading","i":97,"t_ms":18477.8407,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":10252346033678978381,"b":6859391755208255864,"c":465674972724,"d":0,"detail":"xinput1_4.dll","i":98,"t_ms":19579.2615,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":14528698895910515594,"b":30518475016725353,"c":0,"d":0,"detail":"icu.dll","i":99,"t_ms":22587.525500000003,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":105432,"b":127,"c":2,"d":0,"detail":"tid=105432 active=127 flags=Loading","i":100,"t_ms":22587.537999999997,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":9688,"b":127,"c":2,"d":0,"detail":"tid=9688 active=127 flags=Loading","i":101,"t_ms":22587.5386,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96168,"b":127,"c":2,"d":0,"detail":"tid=96168 active=127 flags=Loading","i":102,"t_ms":22587.5399,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":94948,"b":127,"c":2,"d":0,"detail":"tid=94948 active=127 flags=Loading","i":103,"t_ms":22587.54,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":3999470612009145850,"b":7305808869231650162,"c":7810219646668009328,"d":30509448169416041,"detail":"resourcepolicyclient.dl","i":104,"t_ms":23733.7496,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":1637227018944661180,"b":6000293678537790785,"c":1280066606,"d":0,"detail":"AUDIOSES.DLL","i":105,"t_ms":23733.7679,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":6996320411787011664,"b":7597644548134948173,"c":1819042862,"d":0,"detail":"MMDevApi.dll","i":106,"t_ms":23733.773,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":16779838697358875610,"b":7812729604265899617,"c":0,"d":0,"detail":"avrt.dll","i":107,"t_ms":23733.7912,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":2390762512588379475,"b":6859667680886341976,"c":465674972727,"d":0,"detail":"XAudio2_7.dll","i":108,"t_ms":23733.7919,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":15595725155820213020,"b":3347150268376443223,"c":119212793022805,"d":0,"detail":"Windows.UI.dll","i":109,"t_ms":23733.7922,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":82572,"b":131,"c":2,"d":0,"detail":"tid=82572 active=131 flags=Loading","i":110,"t_ms":23733.806399999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98376,"b":131,"c":2,"d":0,"detail":"tid=98376 active=131 flags=Loading","i":111,"t_ms":23733.8129,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104524,"b":131,"c":2,"d":0,"detail":"tid=104524 active=131 flags=Loading","i":112,"t_ms":23733.813000000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105068,"b":131,"c":2,"d":0,"detail":"tid=105068 active=131 flags=Loading","i":113,"t_ms":23733.813000000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":6,"b":67956,"c":0,"d":0,"detail":"flags=Loading|InMenu","i":114,"t_ms":26522.720100000002,"tid":67956,"type":2,"type_name":"Heartbeat"}
+{"a":26523,"b":6,"c":100,"d":0,"detail":"hitch=26.5s flags=Loading|InMenu interval=100ms","i":115,"t_ms":26522.7206,"tid":67956,"type":50,"type_name":"PerfHitch"}
+{"a":7892289182248258319,"b":7307203036922799725,"c":7812729604231491692,"d":0,"detail":"mfperfhelper.dll","i":116,"t_ms":26799.3954,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":3237003240247192730,"b":3347150268376443223,"c":8098970100593423443,"d":34184295201993583,"detail":"Windows.StateRepository","i":117,"t_ms":26799.404899999998,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":14793076623458979336,"b":4912939346737189700,"c":19532,"d":0,"detail":"DSOUND.DLL","i":118,"t_ms":26799.4074,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":13449377056657334948,"b":8314034609229556087,"c":465674972773,"d":0,"detail":"winmmbase.dll","i":119,"t_ms":26799.4092,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":5086001344328098943,"b":7165916626161591917,"c":30518475016072819,"d":0,"detail":"mfmp4srcsnk.dll","i":120,"t_ms":26799.4161,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":6263224448802088705,"b":7810418709878829933,"c":108,"d":0,"detail":"msdmo.dll","i":121,"t_ms":26799.4171,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":3628226212203793685,"b":3347150268376443223,"c":8386093285582598209,"d":28539401851006825,"detail":"Windows.ApplicationMode","i":122,"t_ms":26799.4192,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":5036784893815248956,"b":7308339910404171090,"c":21475953950551364,"d":0,"detail":"ResampleDmo.DLL","i":123,"t_ms":26799.4207,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":16880788215427203792,"b":3347150268376443255,"c":8099005284965512307,"d":34184295201993583,"detail":"windows.staterepository","i":124,"t_ms":26799.4232,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":9499552683770911590,"b":8516983530686608237,"c":30518475015546212,"d":0,"detail":"msmpeg2vdec.dll","i":125,"t_ms":26799.423600000002,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":3258792035475331643,"b":3342637885742805869,"c":7105636,"d":0,"detail":"msvproc.dll","i":126,"t_ms":26799.4253,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":2819348115834002272,"b":3347150268376443255,"c":8099005284965512307,"d":34184295201993583,"detail":"windows.staterepository","i":127,"t_ms":26799.4261,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":104444,"b":179,"c":6,"d":0,"detail":"tid=104444 active=179 flags=Loading|InMenu","i":128,"t_ms":26799.4281,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":81668,"b":179,"c":6,"d":0,"detail":"tid=81668 active=179 flags=Loading|InMenu","i":129,"t_ms":26799.4281,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101364,"b":179,"c":6,"d":0,"detail":"tid=101364 active=179 flags=Loading|InMenu","i":130,"t_ms":26799.4287,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":94844,"b":179,"c":6,"d":0,"detail":"tid=94844 active=179 flags=Loading|InMenu","i":131,"t_ms":26799.4296,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100576,"b":179,"c":6,"d":0,"detail":"tid=100576 active=179 flags=Loading|InMenu","i":132,"t_ms":26799.430699999997,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":81540,"b":179,"c":6,"d":0,"detail":"tid=81540 active=179 flags=Loading|InMenu","i":133,"t_ms":26799.4309,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102092,"b":179,"c":6,"d":0,"detail":"tid=102092 active=179 flags=Loading|InMenu","i":134,"t_ms":26799.430999999997,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100376,"b":179,"c":6,"d":0,"detail":"tid=100376 active=179 flags=Loading|InMenu","i":135,"t_ms":26799.431500000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":94960,"b":179,"c":6,"d":0,"detail":"tid=94960 active=179 flags=Loading|InMenu","i":136,"t_ms":26799.4316,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103396,"b":179,"c":6,"d":0,"detail":"tid=103396 active=179 flags=Loading|InMenu","i":137,"t_ms":26799.431800000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":92864,"b":179,"c":6,"d":0,"detail":"tid=92864 active=179 flags=Loading|InMenu","i":138,"t_ms":26799.4321,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":89916,"b":179,"c":6,"d":0,"detail":"tid=89916 active=179 flags=Loading|InMenu","i":139,"t_ms":26799.433,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":82696,"b":179,"c":6,"d":0,"detail":"tid=82696 active=179 flags=Loading|InMenu","i":140,"t_ms":26799.433100000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96388,"b":179,"c":6,"d":0,"detail":"tid=96388 active=179 flags=Loading|InMenu","i":141,"t_ms":26799.433100000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100500,"b":179,"c":6,"d":0,"detail":"tid=100500 active=179 flags=Loading|InMenu","i":142,"t_ms":26799.4332,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100232,"b":179,"c":6,"d":0,"detail":"tid=100232 active=179 flags=Loading|InMenu","i":143,"t_ms":26799.4332,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":25656,"b":196,"c":6,"d":0,"detail":"tid=25656 active=196 flags=Loading|InMenu","i":144,"t_ms":27835.8835,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":99552,"b":196,"c":6,"d":0,"detail":"tid=99552 active=196 flags=Loading|InMenu","i":145,"t_ms":27835.885000000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":94632,"b":196,"c":6,"d":0,"detail":"tid=94632 active=196 flags=Loading|InMenu","i":146,"t_ms":27835.887,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":81804,"b":196,"c":6,"d":0,"detail":"tid=81804 active=196 flags=Loading|InMenu","i":147,"t_ms":27835.887499999997,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":89360,"b":196,"c":6,"d":0,"detail":"tid=89360 active=196 flags=Loading|InMenu","i":148,"t_ms":27835.8898,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":99820,"b":196,"c":6,"d":0,"detail":"tid=99820 active=196 flags=Loading|InMenu","i":149,"t_ms":27835.8903,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95216,"b":196,"c":6,"d":0,"detail":"tid=95216 active=196 flags=Loading|InMenu","i":150,"t_ms":27835.891,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100968,"b":196,"c":6,"d":0,"detail":"tid=100968 active=196 flags=Loading|InMenu","i":151,"t_ms":27835.8911,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103452,"b":196,"c":6,"d":0,"detail":"tid=103452 active=196 flags=Loading|InMenu","i":152,"t_ms":27835.8912,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":79884,"b":196,"c":6,"d":0,"detail":"tid=79884 active=196 flags=Loading|InMenu","i":153,"t_ms":27835.8913,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98620,"b":196,"c":6,"d":0,"detail":"tid=98620 active=196 flags=Loading|InMenu","i":154,"t_ms":27835.8913,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":72084,"b":196,"c":6,"d":0,"detail":"tid=72084 active=196 flags=Loading|InMenu","i":155,"t_ms":27835.8913,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101772,"b":196,"c":6,"d":0,"detail":"tid=101772 active=196 flags=Loading|InMenu","i":156,"t_ms":27835.8914,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":80988,"b":196,"c":6,"d":0,"detail":"tid=80988 active=196 flags=Loading|InMenu","i":157,"t_ms":27835.891499999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100440,"b":196,"c":6,"d":0,"detail":"tid=100440 active=196 flags=Loading|InMenu","i":158,"t_ms":27835.891499999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95556,"b":196,"c":6,"d":0,"detail":"tid=95556 active=196 flags=Loading|InMenu","i":159,"t_ms":27835.891499999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":82568,"b":197,"c":6,"d":0,"detail":"tid=82568 active=197 flags=Loading|InMenu","i":160,"t_ms":29902.6538,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103396,"b":195,"c":6,"d":0,"detail":"tid=103396 active=195 flags=Loading|InMenu","i":161,"t_ms":37136.2577,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":97144,"b":195,"c":6,"d":0,"detail":"tid=97144 active=195 flags=Loading|InMenu","i":162,"t_ms":37136.259000000005,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":104796,"b":192,"c":6,"d":0,"detail":"tid=104796 active=192 flags=Loading|InMenu","i":163,"t_ms":44330.9368,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":36396,"b":192,"c":6,"d":0,"detail":"tid=36396 active=192 flags=Loading|InMenu","i":164,"t_ms":44330.937,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":94332,"b":192,"c":6,"d":0,"detail":"tid=94332 active=192 flags=Loading|InMenu","i":165,"t_ms":44330.937300000005,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":97496,"b":193,"c":6,"d":0,"detail":"tid=97496 active=193 flags=Loading|InMenu","i":166,"t_ms":47412.1588,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98796,"b":194,"c":6,"d":0,"detail":"tid=98796 active=194 flags=Loading|InMenu","i":167,"t_ms":51515.9735,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105352,"b":209,"c":6,"d":0,"detail":"tid=105352 active=209 flags=Loading|InMenu","i":168,"t_ms":54587.0567,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":45308,"b":209,"c":6,"d":0,"detail":"tid=45308 active=209 flags=Loading|InMenu","i":169,"t_ms":54587.0586,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100176,"b":209,"c":6,"d":0,"detail":"tid=100176 active=209 flags=Loading|InMenu","i":170,"t_ms":54587.0589,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":87368,"b":209,"c":6,"d":0,"detail":"tid=87368 active=209 flags=Loading|InMenu","i":171,"t_ms":54587.06080000001,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":57176,"b":209,"c":6,"d":0,"detail":"tid=57176 active=209 flags=Loading|InMenu","i":172,"t_ms":54587.0618,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98184,"b":209,"c":6,"d":0,"detail":"tid=98184 active=209 flags=Loading|InMenu","i":173,"t_ms":54587.0625,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95052,"b":209,"c":6,"d":0,"detail":"tid=95052 active=209 flags=Loading|InMenu","i":174,"t_ms":54587.0653,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":89988,"b":209,"c":6,"d":0,"detail":"tid=89988 active=209 flags=Loading|InMenu","i":175,"t_ms":54587.0654,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105436,"b":209,"c":6,"d":0,"detail":"tid=105436 active=209 flags=Loading|InMenu","i":176,"t_ms":54587.0654,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96880,"b":209,"c":6,"d":0,"detail":"tid=96880 active=209 flags=Loading|InMenu","i":177,"t_ms":54587.0654,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104496,"b":209,"c":6,"d":0,"detail":"tid=104496 active=209 flags=Loading|InMenu","i":178,"t_ms":54587.0656,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106304,"b":209,"c":6,"d":0,"detail":"tid=106304 active=209 flags=Loading|InMenu","i":179,"t_ms":54587.0656,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102888,"b":209,"c":6,"d":0,"detail":"tid=102888 active=209 flags=Loading|InMenu","i":180,"t_ms":54587.0657,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":69096,"b":209,"c":6,"d":0,"detail":"tid=69096 active=209 flags=Loading|InMenu","i":181,"t_ms":54587.0657,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103788,"b":209,"c":6,"d":0,"detail":"tid=103788 active=209 flags=Loading|InMenu","i":182,"t_ms":54587.0658,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":71548,"b":220,"c":6,"d":0,"detail":"tid=71548 active=220 flags=Loading|InMenu","i":183,"t_ms":55621.6885,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101696,"b":220,"c":6,"d":0,"detail":"tid=101696 active=220 flags=Loading|InMenu","i":184,"t_ms":55621.691,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":50332,"b":220,"c":6,"d":0,"detail":"tid=50332 active=220 flags=Loading|InMenu","i":185,"t_ms":55621.6948,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97124,"b":220,"c":6,"d":0,"detail":"tid=97124 active=220 flags=Loading|InMenu","i":186,"t_ms":55621.695,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":74656,"b":220,"c":6,"d":0,"detail":"tid=74656 active=220 flags=Loading|InMenu","i":187,"t_ms":55621.6951,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106320,"b":220,"c":6,"d":0,"detail":"tid=106320 active=220 flags=Loading|InMenu","i":188,"t_ms":55621.695199999995,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":47772,"b":220,"c":6,"d":0,"detail":"tid=47772 active=220 flags=Loading|InMenu","i":189,"t_ms":55621.695199999995,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96140,"b":220,"c":6,"d":0,"detail":"tid=96140 active=220 flags=Loading|InMenu","i":190,"t_ms":55621.6953,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":91608,"b":220,"c":6,"d":0,"detail":"tid=91608 active=220 flags=Loading|InMenu","i":191,"t_ms":55621.6953,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101300,"b":220,"c":6,"d":0,"detail":"tid=101300 active=220 flags=Loading|InMenu","i":192,"t_ms":55621.6954,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":79824,"b":220,"c":6,"d":0,"detail":"tid=79824 active=220 flags=Loading|InMenu","i":193,"t_ms":55621.6955,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101236,"b":233,"c":6,"d":0,"detail":"tid=101236 active=233 flags=Loading|InMenu","i":194,"t_ms":56654.1817,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100144,"b":233,"c":6,"d":0,"detail":"tid=100144 active=233 flags=Loading|InMenu","i":195,"t_ms":56654.181800000006,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101896,"b":233,"c":6,"d":0,"detail":"tid=101896 active=233 flags=Loading|InMenu","i":196,"t_ms":56654.1864,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95132,"b":233,"c":6,"d":0,"detail":"tid=95132 active=233 flags=Loading|InMenu","i":197,"t_ms":56654.1869,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":78360,"b":233,"c":6,"d":0,"detail":"tid=78360 active=233 flags=Loading|InMenu","i":198,"t_ms":56654.1871,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":79528,"b":233,"c":6,"d":0,"detail":"tid=79528 active=233 flags=Loading|InMenu","i":199,"t_ms":56654.1879,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":71912,"b":233,"c":6,"d":0,"detail":"tid=71912 active=233 flags=Loading|InMenu","i":200,"t_ms":56654.1881,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98716,"b":233,"c":6,"d":0,"detail":"tid=98716 active=233 flags=Loading|InMenu","i":201,"t_ms":56654.1882,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":80776,"b":233,"c":6,"d":0,"detail":"tid=80776 active=233 flags=Loading|InMenu","i":202,"t_ms":56654.1885,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":99584,"b":233,"c":6,"d":0,"detail":"tid=99584 active=233 flags=Loading|InMenu","i":203,"t_ms":56654.1887,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97132,"b":233,"c":6,"d":0,"detail":"tid=97132 active=233 flags=Loading|InMenu","i":204,"t_ms":56654.1889,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":3960,"b":233,"c":6,"d":0,"detail":"tid=3960 active=233 flags=Loading|InMenu","i":205,"t_ms":56654.189000000006,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":92820,"b":233,"c":6,"d":0,"detail":"tid=92820 active=233 flags=Loading|InMenu","i":206,"t_ms":56654.189000000006,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96300,"b":233,"c":6,"d":0,"detail":"tid=96300 active=233 flags=Loading|InMenu","i":207,"t_ms":56654.189000000006,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103416,"b":233,"c":6,"d":0,"detail":"tid=103416 active=233 flags=Loading|InMenu","i":208,"t_ms":56654.1911,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":95168,"b":328,"c":6,"d":0,"detail":"tid=95168 active=328 flags=Loading|InMenu","i":209,"t_ms":57950.3148,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103180,"b":328,"c":6,"d":0,"detail":"tid=103180 active=328 flags=Loading|InMenu","i":210,"t_ms":57950.3156,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":78684,"b":328,"c":6,"d":0,"detail":"tid=78684 active=328 flags=Loading|InMenu","i":211,"t_ms":57950.3163,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105476,"b":328,"c":6,"d":0,"detail":"tid=105476 active=328 flags=Loading|InMenu","i":212,"t_ms":57950.3196,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":91528,"b":328,"c":6,"d":0,"detail":"tid=91528 active=328 flags=Loading|InMenu","i":213,"t_ms":57950.320400000004,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":56648,"b":328,"c":6,"d":0,"detail":"tid=56648 active=328 flags=Loading|InMenu","i":214,"t_ms":57950.3212,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102904,"b":328,"c":6,"d":0,"detail":"tid=102904 active=328 flags=Loading|InMenu","i":215,"t_ms":57950.3223,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97296,"b":328,"c":6,"d":0,"detail":"tid=97296 active=328 flags=Loading|InMenu","i":216,"t_ms":57950.3225,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103916,"b":328,"c":6,"d":0,"detail":"tid=103916 active=328 flags=Loading|InMenu","i":217,"t_ms":57950.3228,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98624,"b":328,"c":6,"d":0,"detail":"tid=98624 active=328 flags=Loading|InMenu","i":218,"t_ms":57950.3228,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102808,"b":328,"c":6,"d":0,"detail":"tid=102808 active=328 flags=Loading|InMenu","i":219,"t_ms":57950.3232,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":79316,"b":328,"c":6,"d":0,"detail":"tid=79316 active=328 flags=Loading|InMenu","i":220,"t_ms":57950.323300000004,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103396,"b":328,"c":6,"d":0,"detail":"tid=103396 active=328 flags=Loading|InMenu","i":221,"t_ms":57950.324100000005,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101728,"b":328,"c":6,"d":0,"detail":"tid=101728 active=328 flags=Loading|InMenu","i":222,"t_ms":57950.324799999995,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100732,"b":328,"c":6,"d":0,"detail":"tid=100732 active=328 flags=Loading|InMenu","i":223,"t_ms":57950.324799999995,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97620,"b":328,"c":6,"d":0,"detail":"tid=97620 active=328 flags=Loading|InMenu","i":224,"t_ms":57950.3251,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98552,"b":397,"c":6,"d":0,"detail":"tid=98552 active=397 flags=Loading|InMenu","i":225,"t_ms":59913.041300000004,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":99540,"b":397,"c":6,"d":0,"detail":"tid=99540 active=397 flags=Loading|InMenu","i":226,"t_ms":59913.041300000004,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":76292,"b":397,"c":6,"d":0,"detail":"tid=76292 active=397 flags=Loading|InMenu","i":227,"t_ms":59913.0431,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102628,"b":397,"c":6,"d":0,"detail":"tid=102628 active=397 flags=Loading|InMenu","i":228,"t_ms":59913.0432,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":79396,"b":397,"c":6,"d":0,"detail":"tid=79396 active=397 flags=Loading|InMenu","i":229,"t_ms":59913.0435,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":78324,"b":397,"c":6,"d":0,"detail":"tid=78324 active=397 flags=Loading|InMenu","i":230,"t_ms":59913.0438,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":82624,"b":397,"c":6,"d":0,"detail":"tid=82624 active=397 flags=Loading|InMenu","i":231,"t_ms":59913.0439,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":82480,"b":397,"c":6,"d":0,"detail":"tid=82480 active=397 flags=Loading|InMenu","i":232,"t_ms":59913.044200000004,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96732,"b":397,"c":6,"d":0,"detail":"tid=96732 active=397 flags=Loading|InMenu","i":233,"t_ms":59913.0452,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100124,"b":397,"c":6,"d":0,"detail":"tid=100124 active=397 flags=Loading|InMenu","i":234,"t_ms":59913.0455,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":99232,"b":397,"c":6,"d":0,"detail":"tid=99232 active=397 flags=Loading|InMenu","i":235,"t_ms":59913.045699999995,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96824,"b":397,"c":6,"d":0,"detail":"tid=96824 active=397 flags=Loading|InMenu","i":236,"t_ms":59913.0474,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103948,"b":397,"c":6,"d":0,"detail":"tid=103948 active=397 flags=Loading|InMenu","i":237,"t_ms":59913.0474,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106400,"b":397,"c":6,"d":0,"detail":"tid=106400 active=397 flags=Loading|InMenu","i":238,"t_ms":59913.0477,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104640,"b":397,"c":6,"d":0,"detail":"tid=104640 active=397 flags=Loading|InMenu","i":239,"t_ms":59913.0478,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98724,"b":397,"c":6,"d":0,"detail":"tid=98724 active=397 flags=Loading|InMenu","i":240,"t_ms":59913.0482,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105800,"b":487,"c":6,"d":0,"detail":"tid=105800 active=487 flags=Loading|InMenu","i":241,"t_ms":63848.5721,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101112,"b":487,"c":6,"d":0,"detail":"tid=101112 active=487 flags=Loading|InMenu","i":242,"t_ms":63848.5729,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95936,"b":487,"c":6,"d":0,"detail":"tid=95936 active=487 flags=Loading|InMenu","i":243,"t_ms":63848.5746,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":80068,"b":487,"c":6,"d":0,"detail":"tid=80068 active=487 flags=Loading|InMenu","i":244,"t_ms":63848.576700000005,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100168,"b":487,"c":6,"d":0,"detail":"tid=100168 active=487 flags=Loading|InMenu","i":245,"t_ms":63848.5771,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105380,"b":487,"c":6,"d":0,"detail":"tid=105380 active=487 flags=Loading|InMenu","i":246,"t_ms":63848.578,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":83952,"b":487,"c":6,"d":0,"detail":"tid=83952 active=487 flags=Loading|InMenu","i":247,"t_ms":63848.5781,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103292,"b":487,"c":6,"d":0,"detail":"tid=103292 active=487 flags=Loading|InMenu","i":248,"t_ms":63848.5781,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105836,"b":487,"c":6,"d":0,"detail":"tid=105836 active=487 flags=Loading|InMenu","i":249,"t_ms":63848.5799,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":84312,"b":487,"c":6,"d":0,"detail":"tid=84312 active=487 flags=Loading|InMenu","i":250,"t_ms":63848.581000000006,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98500,"b":487,"c":6,"d":0,"detail":"tid=98500 active=487 flags=Loading|InMenu","i":251,"t_ms":63848.5827,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":91776,"b":487,"c":6,"d":0,"detail":"tid=91776 active=487 flags=Loading|InMenu","i":252,"t_ms":63848.583,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":76336,"b":487,"c":6,"d":0,"detail":"tid=76336 active=487 flags=Loading|InMenu","i":253,"t_ms":63848.5836,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":72348,"b":487,"c":6,"d":0,"detail":"tid=72348 active=487 flags=Loading|InMenu","i":254,"t_ms":63848.583699999996,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":93600,"b":487,"c":6,"d":0,"detail":"tid=93600 active=487 flags=Loading|InMenu","i":255,"t_ms":63848.5841,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":94896,"b":487,"c":6,"d":0,"detail":"tid=94896 active=487 flags=Loading|InMenu","i":256,"t_ms":63848.584500000004,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106116,"b":533,"c":6,"d":0,"detail":"tid=106116 active=533 flags=Loading|InMenu","i":257,"t_ms":66073.5442,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103164,"b":533,"c":6,"d":0,"detail":"tid=103164 active=533 flags=Loading|InMenu","i":258,"t_ms":66073.545,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96156,"b":533,"c":6,"d":0,"detail":"tid=96156 active=533 flags=Loading|InMenu","i":259,"t_ms":66073.5471,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105888,"b":533,"c":6,"d":0,"detail":"tid=105888 active=533 flags=Loading|InMenu","i":260,"t_ms":66073.5592,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100672,"b":533,"c":6,"d":0,"detail":"tid=100672 active=533 flags=Loading|InMenu","i":261,"t_ms":66073.5611,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":69800,"b":533,"c":6,"d":0,"detail":"tid=69800 active=533 flags=Loading|InMenu","i":262,"t_ms":66073.5653,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105624,"b":533,"c":6,"d":0,"detail":"tid=105624 active=533 flags=Loading|InMenu","i":263,"t_ms":66073.5679,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":80976,"b":533,"c":6,"d":0,"detail":"tid=80976 active=533 flags=Loading|InMenu","i":264,"t_ms":66073.5692,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":40032,"b":533,"c":6,"d":0,"detail":"tid=40032 active=533 flags=Loading|InMenu","i":265,"t_ms":66073.57,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103416,"b":533,"c":6,"d":0,"detail":"tid=103416 active=533 flags=Loading|InMenu","i":266,"t_ms":66073.5734,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104456,"b":533,"c":6,"d":0,"detail":"tid=104456 active=533 flags=Loading|InMenu","i":267,"t_ms":66073.5747,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106260,"b":533,"c":6,"d":0,"detail":"tid=106260 active=533 flags=Loading|InMenu","i":268,"t_ms":66073.5759,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97048,"b":533,"c":6,"d":0,"detail":"tid=97048 active=533 flags=Loading|InMenu","i":269,"t_ms":66073.576,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98164,"b":533,"c":6,"d":0,"detail":"tid=98164 active=533 flags=Loading|InMenu","i":270,"t_ms":66073.576,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96012,"b":533,"c":6,"d":0,"detail":"tid=96012 active=533 flags=Loading|InMenu","i":271,"t_ms":66073.57609999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104500,"b":533,"c":6,"d":0,"detail":"tid=104500 active=533 flags=Loading|InMenu","i":272,"t_ms":66073.57740000001,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":6,"b":67956,"c":0,"d":0,"detail":"flags=Loading|InMenu","i":273,"t_ms":86611.1156,"tid":89916,"type":2,"type_name":"Heartbeat"}
+{"a":98248,"b":535,"c":6,"d":0,"detail":"tid=98248 active=535 flags=Loading|InMenu","i":274,"t_ms":96548.7911,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100736,"b":535,"c":6,"d":0,"detail":"tid=100736 active=535 flags=Loading|InMenu","i":275,"t_ms":96548.79119999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100736,"b":534,"c":6,"d":0,"detail":"tid=100736 active=534 flags=Loading|InMenu","i":276,"t_ms":99643.75839999999,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":96384,"b":543,"c":6,"d":0,"detail":"tid=96384 active=543 flags=Loading|InMenu","i":277,"t_ms":111209.8906,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105032,"b":543,"c":6,"d":0,"detail":"tid=105032 active=543 flags=Loading|InMenu","i":278,"t_ms":111209.89330000001,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":34620,"b":543,"c":6,"d":0,"detail":"tid=34620 active=543 flags=Loading|InMenu","i":279,"t_ms":111209.9013,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102116,"b":543,"c":6,"d":0,"detail":"tid=102116 active=543 flags=Loading|InMenu","i":280,"t_ms":111209.9084,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96652,"b":543,"c":6,"d":0,"detail":"tid=96652 active=543 flags=Loading|InMenu","i":281,"t_ms":111209.91279999999,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":92664,"b":543,"c":6,"d":0,"detail":"tid=92664 active=543 flags=Loading|InMenu","i":282,"t_ms":111209.91290000001,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":93056,"b":543,"c":6,"d":0,"detail":"tid=93056 active=543 flags=Loading|InMenu","i":283,"t_ms":111209.91290000001,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":90544,"b":543,"c":6,"d":0,"detail":"tid=90544 active=543 flags=Loading|InMenu","i":284,"t_ms":111209.913,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103732,"b":543,"c":6,"d":0,"detail":"tid=103732 active=543 flags=Loading|InMenu","i":285,"t_ms":111209.913,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96384,"b":537,"c":6,"d":0,"detail":"tid=96384 active=537 flags=Loading|InMenu","i":286,"t_ms":112250.8139,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":105032,"b":537,"c":6,"d":0,"detail":"tid=105032 active=537 flags=Loading|InMenu","i":287,"t_ms":112250.815,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":102116,"b":537,"c":6,"d":0,"detail":"tid=102116 active=537 flags=Loading|InMenu","i":288,"t_ms":112250.8225,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":92664,"b":537,"c":6,"d":0,"detail":"tid=92664 active=537 flags=Loading|InMenu","i":289,"t_ms":112250.82609999999,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":90544,"b":537,"c":6,"d":0,"detail":"tid=90544 active=537 flags=Loading|InMenu","i":290,"t_ms":112250.82620000001,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":103732,"b":537,"c":6,"d":0,"detail":"tid=103732 active=537 flags=Loading|InMenu","i":291,"t_ms":112250.8263,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":93056,"b":536,"c":6,"d":0,"detail":"tid=93056 active=536 flags=Loading|InMenu","i":292,"t_ms":113273.9667,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":96652,"b":535,"c":6,"d":0,"detail":"tid=96652 active=535 flags=Loading|InMenu","i":293,"t_ms":116360.878,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":16312,"b":534,"c":6,"d":0,"detail":"tid=16312 active=534 flags=Loading|InMenu","i":294,"t_ms":118392.9096,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":34620,"b":533,"c":6,"d":0,"detail":"tid=34620 active=533 flags=Loading|InMenu","i":295,"t_ms":122508.4664,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":80884,"b":534,"c":6,"d":0,"detail":"tid=80884 active=534 flags=Loading|InMenu","i":296,"t_ms":136865.44520000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":58916,"b":533,"c":6,"d":0,"detail":"tid=58916 active=533 flags=Loading|InMenu","i":297,"t_ms":141991.88770000002,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":81572,"b":534,"c":6,"d":0,"detail":"tid=81572 active=534 flags=Loading|InMenu","i":298,"t_ms":145070.9986,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":6,"b":67956,"c":0,"d":0,"detail":"flags=Loading|InMenu","i":299,"t_ms":146697.5354,"tid":89916,"type":2,"type_name":"Heartbeat"}
+{"a":105424,"b":536,"c":6,"d":0,"detail":"tid=105424 active=536 flags=Loading|InMenu","i":300,"t_ms":147156.8797,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105720,"b":536,"c":6,"d":0,"detail":"tid=105720 active=536 flags=Loading|InMenu","i":301,"t_ms":147156.8861,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98880,"b":537,"c":6,"d":0,"detail":"tid=98880 active=537 flags=Loading|InMenu","i":302,"t_ms":148182.3557,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102092,"b":536,"c":6,"d":0,"detail":"tid=102092 active=536 flags=Loading|InMenu","i":303,"t_ms":157409.4417,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":16183312382843090510,"b":7218787861763673668,"c":27756,"d":0,"detail":"DNSAPI.dll","i":304,"t_ms":161524.23580000002,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":17344243676445762647,"b":30518475013837646,"c":0,"d":0,"detail":"NSI.dll","i":305,"t_ms":161524.2596,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":9620782658209675502,"b":8100964610073649522,"c":1819042862,"d":0,"detail":"rasadhlp.dll","i":306,"t_ms":161524.2708,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":744998698210865782,"b":8389762330265679718,"c":1819042862,"d":0,"detail":"fwpuclnt.dll","i":307,"t_ms":161524.2724,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":95788,"b":542,"c":6,"d":0,"detail":"tid=95788 active=542 flags=Loading|InMenu","i":308,"t_ms":161524.30000000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":81076,"b":542,"c":6,"d":0,"detail":"tid=81076 active=542 flags=Loading|InMenu","i":309,"t_ms":161524.3187,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105812,"b":542,"c":6,"d":0,"detail":"tid=105812 active=542 flags=Loading|InMenu","i":310,"t_ms":161524.3206,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95224,"b":542,"c":6,"d":0,"detail":"tid=95224 active=542 flags=Loading|InMenu","i":311,"t_ms":161524.3206,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104232,"b":542,"c":6,"d":0,"detail":"tid=104232 active=542 flags=Loading|InMenu","i":312,"t_ms":161524.3208,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102124,"b":542,"c":6,"d":0,"detail":"tid=102124 active=542 flags=Loading|InMenu","i":313,"t_ms":161524.3208,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":314,"t_ms":161721.68579999998,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":315,"t_ms":161727.842,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":316,"t_ms":161731.3286,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":317,"t_ms":161741.12389999998,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":318,"t_ms":161758.6142,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":319,"t_ms":161782.7689,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":320,"t_ms":161802.8448,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":321,"t_ms":161811.99240000002,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":322,"t_ms":161823.9078,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":323,"t_ms":161829.2705,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":656,"b":6,"c":100,"d":0,"detail":"hitch=656ms flags=Loading|InMenu interval=100ms","i":324,"t_ms":161829.3253,"tid":89916,"type":50,"type_name":"PerfHitch"}
+{"a":105184,"b":549,"c":6,"d":0,"detail":"tid=105184 active=549 flags=Loading|InMenu","i":325,"t_ms":162555.0473,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97788,"b":549,"c":6,"d":0,"detail":"tid=97788 active=549 flags=Loading|InMenu","i":326,"t_ms":162555.0478,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105604,"b":549,"c":6,"d":0,"detail":"tid=105604 active=549 flags=Loading|InMenu","i":327,"t_ms":162555.0494,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101252,"b":549,"c":6,"d":0,"detail":"tid=101252 active=549 flags=Loading|InMenu","i":328,"t_ms":162555.0494,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98852,"b":549,"c":6,"d":0,"detail":"tid=98852 active=549 flags=Loading|InMenu","i":329,"t_ms":162555.0497,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":92344,"b":549,"c":6,"d":0,"detail":"tid=92344 active=549 flags=Loading|InMenu","i":330,"t_ms":162555.05,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96832,"b":549,"c":6,"d":0,"detail":"tid=96832 active=549 flags=Loading|InMenu","i":331,"t_ms":162555.05,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":8539159157272839871,"b":7954849118506541389,"c":117,"d":0,"detail":"Main Menu","i":332,"t_ms":163721.7021,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":333,"t_ms":163724.5976,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18206728611543042474,"b":28548198581563203,"c":0,"d":0,"detail":"Console","i":334,"t_ms":163754.8417,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18206728611543042474,"b":28548198581563203,"c":0,"d":0,"detail":"Console","i":335,"t_ms":163755.3337,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":336,"t_ms":163755.7748,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16755473140801572137,"b":8388342808928415564,"c":32199672318226515,"d":0,"detail":"LoadWaitSpinner","i":337,"t_ms":163757.7902,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"detail":"Loading Menu","i":338,"t_ms":163758.10150000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"i":339,"t_ms":163758.1017,"tid":67956,"type":21,"type_name":"LoadEnd"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":340,"t_ms":163770.5166,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":972414919214659149,"b":7954849118051914818,"c":117,"d":0,"detail":"BTPS Menu","i":341,"t_ms":163781.6566,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15569992048554646323,"b":7299316218541795651,"c":33899465822008436,"d":0,"detail":"CinemaLetterbox","i":342,"t_ms":163781.9104,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15569992048554646323,"b":7299316218541795651,"c":33899465822008436,"d":0,"detail":"CinemaLetterbox","i":343,"t_ms":163782.1162,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":344,"t_ms":163782.3549,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":345,"t_ms":163782.5541,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":346,"t_ms":163783.0168,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":347,"t_ms":163783.23810000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":348,"t_ms":163783.4316,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":349,"t_ms":163785.5122,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":350,"t_ms":163785.9181,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":351,"t_ms":163788.2705,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":71548,"b":533,"c":4,"d":0,"detail":"tid=71548 active=533 flags=InMenu","i":352,"t_ms":164586.4656,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":101696,"b":533,"c":4,"d":0,"detail":"tid=101696 active=533 flags=InMenu","i":353,"t_ms":164586.46730000002,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":95132,"b":533,"c":4,"d":0,"detail":"tid=95132 active=533 flags=InMenu","i":354,"t_ms":164586.4694,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":95556,"b":533,"c":4,"d":0,"detail":"tid=95556 active=533 flags=InMenu","i":355,"t_ms":164586.4708,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":80776,"b":533,"c":4,"d":0,"detail":"tid=80776 active=533 flags=InMenu","i":356,"t_ms":164586.471,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":50332,"b":533,"c":4,"d":0,"detail":"tid=50332 active=533 flags=InMenu","i":357,"t_ms":164586.47110000002,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":97124,"b":533,"c":4,"d":0,"detail":"tid=97124 active=533 flags=InMenu","i":358,"t_ms":164586.4712,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":74656,"b":533,"c":4,"d":0,"detail":"tid=74656 active=533 flags=InMenu","i":359,"t_ms":164586.47139999998,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":106320,"b":533,"c":4,"d":0,"detail":"tid=106320 active=533 flags=InMenu","i":360,"t_ms":164586.47139999998,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":47772,"b":533,"c":4,"d":0,"detail":"tid=47772 active=533 flags=InMenu","i":361,"t_ms":164586.47149999999,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":96140,"b":533,"c":4,"d":0,"detail":"tid=96140 active=533 flags=InMenu","i":362,"t_ms":164586.47149999999,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":91608,"b":533,"c":4,"d":0,"detail":"tid=91608 active=533 flags=InMenu","i":363,"t_ms":164586.47160000002,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":101300,"b":533,"c":4,"d":0,"detail":"tid=101300 active=533 flags=InMenu","i":364,"t_ms":164586.47160000002,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":79824,"b":533,"c":4,"d":0,"detail":"tid=79824 active=533 flags=InMenu","i":365,"t_ms":164586.4717,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":97132,"b":533,"c":4,"d":0,"detail":"tid=97132 active=533 flags=InMenu","i":366,"t_ms":164586.4717,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":3960,"b":533,"c":4,"d":0,"detail":"tid=3960 active=533 flags=InMenu","i":367,"t_ms":164586.4717,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":5957,"b":4,"c":100,"d":0,"detail":"hitch=5.9s flags=InMenu interval=100ms","i":368,"t_ms":169852.7732,"tid":67956,"type":50,"type_name":"PerfHitch"}
+{"a":15190270529110324120,"b":6861568495989449043,"c":3906366043244212292,"d":15544084808544351,"detail":"save=Save109_D0828366_0_EC97","i":369,"t_ms":173273.6137,"tid":67956,"type":22,"type_name":"SaveLoadStart"}
+{"a":16755473140801572137,"b":8388342808928415564,"c":32199672318226515,"d":0,"detail":"LoadWaitSpinner","i":370,"t_ms":173303.4206,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16755473140801572137,"b":8388342808928415564,"c":32199672318226515,"d":0,"detail":"LoadWaitSpinner","i":371,"t_ms":173303.69590000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16755473140801572137,"b":8388342808928415564,"c":32199672318226515,"d":0,"detail":"LoadWaitSpinner","i":372,"t_ms":173304.4989,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16755473140801572137,"b":8388342808928415564,"c":32199672318226515,"d":0,"detail":"LoadWaitSpinner","i":373,"t_ms":173304.70679999999,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":374,"t_ms":173304.89320000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":375,"t_ms":173305.0802,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16755473140801572137,"b":8388342808928415564,"c":32199672318226515,"d":0,"detail":"LoadWaitSpinner","i":376,"t_ms":173305.2687,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":377,"t_ms":173305.67239999998,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":972414919214659149,"b":7954849118051914818,"c":117,"d":0,"detail":"BTPS Menu","i":378,"t_ms":173305.8748,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":379,"t_ms":173306.065,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":5061174168017485111,"b":7311118045337900098,"c":8461812131807453548,"d":0,"detail":"BTPS Ovelay Menu","i":380,"t_ms":173306.2497,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":381,"t_ms":173306.4314,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":382,"t_ms":173306.6097,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8539159157272839871,"b":7954849118506541389,"c":117,"d":0,"detail":"Main Menu","i":383,"t_ms":173318.0583,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":708346115853980766,"b":7299526246736879942,"c":30062,"d":0,"detail":"Fader Menu","i":384,"t_ms":173318.4002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":385,"t_ms":173318.714,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15569992048554646323,"b":7299316218541795651,"c":33899465822008436,"d":0,"detail":"CinemaLetterbox","i":386,"t_ms":173318.94009999998,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":3656111720913100332,"b":8751164131487475010,"c":127978875152727,"d":0,"detail":"BestiaryWidget","i":387,"t_ms":173319.1722,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":388,"t_ms":173319.3531,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":389,"t_ms":173319.5667,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":390,"t_ms":173319.7441,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":391,"t_ms":173319.9218,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"detail":"Loading Menu","i":392,"t_ms":173324.8531,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"i":393,"t_ms":173324.8597,"tid":67956,"type":20,"type_name":"LoadStart"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":394,"t_ms":173328.2083,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":395,"t_ms":173328.8892,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":396,"t_ms":173329.13249999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":397,"t_ms":173329.3366,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":398,"t_ms":173329.5815,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":399,"t_ms":173329.78120000003,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":400,"t_ms":173329.993,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":401,"t_ms":173330.2401,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":402,"t_ms":173330.50879999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":403,"t_ms":173330.7396,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":3656111720913100332,"b":8751164131487475010,"c":127978875152727,"d":0,"detail":"BestiaryWidget","i":404,"t_ms":173331.0266,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":405,"t_ms":173331.29439999998,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":406,"t_ms":173331.51,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":708346115853980766,"b":7299526246736879942,"c":30062,"d":0,"detail":"Fader Menu","i":407,"t_ms":173331.7653,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":408,"t_ms":173331.9814,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":409,"t_ms":173332.16640000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":410,"t_ms":173332.34730000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":411,"t_ms":173332.5327,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":412,"t_ms":173332.75660000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":413,"t_ms":173332.95380000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":414,"t_ms":173333.1428,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":415,"t_ms":173333.3235,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":416,"t_ms":173333.5196,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":417,"t_ms":173333.7046,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":418,"t_ms":173333.8851,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":419,"t_ms":173334.0671,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":420,"t_ms":173334.2449,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":421,"t_ms":173334.4225,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":422,"t_ms":173334.6263,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":423,"t_ms":173334.8412,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":424,"t_ms":173335.07869999998,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1609,"b":6,"c":100,"d":0,"detail":"hitch=1.6s flags=Loading|InMenu interval=100ms","i":425,"t_ms":173335.1061,"tid":67956,"type":50,"type_name":"PerfHitch"}
+{"a":96604,"b":504,"c":6,"d":0,"detail":"tid=96604 active=504 flags=Loading|InMenu","i":426,"t_ms":174465.8819,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":92864,"b":504,"c":6,"d":0,"detail":"tid=92864 active=504 flags=Loading|InMenu","i":427,"t_ms":174465.8852,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":96388,"b":504,"c":6,"d":0,"detail":"tid=96388 active=504 flags=Loading|InMenu","i":428,"t_ms":174465.8859,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":100500,"b":504,"c":6,"d":0,"detail":"tid=100500 active=504 flags=Loading|InMenu","i":429,"t_ms":174465.886,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":93492,"b":504,"c":6,"d":0,"detail":"tid=93492 active=504 flags=Loading|InMenu","i":430,"t_ms":174465.8888,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":71140,"b":508,"c":6,"d":0,"detail":"tid=71140 active=508 flags=Loading|InMenu","i":431,"t_ms":180624.5552,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103620,"b":508,"c":6,"d":0,"detail":"tid=103620 active=508 flags=Loading|InMenu","i":432,"t_ms":180624.57069999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102936,"b":508,"c":6,"d":0,"detail":"tid=102936 active=508 flags=Loading|InMenu","i":433,"t_ms":180624.5884,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":89716,"b":508,"c":6,"d":0,"detail":"tid=89716 active=508 flags=Loading|InMenu","i":434,"t_ms":180624.5887,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":81572,"b":502,"c":6,"d":0,"detail":"tid=81572 active=502 flags=Loading|InMenu","i":435,"t_ms":181641.9033,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":100576,"b":502,"c":6,"d":0,"detail":"tid=100576 active=502 flags=Loading|InMenu","i":436,"t_ms":181641.905,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":80884,"b":502,"c":6,"d":0,"detail":"tid=80884 active=502 flags=Loading|InMenu","i":437,"t_ms":181641.9061,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":104156,"b":502,"c":6,"d":0,"detail":"tid=104156 active=502 flags=Loading|InMenu","i":438,"t_ms":181641.907,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":81756,"b":502,"c":6,"d":0,"detail":"tid=81756 active=502 flags=Loading|InMenu","i":439,"t_ms":181641.9071,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":101796,"b":502,"c":6,"d":0,"detail":"tid=101796 active=502 flags=Loading|InMenu","i":440,"t_ms":181641.9072,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":95716,"b":501,"c":6,"d":0,"detail":"tid=95716 active=501 flags=Loading|InMenu","i":441,"t_ms":182674.95690000002,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":5061174168017485111,"b":7311118045337900098,"c":8461812131807453548,"d":0,"detail":"BTPS Ovelay Menu","i":442,"t_ms":183027.9715,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":972414919214659149,"b":7954849118051914818,"c":117,"d":0,"detail":"BTPS Menu","i":443,"t_ms":183028.3492,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":1,"b":0,"c":0,"d":0,"detail":"loaded","i":444,"t_ms":183101.08,"tid":67956,"type":23,"type_name":"SaveLoadEnd"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":445,"t_ms":183143.9081,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":446,"t_ms":183144.2137,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":447,"t_ms":183144.4565,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":448,"t_ms":183144.68099999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":449,"t_ms":183144.90509999997,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":450,"t_ms":183145.11239999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":451,"t_ms":183145.3142,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":452,"t_ms":183145.5118,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"detail":"Loading Menu","i":453,"t_ms":183145.97420000003,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"i":454,"t_ms":183145.97449999998,"tid":67956,"type":21,"type_name":"LoadEnd"}
+{"a":15569992048554646323,"b":7299316218541795651,"c":33899465822008436,"d":0,"detail":"CinemaLetterbox","i":455,"t_ms":183393.32200000001,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":15569992048554646323,"b":7299316218541795651,"c":33899465822008436,"d":0,"detail":"CinemaLetterbox","i":456,"t_ms":183393.59,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":9090351034051533461,"b":8461812131803977032,"c":0,"d":0,"detail":"HUD Menu","i":457,"t_ms":183393.78220000002,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":9090351034051533461,"b":8461812131803977032,"c":0,"d":0,"detail":"HUD Menu","i":458,"t_ms":183393.97,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":459,"t_ms":183394.1954,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":460,"t_ms":183394.4057,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":461,"t_ms":183394.5904,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":462,"t_ms":183394.79929999998,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":463,"t_ms":183395.00269999998,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":464,"t_ms":183395.18279999998,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":465,"t_ms":183395.3639,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":466,"t_ms":183395.5467,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":467,"t_ms":183395.728,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":468,"t_ms":183395.91749999998,"tid":89916,"type":10,"type_name":"MenuOpen"}
+{"a":3314747177543350107,"b":7954849118607862093,"c":117,"d":0,"detail":"Mist Menu","i":469,"t_ms":183430.80789999999,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":90328,"b":514,"c":0,"d":0,"detail":"tid=90328 active=514","i":470,"t_ms":183687.24599999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105584,"b":514,"c":0,"d":0,"detail":"tid=105584 active=514","i":471,"t_ms":183687.2479,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":80996,"b":514,"c":0,"d":0,"detail":"tid=80996 active=514","i":472,"t_ms":183687.2481,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102288,"b":514,"c":0,"d":0,"detail":"tid=102288 active=514","i":473,"t_ms":183687.2519,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104220,"b":514,"c":0,"d":0,"detail":"tid=104220 active=514","i":474,"t_ms":183687.253,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":92340,"b":514,"c":0,"d":0,"detail":"tid=92340 active=514","i":475,"t_ms":183687.2535,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":94156,"b":514,"c":0,"d":0,"detail":"tid=94156 active=514","i":476,"t_ms":183687.2537,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":94812,"b":514,"c":0,"d":0,"detail":"tid=94812 active=514","i":477,"t_ms":183687.25470000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100584,"b":514,"c":0,"d":0,"detail":"tid=100584 active=514","i":478,"t_ms":183687.25470000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97376,"b":514,"c":0,"d":0,"detail":"tid=97376 active=514","i":479,"t_ms":183687.2548,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102072,"b":514,"c":0,"d":0,"detail":"tid=102072 active=514","i":480,"t_ms":183687.2549,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":81028,"b":514,"c":0,"d":0,"detail":"tid=81028 active=514","i":481,"t_ms":183687.2549,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":18648,"b":514,"c":0,"d":0,"detail":"tid=18648 active=514","i":482,"t_ms":183687.255,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":96076,"b":514,"c":0,"d":0,"detail":"tid=96076 active=514","i":483,"t_ms":183687.25509999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":9336,"b":514,"c":0,"d":0,"detail":"tid=9336 active=514","i":484,"t_ms":183687.25509999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":80972,"b":514,"c":0,"d":0,"detail":"tid=80972 active=514","i":485,"t_ms":183687.25509999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":11787808734087824119,"b":7810472624503289454,"c":7812729604232082291,"d":0,"detail":"nvngx_dlssnr.dll","i":486,"t_ms":184719.9922,"tid":104160,"type":60,"type_name":"ModuleLoad"}
+{"a":29328,"b":517,"c":0,"d":0,"detail":"tid=29328 active=517","i":487,"t_ms":184720.02180000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97784,"b":517,"c":0,"d":0,"detail":"tid=97784 active=517","i":488,"t_ms":184720.038,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":78088,"b":517,"c":0,"d":0,"detail":"tid=78088 active=517","i":489,"t_ms":184720.0381,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":90452,"b":525,"c":0,"d":0,"detail":"tid=90452 active=525","i":490,"t_ms":185755.8162,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105220,"b":525,"c":0,"d":0,"detail":"tid=105220 active=525","i":491,"t_ms":185755.81650000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105672,"b":525,"c":0,"d":0,"detail":"tid=105672 active=525","i":492,"t_ms":185755.8206,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":88196,"b":525,"c":0,"d":0,"detail":"tid=88196 active=525","i":493,"t_ms":185755.8213,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104988,"b":525,"c":0,"d":0,"detail":"tid=104988 active=525","i":494,"t_ms":185755.82140000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103548,"b":525,"c":0,"d":0,"detail":"tid=103548 active=525","i":495,"t_ms":185755.8215,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":104820,"b":525,"c":0,"d":0,"detail":"tid=104820 active=525","i":496,"t_ms":185755.8216,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":98672,"b":525,"c":0,"d":0,"detail":"tid=98672 active=525","i":497,"t_ms":185755.8216,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":2230,"b":0,"c":100,"d":0,"detail":"hitch=2.2s flags=None interval=100ms","i":498,"t_ms":186018.46889999998,"tid":52440,"type":50,"type_name":"PerfHitch"}
+{"a":96260,"b":543,"c":0,"d":0,"detail":"tid=96260 active=543","i":499,"t_ms":186809.7817,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":34620,"b":543,"c":0,"d":0,"detail":"tid=34620 active=543","i":500,"t_ms":186809.7965,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":34720,"b":543,"c":0,"d":0,"detail":"tid=34720 active=543","i":501,"t_ms":186809.7972,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100784,"b":543,"c":0,"d":0,"detail":"tid=100784 active=543","i":502,"t_ms":186809.7984,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":100204,"b":543,"c":0,"d":0,"detail":"tid=100204 active=543","i":503,"t_ms":186809.80310000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":71536,"b":543,"c":0,"d":0,"detail":"tid=71536 active=543","i":504,"t_ms":186809.8049,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":99884,"b":543,"c":0,"d":0,"detail":"tid=99884 active=543","i":505,"t_ms":186809.80930000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":95580,"b":543,"c":0,"d":0,"detail":"tid=95580 active=543","i":506,"t_ms":186809.81120000003,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":102708,"b":543,"c":0,"d":0,"detail":"tid=102708 active=543","i":507,"t_ms":186809.81259999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":58152,"b":543,"c":0,"d":0,"detail":"tid=58152 active=543","i":508,"t_ms":186809.8133,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":99644,"b":543,"c":0,"d":0,"detail":"tid=99644 active=543","i":509,"t_ms":186809.81339999998,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":105396,"b":543,"c":0,"d":0,"detail":"tid=105396 active=543","i":510,"t_ms":186809.8135,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106268,"b":543,"c":0,"d":0,"detail":"tid=106268 active=543","i":511,"t_ms":186809.8135,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":103708,"b":543,"c":0,"d":0,"detail":"tid=103708 active=543","i":512,"t_ms":186809.8135,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":106444,"b":543,"c":0,"d":0,"detail":"tid=106444 active=543","i":513,"t_ms":186809.81360000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":2264,"b":543,"c":0,"d":0,"detail":"tid=2264 active=543","i":514,"t_ms":186809.81360000002,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":7855345533767847203,"b":8028075772560895553,"c":8031153322736896366,"d":31078127290502258,"detail":"AnimationInjectorLoadin","i":515,"t_ms":187749.3725,"tid":103048,"type":11,"type_name":"MenuClose"}
+{"a":80776,"b":546,"c":0,"d":0,"detail":"tid=80776 active=546","i":516,"t_ms":187872.7399,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":97124,"b":546,"c":0,"d":0,"detail":"tid=97124 active=546","i":517,"t_ms":187872.7488,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":3960,"b":546,"c":0,"d":0,"detail":"tid=3960 active=546","i":518,"t_ms":187872.7489,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":708346115853980766,"b":7299526246736879942,"c":30062,"d":0,"detail":"Fader Menu","i":519,"t_ms":188174.44,"tid":103048,"type":11,"type_name":"MenuClose"}
+{"a":6270053060552397384,"b":8461812133216087884,"c":0,"d":0,"detail":"LootMenu","i":520,"t_ms":190081.1012,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":6270053060552397384,"b":8461812133216087884,"c":0,"d":0,"detail":"LootMenu","i":521,"t_ms":190115.77349999998,"tid":52440,"type":11,"type_name":"MenuClose"}
+{"a":1571943858662516435,"b":7954849453362739028,"c":117,"d":0,"detail":"TweenMenu","i":522,"t_ms":190644.8339,"tid":95620,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":523,"t_ms":190648.3461,"tid":95620,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":524,"t_ms":190648.98990000002,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":525,"t_ms":190649.2591,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":526,"t_ms":190649.5438,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":527,"t_ms":190649.78840000002,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":528,"t_ms":190650.05,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":529,"t_ms":190650.3184,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":530,"t_ms":190650.5817,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":531,"t_ms":190650.8274,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":9172286166281172067,"b":7954849406185333069,"c":117,"d":0,"detail":"MagicMenu","i":532,"t_ms":192159.24659999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":533,"t_ms":192162.53889999999,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":534,"t_ms":192162.8835,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":535,"t_ms":192163.1483,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":536,"t_ms":192163.3675,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":537,"t_ms":192163.5761,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":538,"t_ms":192163.83310000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":539,"t_ms":192164.1784,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":540,"t_ms":192164.4833,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1571943858662516435,"b":7954849453362739028,"c":117,"d":0,"detail":"TweenMenu","i":541,"t_ms":197042.0427,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9172286166281172067,"b":7954849406185333069,"c":117,"d":0,"detail":"MagicMenu","i":542,"t_ms":197083.6874,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":543,"t_ms":197087.6538,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":544,"t_ms":197087.9779,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":545,"t_ms":197088.2867,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":546,"t_ms":197088.5788,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":547,"t_ms":197088.845,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":548,"t_ms":197089.1083,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":549,"t_ms":197089.3672,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":550,"t_ms":197089.6202,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":551,"t_ms":197089.88780000003,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":552,"t_ms":197604.5647,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":553,"t_ms":197605.17250000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":972414919214659149,"b":7954849118051914818,"c":117,"d":0,"detail":"BTPS Menu","i":554,"t_ms":197605.773,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":555,"t_ms":197606.2694,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":5061174168017485111,"b":7311118045337900098,"c":8461812131807453548,"d":0,"detail":"BTPS Ovelay Menu","i":556,"t_ms":197606.69269999999,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":557,"t_ms":197607.11190000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":558,"t_ms":197607.47580000001,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":559,"t_ms":197607.7561,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15569992048554646323,"b":7299316218541795651,"c":33899465822008436,"d":0,"detail":"CinemaLetterbox","i":560,"t_ms":197607.9908,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":3656111720913100332,"b":8751164131487475010,"c":127978875152727,"d":0,"detail":"BestiaryWidget","i":561,"t_ms":197608.21490000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":562,"t_ms":197608.4429,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":563,"t_ms":197612.1129,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":564,"t_ms":197612.3939,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":565,"t_ms":197612.6261,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"detail":"Loading Menu","i":566,"t_ms":197613.6576,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"i":567,"t_ms":197613.6641,"tid":67956,"type":20,"type_name":"LoadStart"}
+{"a":3656111720913100332,"b":8751164131487475010,"c":127978875152727,"d":0,"detail":"BestiaryWidget","i":568,"t_ms":197614.4341,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":569,"t_ms":197614.7276,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":570,"t_ms":197614.979,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":3314747177543350107,"b":7954849118607862093,"c":117,"d":0,"detail":"Mist Menu","i":571,"t_ms":197615.31279999999,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":708346115853980766,"b":7299526246736879942,"c":30062,"d":0,"detail":"Fader Menu","i":572,"t_ms":197615.7088,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":573,"t_ms":197616.0195,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":574,"t_ms":197616.2659,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":575,"t_ms":197616.51989999998,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":576,"t_ms":197616.7308,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":577,"t_ms":197616.94700000001,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":578,"t_ms":197617.1576,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":579,"t_ms":197617.36680000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":580,"t_ms":197617.5905,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":581,"t_ms":197617.83109999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":582,"t_ms":197618.0785,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":583,"t_ms":197618.3348,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":584,"t_ms":197618.54210000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":585,"t_ms":197618.7887,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":586,"t_ms":197619.079,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":587,"t_ms":197619.348,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":588,"t_ms":197619.6049,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":589,"t_ms":197619.8118,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"detail":"Loading Menu","i":590,"t_ms":197963.9345,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9719290054706693066,"b":2334956330749620044,"c":1970169165,"d":0,"i":591,"t_ms":197963.93509999997,"tid":67956,"type":21,"type_name":"LoadEnd"}
+{"a":5061174168017485111,"b":7311118045337900098,"c":8461812131807453548,"d":0,"detail":"BTPS Ovelay Menu","i":592,"t_ms":197971.3767,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":972414919214659149,"b":7954849118051914818,"c":117,"d":0,"detail":"BTPS Menu","i":593,"t_ms":197971.7317,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":594,"t_ms":197972.0177,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":595,"t_ms":197972.27219999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":596,"t_ms":197972.5195,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":597,"t_ms":197972.7613,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":598,"t_ms":197972.99949999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":599,"t_ms":197973.2364,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":600,"t_ms":197973.4814,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":601,"t_ms":197973.71649999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":3314747177543350107,"b":7954849118607862093,"c":117,"d":0,"detail":"Mist Menu","i":602,"t_ms":197989.3816,"tid":89916,"type":11,"type_name":"MenuClose"}
+{"a":15569992048554646323,"b":7299316218541795651,"c":33899465822008436,"d":0,"detail":"CinemaLetterbox","i":603,"t_ms":198048.319,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":15569992048554646323,"b":7299316218541795651,"c":33899465822008436,"d":0,"detail":"CinemaLetterbox","i":604,"t_ms":198048.6105,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":9090351034051533461,"b":8461812131803977032,"c":0,"d":0,"detail":"HUD Menu","i":605,"t_ms":198048.8679,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":9090351034051533461,"b":8461812131803977032,"c":0,"d":0,"detail":"HUD Menu","i":606,"t_ms":198049.0984,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":607,"t_ms":198051.1289,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":608,"t_ms":198051.3478,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":609,"t_ms":198051.8439,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":610,"t_ms":198052.0927,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":611,"t_ms":198052.3088,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":612,"t_ms":198052.54059999998,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":1415878957143105478,"b":19234067844526676,"c":0,"d":0,"detail":"TrueHUD","i":613,"t_ms":198052.751,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":614,"t_ms":198052.96860000002,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":615,"t_ms":198053.1802,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":8634201248273942940,"b":7299611952844208239,"c":846357876,"d":0,"detail":"oxygenMeter2","i":616,"t_ms":198053.3942,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":103380,"b":541,"c":0,"d":0,"detail":"tid=103380 active=541","i":617,"t_ms":198840.2739,"tid":104160,"type":70,"type_name":"ThreadCreate"}
+{"a":101392,"b":541,"c":0,"d":0,"detail":"tid=101392 active=541","i":618,"t_ms":198840.28319999998,"tid":104160,"type":71,"type_name":"ThreadExit"}
+{"a":708346115853980766,"b":7299526246736879942,"c":30062,"d":0,"detail":"Fader Menu","i":619,"t_ms":200325.61870000002,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":620,"t_ms":201337.8012,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":621,"t_ms":201343.0812,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":622,"t_ms":203455.56769999999,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":623,"t_ms":203457.4172,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":3541362795741415607,"b":5284236860504765008,"c":7299617519054046815,"d":30062,"detail":"PrismaUI_FocusMenu","i":624,"t_ms":204453.4012,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":625,"t_ms":204455.88900000002,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":4,"b":67956,"c":0,"d":0,"detail":"flags=InMenu","i":626,"t_ms":206713.8084,"tid":67956,"type":2,"type_name":"Heartbeat"}
+{"a":3541362795741415607,"b":5284236860504765008,"c":7299617519054046815,"d":30062,"detail":"PrismaUI_FocusMenu","i":627,"t_ms":220344.984,"tid":103048,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":628,"t_ms":220345.7078,"tid":103048,"type":11,"type_name":"MenuClose"}
+{"a":1571943858662516435,"b":7954849453362739028,"c":117,"d":0,"detail":"TweenMenu","i":629,"t_ms":221662.8404,"tid":102736,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":630,"t_ms":221665.6057,"tid":102736,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":631,"t_ms":221666.146,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":632,"t_ms":221666.389,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":633,"t_ms":221666.61099999998,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":634,"t_ms":221666.84050000002,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":635,"t_ms":221667.0729,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":636,"t_ms":221667.3046,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":637,"t_ms":221667.51830000003,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":638,"t_ms":221667.8178,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":2555092904607510480,"b":8245937460236152393,"c":504363306361,"d":0,"detail":"InventoryMenu","i":639,"t_ms":223827.8192,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":640,"t_ms":223829.8977,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":641,"t_ms":223830.1555,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":642,"t_ms":223830.3903,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":643,"t_ms":223830.6146,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":644,"t_ms":223830.8555,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":645,"t_ms":223831.07820000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":646,"t_ms":223831.3251,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":647,"t_ms":223831.5823,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":906,"b":4,"c":100,"d":0,"detail":"hitch=906ms flags=InMenu interval=100ms","i":648,"t_ms":223832.515,"tid":67956,"type":50,"type_name":"PerfHitch"}
+{"a":715,"b":4,"c":100,"d":0,"detail":"hitch=715ms flags=InMenu interval=100ms","i":649,"t_ms":227065.6227,"tid":67956,"type":50,"type_name":"PerfHitch"}
+{"a":635,"b":4,"c":100,"d":0,"detail":"hitch=635ms flags=InMenu interval=100ms","i":650,"t_ms":233236.9022,"tid":67956,"type":50,"type_name":"PerfHitch"}
+{"a":2555092904607510480,"b":8245937460236152393,"c":504363306361,"d":0,"detail":"InventoryMenu","i":651,"t_ms":234457.0597,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1571943858662516435,"b":7954849453362739028,"c":117,"d":0,"detail":"TweenMenu","i":652,"t_ms":234460.7644,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9172286166281172067,"b":7954849406185333069,"c":117,"d":0,"detail":"MagicMenu","i":653,"t_ms":234557.8462,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":654,"t_ms":234560.3614,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":655,"t_ms":234560.6929,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":656,"t_ms":234561.00029999999,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":657,"t_ms":234561.26080000002,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":658,"t_ms":234561.4741,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":659,"t_ms":234561.7002,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":660,"t_ms":234561.9049,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":661,"t_ms":234562.108,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":662,"t_ms":234562.3439,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":663,"t_ms":234562.70810000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":664,"t_ms":234562.9112,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":665,"t_ms":234563.1078,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":666,"t_ms":234563.374,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":667,"t_ms":234563.61810000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":668,"t_ms":234563.81970000002,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":669,"t_ms":234564.0383,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":670,"t_ms":234564.23280000003,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":671,"t_ms":234566.8541,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":672,"t_ms":234567.22730000003,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":673,"t_ms":234569.93600000002,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":9172286166281172067,"b":7954849406185333069,"c":117,"d":0,"detail":"MagicMenu","i":674,"t_ms":245627.2186,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":675,"t_ms":245629.9963,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":676,"t_ms":245630.325,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":677,"t_ms":245630.6329,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":678,"t_ms":245630.96469999998,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":679,"t_ms":245631.2532,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":680,"t_ms":245631.53929999997,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":681,"t_ms":245631.838,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":682,"t_ms":245632.0988,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":683,"t_ms":245632.3733,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":2766,"b":0,"c":100,"d":0,"detail":"hitch=2.7s flags=None interval=100ms","i":684,"t_ms":260395.6361,"tid":95620,"type":50,"type_name":"PerfHitch"}
+{"a":956,"b":0,"c":100,"d":0,"detail":"hitch=956ms flags=None interval=100ms","i":685,"t_ms":266042.96749999997,"tid":102736,"type":50,"type_name":"PerfHitch"}
+{"a":0,"b":67956,"c":0,"d":0,"detail":"flags=None","i":686,"t_ms":266802.0684,"tid":95620,"type":2,"type_name":"Heartbeat"}
+{"a":3541362795741415607,"b":5284236860504765008,"c":7299617519054046815,"d":30062,"detail":"PrismaUI_FocusMenu","i":687,"t_ms":268558.38049999997,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":688,"t_ms":268561.8416,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":3541362795741415607,"b":5284236860504765008,"c":7299617519054046815,"d":30062,"detail":"PrismaUI_FocusMenu","i":689,"t_ms":295433.14040000003,"tid":103048,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":690,"t_ms":295433.8768,"tid":103048,"type":11,"type_name":"MenuClose"}
+{"a":1571943858662516435,"b":7954849453362739028,"c":117,"d":0,"detail":"TweenMenu","i":691,"t_ms":295845.6956,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":692,"t_ms":295848.55169999995,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":693,"t_ms":295849.151,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":694,"t_ms":295849.3747,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":695,"t_ms":295849.5881,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":696,"t_ms":295849.7965,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":697,"t_ms":295850.0105,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":698,"t_ms":295850.21760000003,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":699,"t_ms":295850.4315,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":700,"t_ms":295850.6631,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":9172286166281172067,"b":7954849406185333069,"c":117,"d":0,"detail":"MagicMenu","i":701,"t_ms":296468.5458,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":702,"t_ms":296470.7046,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":703,"t_ms":296470.9706,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":704,"t_ms":296471.1888,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":705,"t_ms":296471.39420000004,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":706,"t_ms":296471.6301,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":707,"t_ms":296471.9194,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":708,"t_ms":296472.15380000003,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":709,"t_ms":296472.4937,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":290,"b":4,"c":100,"d":0,"detail":"hitch=290ms flags=InMenu interval=100ms","i":710,"t_ms":296810.53809999995,"tid":67956,"type":50,"type_name":"PerfHitch"}
+{"a":1571943858662516435,"b":7954849453362739028,"c":117,"d":0,"detail":"TweenMenu","i":711,"t_ms":300720.1765,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9172286166281172067,"b":7954849406185333069,"c":117,"d":0,"detail":"MagicMenu","i":712,"t_ms":300775.9374,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":713,"t_ms":300778.3209,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":18035818773286697631,"b":7590663735995491698,"c":1952802660,"d":0,"detail":"resistWidget","i":714,"t_ms":300778.76029999997,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":18374394651688883059,"b":7450195507645542247,"c":29797,"d":0,"detail":"goldWidget","i":715,"t_ms":300779.1155,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":16075567273460031473,"b":7590663688716641655,"c":1952802660,"d":0,"detail":"weightWidget","i":716,"t_ms":300779.4027,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":4156278766167362553,"b":7306919324032988780,"c":116,"d":0,"detail":"lvlWidget","i":717,"t_ms":300779.76009999996,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":8995051538301773198,"b":7235410434045470835,"c":7628135,"d":0,"detail":"shoutWidget","i":718,"t_ms":300780.1209,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":10519090426514132790,"b":7308613719265733744,"c":127978875152727,"d":0,"detail":"playtimeWidget","i":719,"t_ms":300780.4658,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":690033607754349738,"b":7308613718930973031,"c":127978875152727,"d":0,"detail":"gametimeWidget","i":720,"t_ms":300780.8188,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":1045202320706367427,"b":7235410416664670565,"c":18670065523385703,"d":0,"detail":"equipWidget_STB","i":721,"t_ms":300781.0889,"tid":67956,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":722,"t_ms":313434.872,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":723,"t_ms":313439.2658,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":724,"t_ms":316773.72980000003,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":725,"t_ms":316775.4807,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":0,"b":67956,"c":0,"d":0,"detail":"flags=None","i":726,"t_ms":326904.90849999996,"tid":52440,"type":2,"type_name":"Heartbeat"}
+{"a":18206728611543042474,"b":28548198581563203,"c":0,"d":0,"detail":"Console","i":727,"t_ms":327087.3334,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":728,"t_ms":327090.1127,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":18206728611543042474,"b":28548198581563203,"c":0,"d":0,"detail":"Console","i":729,"t_ms":328665.1767,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":730,"t_ms":328665.8366,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":731,"t_ms":329892.478,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":732,"t_ms":332183.0256,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":733,"t_ms":336033.7561,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":734,"t_ms":336037.82639999996,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":735,"t_ms":337642.1555,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":736,"t_ms":337644.1495,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":737,"t_ms":340877.1778,"tid":95620,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":738,"t_ms":341410.23860000004,"tid":52440,"type":11,"type_name":"MenuClose"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":739,"t_ms":356699.98470000003,"tid":101824,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":740,"t_ms":356703.4288,"tid":101824,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":741,"t_ms":358599.2208,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":742,"t_ms":358601.13869999995,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":743,"t_ms":364233.9339,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":744,"t_ms":368585.67590000003,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":18206728611543042474,"b":28548198581563203,"c":0,"d":0,"detail":"Console","i":745,"t_ms":374174.9032,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":746,"t_ms":374178.741,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":4,"b":67956,"c":0,"d":0,"detail":"flags=InMenu","i":747,"t_ms":536256.5448,"tid":67956,"type":2,"type_name":"Heartbeat"}
+{"a":161764,"b":4,"c":100,"d":0,"detail":"hitch=161.7s flags=InMenu interval=100ms","i":748,"t_ms":536256.5451,"tid":67956,"type":50,"type_name":"PerfHitch"}
+{"a":18206728611543042474,"b":28548198581563203,"c":0,"d":0,"detail":"Console","i":749,"t_ms":536760.5046999999,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":750,"t_ms":536761.5593000001,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":751,"t_ms":546180.8399,"tid":102736,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":752,"t_ms":546402.8234999999,"tid":101824,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":753,"t_ms":548947.1523,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":754,"t_ms":549148.7186,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":755,"t_ms":581853.6966,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":756,"t_ms":582091.0752,"tid":101824,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":757,"t_ms":586899.1174999999,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":758,"t_ms":587083.3512,"tid":101824,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":759,"t_ms":593919.1144,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":760,"t_ms":594129.1846,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":0,"b":67956,"c":0,"d":0,"detail":"flags=None","i":761,"t_ms":596349.6351,"tid":101872,"type":2,"type_name":"Heartbeat"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":762,"t_ms":596765.0998000001,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":763,"t_ms":596976.8765,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":764,"t_ms":598986.4026,"tid":102736,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":765,"t_ms":599216.3259,"tid":101872,"type":11,"type_name":"MenuClose"}
+{"a":0,"b":67956,"c":0,"d":0,"detail":"flags=None","i":766,"t_ms":660700.5395999999,"tid":103048,"type":2,"type_name":"Heartbeat"}
+{"a":54288,"b":0,"c":100,"d":0,"detail":"hitch=54.2s flags=None interval=100ms","i":767,"t_ms":660700.5403,"tid":103048,"type":50,"type_name":"PerfHitch"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":768,"t_ms":661256.0142,"tid":101824,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":769,"t_ms":661261.1093,"tid":101824,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":770,"t_ms":665486.5356000001,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":771,"t_ms":665488.8008000001,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":772,"t_ms":681146.8109,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":773,"t_ms":681150.6061999999,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":774,"t_ms":683693.3726,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":775,"t_ms":683695.1368,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":776,"t_ms":685394.5775,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":777,"t_ms":686137.8637999999,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":778,"t_ms":687116.9815,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":779,"t_ms":687357.1492,"tid":101824,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":780,"t_ms":690398.362,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":781,"t_ms":690630.1223,"tid":102736,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":782,"t_ms":693079.6412,"tid":101872,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":783,"t_ms":693306.1411,"tid":101824,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":784,"t_ms":701235.4603,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":785,"t_ms":701464.55,"tid":95620,"type":11,"type_name":"MenuClose"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":786,"t_ms":704338.6333,"tid":101824,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":787,"t_ms":704342.5255,"tid":101824,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":788,"t_ms":710223.5346,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":789,"t_ms":710225.273,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":0,"b":67956,"c":0,"d":0,"detail":"flags=None","i":790,"t_ms":720725.676,"tid":101872,"type":2,"type_name":"Heartbeat"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":791,"t_ms":725838.9124,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":792,"t_ms":725842.6371,"tid":103048,"type":10,"type_name":"MenuOpen"}
+{"a":9724317432327461725,"b":7310584035346374982,"c":504363306355,"d":0,"detail":"FavoritesMenu","i":793,"t_ms":727211.4279,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":15245432752694666034,"b":5557567763179009347,"c":7695973,"d":0,"detail":"Cursor Menu","i":794,"t_ms":727213.2354,"tid":67956,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":795,"t_ms":729282.3413,"tid":102736,"type":10,"type_name":"MenuOpen"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":796,"t_ms":730062.6633,"tid":52440,"type":11,"type_name":"MenuClose"}
+{"a":14420394868306299232,"b":7308060582575630664,"c":114,"d":0,"detail":"HitMarker","i":797,"t_ms":730995.9728999999,"tid":52440,"type":10,"type_name":"MenuOpen"}
+{"a":3221225477,"b":140716726112719,"c":0,"d":0,"i":798,"t_ms":731195.8335000001,"tid":103048,"type":100,"type_name":"Crash"}

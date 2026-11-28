@@ -1,0 +1,221 @@
+{
+  "version": "0.4.1 DEV CP008",
+  "status": "INSTALLED_CORE_TEST_CANDIDATE",
+  "folder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "payload": [
+    {
+      "path": "TULL Tamriel Tower Defense.esp",
+      "bytes": 9357,
+      "sha256": "402862f14240fe959716d3b9b82ff6d56b54451ce0b42194afbd7763a0bb257c",
+      "installed_identical": true
+    },
+    {
+      "path": "SKSE/Plugins/TTTDNative.dll",
+      "bytes": 705024,
+      "sha256": "9f7ddf366c222b22652784ac2ce5e37dfbb2be50df1a1759716f7d7f074682fd",
+      "installed_identical": true
+    },
+    {
+      "path": "SEQ/TULL Tamriel Tower Defense.seq",
+      "bytes": 4,
+      "sha256": "4df985a5e08956a47dea0448bf29cca566d63ebc407813d4729552c37127c479",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/TTTD_HoverTurret.nif",
+      "bytes": 16787083,
+      "sha256": "ce53d83832147e25b33d833657c5e56ebdcfe0b0ea80068bf82f22e4151a847f",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/Weapons/TTTD_Wrench.nif",
+      "bytes": 3483135,
+      "sha256": "97cd25e055d34bacafa91939214ff675b03395311abf9ee039655fba6429da5d",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Heavy.nif",
+      "bytes": 16619581,
+      "sha256": "3b4e207319b2ec108659b6b71273ee68fad96b371851eafb14adc8e0fe173b48",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Howitzer.nif",
+      "bytes": 16606525,
+      "sha256": "58e420d3b6adb1af132d6987fb7c08c235ca8fca02481e06ec3e8035043d0ae0",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_LongRange.nif",
+      "bytes": 16152161,
+      "sha256": "8b1bb6d6984e9b34c67334b647ecd6333cb20c6bb31b623fb4723b2554370712",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Rapid.nif",
+      "bytes": 16787083,
+      "sha256": "ce53d83832147e25b33d833657c5e56ebdcfe0b0ea80068bf82f22e4151a847f",
+      "installed_identical": true
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_d.dds",
+      "bytes": 1398256,
+      "sha256": "724e32f8b1eae6277fdbf1fe7457cd723f7663b016a7a6361274a4909853559c",
+      "installed_identical": true
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_g.dds",
+      "bytes": 1398256,
+      "sha256": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+      "installed_identical": true
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_n.dds",
+      "bytes": 1398256,
+      "sha256": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075",
+      "installed_identical": true
+    },
+    {
+      "path": "Scripts/TTTDController.pex",
+      "bytes": 4845,
+      "sha256": "c56a854d4794b07133360ce2546aaaee73b1030960965900ccb3ee11b7f992c9",
+      "installed_identical": true
+    },
+    {
+      "path": "Scripts/TTTDDeployEffect.pex",
+      "bytes": 743,
+      "sha256": "2206446426da26eb337c3dcac6a8ce28187265fe3b02cc17f3d3b1b15fe2672e",
+      "installed_identical": true
+    },
+    {
+      "path": "Scripts/TTTDNative.pex",
+      "bytes": 912,
+      "sha256": "a73bdd5e70b4a6c522d370ae1a812cc3bae0a67f0e0275455bb58a0c39d790b7",
+      "installed_identical": true
+    },
+    {
+      "path": "Scripts/TTTDOverdriveEffect.pex",
+      "bytes": 690,
+      "sha256": "3773cca0793cddcf5f2556997153ed5e4041a9fcbd8de68ec710a50176e2cb5a",
+      "installed_identical": true
+    },
+    {
+      "path": "Scripts/TTTDPanelEffect.pex",
+      "bytes": 684,
+      "sha256": "c29fd7f2274366b3f8d86df800811d070f72dc5ec57f0e5aa803aaaec30385d9",
+      "installed_identical": true
+    },
+    {
+      "path": "Scripts/TTTDPlayerAlias.pex",
+      "bytes": 674,
+      "sha256": "b1ef8917876c9ea579422d2b857391331d8d50f0bf21c395ad5436452c63f3ea",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/index.html",
+      "bytes": 1476,
+      "sha256": "00f5216f23ca58c3731fb5194277942bb709618c216a700c1a51abfff8c8691e",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-claims.css",
+      "bytes": 1456,
+      "sha256": "cd2e5bcc7d79204150a7957903cafb55e6d4156f22ad52edae77d55901721381",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-points.css",
+      "bytes": 1500,
+      "sha256": "3743e04dbf31555cf06d75637ecf43636f7e0e8fe72973df015a3749a80cb72d",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel-preview.js",
+      "bytes": 7814,
+      "sha256": "29397aee9ac4135221e8a414340f38ff764c96e9527fcad93328a29d85b931d1",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel.css",
+      "bytes": 11862,
+      "sha256": "1a95e9f612319d792ea41472610664385cf26a5fc64e660952cd8c02be582ec0",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel.html",
+      "bytes": 3900,
+      "sha256": "c4cf2609351b1265b99cce7cc9207463678da0ef0ded384cce576acce388b534",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/panel.js",
+      "bytes": 14709,
+      "sha256": "97a330c48cbedd239e54bf4771792be16fb8b32e18c8673f5df8d060afde5b04",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Heavy.png",
+      "bytes": 490285,
+      "sha256": "61cad79e90dedfeb4af5719e9978f19a21e5f93d7db5388d9fa189d3ee435d78",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Heavy_Blueprint.svg",
+      "bytes": 406714,
+      "sha256": "ba212efcee72c096a1458c924e53e7464b00af416c2865de45b69099f82ca71c",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Howitzer.png",
+      "bytes": 505717,
+      "sha256": "0f444f9581bf984a55ae36bf487e7533966ec3ac17064382728b48e2524c9267",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Howitzer_Blueprint.svg",
+      "bytes": 405565,
+      "sha256": "a9633eaa11d8ad23755c9fa681ce44aca41e572d378ca66615a1d9e7b98a4406",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/LongRange.png",
+      "bytes": 500532,
+      "sha256": "75963aeb2d43ee83e0c2f5f68da6063319644dd38ddafd7c639deb1a5d087e2b",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/LongRange_Blueprint.svg",
+      "bytes": 399182,
+      "sha256": "72476281c52402dbf690b0121918b1f039bc702487c14795e093ca42152822f4",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Rapid.png",
+      "bytes": 493217,
+      "sha256": "9c0c032a5f1e02f27e598e2a476d6e81b2f59458115025323b54c2a68e46c14a",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Rapid_Blueprint.svg",
+      "bytes": 406522,
+      "sha256": "44398a65fd7531ba26eb187888834a1f40c1b93d5c56dcbcde5e9d26f375bf2d",
+      "installed_identical": true
+    },
+    {
+      "path": "PrismaUI/views/TTTD/images/Wrench.png",
+      "bytes": 559723,
+      "sha256": "1538e65d27eb6113ae1208defac50c53b9dbf7f6c3e16ebe2795b8361c3b145f",
+      "installed_identical": true
+    }
+  ],
+  "build_dev": "PASS",
+  "build_public": "PASS",
+  "ctest_dev": "PASS",
+  "ctest_public": "PASS",
+  "records": 39,
+  "game_SE": "NOT_RUN",
+  "game_AE": "NOT_RUN",
+  "weapon_grip_and_dropped_physics": "NOT_RUN",
+  "xp_runtime_credit": "NOT_RUN",
+  "note": "Active ESP contains the CP008 core records; active DLL replaced from final passing build. No new MO2 mod folder."
+}

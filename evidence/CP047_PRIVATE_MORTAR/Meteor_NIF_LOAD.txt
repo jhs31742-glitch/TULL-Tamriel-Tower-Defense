@@ -1,0 +1,14 @@
+0 NODE FireballProjectile01 pos=0,0,0 rot=1,0,0;0,1,0;0,0,1;
+68 NODE MoverFireball pos=0,2.49587,-0.306581 rot=1,0,0;0,1,0;0,0,1;
+69 NODE Cylinder02 pos=0.215131,6.65084,0 rot=1,0,0;0,1,0;0,0,1;
+70 NODE Cylinder03 pos=0,1.10366,0 rot=1,0,0;0,1,0;0,0,1;
+72 SHADER textures\TTTD\VFX\effects\FXGlowSpotLinearAlpha.dds gray=textures\TTTD\VFX\effects\gradients\GradFireExplosion.dds gain=1 color=0.156863,0.156863,0.156863,1
+74 NODE AddOnNode05 pos=2.80142e-06,-59.4068,5.96046e-07 rot=1,-3.72529e-08,0;3.72529e-08,1,0;0,0,1;
+75 NODE AddOnNode06 pos=1.65403e-06,-19.5498,4.76837e-07 rot=1,-3.72529e-08,0;3.72529e-08,1,0;0,0,1;
+76 NODE FlameSide pos=0,-16.568,0 rot=1,0,0;0,1,0;0,0,1;
+78 SHADER textures\TTTD\VFX\effects\FireWave01.dds gray=textures\TTTD\VFX\effects\gradients\GradFireExplosion.dds gain=1.5 color=0.172549,0.172549,0.172549,0
+80 NODE Wisps02 pos=0,4.33238,0 rot=1,0,0;0,1,0;0,0,1;
+82 SHADER textures\TTTD\VFX\effects\VaporTile01.dds gray=textures\TTTD\VFX\effects\gradients\GradFireCloak01.dds gain=1 color=1,1,1,1
+85 SHADER textures\TTTD\VFX\effects\VaporTile01.dds gray=textures\TTTD\VFX\effects\gradients\GradFireCloak01.dds gain=1 color=0.388241,0.388241,0.388241,0
+87 NODE AddOnNode35 pos=0,-27.567,0 rot=-1,0,0;0,-1,0;0,0,1;
+88 NODE AS_CirclePose pos=0,0,0 rot=1,0,0;0,1,0;0,0,1;

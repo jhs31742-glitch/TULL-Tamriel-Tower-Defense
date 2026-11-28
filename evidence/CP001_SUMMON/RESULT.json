@@ -1,0 +1,30 @@
+{
+  "Name": "TULL 탐리엘 타워 디펜스 (TTTD)",
+  "Version": "0.1.0",
+  "Checkpoint": "CP001_SUMMON",
+  "Source": "IMPLEMENTED",
+  "PapyrusCompile": "3/3 PASS",
+  "EspReadback": "PASS",
+  "AssetReadback": "PASS",
+  "PackageVerification": "13/13 PASS",
+  "ModFolderPlacement": "13/13 HASH_MATCH",
+  "ModFolder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "Activation": "NOT_PERFORMED",
+  "GameRuntime": "NOT_RUN",
+  "Lock": "NO",
+  "TemporaryValues": {
+    "LifetimeSeconds": 30,
+    "ForwardUnits": 180,
+    "Scale": 0.75,
+    "ConcurrentTurrets": 1
+  },
+  "Pending": [
+    "flat-surface in-game power/spawn/replacement/expiry acceptance",
+    "terrain and wall placement admission",
+    "automatic target selection and firing",
+    "yaw/pitch/spin/recoil runtime controller",
+    "CALL TO ARMS sound and muzzle-flash integration"
+  ],
+  "Package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.1.0 Summon Prototype.zip",
+  "PackageSHA256": "7FB4AAB2AB7720A734DAEF2761C5D47A3642771AEE999ACED02AB4298034FAAA"
+}

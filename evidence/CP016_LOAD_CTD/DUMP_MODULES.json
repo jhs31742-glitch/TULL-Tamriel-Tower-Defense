@@ -1,0 +1,12 @@
+[
+  {
+    "path": "H:\\Modding 2\\STOCK GAME\\Skyrim Special Edition\\SkyrimSE.exe",
+    "base": "0x7ff7d4110000",
+    "size": 57704448
+  },
+  {
+    "path": "H:\\Modding 2\\STOCK GAME\\Skyrim Special Edition\\data\\SKSE\\Plugins\\TTTDNative.dll",
+    "base": "0x7ffb1b090000",
+    "size": 786432
+  }
+]

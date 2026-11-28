@@ -1,0 +1,162 @@
+{
+  "schema": "TULL_FORMATION_LIBRARY_1",
+  "name": "TTTD 설치 청사진 홀로그램",
+  "activeSpell": "tttd-installation",
+  "spells": [
+    {
+      "id": "tttd-installation",
+      "name": {
+        "kr": "TTTD 포탑 설치",
+        "en": "TTTD turret installation"
+      },
+      "project": {
+        "schema": "TULL_FORMATION_PROJECT_1",
+        "coordinates": "Skyrim X right, Y forward, Z up;game units;degrees",
+        "anchors": {
+          "actor": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0,
+            "height": 128,
+            "pivot": "feet"
+          },
+          "target": {
+            "position": [
+              230,
+              180,
+              0
+            ],
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0,
+            "height": 128,
+            "pivot": "center"
+          },
+          "world": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "yaw": 0,
+            "height": 128,
+            "pivot": "feet"
+          }
+        },
+        "activeFormation": "firstPerson",
+        "formations": {
+          "firstPerson": {
+            "name": {
+              "kr": "1인칭 배치",
+              "en": "First-person layout"
+            },
+            "assets": [
+              {
+                "id": "hologram-panel",
+                "name": {
+                  "kr": "설치 청사진 판",
+                  "en": "Installation blueprint panel"
+                },
+                "kind": "marker",
+                "hand": "shared",
+                "anchor": "actor",
+                "position": [
+                  -28,
+                  45,
+                  105
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  17
+                ],
+                "scale": 0.76,
+                "radius": 32,
+                "size": [
+                  44,
+                  1,
+                  62
+                ],
+                "group": "TTTD_HOLOGRAM",
+                "attachment": "follow",
+                "modelPath": "TTTD hologram panel · authoring reference"
+              }
+            ]
+          },
+          "thirdPerson": {
+            "name": {
+              "kr": "3인칭 배치",
+              "en": "Third-person layout"
+            },
+            "assets": [
+              {
+                "id": "hologram-panel",
+                "name": {
+                  "kr": "설치 청사진 판",
+                  "en": "Installation blueprint panel"
+                },
+                "kind": "marker",
+                "hand": "shared",
+                "anchor": "actor",
+                "position": [
+                  -19,
+                  26,
+                  109
+                ],
+                "normal": [
+                  0,
+                  1,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  8
+                ],
+                "scale": 0.61,
+                "radius": 32,
+                "size": [
+                  44,
+                  1,
+                  62
+                ],
+                "group": "TTTD_HOLOGRAM",
+                "attachment": "follow",
+                "modelPath": "TTTD hologram panel · authoring reference"
+              }
+            ]
+          }
+        },
+        "metadata": {
+          "purpose": "TTTD installation hologram",
+          "referenceOnly": true
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "adapter": "TTTD_HOLOGRAM_LAYOUT_1",
+    "referenceOnly": true
+  }
+}

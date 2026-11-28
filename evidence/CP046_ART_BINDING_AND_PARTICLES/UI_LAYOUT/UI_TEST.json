@@ -1,0 +1,138 @@
+{
+  "status": "PASS",
+  "views": 10,
+  "results": [
+    {
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "tab": "towers",
+      "pane": 283,
+      "stats": 283,
+      "list": 295,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 12
+    },
+    {
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "tab": "global",
+      "pane": 283,
+      "stats": 283,
+      "list": 295,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 12
+    },
+    {
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "tab": "wrench",
+      "pane": 283,
+      "stats": 283,
+      "list": 295,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 12
+    },
+    {
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "tab": "settings",
+      "pane": 283,
+      "stats": 283,
+      "list": 295,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 12
+    },
+    {
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "tab": "debug",
+      "pane": 283,
+      "stats": 283,
+      "list": 295,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 12
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "tab": "towers",
+      "pane": 226.40000915527344,
+      "stats": 226.40000915527344,
+      "list": 236,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 9.599990844726562
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "tab": "global",
+      "pane": 226.40000915527344,
+      "stats": 226.40000915527344,
+      "list": 236,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 9.599990844726562
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "tab": "wrench",
+      "pane": 226.40000915527344,
+      "stats": 226.40000915527344,
+      "list": 236,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 9.599990844726562
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "tab": "settings",
+      "pane": 226.40000915527344,
+      "stats": 226.40000915527344,
+      "list": 236,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 9.599990844726562
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "tab": "debug",
+      "pane": 226.40000915527344,
+      "stats": 226.40000915527344,
+      "list": 236,
+      "border": "rgba(113, 129, 95, 0.333)",
+      "statsBorder": "rgba(113, 129, 95, 0.333)",
+      "spacing": 9.599990844726562
+    }
+  ],
+  "errors": [],
+  "game": "NOT_LAUNCHED"
+}

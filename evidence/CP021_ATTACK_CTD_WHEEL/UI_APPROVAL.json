@@ -1,0 +1,10 @@
+{
+  "answer": "현재 시안 승인",
+  "scope": "W outer, S bottom, A/D 12px inward, diagonal wrench head, TJDR clockwise mask and outlined centered digits",
+  "preview": "WHEEL_APPROVAL_A.png + WHEEL_MASK_PREVIEW.gif",
+  "uiHashes": {
+    "PrismaUI/views/TTTD/wheel.html": "8b8663095cd9d0d95a5d7da01ba2b8123c1eee76814497b49a9f4439d47a6473",
+    "PrismaUI/views/TTTD/wheel.css": "ae9d9899ecc3f28b5fb43a5642c4f58807c1693345f2fdb019389f425966e535",
+    "PrismaUI/views/TTTD/wheel.js": "44fd21a7c62881cd8c54bb84ec94b0282daf730781c4e9730811bab71966c158"
+  }
+}

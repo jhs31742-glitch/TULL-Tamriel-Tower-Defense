@@ -1,0 +1,26 @@
+{
+  "version": "0.5.2-cp016",
+  "rootCause": "CONFIRMED_BY_DUMP_AND_OLD_DLL_DISASSEMBLY",
+  "source": "FIXED_CANDIDATE",
+  "build": {
+    "DEV": "PASS",
+    "PUBLIC": "PASS"
+  },
+  "test": {
+    "DEV": "1/1",
+    "PUBLIC": "1/1",
+    "independentMSVCResultBufferABI": "PASS",
+    "lowAddressByte20Regression": "PASS",
+    "fourArgumentsAndCanaries": "PASS",
+    "originalCollisionExclusions": "PASS",
+    "loadEpochGates": "PASS",
+    "parallelSnapshotCycles": 5000,
+    "priorCombatProgressionHUD": "PASS"
+  },
+  "deploy": "HASH_MATCH",
+  "protectedDrift": 0,
+  "ESP_PEX_MESH_TEXTURE_AUDIO": "UNCHANGED",
+  "runtimeSE": "USER_QA_PENDING",
+  "runtimeAE1170": "NOT_RUN",
+  "otherModsOrSavesChanged": false
+}

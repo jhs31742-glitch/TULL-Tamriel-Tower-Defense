@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "flame": {
+    "changedBlocks": [
+      0,
+      18,
+      97
+    ],
+    "emitterFlags": 72,
+    "independentFloat": 180,
+    "independentEnabled": true,
+    "graph": "BSX kept; root manager/behavior detached; PS controller18 -> update19; fixed speed/life/cone preserved"
+  },
+  "nativeChanged": [
+    "CMakeLists.txt",
+    "engine_art_vfx.inl",
+    "plugin.cpp",
+    "progression_panel.inl"
+  ],
+  "nativeAdded": [
+    "charge_surface.inl"
+  ],
+  "preserved": [
+    "all other native source",
+    "hologram renderer and layout loader",
+    "CP047 ESP and private mortar assets",
+    "Beam geometry/path",
+    "game layout JSON"
+  ],
+  "textures": "4 BC3 1024-square full11 mips and transparency decoded",
+  "tests": "DEV/PUBLIC 4/4 each; editor+workbench layouts+repair UI PASS",
+  "runtime": "NOT_LAUNCHED; USER_TEST_REQUIRED"
+}

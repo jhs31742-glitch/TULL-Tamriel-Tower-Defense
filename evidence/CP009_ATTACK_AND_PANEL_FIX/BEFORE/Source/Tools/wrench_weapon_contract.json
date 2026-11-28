@@ -1,0 +1,27 @@
+{
+  "plugin": "TULL Tamriel Tower Defense.esp",
+  "planned_local_id": "000821",
+  "editorid": "TTTD_DwemerEngineeringWrench",
+  "record_type": "Weapon",
+  "model_source": "Source/Dwemer/DW_Wrench_B.blend",
+  "approved_concept": "B",
+  "verified_schema": "Mutagen Weapon -> Data:WeaponData -> WeaponAnimationType, Skill; fresh read 2026-11-19",
+  "ops": [
+    {
+      "field_path": "Data.AnimationType",
+      "value": "OneHandMace"
+    },
+    {
+      "field_path": "Data.Skill",
+      "value": "OneHanded"
+    },
+    {
+      "field_path": "Keywords",
+      "op": "Add",
+      "value": "01E714:Skyrim.esm"
+    }
+  ],
+  "source_reference": "013998:Skyrim.esm winner Data.AnimationType=OneHandMace,Data.Skill=OneHanded; keyword01E714 EditorID=WeapTypeMace",
+  "status": "written to existing MO2 ESP, read back; game interaction test pending",
+  "first_person_static": "000826"
+}

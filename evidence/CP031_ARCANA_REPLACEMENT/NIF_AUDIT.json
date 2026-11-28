@@ -1,0 +1,30 @@
+[
+  {
+    "asset": "Flame",
+    "source": "G:\\SkyrimDev\\TTTD\\.work\\cp018_vanilla\\meshes\\magic\\firesprayfx01.nif",
+    "preserved": 114,
+    "wrapper": "AS_BeamAxis",
+    "sha256": "fc425c703ea1e97449684b7c9f5e85e5d6731cf292b4269d633d6bb93cc7802c"
+  },
+  {
+    "asset": "Meteor",
+    "source": "G:\\SkyrimDev\\TTTD\\.work\\cp018_vanilla\\meshes\\magic\\fireballprojectile01.nif",
+    "preserved": 87,
+    "wrapper": "AS_CirclePose",
+    "sha256": "08b26c51d352c5d2bb7a3d060627d2b4a0700a32d423334c934f214bfaa90a74"
+  },
+  {
+    "asset": "Charge",
+    "source": "G:\\SkyrimDev\\TTTD\\.work\\cp018_vanilla\\meshes\\magic\\frostbolthandfx01.nif",
+    "preserved": 199,
+    "wrapper": "AS_CirclePose",
+    "sha256": "55f8c000f6f34b4b6987acfc0cadff5adfa1f25efda35753750c626e16aa2ba6"
+  },
+  {
+    "asset": "Aura",
+    "source": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP030_MaintenanceAura.nif",
+    "preserved": 240,
+    "wrapper": "AS_CirclePose",
+    "sha256": "4f8b8d0d8e04d5da6c4862804d1f2475aca19e3680c3cf4de2201ab4cfe49d8f"
+  }
+]

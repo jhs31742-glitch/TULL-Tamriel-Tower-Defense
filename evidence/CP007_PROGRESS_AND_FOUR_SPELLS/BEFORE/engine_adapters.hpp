@@ -1,0 +1,28 @@
+#pragma once
+#include <RE/Skyrim.h>
+#include <optional>
+#include <cmath>
+#include "turret_math.hpp"
+
+namespace tttd {
+struct SkillDamage {float smithing,enchanting,multiplier;};
+// ActorValueOwner is a runtime-varying subobject, not Actor's primary vtable.
+// Keep this template independently testable with a receiver that forbids direct AV calls.
+template<class ActorType>
+std::optional<SkillDamage> readSkillDamage(ActorType* actor) {
+ if(!actor)return {};
+ auto* values=actor->AsActorValueOwner();if(!values)return {};
+ const float smithing=values->GetActorValue(RE::ActorValue::kSmithing);
+ const float enchanting=values->GetActorValue(RE::ActorValue::kEnchanting);
+ if(!std::isfinite(smithing)||!std::isfinite(enchanting))return {};
+ return SkillDamage{smithing,enchanting,damageMultiplier(smithing,enchanting)};
+}
+
+// TOAM S03-R11 audited both exact supported runtimes: handle*, scalar X/Y/Z.
+// The SDK's SetPosition(NiPoint3) wrapper marshals a different Win64 ABI.
+using PositionedSoundFunction=bool (*)(RE::BSSoundHandle*,float,float,float);
+inline bool positionSound(RE::BSSoundHandle& handle,const RE::NiPoint3& point,PositionedSoundFunction function) {
+ if(!function||!std::isfinite(point.x)||!std::isfinite(point.y)||!std::isfinite(point.z))return false;
+ return function(std::addressof(handle),point.x,point.y,point.z);
+}
+}

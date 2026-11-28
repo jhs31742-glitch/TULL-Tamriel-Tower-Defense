@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "beforeRecords": 87,
+  "afterRecords": 88,
+  "added": [
+    "000857"
+  ],
+  "existingRecords": "all headers and decompressed payloads byte-identical",
+  "TES4": "only HEDR count/next-ID changed; masters and flags identical"
+}

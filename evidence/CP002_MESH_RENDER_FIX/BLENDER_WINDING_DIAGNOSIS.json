@@ -1,0 +1,1094 @@
+{
+  "negative_closed": [
+    {
+      "object": "Barrel_sleeve_0",
+      "closed": true,
+      "signed_volume": -0.008371916542603707,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_root_0",
+      "closed": true,
+      "signed_volume": -0.002971656557038613,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_0",
+      "closed": true,
+      "signed_volume": -0.005082999227610808,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_brass_band_0",
+      "closed": true,
+      "signed_volume": -0.00027654297874298516,
+      "polygons": 96
+    },
+    {
+      "object": "Heat_stained_tip",
+      "closed": true,
+      "signed_volume": -0.0011740031898576349,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.001",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_sleeve_1",
+      "closed": true,
+      "signed_volume": -0.008371916542603707,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_root_1",
+      "closed": true,
+      "signed_volume": -0.002971656557038613,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_1",
+      "closed": true,
+      "signed_volume": -0.005082999227610808,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_brass_band_1",
+      "closed": true,
+      "signed_volume": -0.00027654297874298516,
+      "polygons": 96
+    },
+    {
+      "object": "Heat_stained_tip.001",
+      "closed": true,
+      "signed_volume": -0.0011740031898576349,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.002",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.003",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_sleeve_2",
+      "closed": true,
+      "signed_volume": -0.008371916542603707,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_root_2",
+      "closed": true,
+      "signed_volume": -0.002971656557038613,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_2",
+      "closed": true,
+      "signed_volume": -0.005082999227610808,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_brass_band_2",
+      "closed": true,
+      "signed_volume": -0.00027654297874298516,
+      "polygons": 96
+    },
+    {
+      "object": "Heat_stained_tip.002",
+      "closed": true,
+      "signed_volume": -0.0011740031898576349,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.004",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.005",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Cassette_feed_lip",
+      "closed": true,
+      "signed_volume": -0.001872519804558455,
+      "polygons": 160
+    },
+    {
+      "object": "Forward_barrel_support",
+      "closed": true,
+      "signed_volume": -0.006092367164604172,
+      "polygons": 192
+    },
+    {
+      "object": "Rotor_bearing",
+      "closed": true,
+      "signed_volume": -0.0036480517470979267,
+      "polygons": 160
+    }
+  ],
+  "closed_count": 155,
+  "object_count": 157,
+  "objects": [
+    {
+      "object": "Lower_armoured_drum",
+      "closed": true,
+      "signed_volume": 0.16529022675779617,
+      "polygons": 226
+    },
+    {
+      "object": "Upper_base_armour",
+      "closed": true,
+      "signed_volume": 0.09351688042737519,
+      "polygons": 226
+    },
+    {
+      "object": "Upper_base_lip",
+      "closed": true,
+      "signed_volume": 0.004711864159408663,
+      "polygons": 192
+    },
+    {
+      "object": "Lower_ring",
+      "closed": true,
+      "signed_volume": 0.02874907693000828,
+      "polygons": 226
+    },
+    {
+      "object": "Hover_circumference",
+      "closed": true,
+      "signed_volume": 0.0036401140755380917,
+      "polygons": 192
+    },
+    {
+      "object": "Field_core",
+      "closed": true,
+      "signed_volume": 0.01505246170316187,
+      "polygons": 226
+    },
+    {
+      "object": "Field_core_cap",
+      "closed": true,
+      "signed_volume": 0.003876565098457062,
+      "polygons": 170
+    },
+    {
+      "object": "Hover_pod_0",
+      "closed": true,
+      "signed_volume": 0.023709530443448482,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_field_0",
+      "closed": true,
+      "signed_volume": 0.001901426125593971,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib.001",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib.002",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Suspension_link",
+      "closed": true,
+      "signed_volume": 0.0009656433864605569,
+      "polygons": 86
+    },
+    {
+      "object": "Pod_fastener",
+      "closed": true,
+      "signed_volume": 4.675910717549388e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Hover_pod_1",
+      "closed": true,
+      "signed_volume": 0.023709530443448482,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_field_1",
+      "closed": true,
+      "signed_volume": 0.001901426125593971,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib.003",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib.004",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib.005",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Suspension_link.001",
+      "closed": true,
+      "signed_volume": 0.0009656433864605569,
+      "polygons": 86
+    },
+    {
+      "object": "Pod_fastener.001",
+      "closed": true,
+      "signed_volume": 4.675910717549388e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Hover_pod_2",
+      "closed": true,
+      "signed_volume": 0.023709530443448482,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_field_2",
+      "closed": true,
+      "signed_volume": 0.001901426125593971,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib.006",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib.007",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Pod_rib.008",
+      "closed": true,
+      "signed_volume": 0.0001332889635228816,
+      "polygons": 98
+    },
+    {
+      "object": "Suspension_link.002",
+      "closed": true,
+      "signed_volume": 0.0009656433864605569,
+      "polygons": 86
+    },
+    {
+      "object": "Pod_fastener.002",
+      "closed": true,
+      "signed_volume": 4.675910717549388e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Neck",
+      "closed": true,
+      "signed_volume": 0.021499451827303992,
+      "polygons": 170
+    },
+    {
+      "object": "Neck_piston",
+      "closed": true,
+      "signed_volume": 0.000575957914471748,
+      "polygons": 86
+    },
+    {
+      "object": "Neck_piston.001",
+      "closed": true,
+      "signed_volume": 0.000575957914471748,
+      "polygons": 86
+    },
+    {
+      "object": "Neck_piston.002",
+      "closed": true,
+      "signed_volume": 0.000575957914471748,
+      "polygons": 86
+    },
+    {
+      "object": "Neck_piston.003",
+      "closed": true,
+      "signed_volume": 0.000575957914471748,
+      "polygons": 86
+    },
+    {
+      "object": "Yaw_bearing",
+      "closed": true,
+      "signed_volume": 0.032209633460773705,
+      "polygons": 226
+    },
+    {
+      "object": "Yaw_brass_race",
+      "closed": true,
+      "signed_volume": 0.009003963190035952,
+      "polygons": 226
+    },
+    {
+      "object": "Yaw_sensor_band",
+      "closed": true,
+      "signed_volume": 0.000999174265266288,
+      "polygons": 128
+    },
+    {
+      "object": "Elevation_yoke",
+      "closed": true,
+      "signed_volume": 0.022061745236907942,
+      "polygons": 98
+    },
+    {
+      "object": "Trunnion_support",
+      "closed": true,
+      "signed_volume": 0.013345997958906656,
+      "polygons": 98
+    },
+    {
+      "object": "Pitch_joint",
+      "closed": true,
+      "signed_volume": 0.0048349769305014445,
+      "polygons": 170
+    },
+    {
+      "object": "Pitch_joint_inset",
+      "closed": true,
+      "signed_volume": 0.0004051720114206808,
+      "polygons": 114
+    },
+    {
+      "object": "Pitch_joint_bolt",
+      "closed": true,
+      "signed_volume": 6.542250870671762e-05,
+      "polygons": 194
+    },
+    {
+      "object": "Trunnion_support.001",
+      "closed": true,
+      "signed_volume": 0.013345997958906656,
+      "polygons": 98
+    },
+    {
+      "object": "Pitch_joint.001",
+      "closed": true,
+      "signed_volume": 0.0048349769305014445,
+      "polygons": 170
+    },
+    {
+      "object": "Pitch_joint_inset.001",
+      "closed": true,
+      "signed_volume": 0.0004051720114206808,
+      "polygons": 114
+    },
+    {
+      "object": "Pitch_joint_bolt.001",
+      "closed": true,
+      "signed_volume": 6.542250870671762e-05,
+      "polygons": 194
+    },
+    {
+      "object": "Rear_control_and_cooling_housing",
+      "closed": true,
+      "signed_volume": 0.04851727379001616,
+      "polygons": 512
+    },
+    {
+      "object": "Rear_maintenance_cover",
+      "closed": true,
+      "signed_volume": 0.006801199260244585,
+      "polygons": 512
+    },
+    {
+      "object": "Upper_spine",
+      "closed": true,
+      "signed_volume": 0.004468852018533707,
+      "polygons": 98
+    },
+    {
+      "object": "Spine_inlay",
+      "closed": true,
+      "signed_volume": 0.00023255696708465717,
+      "polygons": 98
+    },
+    {
+      "object": "Side_electronics_housing",
+      "closed": true,
+      "signed_volume": 0.012365817087285642,
+      "polygons": 512
+    },
+    {
+      "object": "Side_housing_lid",
+      "closed": true,
+      "signed_volume": 0.0012444562831343895,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.001",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.002",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.003",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.004",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Tapered_armour_shield",
+      "closed": true,
+      "signed_volume": 0.03524085339527694,
+      "polygons": 122
+    },
+    {
+      "object": "Shield_side_panel",
+      "closed": true,
+      "signed_volume": 0.0013101245822876259,
+      "polygons": 98
+    },
+    {
+      "object": "Shield_tip_trim",
+      "closed": true,
+      "signed_volume": 0.0011008140072699053,
+      "polygons": 98
+    },
+    {
+      "object": "Status_light",
+      "closed": true,
+      "signed_volume": 3.296696190410061e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Side_electronics_housing.001",
+      "closed": true,
+      "signed_volume": 0.012365817087285642,
+      "polygons": 512
+    },
+    {
+      "object": "Side_housing_lid.001",
+      "closed": true,
+      "signed_volume": 0.0012444562831343895,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.005",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.006",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.007",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.008",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Cooling_slot.009",
+      "closed": true,
+      "signed_volume": 3.4596968174949695e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Tapered_armour_shield.001",
+      "closed": true,
+      "signed_volume": 0.03524085341344434,
+      "polygons": 122
+    },
+    {
+      "object": "Shield_side_panel.001",
+      "closed": true,
+      "signed_volume": 0.0013101245822876259,
+      "polygons": 98
+    },
+    {
+      "object": "Shield_tip_trim.001",
+      "closed": true,
+      "signed_volume": 0.0011008140072699053,
+      "polygons": 98
+    },
+    {
+      "object": "Status_light.001",
+      "closed": true,
+      "signed_volume": 3.296696190410061e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Barrel_breech",
+      "closed": true,
+      "signed_volume": 0.04678662122929456,
+      "polygons": 170
+    },
+    {
+      "object": "Barrel_rear_seal",
+      "closed": true,
+      "signed_volume": 0.009075310660607449,
+      "polygons": 170
+    },
+    {
+      "object": "Barrel_sleeve_0",
+      "closed": true,
+      "signed_volume": -0.008371916542603707,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_root_0",
+      "closed": true,
+      "signed_volume": -0.002971656557038613,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_0",
+      "closed": true,
+      "signed_volume": -0.005082999227610808,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_brass_band_0",
+      "closed": true,
+      "signed_volume": -0.00027654297874298516,
+      "polygons": 96
+    },
+    {
+      "object": "Bore_shadow_0",
+      "closed": true,
+      "signed_volume": 9.739878657402182e-05,
+      "polygons": 26
+    },
+    {
+      "object": "Heat_stained_tip",
+      "closed": true,
+      "signed_volume": -0.0011740031898576349,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.001",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_sleeve_1",
+      "closed": true,
+      "signed_volume": -0.008371916542603707,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_root_1",
+      "closed": true,
+      "signed_volume": -0.002971656557038613,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_1",
+      "closed": true,
+      "signed_volume": -0.005082999227610808,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_brass_band_1",
+      "closed": true,
+      "signed_volume": -0.00027654297874298516,
+      "polygons": 96
+    },
+    {
+      "object": "Bore_shadow_1",
+      "closed": true,
+      "signed_volume": 9.739878657402182e-05,
+      "polygons": 26
+    },
+    {
+      "object": "Heat_stained_tip.001",
+      "closed": true,
+      "signed_volume": -0.0011740031898576349,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.002",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.003",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_sleeve_2",
+      "closed": true,
+      "signed_volume": -0.008371916542603707,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_root_2",
+      "closed": true,
+      "signed_volume": -0.002971656557038613,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_2",
+      "closed": true,
+      "signed_volume": -0.005082999227610808,
+      "polygons": 96
+    },
+    {
+      "object": "Muzzle_brass_band_2",
+      "closed": true,
+      "signed_volume": -0.00027654297874298516,
+      "polygons": 96
+    },
+    {
+      "object": "Bore_shadow_2",
+      "closed": true,
+      "signed_volume": 9.739878657402182e-05,
+      "polygons": 26
+    },
+    {
+      "object": "Heat_stained_tip.002",
+      "closed": true,
+      "signed_volume": -0.0011740031898576349,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.004",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Barrel_ferrule.005",
+      "closed": true,
+      "signed_volume": -0.0001729325480203768,
+      "polygons": 96
+    },
+    {
+      "object": "Armour_socket_bolt",
+      "closed": true,
+      "signed_volume": 1.7014038390426577e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Armour_socket_bolt.001",
+      "closed": true,
+      "signed_volume": 1.7014038390426577e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Armour_socket_bolt.002",
+      "closed": true,
+      "signed_volume": 1.7014038390426577e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Armour_socket_bolt.003",
+      "closed": true,
+      "signed_volume": 1.7014038390426577e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Receiver_fastener",
+      "closed": true,
+      "signed_volume": 1.5070040028721731e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Receiver_fastener.001",
+      "closed": true,
+      "signed_volume": 1.5070040028721731e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Receiver_fastener.002",
+      "closed": true,
+      "signed_volume": 1.5070040028721731e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Armoured_service_hose",
+      "closed": false,
+      "signed_volume": 0.00039686075917743643,
+      "polygons": 288
+    },
+    {
+      "object": "Armour_socket_bolt.004",
+      "closed": true,
+      "signed_volume": 1.7014038390426577e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Armour_socket_bolt.005",
+      "closed": true,
+      "signed_volume": 1.7014038390426577e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Armour_socket_bolt.006",
+      "closed": true,
+      "signed_volume": 1.7014038390426577e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Armour_socket_bolt.007",
+      "closed": true,
+      "signed_volume": 1.7014038390426577e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Receiver_fastener.003",
+      "closed": true,
+      "signed_volume": 1.5070040028721731e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Receiver_fastener.004",
+      "closed": true,
+      "signed_volume": 1.5070040028721731e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Receiver_fastener.005",
+      "closed": true,
+      "signed_volume": 1.5070040028721731e-05,
+      "polygons": 86
+    },
+    {
+      "object": "Armoured_service_hose.001",
+      "closed": false,
+      "signed_volume": 0.0003968571629491431,
+      "polygons": 288
+    },
+    {
+      "object": "Sight_mount_base",
+      "closed": true,
+      "signed_volume": 0.0006367729246162568,
+      "polygons": 98
+    },
+    {
+      "object": "Sight_pedestal",
+      "closed": true,
+      "signed_volume": 0.001586676172028352,
+      "polygons": 98
+    },
+    {
+      "object": "Upper_sight",
+      "closed": true,
+      "signed_volume": 0.0030776494745877753,
+      "polygons": 98
+    },
+    {
+      "object": "Sight_lens",
+      "closed": true,
+      "signed_volume": 4.201297055738585e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Ammunition_cassette",
+      "closed": true,
+      "signed_volume": 0.06777305772883253,
+      "polygons": 282
+    },
+    {
+      "object": "Cassette_feed_lip",
+      "closed": true,
+      "signed_volume": -0.001872519804558455,
+      "polygons": 160
+    },
+    {
+      "object": "Cassette_back_cover",
+      "closed": true,
+      "signed_volume": 0.007589771818531802,
+      "polygons": 226
+    },
+    {
+      "object": "Cassette_latch",
+      "closed": true,
+      "signed_volume": 0.00044930119745176635,
+      "polygons": 98
+    },
+    {
+      "object": "Elevation_axle",
+      "closed": true,
+      "signed_volume": 0.005506298048439036,
+      "polygons": 170
+    },
+    {
+      "object": "Recoil_slide_rail",
+      "closed": true,
+      "signed_volume": 0.001032804048422622,
+      "polygons": 86
+    },
+    {
+      "object": "Recoil_saddle",
+      "closed": true,
+      "signed_volume": 0.0017321518360700354,
+      "polygons": 98
+    },
+    {
+      "object": "Recoil_buffer",
+      "closed": true,
+      "signed_volume": 0.000991172195158169,
+      "polygons": 114
+    },
+    {
+      "object": "Rear_module_brace",
+      "closed": true,
+      "signed_volume": 0.001464621550689153,
+      "polygons": 86
+    },
+    {
+      "object": "Elevation_axle.001",
+      "closed": true,
+      "signed_volume": 0.005506298048439036,
+      "polygons": 170
+    },
+    {
+      "object": "Recoil_slide_rail.001",
+      "closed": true,
+      "signed_volume": 0.001032804048422622,
+      "polygons": 86
+    },
+    {
+      "object": "Recoil_saddle.001",
+      "closed": true,
+      "signed_volume": 0.0017321518360700354,
+      "polygons": 98
+    },
+    {
+      "object": "Recoil_buffer.001",
+      "closed": true,
+      "signed_volume": 0.000991172195158169,
+      "polygons": 114
+    },
+    {
+      "object": "Rear_module_brace.001",
+      "closed": true,
+      "signed_volume": 0.001464621550689153,
+      "polygons": 86
+    },
+    {
+      "object": "Forward_barrel_support",
+      "closed": true,
+      "signed_volume": -0.006092367164604172,
+      "polygons": 192
+    },
+    {
+      "object": "Rotor_bearing",
+      "closed": true,
+      "signed_volume": -0.0036480517470979267,
+      "polygons": 160
+    },
+    {
+      "object": "Feed_ring_fastener",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.001",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.002",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.003",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.004",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.005",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.006",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.007",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.008",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.009",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.010",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Feed_ring_fastener.011",
+      "closed": true,
+      "signed_volume": 4.887521888347101e-06,
+      "polygons": 10
+    },
+    {
+      "object": "Generator_vent",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.001",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.002",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.003",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.004",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.005",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.006",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.007",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.008",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.009",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.010",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    },
+    {
+      "object": "Generator_vent.011",
+      "closed": true,
+      "signed_volume": 7.474797318323595e-05,
+      "polygons": 98
+    }
+  ]
+}

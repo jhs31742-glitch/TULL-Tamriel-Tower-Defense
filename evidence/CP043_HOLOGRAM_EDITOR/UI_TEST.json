@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "sliders": "position and rotation edit",
+  "views": "independent + copy",
+  "undo": "PASS",
+  "download": "PASS",
+  "persistence": "PASS",
+  "badImport": "retains current workspace",
+  "blueprints": 4,
+  "errors": [],
+  "runtime": "not connected to game"
+}

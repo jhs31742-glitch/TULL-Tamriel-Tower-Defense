@@ -1,0 +1,49 @@
+{
+  "state": "INSTALLED_ART_PROTOTYPE_ONLY",
+  "revision": "Dwemer Rapid R6",
+  "installed_folder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "native_runtime": "unchanged HF2",
+  "esp": "TULL Tamriel Tower Defense.esp; baseline matches HF2",
+  "hand_spell_030": "CANDIDATE_ONLY_NOT_DEPLOYED",
+  "mesh_validation": "PASS",
+  "nif_pose_cases": 606,
+  "surface_intersections": 0,
+  "game_SE": "NOT_RUN",
+  "game_AE": "NOT_RUN",
+  "performance": "NOT_MEASURED",
+  "concept_fidelity": "IN_REVIEW_NOT_FINAL",
+  "payload": [
+    {
+      "path": "meshes/TTTD/TTTD_HoverTurret.nif",
+      "sha256": "00ce3b686e1499e32987710b9277cf04d9be0a98f7da74014b586ddb34aaf9b9",
+      "installed_identical": true,
+      "bytes": 16185892
+    },
+    {
+      "path": "TTTD_ART_STATE_KO.md",
+      "sha256": "221e38b44806ecf885e992febe524d55556cca391fc55e0cc71a711d65772923",
+      "installed_identical": true,
+      "bytes": 2457
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_d.dds",
+      "sha256": "724e32f8b1eae6277fdbf1fe7457cd723f7663b016a7a6361274a4909853559c",
+      "installed_identical": true,
+      "bytes": 1398256
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_n.dds",
+      "sha256": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075",
+      "installed_identical": true,
+      "bytes": 1398256
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_g.dds",
+      "sha256": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+      "installed_identical": true,
+      "bytes": 1398256
+    }
+  ],
+  "release": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - Dwemer Rapid R6 Appearance Preview.zip",
+  "sha256": "37552bfb7efee7c16d4b320e08cd3d01e8cfee4c2e48d22dd8dc6ccc376d5a3b"
+}

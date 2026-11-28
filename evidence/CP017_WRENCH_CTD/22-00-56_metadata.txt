@@ -1,0 +1,38 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\새 폴더\Captures\Skyrim Special Edition 2026-11-20 22-00-56.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp41isom
+    creation_time   : 2026-11-20T13:01:57.000000Z
+    artist          : Microsoft Game DVR
+    title           : Skyrim Special Edition
+  Duration: 00:01:03.51, start: 0.000000, bitrate: 7108 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(progressive), 1600x900 [SAR 1:1 DAR 16:9], 6848 kb/s, 28.32 fps, 60 tbr, 30k tbn, start 0.050067 (default)
+    Metadata:
+      creation_time   : 2026-11-20T13:01:57.000000Z
+      handler_name    : VideoHandler
+      encoder         : AVC Coding
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      creation_time   : 2026-11-20T13:01:57.000000Z
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+Output #0, image2, to 'G:\SkyrimDev\TTTD\evidence\CP017_WRENCH_CTD\22-00-56_%02d.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp41isom
+    title           : Skyrim Special Edition
+    artist          : Microsoft Game DVR
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: mjpeg, yuv420p(pc, progressive), 640x360 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 0.33 fps, 0.33 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 mjpeg
+      creation_time   : 2026-11-20T13:01:57.000000Z
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    5 fps=0.0 q=1.6 size=N/A time=00:00:15.00 bitrate=N/A speed=29.8x elapsed=0:00:00.50    frame=   12 fps= 12 q=1.6 size=N/A time=00:00:36.00 bitrate=N/A speed=35.2x elapsed=0:00:01.02    frame=   19 fps= 12 q=1.6 size=N/A time=00:00:57.00 bitrate=N/A speed=  37x elapsed=0:00:01.54    [out#0/image2 @ 000001a7e54afc00] video:1421KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=   21 fps= 12 q=1.6 Lsize=N/A time=00:01:03.00 bitrate=N/A speed=35.9x elapsed=0:00:01.75    

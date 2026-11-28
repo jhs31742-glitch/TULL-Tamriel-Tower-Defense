@@ -1,0 +1,125 @@
+[2026-11-19 04:17:12.378] [info] [560112] [main.cpp:23] ---------------- PrismaUI 1-4-1-0 by StarkMP <discord: starkmp> ----------------
+[2026-11-19 04:17:12.378] [info] [560112] [main.cpp:24] -------------------- Docs and Guides: https://prismaui.dev -------------------
+[2026-11-19 04:17:12.378] [info] [560112] [main.cpp:25] ------------------- built using CommonLibSSE-NG v4.2.0 -------------------
+[2026-11-19 04:17:12.378] [info] [560112] [main.cpp:26] ------------------- Running on Skyrim v1-5-97-0 -------------------
+[2026-11-19 04:17:12.382] [info] [560112] [DllLoader.h:73] Loaded Ultralight DLL: UltralightCore.dll
+[2026-11-19 04:17:12.392] [info] [560112] [DllLoader.h:73] Loaded Ultralight DLL: WebCore.dll
+[2026-11-19 04:17:12.408] [info] [560112] [DllLoader.h:73] Loaded Ultralight DLL: Ultralight.dll
+[2026-11-19 04:17:12.411] [info] [560112] [DllLoader.h:73] Loaded Ultralight DLL: AppCore.dll
+[2026-11-19 04:17:12.411] [info] [560112] [DllLoader.h:77] All Ultralight DLLs loaded successfully!
+[2026-11-19 04:17:16.922] [info] [560112] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:18:25.995] [info] [565304] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:18:25.995] [info] [565304] [Core.cpp:122] Initializing PrismaUI Core System...
+[2026-11-19 04:18:25.996] [info] [565304] [Core.cpp:173] D3D Present hook installed.
+[2026-11-19 04:18:26.011] [info] [567844] [InputHandler.cpp:722] PrismaUI::InputHandler Initialized with HWND: 0x38a0f58
+[2026-11-19 04:18:26.011] [info] [567844] [InputHandler.cpp:736] MouseEventListener registered with BSInputDeviceManager
+[2026-11-19 04:18:26.011] [info] [567844] [Core.cpp:205] Attempting to install WndProc hook from render thread...
+[2026-11-19 04:18:26.011] [error] [567844] [InputHandler.cpp:768] Failed to install WndProc subclass. Error: 0 (0x0)
+[2026-11-19 04:18:26.011] [warning] [567844] [Core.cpp:209] Direct installation failed, scheduling on main thread...
+[2026-11-19 04:18:26.013] [info] [567844] [Core.cpp:229] DirectXTK SpriteBatch and CommonStates (re)initialized.
+[2026-11-19 04:18:26.014] [info] [567844] [Core.cpp:242] Cursor texture loaded successfully.
+[2026-11-19 04:18:26.024] [info] [571880] [Core.cpp:145] Ultralight Platform configured and Renderer created on UI thread.
+[2026-11-19 04:18:26.025] [info] [565304] [Core.cpp:167] PrismaUI Core System Initialized.
+[2026-11-19 04:18:26.025] [info] [565304] [ViewManager.cpp:60] View [8492138836491268720] creation requested for path: file:///views/HazeCrosshair/index.html with order <0>. Actual view will be created by UI thread.
+[2026-11-19 04:18:26.051] [info] [571880] [Core.cpp:379] UI Thread: Creating View [8492138836491268720] for path: file:///views/HazeCrosshair/index.html
+[2026-11-19 04:18:26.126] [info] [571880] [Listeners.cpp:18] View [8492138836491268720]: LoadListener: Begin loading URL: file:///views/HazeCrosshair/index.html
+[2026-11-19 04:18:26.129] [info] [571880] [Core.cpp:411] UI Thread: View [8492138836491268720] successfully created and loading URL.
+[2026-11-19 04:18:26.170] [info] [571880] [Listeners.cpp:53] View [8492138836491268720]: LoadListener: Window object ready.
+[2026-11-19 04:18:26.188] [info] [571880] [Listeners.cpp:60] View [8492138836491268720]: LoadListener: DOM ready.
+[2026-11-19 04:18:26.192] [info] [571880] [Listeners.cpp:23] View [8492138836491268720]: LoadListener: Finished loading URL: file:///views/HazeCrosshair/index.html
+[2026-11-19 04:20:32.478] [info] [565304] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:20:32.478] [info] [565304] [ViewManager.cpp:60] View [15831357582531694177] creation requested for path: file:///views/SkyrimTransmogUI/index.html with order <2>. Actual view will be created by UI thread.
+[2026-11-19 04:20:32.493] [info] [571880] [Core.cpp:379] UI Thread: Creating View [15831357582531694177] for path: file:///views/SkyrimTransmogUI/index.html
+[2026-11-19 04:20:32.495] [info] [571880] [Listeners.cpp:18] View [15831357582531694177]: LoadListener: Begin loading URL: file:///views/SkyrimTransmogUI/index.html
+[2026-11-19 04:20:32.496] [info] [571880] [Core.cpp:411] UI Thread: View [15831357582531694177] successfully created and loading URL.
+[2026-11-19 04:20:32.879] [info] [571880] [Listeners.cpp:53] View [15831357582531694177]: LoadListener: Window object ready.
+[2026-11-19 04:20:32.962] [info] [571880] [Listeners.cpp:60] View [15831357582531694177]: LoadListener: DOM ready.
+[2026-11-19 04:20:34.155] [info] [567844] [ViewManager.cpp:60] View [5659672237865683344] creation requested for path: file:///views/TTTD/index.html with order <3>. Actual view will be created by UI thread.
+[2026-11-19 04:20:34.178] [info] [571880] [Core.cpp:379] UI Thread: Creating View [5659672237865683344] for path: file:///views/TTTD/index.html
+[2026-11-19 04:20:34.180] [info] [571880] [Listeners.cpp:18] View [5659672237865683344]: LoadListener: Begin loading URL: file:///views/TTTD/index.html
+[2026-11-19 04:20:34.180] [info] [571880] [Core.cpp:411] UI Thread: View [5659672237865683344] successfully created and loading URL.
+[2026-11-19 04:20:34.191] [info] [571880] [Listeners.cpp:53] View [5659672237865683344]: LoadListener: Window object ready.
+[2026-11-19 04:20:34.192] [info] [571880] [Listeners.cpp:60] View [5659672237865683344]: LoadListener: DOM ready.
+[2026-11-19 04:20:34.192] [info] [571880] [Listeners.cpp:23] View [5659672237865683344]: LoadListener: Finished loading URL: file:///views/TTTD/index.html
+[2026-11-19 04:20:34.327] [info] [571880] [Listeners.cpp:23] View [15831357582531694177]: LoadListener: Finished loading URL: file:///views/SkyrimTransmogUI/index.html
+[2026-11-19 04:20:34.474] [info] [565304] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:20:34.474] [info] [565304] [ViewManager.cpp:60] View [3111178805330743757] creation requested for path: file:///views/UFGHUD/index.html with order <4>. Actual view will be created by UI thread.
+[2026-11-19 04:20:34.474] [info] [565304] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:20:34.474] [info] [565304] [ViewManager.cpp:60] View [11347989137396489304] creation requested for path: file:///views/HazeMarksmanship/index.html with order <4>. Actual view will be created by UI thread.
+[2026-11-19 04:20:34.474] [info] [565304] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:20:34.474] [info] [565304] [ViewManager.cpp:60] View [15889800702484594649] creation requested for path: file:///views/HazeActionHUD/index.html with order <4>. Actual view will be created by UI thread.
+[2026-11-19 04:20:34.475] [info] [565304] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:20:34.475] [info] [565304] [ViewManager.cpp:60] View [16737341252919934394] creation requested for path: file:///views/HazeHitMarker/index.html with order <4>. Actual view will be created by UI thread.
+[2026-11-19 04:20:34.490] [info] [571880] [Core.cpp:379] UI Thread: Creating View [3111178805330743757] for path: file:///views/UFGHUD/index.html
+[2026-11-19 04:20:34.492] [info] [571880] [Listeners.cpp:18] View [3111178805330743757]: LoadListener: Begin loading URL: file:///views/UFGHUD/index.html
+[2026-11-19 04:20:34.492] [info] [571880] [Core.cpp:411] UI Thread: View [3111178805330743757] successfully created and loading URL.
+[2026-11-19 04:20:34.492] [info] [571880] [Core.cpp:379] UI Thread: Creating View [11347989137396489304] for path: file:///views/HazeMarksmanship/index.html
+[2026-11-19 04:20:34.494] [info] [571880] [Listeners.cpp:18] View [11347989137396489304]: LoadListener: Begin loading URL: file:///views/HazeMarksmanship/index.html
+[2026-11-19 04:20:34.494] [info] [571880] [Core.cpp:411] UI Thread: View [11347989137396489304] successfully created and loading URL.
+[2026-11-19 04:20:34.494] [info] [571880] [Core.cpp:379] UI Thread: Creating View [15889800702484594649] for path: file:///views/HazeActionHUD/index.html
+[2026-11-19 04:20:34.496] [info] [571880] [Listeners.cpp:18] View [15889800702484594649]: LoadListener: Begin loading URL: file:///views/HazeActionHUD/index.html
+[2026-11-19 04:20:34.496] [info] [571880] [Core.cpp:411] UI Thread: View [15889800702484594649] successfully created and loading URL.
+[2026-11-19 04:20:34.496] [info] [571880] [Core.cpp:379] UI Thread: Creating View [16737341252919934394] for path: file:///views/HazeHitMarker/index.html
+[2026-11-19 04:20:34.498] [info] [571880] [Listeners.cpp:18] View [16737341252919934394]: LoadListener: Begin loading URL: file:///views/HazeHitMarker/index.html
+[2026-11-19 04:20:34.498] [info] [571880] [Core.cpp:411] UI Thread: View [16737341252919934394] successfully created and loading URL.
+[2026-11-19 04:20:34.508] [info] [571880] [Listeners.cpp:53] View [3111178805330743757]: LoadListener: Window object ready.
+[2026-11-19 04:20:34.509] [info] [571880] [Listeners.cpp:60] View [3111178805330743757]: LoadListener: DOM ready.
+[2026-11-19 04:20:34.509] [info] [571880] [Listeners.cpp:23] View [3111178805330743757]: LoadListener: Finished loading URL: file:///views/UFGHUD/index.html
+[2026-11-19 04:20:34.510] [info] [571880] [Listeners.cpp:53] View [11347989137396489304]: LoadListener: Window object ready.
+[2026-11-19 04:20:34.512] [info] [571880] [Listeners.cpp:60] View [11347989137396489304]: LoadListener: DOM ready.
+[2026-11-19 04:20:34.512] [info] [571880] [Listeners.cpp:23] View [11347989137396489304]: LoadListener: Finished loading URL: file:///views/HazeMarksmanship/index.html
+[2026-11-19 04:20:34.513] [info] [571880] [Listeners.cpp:53] View [15889800702484594649]: LoadListener: Window object ready.
+[2026-11-19 04:20:34.514] [info] [571880] [Listeners.cpp:60] View [15889800702484594649]: LoadListener: DOM ready.
+[2026-11-19 04:20:34.514] [info] [571880] [Listeners.cpp:23] View [15889800702484594649]: LoadListener: Finished loading URL: file:///views/HazeActionHUD/index.html
+[2026-11-19 04:20:34.527] [info] [571880] [Listeners.cpp:53] View [16737341252919934394]: LoadListener: Window object ready.
+[2026-11-19 04:20:34.527] [info] [571880] [Listeners.cpp:60] View [16737341252919934394]: LoadListener: DOM ready.
+[2026-11-19 04:20:34.528] [info] [571880] [Listeners.cpp:23] View [16737341252919934394]: LoadListener: Finished loading URL: file:///views/HazeHitMarker/index.html
+[2026-11-19 04:20:39.693] [info] [560112] [Core.cpp:211] Attempting to install WndProc hook from main thread...
+[2026-11-19 04:20:39.694] [info] [560112] [InputHandler.cpp:773] WndProc subclass installed successfully on HWND: 0x38a0f58
+[2026-11-19 04:20:39.694] [info] [560112] [Core.cpp:213] WndProc hook installed successfully from main thread.
+[2026-11-19 04:20:56.649] [info] [560112] [main.cpp:58] RequestPluginAPI returned V2 interface
+[2026-11-19 04:20:56.649] [info] [560112] [ViewManager.cpp:60] View [1113400460622808737] creation requested for path: file:///views/pathoftullbung_hud/index.html with order <4>. Actual view will be created by UI thread.
+[2026-11-19 04:20:56.664] [info] [571880] [Core.cpp:379] UI Thread: Creating View [1113400460622808737] for path: file:///views/pathoftullbung_hud/index.html
+[2026-11-19 04:20:56.665] [info] [560112] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:20:56.665] [info] [560112] [ViewManager.cpp:60] View [1044963330529383430] creation requested for path: file:///views/tds/hud.html with order <5>. Actual view will be created by UI thread.
+[2026-11-19 04:20:56.668] [info] [571880] [Listeners.cpp:18] View [1113400460622808737]: LoadListener: Begin loading URL: file:///views/pathoftullbung_hud/index.html
+[2026-11-19 04:20:56.669] [info] [571880] [Core.cpp:411] UI Thread: View [1113400460622808737] successfully created and loading URL.
+[2026-11-19 04:20:56.681] [info] [571880] [Core.cpp:379] UI Thread: Creating View [1044963330529383430] for path: file:///views/tds/hud.html
+[2026-11-19 04:20:56.683] [info] [571880] [Listeners.cpp:18] View [1044963330529383430]: LoadListener: Begin loading URL: file:///views/tds/hud.html
+[2026-11-19 04:20:56.683] [info] [571880] [Core.cpp:411] UI Thread: View [1044963330529383430] successfully created and loading URL.
+[2026-11-19 04:20:56.685] [info] [571880] [Listeners.cpp:53] View [1113400460622808737]: LoadListener: Window object ready.
+[2026-11-19 04:20:56.688] [info] [571880] [Listeners.cpp:60] View [1113400460622808737]: LoadListener: DOM ready.
+[2026-11-19 04:20:56.712] [info] [571880] [Listeners.cpp:53] View [1044963330529383430]: LoadListener: Window object ready.
+[2026-11-19 04:20:56.713] [info] [571880] [Listeners.cpp:60] View [1044963330529383430]: LoadListener: DOM ready.
+[2026-11-19 04:20:56.713] [info] [571880] [Listeners.cpp:23] View [1044963330529383430]: LoadListener: Finished loading URL: file:///views/tds/hud.html
+[2026-11-19 04:20:56.714] [info] [571880] [Listeners.cpp:23] View [1113400460622808737]: LoadListener: Finished loading URL: file:///views/pathoftullbung_hud/index.html
+[2026-11-19 04:20:57.963] [info] [560112] [ViewManager.cpp:60] View [12869604290465387758] creation requested for path: file:///views/pathoftullbung_debug/floating_title/index.html with order <6>. Actual view will be created by UI thread.
+[2026-11-19 04:20:58.725] [info] [560660] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:20:58.726] [info] [560660] [ViewManager.cpp:60] View [14592145890478607732] creation requested for path: file:///views/TJDR/hud.html with order <7>. Actual view will be created by UI thread.
+[2026-11-19 04:20:58.726] [info] [560660] [ViewManager.cpp:60] View [18233010572855337025] creation requested for path: file:///views/TJDR/settings.html with order <8>. Actual view will be created by UI thread.
+[2026-11-19 04:21:00.688] [info] [571880] [Core.cpp:379] UI Thread: Creating View [12869604290465387758] for path: file:///views/pathoftullbung_debug/floating_title/index.html
+[2026-11-19 04:21:00.690] [info] [571880] [Listeners.cpp:18] View [12869604290465387758]: LoadListener: Begin loading URL: file:///views/pathoftullbung_debug/floating_title/index.html
+[2026-11-19 04:21:00.690] [info] [571880] [Core.cpp:411] UI Thread: View [12869604290465387758] successfully created and loading URL.
+[2026-11-19 04:21:00.690] [info] [571880] [Core.cpp:379] UI Thread: Creating View [14592145890478607732] for path: file:///views/TJDR/hud.html
+[2026-11-19 04:21:00.692] [info] [571880] [Listeners.cpp:18] View [14592145890478607732]: LoadListener: Begin loading URL: file:///views/TJDR/hud.html
+[2026-11-19 04:21:00.692] [info] [571880] [Core.cpp:411] UI Thread: View [14592145890478607732] successfully created and loading URL.
+[2026-11-19 04:21:00.692] [info] [571880] [Core.cpp:379] UI Thread: Creating View [18233010572855337025] for path: file:///views/TJDR/settings.html
+[2026-11-19 04:21:00.694] [info] [571880] [Listeners.cpp:18] View [18233010572855337025]: LoadListener: Begin loading URL: file:///views/TJDR/settings.html
+[2026-11-19 04:21:00.694] [info] [571880] [Core.cpp:411] UI Thread: View [18233010572855337025] successfully created and loading URL.
+[2026-11-19 04:21:02.077] [info] [560660] [main.cpp:55] RequestPluginAPI returned V1 interface
+[2026-11-19 04:21:02.077] [info] [560660] [ViewManager.cpp:60] View [16651448274095535846] creation requested for path: file:///views/HazeModWorkbench/index.html with order <9>. Actual view will be created by UI thread.
+[2026-11-19 04:21:02.244] [info] [571880] [Core.cpp:379] UI Thread: Creating View [16651448274095535846] for path: file:///views/HazeModWorkbench/index.html
+[2026-11-19 04:21:02.246] [info] [571880] [Listeners.cpp:18] View [16651448274095535846]: LoadListener: Begin loading URL: file:///views/HazeModWorkbench/index.html
+[2026-11-19 04:21:02.246] [info] [571880] [Core.cpp:411] UI Thread: View [16651448274095535846] successfully created and loading URL.
+[2026-11-19 04:21:02.255] [info] [571880] [Listeners.cpp:53] View [12869604290465387758]: LoadListener: Window object ready.
+[2026-11-19 04:21:02.257] [info] [571880] [Listeners.cpp:60] View [12869604290465387758]: LoadListener: DOM ready.
+[2026-11-19 04:21:02.258] [info] [571880] [Listeners.cpp:23] View [12869604290465387758]: LoadListener: Finished loading URL: file:///views/pathoftullbung_debug/floating_title/index.html
+[2026-11-19 04:21:02.262] [info] [571880] [Listeners.cpp:53] View [14592145890478607732]: LoadListener: Window object ready.
+[2026-11-19 04:21:02.272] [info] [571880] [Listeners.cpp:60] View [14592145890478607732]: LoadListener: DOM ready.
+[2026-11-19 04:21:02.274] [info] [571880] [Listeners.cpp:23] View [14592145890478607732]: LoadListener: Finished loading URL: file:///views/TJDR/hud.html
+[2026-11-19 04:21:02.340] [info] [571880] [Listeners.cpp:53] View [16651448274095535846]: LoadListener: Window object ready.
+[2026-11-19 04:21:02.342] [info] [571880] [Listeners.cpp:60] View [16651448274095535846]: LoadListener: DOM ready.
+[2026-11-19 04:21:02.342] [info] [571880] [Listeners.cpp:23] View [16651448274095535846]: LoadListener: Finished loading URL: file:///views/HazeModWorkbench/index.html
+[2026-11-19 04:21:02.428] [info] [571880] [Listeners.cpp:53] View [18233010572855337025]: LoadListener: Window object ready.
+[2026-11-19 04:21:02.461] [info] [571880] [Listeners.cpp:60] View [18233010572855337025]: LoadListener: DOM ready.
+[2026-11-19 04:21:02.463] [info] [571880] [Listeners.cpp:23] View [18233010572855337025]: LoadListener: Finished loading URL: file:///views/TJDR/settings.html

@@ -1,0 +1,13 @@
+records  form=fields  source=winner
+batch: 2 records  epoch=e2-2734c3dfe76a8dad · 1 plugin(s) excluded (load failure): Haze_Arsenal_Marksmanship.esp — reason in housecarl_load_order_status
+
+type=ArtObject  formid=00084D:TULL Tamriel Tower Defense.esp  runtime=FE4EB84D  editorid=TTTD_CP031_Art_27  winner=TULL Tamriel Tower Defense.esp  override_depth=1
+fields (from TULL Tamriel Tower Defense.esp):
+  Model.File = TTTD\CP031\Beam.nif
+  Type = MagicHitEffect
+
+type=ArtObject  formid=000850:TULL Tamriel Tower Defense.esp  runtime=FE4EB850  editorid=TTTD_Hologram_Rapid_CP044  winner=TULL Tamriel Tower Defense.esp  override_depth=1
+fields (from TULL Tamriel Tower Defense.esp):
+  Model.File = TTTD\CP031\Beam.nif
+  Type = MagicHitEffect
+read 2 record bodies in 12 ms

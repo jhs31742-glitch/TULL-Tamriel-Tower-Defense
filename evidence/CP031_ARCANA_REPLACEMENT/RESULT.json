@@ -1,0 +1,17 @@
+{
+  "version": "0.6.4-cp031",
+  "date": "2026-11-27",
+  "source": "IMPLEMENTED",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "3/3 each; 27 art parent/world cases",
+  "install": "DEV existing folder updated; active/disabled profile unchanged",
+  "nonTargetInstalled": 116,
+  "DLL": "81fb8adb04889aa05be2f096772b510b35713af0e4740b33e946ae72c127d24c",
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.4-cp031 DEV Update Candidate.zip",
+  "packageSHA256": "01ae8851fc6ab209455240056cdf4b7e623a891ad76b49a7ae5ccb3c252c3316",
+  "publicDLLPackage": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.4-cp031 PUBLIC DLL Candidate.zip",
+  "textures": "defaults unchanged; both options preserved",
+  "runtime": "NOT_RUN; visibility and damage normalization NOT CONFIRMED",
+  "art": "candidate, not user accepted; offline color still only",
+  "report": "G:\\SkyrimDev\\TTTD\\evidence\\CP031_ARCANA_REPLACEMENT\\AUDIT_KO.md"
+}

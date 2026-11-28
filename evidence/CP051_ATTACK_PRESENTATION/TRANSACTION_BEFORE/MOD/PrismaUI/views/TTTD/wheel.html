@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="wheel.css"></head><body>
+<div id="shade"></div><main id="wheel" aria-label="포탑 선택">
+<button class="petal north" data-kind="0" aria-label="W 연사형"><span><kbd>W</kbd><svg class="icon" viewBox="187 192 447 515" aria-hidden="true"><image href="images/Rapid.png?v=0.6.16-cp050" xlink:href="images/Rapid.png?v=0.6.16-cp050" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="900"/></svg><b>연사형</b></span></button>
+<button class="petal west" data-kind="2" aria-label="A 장거리형"><span><kbd>A</kbd><svg class="icon" viewBox="187 165 557 542" aria-hidden="true"><image href="images/LongRange.png?v=0.6.16-cp050" xlink:href="images/LongRange.png?v=0.6.16-cp050" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="900"/></svg><b>장거리형</b></span></button>
+<button class="petal east" data-kind="3" aria-label="D 박격포형"><span><kbd>D</kbd><svg class="icon" viewBox="187 115 439 592" aria-hidden="true"><image href="images/Howitzer.png?v=0.6.16-cp050" xlink:href="images/Howitzer.png?v=0.6.16-cp050" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="900"/></svg><b>박격포형</b></span></button>
+<button class="petal south" data-kind="1" aria-label="S 방사형"><span><kbd>S</kbd><svg class="icon" viewBox="187 200 477 507" aria-hidden="true"><image href="images/Heavy.png?v=0.6.16-cp050" xlink:href="images/Heavy.png?v=0.6.16-cp050" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="900"/></svg><b>방사형</b></span></button>
+<button class="center" data-kind="z" aria-label="Z 전체 포탑 정비"><kbd>Z</kbd><svg class="icon" viewBox="400 100 320 450" aria-hidden="true"><image href="images/Wrench.png?v=0.6.16-cp050" xlink:href="images/Wrench.png?v=0.6.16-cp050" xmlns:xlink="http://www.w3.org/1999/xlink" width="1100" height="1100"/></svg><b>전체 포탑 정비</b><svg id="cooldown-mask" viewBox="0 0 100 100" aria-hidden="true" hidden><circle id="cooldown-full" cx="50" cy="50" r="50"/><path id="cooldown-sector"/></svg><small id="cooldown"></small></button>
+<p id="hint">W / A / S / D · 포탑 선택　 Z · 전체 정비　 ESC · 취소</p>
+</main>
+<aside id="editor" hidden><strong>포탑 선택 휠 편집</strong><p>휠을 드래그하여 이동 · 마우스 휠로 크기 조절</p><label>크기 <input id="scale" type="range" min="40" max="180" value="100"><output id="scale-value">100%</output></label><label><input id="shade-toggle" type="checkbox" checked> 게임 화면 어둡게 하기</label><div><button id="reset">기본값 복원</button><button id="cancel">취소</button><button id="save">저장</button></div><small>저장하면 모드 폴더에 적용 · ESC는 변경 취소</small></aside>
+<script src="wheel.js"></script></body></html>
+
+

@@ -1,0 +1,3 @@
+const assert=require('assert'),M=require('G:/SkyrimDev/TTTD/Source/Tools/HologramEditor/firstperson_math.js');
+for(const pitch of [-60,0,50]){const c={height:133,fov:87,pitch};for(const p of [[-28,45,105],[8,80,149]]){const q=M.toFeet(M.toCamera(p,c),c);assert(q.every((x,i)=>Math.abs(x-p[i])<1e-9));}}
+const c={height:128,fov:90,pitch:0};assert.deepEqual(M.project([0,45,128],c,1280,720),[640,360]);assert(Math.abs(M.project([45,45,128],c,1280,720)[0]-1280)<1e-9);assert(M.drag([0,45,128],640,0,c,1280).every((x,i)=>Math.abs(x-[45,45,128][i])<1e-9));console.log('PASS camera/feet inverse, pitch, perspective focal, screen drag');

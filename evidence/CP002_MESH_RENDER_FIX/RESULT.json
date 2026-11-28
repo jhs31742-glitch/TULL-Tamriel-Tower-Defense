@@ -1,0 +1,36 @@
+{
+  "Version": "0.1.0 HF1",
+  "Checkpoint": "CP002_MESH_RENDER_FIX",
+  "ConfirmedDefects": [
+    "24 inward closed mesh components / 5056 reversed triangles",
+    "Missing Blender-to-NIF V-axis conversion"
+  ],
+  "MeshReadback": "PASS",
+  "PipelineRebuild": "BYTE_EXACT_MATCH",
+  "OneSidedNifComparisonRender": "REVIEWED",
+  "RuntimeMesh": "NOT_RETESTED",
+  "UserRuntime": [
+    "Size acceptable",
+    "30s expiry confirmed",
+    "Quit qqq without saving"
+  ],
+  "ESP": "TULL Tamriel Tower Defense.esp",
+  "SEQ": "TULL Tamriel Tower Defense.seq",
+  "ModFolder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "SameModFolder": true,
+  "EspRecordBytes": "UNCHANGED",
+  "PexAndDds": "UNCHANGED",
+  "PackageFiles": "13/13 HASH_MATCH",
+  "Package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.1.0 HF1 Mesh Fix.zip",
+  "PackageSHA256": "6903441D16CB4993C7BC13081ADE9E52B86FA97C6E15ED783C6C41E85B24BEAE",
+  "TimerReview": "FEASIBLE; NOT_IMPLEMENTED",
+  "NextCombatScope": [
+    "Target tracking / airborne yaw-pitch",
+    "Actual projectile hit damage",
+    "Player kill credit / Experience character XP",
+    "CALL TO ARMS firing sound and muzzle flash"
+  ],
+  "RuntimePreparation": "SE1.5.97 + AE1.6.1170; AE runtime NOT_TESTED",
+  "Activation": "Renamed ESP requires MO2 refresh and new-name enablement",
+  "Lock": "NO"
+}

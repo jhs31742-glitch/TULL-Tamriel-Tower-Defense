@@ -1,0 +1,12 @@
+from pathlib import Path
+import json,re,hashlib
+r=Path('G:/SkyrimDev/TTTD');e=r/'evidence/CP055_FG_ALPHA_COPY';native=r/'Source/Native';sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();before=(e/'NATIVE_BEFORE/flame_surface.inl').read_text(encoding='utf-8');now=(native/'flame_surface.inl').read_text(encoding='utf-8');assert 'originalAlpha->Clone()' not in now and 'originalAlpha->CreateDeepCopy(raw)' in now
+assert [s.strip() for s in before.splitlines() if 'mat->' in s or 'prop->SetFlags' in s]==[s.strip() for s in now.splitlines() if 'mat->' in s or 'prop->SetFlags' in s]
+a=(e/'NATIVE_BEFORE/engine_art_vfx.inl').read_text(encoding='utf-8');b=(native/'engine_art_vfx.inl').read_text(encoding='utf-8');trim=lambda s:s.split('bool poseFlameFG(')[1].split('\nbool pose(Lease&')[0];filtered='\n'.join(line for line in trim(b).splitlines() if 'FG_DRAW_STATE' not in line and 'FG_INSTANCE_COMMITTED' not in line);assert re.sub(r'\s+','',trim(a))==re.sub(r'\s+','',filtered)
+changed=[]
+for p in (e/'NATIVE_BEFORE').rglob('*'):
+ if p.is_file() and p.read_bytes()!=(native/p.relative_to(e/'NATIVE_BEFORE')).read_bytes():assert p.name in {'flame_surface.inl','engine_art_vfx.inl','plugin.cpp','progression_panel.inl','CMakeLists.txt'},p;changed.append(p.name)
+for name in ['flame_visual_math.hpp','flame_visual_tests.cpp','charge_surface.inl','hologram_runtime.inl']:assert sha(native/name)==sha(e/'NATIVE_BEFORE'/name)
+for build in ['native','native-public']:assert '100% tests passed, 0 tests failed out of 5' in (e/f'TEST_{build}.log').read_text(encoding='utf-8-sig')
+log=(e/'CP054_FAILED_RUNTIME.log').read_text(encoding='utf-8-sig');failure=dict(alphaCloneRejects=len(re.findall('FG_SURFACE_REJECT reason=alpha_clone',log)),surfaceReady=len(re.findall('FG_SURFACE_READY',log)));assert failure==dict(alphaCloneRejects=12,surfaceReady=0);(e/'RUNTIME_FAILURE.json').write_text(json.dumps(failure,indent=2))
+report=dict(status='PASS',nativeChanged=changed,FGPose='byte-identical after removing diagnostics/whitespace',FGMaterial='identical shader/color/frame/texture statements',strategy='engine CreateDeepCopy; two immutable per-effect alpha properties; original unchanged guard',tests='5/5 each DEV/PUBLIC',runtime='NOT_RUN; alpha creation and game display still require runtime verification');(e/'VERIFICATION.json').write_text(json.dumps(report,indent=2));print(json.dumps(report,indent=2))

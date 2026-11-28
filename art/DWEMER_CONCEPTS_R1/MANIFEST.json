@@ -1,0 +1,66 @@
+[
+  {
+    "file": "A_RAPID_R1.png",
+    "sha256": "b25a15ede47bc14d3d91a8269dcc5d96755dda57ad7c75c3befb5c16813a7c34",
+    "size": [
+      1983,
+      793
+    ],
+    "approval": "PENDING",
+    "views": [
+      "FRONT",
+      "SIDE",
+      "REAR",
+      "AERIAL"
+    ],
+    "kind": "GENERATED_CONCEPT_NOT_IN_GAME"
+  },
+  {
+    "file": "B_HEAVY_R1.png",
+    "sha256": "8871ae755892ee2c3cc80f46e056c7a80e761fd518da510217a7dbd921a0f5a7",
+    "size": [
+      1983,
+      793
+    ],
+    "approval": "PENDING",
+    "views": [
+      "FRONT",
+      "SIDE",
+      "REAR",
+      "AERIAL"
+    ],
+    "kind": "GENERATED_CONCEPT_NOT_IN_GAME"
+  },
+  {
+    "file": "C_LONG_RANGE_R1.png",
+    "sha256": "59b4bd4a183b52443f44d132a55737e448b6c25c4ad41b97ec6aacc75cb69d88",
+    "size": [
+      1983,
+      793
+    ],
+    "approval": "PENDING",
+    "views": [
+      "FRONT",
+      "SIDE",
+      "REAR",
+      "AERIAL"
+    ],
+    "kind": "GENERATED_CONCEPT_NOT_IN_GAME"
+  },
+  {
+    "file": "D_HOWITZER_R1.png",
+    "sha256": "7c88b96d09fc90ffadfe8131dc43d36ce9de4df8d84f0b5ab3d88b5b346da38c",
+    "size": [
+      1920,
+      819
+    ],
+    "approval": "PENDING",
+    "views": [
+      "FRONT",
+      "SIDE",
+      "REAR",
+      "AERIAL"
+    ],
+    "kind": "GENERATED_CONCEPT_NOT_IN_GAME"
+  }
+]

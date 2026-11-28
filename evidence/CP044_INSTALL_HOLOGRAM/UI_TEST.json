@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "rank": 0,
+      "value": 10,
+      "tooltip": "단계별 수치\n40% / 70% / 100%\n현재 기본값 · 미투자"
+    },
+    {
+      "rank": 1,
+      "value": 40,
+      "tooltip": "단계별 수치\n40% / 70% / 100%\n현재 1단계"
+    },
+    {
+      "rank": 2,
+      "value": 70,
+      "tooltip": "단계별 수치\n40% / 70% / 100%\n현재 2단계"
+    },
+    {
+      "rank": 3,
+      "value": 100,
+      "tooltip": "단계별 수치\n40% / 70% / 100%\n현재 3단계"
+    }
+  ],
+  "errors": [],
+  "game": "NOT_LAUNCHED"
+}

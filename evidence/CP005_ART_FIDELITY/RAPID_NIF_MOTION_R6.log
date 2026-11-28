@@ -1,0 +1,9 @@
+Blender 4.5.1 LTS (hash b0a72b245dcf built 2025-07-29 06:36:07)
+Traceback (most recent call last):
+  File "G:\SkyrimDev\TTTD\Source\Dwemer\check_rapid_nif_motion.py", line 45, in <module>
+    (E/'RAPID_NIF_MOTION.json').write_text(json.dumps(result,indent=2),encoding='utf-8');print('RAPID_NIF_MOTION',result['status'],cases,len(fail));assert not fail
+                                                                                                                                                           ^^^^^^^^
+AssertionError
+RAPID_NIF_MOTION FAIL 606 606
+
+Blender quit

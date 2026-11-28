@@ -1,0 +1,77 @@
+{
+  "status": "INSTALLED_ASSET_CANDIDATE",
+  "models": [
+    "Rapid",
+    "Heavy",
+    "LongRange",
+    "Howitzer"
+  ],
+  "common_A_base": "exact vertex/triangle/UV/normal/color match",
+  "central_floor": "flush crystal and rune circuit on all four",
+  "motion_cases": 1212,
+  "motion_surface_intersections": 0,
+  "current_active_runtime": "HF2 unchanged; basic Rapid summon only",
+  "four_hand_spells": "0.3.0 staged candidate, not deployed",
+  "game_SE": "NOT_RUN",
+  "game_AE": "NOT_RUN",
+  "performance": "NOT_MEASURED",
+  "installed_folder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "payload": [
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Rapid.nif",
+      "bytes": 16770723,
+      "sha256": "271e160939c404b8a4de89ac115e7ae67a28d671e654cd62bab25dff795147da",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Heavy.nif",
+      "bytes": 16603221,
+      "sha256": "3ff658be9ddcd72e2f82dee42b15d9ffa9f5bb0089fb144104a405716a54115a",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_LongRange.nif",
+      "bytes": 16135801,
+      "sha256": "81f0369bed00fe7965e73e0e13f4e258b51e9b0f18f4dc8911763f0bdb66dae5",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/Towers/TTTD_Howitzer.nif",
+      "bytes": 16590165,
+      "sha256": "61b5632782647962dcfef7d96a54dd496f5c505f9636afa52412af86d2643f76",
+      "installed_identical": true
+    },
+    {
+      "path": "meshes/TTTD/TTTD_HoverTurret.nif",
+      "bytes": 16770723,
+      "sha256": "271e160939c404b8a4de89ac115e7ae67a28d671e654cd62bab25dff795147da",
+      "installed_identical": true
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_d.dds",
+      "bytes": 1398256,
+      "sha256": "724e32f8b1eae6277fdbf1fe7457cd723f7663b016a7a6361274a4909853559c",
+      "installed_identical": true
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_n.dds",
+      "bytes": 1398256,
+      "sha256": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075",
+      "installed_identical": true
+    },
+    {
+      "path": "textures/TTTD/DW_Atlas_g.dds",
+      "bytes": 1398256,
+      "sha256": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+      "installed_identical": true
+    },
+    {
+      "path": "TTTD_ART_STATE_KO.md",
+      "bytes": 2584,
+      "sha256": "f98c27ddce792acbe6d1ef6e5367412291414a6b56ab6e95435f3f678f239532",
+      "installed_identical": true
+    }
+  ],
+  "release": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - Dwemer Four Towers CP006 Appearance Candidate.zip",
+  "release_sha256": "b6162c43cefa0dbc609bb0e7366b4debb26646f6c331e8eab8d5359c21f2328a"
+}

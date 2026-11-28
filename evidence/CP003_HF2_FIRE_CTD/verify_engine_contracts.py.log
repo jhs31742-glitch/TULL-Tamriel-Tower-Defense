@@ -1,0 +1,1 @@
+{"status": "PASS", "bad_baseline_detected": {"direct_primary_object_AV_call": true, "SDK_sound_position_vector_ABI": true}, "current_forbidden_paths": {"direct_primary_object_AV_call": false, "SDK_sound_position_vector_ABI": false}, "compiled_adapter_test": "separate TTTDMathTests log", "game_retest": "PENDING"}

@@ -1,0 +1,11 @@
+Test project G:/SkyrimDev/TTTD/build/native-public
+    Start 1: ArticulationAndDamage
+1/3 Test #1: ArticulationAndDamage ............   Passed    5.05 sec
+    Start 2: SettingsRoundtrip
+2/3 Test #2: SettingsRoundtrip ................   Passed    0.05 sec
+    Start 3: ConfirmedEconomy57Stages
+3/3 Test #3: ConfirmedEconomy57Stages .........   Passed    0.04 sec
+
+100% tests passed, 0 tests failed out of 3
+
+Total Test time (real) =   5.18 sec

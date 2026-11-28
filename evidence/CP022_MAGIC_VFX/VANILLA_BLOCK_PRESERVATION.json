@@ -1,0 +1,229 @@
+[
+  {
+    "source": "G:\\SkyrimDev\\TTTD\\.work\\cp018_vanilla\\meshes\\magic\\firesprayfx01.nif",
+    "target": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\VFX\\FlameSpray.nif",
+    "blocks": 115,
+    "ddsChanges": [
+      {
+        "block": 82,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradFlame01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradFlame01.dds"
+      },
+      {
+        "block": 82,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\GlowSlightFlash.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\GlowSlightFlash.dds"
+      },
+      {
+        "block": 89,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradFireCloak01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradFireCloak01.dds"
+      },
+      {
+        "block": 89,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\VaporTile01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\VaporTile01.dds"
+      },
+      {
+        "block": 98,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradFlame01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradFlame01.dds"
+      },
+      {
+        "block": 98,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\FXfireAnim04loop.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\FXfireAnim04loop.dds"
+      }
+    ],
+    "hiddenStreakBlocks": [],
+    "unchangedBlocks": 112,
+    "sha256": "a345383da92d0d57b66de649131e6cdd6b9c0780824917f5585a3bb3d5e5aa88",
+    "runtime": "NOT_RUN"
+  },
+  {
+    "source": "G:\\SkyrimDev\\TTTD\\.work\\cp018_vanilla\\meshes\\magic\\iceprojectile02.nif",
+    "target": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\VFX\\IceLance.nif",
+    "blocks": 105,
+    "ddsChanges": [
+      {
+        "block": 67,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradBlueBright.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradBlueBright.dds"
+      },
+      {
+        "block": 67,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\GlowSlightFlash.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\GlowSlightFlash.dds"
+      },
+      {
+        "block": 71,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradBlueBright.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradBlueBright.dds"
+      },
+      {
+        "block": 71,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\GlowSlightFlash.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\GlowSlightFlash.dds"
+      },
+      {
+        "block": 77,
+        "type": "BSShaderTextureSet",
+        "old": "textures\\effects\\IceSpellBacklight.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\IceSpellBacklight.dds"
+      },
+      {
+        "block": 77,
+        "type": "BSShaderTextureSet",
+        "old": "textures\\cubemaps\\ShinyContrast_e.dds",
+        "new": "textures\\TTTD\\VFX\\cubemaps\\ShinyContrast_e.dds"
+      },
+      {
+        "block": 77,
+        "type": "BSShaderTextureSet",
+        "old": "textures\\effects\\FXWhite.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\FXWhite.dds"
+      },
+      {
+        "block": 77,
+        "type": "BSShaderTextureSet",
+        "old": "textures\\effects\\GlacierSlabSmall_n.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\GlacierSlabSmall_n.dds"
+      },
+      {
+        "block": 77,
+        "type": "BSShaderTextureSet",
+        "old": "textures\\effects\\FXWhite.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\FXWhite.dds"
+      },
+      {
+        "block": 84,
+        "type": "BSShaderTextureSet",
+        "old": "textures\\effects\\GlacierSlabSmall_n.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\GlacierSlabSmall_n.dds"
+      },
+      {
+        "block": 84,
+        "type": "BSShaderTextureSet",
+        "old": "textures\\effects\\GlacierSlabSmall_n.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\GlacierSlabSmall_n.dds"
+      },
+      {
+        "block": 92,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\IceShards01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\IceShards01.dds"
+      }
+    ],
+    "hiddenStreakBlocks": [],
+    "unchangedBlocks": 100,
+    "sha256": "652a9725cf58a7d631139b0265bc8ef0266e40e62ad7ea238628f97b03b11774",
+    "runtime": "NOT_RUN"
+  },
+  {
+    "source": "G:\\SkyrimDev\\TTTD\\.work\\cp018_vanilla\\meshes\\magic\\fireballprojectile01.nif",
+    "target": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\VFX\\MortarOrb.nif",
+    "blocks": 88,
+    "ddsChanges": [
+      {
+        "block": 72,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradFireExplosion.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradFireExplosion.dds"
+      },
+      {
+        "block": 72,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\FXGlowSpotLinearAlpha.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\FXGlowSpotLinearAlpha.dds"
+      },
+      {
+        "block": 78,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradFireExplosion.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradFireExplosion.dds"
+      },
+      {
+        "block": 78,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\FireWave01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\FireWave01.dds"
+      },
+      {
+        "block": 82,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradFireCloak01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradFireCloak01.dds"
+      },
+      {
+        "block": 82,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\VaporTile01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\VaporTile01.dds"
+      },
+      {
+        "block": 85,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradFireCloak01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradFireCloak01.dds"
+      },
+      {
+        "block": 85,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\VaporTile01.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\VaporTile01.dds"
+      }
+    ],
+    "hiddenStreakBlocks": [
+      77,
+      84
+    ],
+    "unchangedBlocks": 82,
+    "sha256": "cd7f7fc195da2e42bccc4b9bca8837e762b16529f5d9b4afa87fd93011f983ac",
+    "runtime": "NOT_RUN"
+  },
+  {
+    "source": "G:\\SkyrimDev\\TTTD\\.work\\cp018_vanilla\\meshes\\magic\\frostbolthandfx01.nif",
+    "target": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\VFX\\FrostCharge.nif",
+    "blocks": 200,
+    "ddsChanges": [
+      {
+        "block": 170,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\MagicIceWisps.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\MagicIceWisps.dds"
+      },
+      {
+        "block": 184,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\FXGlowySparksMoving.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\FXGlowySparksMoving.dds"
+      },
+      {
+        "block": 197,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\gradients\\GradBlueBright.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\gradients\\GradBlueBright.dds"
+      },
+      {
+        "block": 197,
+        "type": "BSEffectShaderProperty",
+        "old": "textures\\effects\\GlowSlightFlash.dds",
+        "new": "textures\\TTTD\\VFX\\effects\\GlowSlightFlash.dds"
+      }
+    ],
+    "hiddenStreakBlocks": [],
+    "unchangedBlocks": 197,
+    "sha256": "82db9b156e5a79833e20fdb86e4c6163a16ba57dcc5321097960c45360a8c7ab",
+    "runtime": "NOT_RUN"
+  }
+]

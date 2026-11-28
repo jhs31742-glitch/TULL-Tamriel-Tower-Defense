@@ -1,0 +1,18 @@
+{
+  "native": {
+    "exports": [
+      "SKSEPlugin_Load",
+      "SKSEPlugin_Query",
+      "SKSEPlugin_Version"
+    ],
+    "bytes": 778752
+  },
+  "native-public": {
+    "exports": [
+      "SKSEPlugin_Load",
+      "SKSEPlugin_Query",
+      "SKSEPlugin_Version"
+    ],
+    "bytes": 775680
+  }
+}

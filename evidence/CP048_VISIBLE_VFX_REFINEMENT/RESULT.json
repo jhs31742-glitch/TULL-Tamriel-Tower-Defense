@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "version": "0.6.15-cp048",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "a9b42e40d7b98fdd28a7bf6b05d0bb9a0f93f6f6e1434855c14c2176f23fb2aa",
+  "ESP": "67b40b7a26a2ed8cbd2440ba93390406a026bad444f5a3e7b3cd57add77f18f6",
+  "installedFiles": 226,
+  "changedOrAdded": 31,
+  "build": "DEV/PUBLIC Release PASS",
+  "tests": "4/4 each",
+  "editor": "PASS independent FP/TP position/size; export; persistence; mock browser file API; external edits rejected",
+  "installedEditor": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\Tools\\TTTD_HologramEditor\\index.html",
+  "portableEditor": "G:\\SkyrimDev\\TTTD\\releases\\TTTD Hologram Editor - CP048.zip",
+  "preserved": "all non-target installed hashes; CP047 ESP/mortar; Beam model; user INI/layout; MO2 profile",
+  "layout": "UNCHANGED; user edits through editor",
+  "runtime": "NOT_LAUNCHED; VISUAL_RECOVERY_UNVERIFIED",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.15-cp048 DEV Local Update Candidate.zip",
+      "sha256": "318b40553e912e582fcbfe84903546cfdea54951cbb6dc1ee3fd0d8526e2a740"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.15-cp048 PUBLIC Local Update Candidate.zip",
+      "sha256": "1e20bea31be0f155e856c7da65beeb21ffc44fb6d977337c7729dc2338a8b55d"
+    }
+  ],
+  "postInstall": "PASS 226 files hashed;8/8 queried VFS winners TTTD DEV;user layout and profile unchanged"
+}

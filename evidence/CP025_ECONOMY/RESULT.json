@@ -1,0 +1,47 @@
+{
+  "version": "0.6.0-cp025",
+  "baselineActual": "0.5.9-cp024",
+  "specBaseline": "0.5.8-cp023",
+  "purchases": 57,
+  "paidStages": 50,
+  "zeroPointStages": 7,
+  "fullPointCost": 50,
+  "materials": [
+    73,
+    118,
+    103,
+    42,
+    21750
+  ],
+  "perkDistribution": [
+    19,
+    10,
+    12,
+    16
+  ],
+  "dataCheck": "PASS 57/57 all fields",
+  "perkCheck": "PASS source and core boundary checks; live runtime NOT_RUN",
+  "purchaseAtomicity": "NOT_RUN engine inventory; core guards PASS; engine payment code unchanged",
+  "saveCompatibility": "NOT_VERIFIED; no new migration; state schema unchanged",
+  "regression": "PASS static/core/UI; combat byte comparison PASS",
+  "build": "PASS DEV/PUBLIC",
+  "tests": "3/3 each",
+  "sourceModified": true,
+  "deploy": "PASS_USER_CONTINUE_AUTHORIZED",
+  "installedUnchanged": false,
+  "runtimeQA": "NOT_RUN",
+  "firstError": "NONE",
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.0-cp025 DEV Candidate.zip",
+  "sha256": "f97a6be5d3ea3543b5c278dd682807cb2b33e305bdb973e996ea0465f85c628a",
+  "plannedInstalledChanges": [
+    "meta.ini",
+    "RELEASE_NOTES_CP025_KO.md",
+    "SKSE/Plugins/TTTDNative.dll",
+    "PrismaUI/views/TTTD/panel-i18n.js",
+    "PrismaUI/views/TTTD/panel-preview.js",
+    "PrismaUI/views/TTTD/panel.html"
+  ],
+  "evidence": "G:\\SkyrimDev\\TTTD\\evidence\\CP025_ECONOMY",
+  "nonTargetInstalledFilesUnchanged": true,
+  "personalSettingsPreserved": true
+}

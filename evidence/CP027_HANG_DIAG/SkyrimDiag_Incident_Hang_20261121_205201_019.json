@@ -1,0 +1,111 @@
+{
+  "artifacts": {
+    "dump": "SkyrimDiag_Hang_20261121_205201_019.dmp",
+    "etw": "",
+    "etw_status": "disabled",
+    "helper_log": "SkyrimDiagHelper.log",
+    "wct": "SkyrimDiag_WCT_20261121_205201_019.json"
+  },
+  "capture_kind": "hang",
+  "capture_profile": {
+    "base_mode": "default",
+    "capture_kind": "hang",
+    "code_segments_scope": "game_and_stacks",
+    "ignore_inaccessible_memory": false,
+    "include_code_segments": true,
+    "include_full_memory": false,
+    "include_full_memory_info": false,
+    "include_handle_data": true,
+    "include_indirect_memory": false,
+    "include_module_headers": false,
+    "include_process_thread_data": false,
+    "include_thread_info": true,
+    "include_unloaded_modules": true,
+    "prefer_crash_context": false,
+    "prefer_main_thread": true,
+    "prefer_wct_threads": true
+  },
+  "config_snapshot": {
+    "adaptive_loading_max_sec": 1800,
+    "adaptive_loading_min_extra_sec": 120,
+    "adaptive_loading_min_sec": 120,
+    "allow_online_symbols": false,
+    "auto_analyze_dump": true,
+    "auto_open_crash_only_if_process_exited": true,
+    "auto_open_crash_wait_for_exit_ms": 2000,
+    "auto_open_hang_after_process_exit": true,
+    "auto_open_hang_delay_ms": 2000,
+    "auto_open_viewer_beginner_mode": true,
+    "auto_open_viewer_on_crash": true,
+    "auto_open_viewer_on_hang": true,
+    "auto_open_viewer_on_manual_capture": false,
+    "auto_open_viewer_under_wine": false,
+    "auto_recapture_analysis_timeout_sec": 20,
+    "auto_recapture_unknown_bucket_threshold": 2,
+    "dump_all_module_code": false,
+    "dump_mode": "default",
+    "enable_adaptive_loading_threshold": true,
+    "enable_auto_recapture_on_unknown_crash": false,
+    "enable_compatibility_preflight": true,
+    "enable_etw_capture_on_crash": false,
+    "enable_etw_capture_on_hang": false,
+    "enable_incident_manifest": true,
+    "enable_manual_capture_hotkey": true,
+    "enable_pss_snapshot_for_freeze": false,
+    "enable_wer_dump_fallback_hint": true,
+    "etw_crash_capture_seconds": 8,
+    "etw_crash_profile": "GeneralProfile",
+    "etw_hang_fallback_profile": "",
+    "etw_hang_profile": "GeneralProfile",
+    "etw_max_duration_sec": 20,
+    "foreground_grace_sec": 5,
+    "hang_threshold_in_game_sec": 10,
+    "hang_threshold_in_menu_sec": 30,
+    "hang_threshold_loading_sec": 600,
+    "incident_manifest_include_config_snapshot": true,
+    "keep_slow_shutdown_hang_dumps": false,
+    "manual_capture_hotkey": "Ctrl+Shift+Backspace",
+    "retention": {
+      "max_crash_dumps": 20,
+      "max_etw_traces": 5,
+      "max_forced_close_crash_dumps": 3,
+      "max_hang_dumps": 20,
+      "max_manual_dumps": 20,
+      "max_total_dump_gb": 5
+    },
+    "suppress_hang_when_not_foreground": true
+  },
+  "context": {
+    "dump_transport": "live_process",
+    "in_menu": false,
+    "is_loading": false,
+    "pss_snapshot_capture_ms": 0,
+    "pss_snapshot_requested": false,
+    "pss_snapshot_status": "disabled",
+    "pss_snapshot_used": false,
+    "seconds_since_heartbeat": 11.5503308,
+    "threshold_sec": 10
+  },
+  "incident_id": "hang_20261121_205201_019_pid228764",
+  "pid": 228764,
+  "privacy": {
+    "contains_config_paths": false,
+    "contains_user_paths": false,
+    "paths": "filenames_only"
+  },
+  "recapture_evaluation": {
+    "escalation_level": 0,
+    "kind": "freeze",
+    "reasons": [
+      "freeze_ambiguous"
+    ],
+    "target_profile": "none",
+    "triggered": false
+  },
+  "schema": {
+    "name": "SkyrimDiagIncident",
+    "version": 1
+  },
+  "state_flags": 0,
+  "timestamp_local": "20261121_205201_019"
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TTTD — 공학 작업대</title><link rel="stylesheet" href="panel.css?v=0.4.2"><link rel="stylesheet" href="panel-points.css?v=0.4.2"><link rel="stylesheet" href="panel-claims.css?v=0.4.2"><link rel="stylesheet" href="panel-rework.css?v=0.4.3"></head>
+<body>
+<main class="tablet" aria-label="TTTD 성장 패널">
+ <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+ <header class="topbar"><div class="crest" aria-hidden="true">⌘</div><div class="brand"><small>TULL · TAMRIEL TOWER DEFENSE</small><h1>드웨머 공학 작업대</h1></div><div class="skills"><div><span>제련</span><b id="smith">—</b></div><i>+</i><div><span>마법부여</span><b id="enchant">—</b></div><div class="sum"><span>합산 숙련도</span><b id="sum">—</b></div></div><div class="points"><span id="player-level">캐릭터 Lv. —</span><div><b id="points-left">—</b><small>성장 포인트</small></div><small id="points-ledger">사용 — / 획득 —</small></div><button class="close" id="close" aria-label="패널 닫기">×</button></header>
+ <nav class="sidebar" aria-label="작업대 메뉴">
+  <button data-tab="towers" class="nav active"><span>▱</span>포탑 설계</button>
+  <button data-tab="community" class="nav"><span>⌬</span>공용·장비</button>
+  <div class="nav-divider"></div><button data-tab="debug" class="nav developer" hidden><span>⌘</span>DEV</button>
+  <button data-tab="settings" class="nav settings-nav"><span>⚙</span>설정</button>
+  <div class="side-bottom"><span class="crystal-dot"></span>마력 회로 연결<br><small id="connection">연결 대기</small></div>
+ </nav>
+ <section class="work-area">
+  <div class="section-title"><div><small id="section-eyebrow">AUTOMATON SCHEMATICS</small><h2 id="section-title">포탑 설계</h2></div><span class="preview-tag" id="preview-tag" hidden>시안 · 샘플 수치</span></div>
+  <div id="tower-picker" class="tower-picker" aria-label="포탑 선택"></div>
+  <div class="columns">
+   <section class="showcase" aria-label="선택한 설계와 현재 성능"><div class="image-stage" id="image-stage"><div class="stage-ring one"></div><div class="stage-ring two"></div><div class="stage-cross"></div><span class="plate-code" id="plate-code">TT · 01</span><img id="model" src="images/Rapid.png" alt="연사형 포탑"><span class="stage-status" id="stage-status"></span><button class="image-action" id="image-action" hidden><span id="image-action-label"></span></button><div class="image-caption"><span class="crystal-dot"></span><span id="model-caption">공통 부유식 기체 · 회전 포가</span></div></div>
+    <div class="model-heading"><div><small id="role">STANDARD AUTOMATON</small><h3 id="model-name">연사형 포탑</h3></div><span class="badge" id="unlock-badge">기본 설계</span></div>
+    <p class="model-description" id="model-description"></p><div class="stats" id="stats"></div><p class="scaling" id="scaling">현재 숙련도에 따른 피해 보정</p><div class="management-note" id="management-note">스패너 평타: 수명 갱신 · 강화　/　강타: 선택 포탑 철거</div>
+   </section>
+   <section class="upgrade-pane" aria-label="업그레이드"><div class="pane-heading"><h3 id="upgrade-title">설계 업그레이드</h3><small id="upgrade-hint">조건 확인 후 재료를 소모합니다</small></div><div id="upgrades" class="upgrade-list"></div></section>
+  </div>
+ </section>
+ <footer class="bottom-bar"><div class="materials" id="materials"></div><div class="footer-hint"><kbd>ESC</kbd> 닫기 <span>·</span> <span id="active-summary">설치 포탑 0 / 3</span></div></footer>
+ <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</main><script src="layout-core.js?v=0.4.3"></script><script src="layout-presets.js?v=0.4.3"></script><script src="panel-layout.js?v=0.4.3"></script><script src="panel-i18n.js?v=0.4.3"></script><script src="panel.js?v=0.4.3"></script></body></html>

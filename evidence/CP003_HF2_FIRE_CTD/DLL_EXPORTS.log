@@ -1,0 +1,31 @@
+Microsoft (R) COFF/PE Dumper Version 14.51.36260.0
+Copyright (C) Microsoft Corporation.  All rights reserved.
+
+
+Dump of file G:\SkyrimDev\TTTD\assets\Data\SKSE\Plugins\TTTDNative.dll
+
+File Type: DLL
+
+  Section contains the following exports for TTTDNative.dll
+
+    00000000 characteristics
+    FFFFFFFF time date stamp
+        0.00 version
+           1 ordinal base
+           3 number of functions
+           3 number of names
+
+    ordinal hint RVA      name
+
+          1    0 000246D0 SKSEPlugin_Load
+          2    1 00024D50 SKSEPlugin_Query
+          3    2 0008F000 SKSEPlugin_Version
+
+  Summary
+
+        6000 .data
+        5000 .pdata
+       3C000 .rdata
+        1000 .reloc
+        1000 .rsrc
+       52000 .text

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "records": 39,
+  "one_hand_mace": true,
+  "panel_power_and_vmad": true,
+  "overdrive_power_and_vmad": true,
+  "harmless_installation_projectiles": 4,
+  "shot_magnitude_power_flag": true,
+  "mortar_area": 180,
+  "explosion_visual_damage": 0
+}

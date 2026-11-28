@@ -1,0 +1,64 @@
+--- before/CMakeLists.txt
++++ after/CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required(VERSION 3.24)
+-project(TTTDNative VERSION 0.6.10 LANGUAGES CXX)
++project(TTTDNative VERSION 0.6.11 LANGUAGES CXX)
+ set(CMAKE_CXX_STANDARD 23)
+ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreadedDLL")
+ set(SDK "G:/SkyrimDev/BasicAttackMagic/lib/commonlibsse-ng" CACHE PATH "Read-only alandtse NG SDK")
+--- before/engine_art_vfx.inl
++++ after/engine_art_vfx.inl
+@@ -77,11 +77,17 @@
+   // Authored rings/core use real game units. Uniform growth preserves circles
+   // for every turret yaw/pitch; never compress a 512-unit beam into a charge.
+   desired.translate=s.position+s.direction*9.f;desired.scale=.65f+.35f*std::clamp(s.progress,0.f,1.f);}
+- else if(s.mode==Mode::Flame){for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=1.15f;desired.rotate.entry[r][1]*=s.span/512.f;desired.rotate.entry[r][2]*=1.15f;}}
++ else if(s.mode==Mode::Flame){
++  // F-G: local-space particles grow and spread in a normalized 512-unit plume.
++  // Uniform scale keeps the same cone across upgrades and turret rotations.
++  desired.scale=s.span/512.f;}
+  else if(s.mode==Mode::Meteor){desired.scale=.9f;}
+  auto local=tttd::artLocalPose(axis->parent->world,desired);if(!local)return false;axis->local=*local;
+  float opacity=1.f;if(s.mode==Mode::Charge&&s.released)opacity=std::max(0.f,1-s.tailAge/.12f);if(s.mode==Mode::Meteor&&s.ended)opacity=std::max(0.f,1-s.tailAge/.5f);
+  alpha(root,opacity);
++ // The approved flame has a short muzzle glow and individual flame particles.
++ // Suppress the original long continuous ribbon after recursively showing root.
++ if(s.mode==Mode::Flame)alpha(node(s,"Cylinder09"),0);
+  // Suppress the original fireball's long authored strips, not its native particles.
+  // ChargeRing has no travelling strip or fireball particle emitter.
+  if(s.mode==Mode::Meteor){alpha(node(s,"FlameSide:0"),0);alpha(node(s,"Cylinder02:0"),0);}
+--- before/plugin.cpp
++++ after/plugin.cpp
+@@ -536,9 +536,9 @@
+ }
+ bool supported(REL::Version v){return tttd::supportsRuntime(v);}
+ }
+-extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,10,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
++extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,11,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSE::QueryInterface* s,SKSE::PluginInfo* i) {
+- i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,10,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
++ i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,11,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
+ }
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* s) {
+  if(s->IsEditor()||!supported(s->RuntimeVersion()))return false;
+@@ -551,7 +551,7 @@
+   else if(!ec){auto owner=panelSettingsPath;panelSettingsPath=path->parent_path()/"TTTDSettings.ini";loadPanelSettings();panelSettingsPath=owner;if(!savePanelSettings())SKSE::log::error("PANEL_SETTINGS initial write failed");}
+   const auto utf8=panelSettingsPath.u8string();SKSE::log::info("PANEL_SETTINGS file={}",std::string_view(reinterpret_cast<const char*>(utf8.data()),utf8.size()));
+  }
+- SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.10-cp040 runtime={}",s->RuntimeVersion().string());
++ SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.11-cp041 runtime={}",s->RuntimeVersion().string());
+  if(!SKSE::GetTaskInterface()||!SKSE::GetMessagingInterface()||!SKSE::GetPapyrusInterface())return false;
+  SKSE::GetMessagingInterface()->RegisterListener(message);SKSE::GetPapyrusInterface()->Register(bind);
+  if(auto* serialization=SKSE::GetSerializationInterface()){
+--- before/progression_panel.inl
++++ after/progression_panel.inl
+@@ -40,7 +40,7 @@
+  out+=std::format("],\"wrenchClaimed\":{},\"towers\":[",bool(s.toolClaimed));
+  constexpr std::array<std::string_view,4> names{"연사형","방사형","장거리형","박격포형"};
+  for(unsigned k=0;k<4;++k){auto p=tttd::growth::profile(s,static_cast<tttd::TurretKind>(k));if(k)out+=",";out+=std::format("{{\"name\":{},\"unlocked\":{},\"damage\":{},\"rate\":{},\"rangePct\":{},\"lifetime\":{},\"durability\":{},\"tauntRange\":{}}}",jsonString(names[k]),bool((s.unlocked|debugMask.load())&(1u<<k)),p.baseDamage*skill->multiplier*(panelSettings.damagePercent/100.f),p.shotsPerSecond,p.range/(tttd::profiles[0].range/100.f),lifetime(s,p.kind),durability(s,p.kind)*(panelSettings.durabilityPercent/100.f),tauntRange(s));}
+- out+=std::format("],\"sharedDurability\":{{\"flat\":{},\"percent\":{}}},\"repairPercent\":{},\"buildVersion\":\"0.6.1-cp026\",\"upgrades\":[",durabilityFlat(s),durabilityPercent(s),100*repairFraction(s));
++ out+=std::format("],\"sharedDurability\":{{\"flat\":{},\"percent\":{}}},\"repairPercent\":{},\"buildVersion\":\"0.6.11-cp041\",\"upgrades\":[",durabilityFlat(s),durabilityPercent(s),100*repairFraction(s));
+  bool offerComma=false;for(unsigned i=0;i<25;++i){if(!isOffer(i))continue;auto o=offer(s,i);if(offerComma)out+=",";offerComma=true;
+   out+=std::format("{{\"id\":{},\"label\":{},\"description\":{},\"group\":{},\"kind\":{},\"rank\":{},\"max\":{},\"points\":{},\"canBuy\":{},\"reason\":{},\"requirements\":[",
+    jsonString(o.id),jsonString(o.label),jsonString(o.description),jsonString(o.kind<0?(i==MaintenanceStrength||i==MaintenanceTime||i==Repair?"maintenance":"global"):"tower"),o.kind,o.rank,o.max,o.points,canBuy(s,o,skill->smithing,skill->enchanting,hasPerk(player,o.needs.perk),counts),jsonString(o.rank>=o.max?"최대 단계":"요구 조건·포인트·재료 확인"));

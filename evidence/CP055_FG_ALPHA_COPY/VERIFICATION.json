@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "nativeChanged": [
+    "CMakeLists.txt",
+    "engine_art_vfx.inl",
+    "flame_surface.inl",
+    "plugin.cpp",
+    "progression_panel.inl"
+  ],
+  "FGPose": "byte-identical after removing diagnostics/whitespace",
+  "FGMaterial": "identical shader/color/frame/texture statements",
+  "strategy": "engine CreateDeepCopy; two immutable per-effect alpha properties; original unchanged guard",
+  "tests": "5/5 each DEV/PUBLIC",
+  "runtime": "NOT_RUN; alpha creation and game display still require runtime verification"
+}

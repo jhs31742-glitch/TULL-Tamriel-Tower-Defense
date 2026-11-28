@@ -1,0 +1,14 @@
+{
+  "source_mesh": "G:\\SkyrimDev\\HoverTurret_Prototype_R6\\Data\\meshes\\HoverTurret\\HT_HoverTurret_R6.nif",
+  "source_sha256": "1339bc687d59830179c1db5665e23da1432fcfb71fae2de8fe8fdbe612f789a0",
+  "candidate_mesh": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\TTTD_HoverTurret.nif",
+  "candidate_sha256": "5508c44e68f7c3d5b551dbb46619c0c4a5fa8d13cc0aefe9461f6a104f3db9e7",
+  "shapes": 23,
+  "triangles": 37136,
+  "geometry_and_normals_exact": true,
+  "changes": [
+    "Root flags 0x8000E",
+    "Texture namespace HoverTurret -> TTTD"
+  ],
+  "runtime": "NOT_RUN"
+}

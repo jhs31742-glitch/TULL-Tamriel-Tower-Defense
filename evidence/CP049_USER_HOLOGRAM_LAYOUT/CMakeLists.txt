@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.24)
+project(HoloLayoutCheck LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 23)
+add_executable(parse_check parse_check.cpp)
+target_compile_options(parse_check PRIVATE /utf-8)

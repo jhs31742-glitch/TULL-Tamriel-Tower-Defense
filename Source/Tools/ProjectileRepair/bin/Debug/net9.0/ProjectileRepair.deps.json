@@ -1,0 +1,407 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ProjectileRepair/1.0.0": {
+        "dependencies": {
+          "Loqui": "2.70.0.0",
+          "Mutagen.Bethesda.Core": "0.49.0.0",
+          "Mutagen.Bethesda.Kernel": "0.49.0.0",
+          "Mutagen.Bethesda.Skyrim": "0.49.0.0",
+          "Noggog.CSharpExt": "2.70.0.0"
+        },
+        "runtime": {
+          "ProjectileRepair.dll": {}
+        }
+      },
+      "Loqui/2.70.0.0": {
+        "runtime": {
+          "Loqui.dll": {
+            "assemblyVersion": "2.70.0.0",
+            "fileVersion": "2.70.0.0"
+          }
+        }
+      },
+      "Mutagen.Bethesda.Core/0.49.0.0": {
+        "runtime": {
+          "Mutagen.Bethesda.Core.dll": {
+            "assemblyVersion": "0.49.0.0",
+            "fileVersion": "0.49.0.0"
+          }
+        }
+      },
+      "Mutagen.Bethesda.Kernel/0.49.0.0": {
+        "runtime": {
+          "Mutagen.Bethesda.Kernel.dll": {
+            "assemblyVersion": "0.49.0.0",
+            "fileVersion": "0.49.0.0"
+          }
+        }
+      },
+      "Mutagen.Bethesda.Skyrim/0.49.0.0": {
+        "runtime": {
+          "Mutagen.Bethesda.Skyrim.dll": {
+            "assemblyVersion": "0.49.0.0",
+            "fileVersion": "0.49.0.0"
+          }
+        }
+      },
+      "Noggog.CSharpExt/2.70.0.0": {
+        "runtime": {
+          "Noggog.CSharpExt.dll": {
+            "assemblyVersion": "2.70.0.0",
+            "fileVersion": "2.70.0.0"
+          }
+        }
+      },
+      "TestableIO.System.IO.Abstractions/21.0.0.0": {
+        "runtime": {
+          "TestableIO.System.IO.Abstractions.dll": {
+            "assemblyVersion": "21.0.0.0",
+            "fileVersion": "21.3.1.14271"
+          }
+        }
+      },
+      "DynamicData/9.1.0.0": {
+        "runtime": {
+          "DynamicData.dll": {
+            "assemblyVersion": "9.1.0.0",
+            "fileVersion": "9.1.1.37920"
+          }
+        }
+      },
+      "TestableIO.System.IO.Abstractions.Wrappers/21.0.0.0": {
+        "runtime": {
+          "TestableIO.System.IO.Abstractions.Wrappers.dll": {
+            "assemblyVersion": "21.0.0.0",
+            "fileVersion": "21.3.1.14271"
+          }
+        }
+      },
+      "StrongInject/1.4.4.0": {
+        "runtime": {
+          "StrongInject.dll": {
+            "assemblyVersion": "1.4.4.0",
+            "fileVersion": "1.4.4.0"
+          }
+        }
+      },
+      "System.Reactive/6.0.0.0": {
+        "runtime": {
+          "System.Reactive.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.1.7420"
+          }
+        }
+      },
+      "GameFinder.StoreHandlers.Steam/4.4.0.0": {
+        "runtime": {
+          "GameFinder.StoreHandlers.Steam.dll": {
+            "assemblyVersion": "4.4.0.0",
+            "fileVersion": "4.4.0.0"
+          }
+        }
+      },
+      "GameFinder.StoreHandlers.GOG/4.4.0.0": {
+        "runtime": {
+          "GameFinder.StoreHandlers.GOG.dll": {
+            "assemblyVersion": "4.4.0.0",
+            "fileVersion": "4.4.0.0"
+          }
+        }
+      },
+      "GameFinder.StoreHandlers.Xbox/4.4.0.0": {
+        "runtime": {
+          "GameFinder.StoreHandlers.Xbox.dll": {
+            "assemblyVersion": "4.4.0.0",
+            "fileVersion": "4.4.0.0"
+          }
+        }
+      },
+      "NexusMods.Paths/0.10.0.0": {
+        "runtime": {
+          "NexusMods.Paths.dll": {
+            "assemblyVersion": "0.10.0.0",
+            "fileVersion": "0.10.0.0"
+          }
+        }
+      },
+      "GameFinder.Common/4.4.0.0": {
+        "runtime": {
+          "GameFinder.Common.dll": {
+            "assemblyVersion": "4.4.0.0",
+            "fileVersion": "4.4.0.0"
+          }
+        }
+      },
+      "INIFileParser/2.5.2.0": {
+        "runtime": {
+          "INIFileParser.dll": {
+            "assemblyVersion": "2.5.2.0",
+            "fileVersion": "2.5.2.0"
+          }
+        }
+      },
+      "ICSharpCode.SharpZipLib/1.4.2.13": {
+        "runtime": {
+          "ICSharpCode.SharpZipLib.dll": {
+            "assemblyVersion": "1.4.2.13",
+            "fileVersion": "1.4.2.13"
+          }
+        }
+      },
+      "K4os.Compression.LZ4.Streams/1.3.8.0": {
+        "runtime": {
+          "K4os.Compression.LZ4.Streams.dll": {
+            "assemblyVersion": "1.3.8.0",
+            "fileVersion": "1.3.8.0"
+          }
+        }
+      },
+      "GameFinder.RegistryUtils/4.4.0.0": {
+        "runtime": {
+          "GameFinder.RegistryUtils.dll": {
+            "assemblyVersion": "4.4.0.0",
+            "fileVersion": "4.4.0.0"
+          }
+        }
+      },
+      "System.Linq.Async/6.0.0.0": {
+        "runtime": {
+          "System.Linq.Async.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.1.35981"
+          }
+        }
+      },
+      "GameFinder.Wine/4.4.0.0": {
+        "runtime": {
+          "GameFinder.Wine.dll": {
+            "assemblyVersion": "4.4.0.0",
+            "fileVersion": "4.4.0.0"
+          }
+        }
+      },
+      "FluentResults/3.15.2.0": {
+        "runtime": {
+          "FluentResults.dll": {
+            "assemblyVersion": "3.15.2.0",
+            "fileVersion": "3.15.2.0"
+          }
+        }
+      },
+      "ValveKeyValue/0.10.0.0": {
+        "runtime": {
+          "ValveKeyValue.dll": {
+            "assemblyVersion": "0.10.0.0",
+            "fileVersion": "0.10.0.360"
+          }
+        }
+      },
+      "OneOf/1.0.0.0": {
+        "runtime": {
+          "OneOf.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.0.0": {
+        "runtime": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.324.11423"
+          }
+        }
+      },
+      "Reloaded.Memory/9.4.1.0": {
+        "runtime": {
+          "Reloaded.Memory.dll": {
+            "assemblyVersion": "9.4.1.0",
+            "fileVersion": "9.4.1.0"
+          }
+        }
+      },
+      "K4os.Compression.LZ4/1.3.8.0": {
+        "runtime": {
+          "K4os.Compression.LZ4.dll": {
+            "assemblyVersion": "1.3.8.0",
+            "fileVersion": "1.3.8.0"
+          }
+        }
+      },
+      "K4os.Hash.xxHash/1.0.8.0": {
+        "runtime": {
+          "K4os.Hash.xxHash.dll": {
+            "assemblyVersion": "1.0.8.0",
+            "fileVersion": "1.0.8.0"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/6.0.0.0": {
+        "runtime": {
+          "Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.322.12309"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ProjectileRepair/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Loqui/2.70.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Mutagen.Bethesda.Core/0.49.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Mutagen.Bethesda.Kernel/0.49.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Mutagen.Bethesda.Skyrim/0.49.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Noggog.CSharpExt/2.70.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TestableIO.System.IO.Abstractions/21.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DynamicData/9.1.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TestableIO.System.IO.Abstractions.Wrappers/21.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "StrongInject/1.4.4.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Reactive/6.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GameFinder.StoreHandlers.Steam/4.4.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GameFinder.StoreHandlers.GOG/4.4.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GameFinder.StoreHandlers.Xbox/4.4.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "NexusMods.Paths/0.10.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GameFinder.Common/4.4.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "INIFileParser/2.5.2.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ICSharpCode.SharpZipLib/1.4.2.13": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "K4os.Compression.LZ4.Streams/1.3.8.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GameFinder.RegistryUtils/4.4.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "System.Linq.Async/6.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "GameFinder.Wine/4.4.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "FluentResults/3.15.2.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ValveKeyValue/0.10.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "OneOf/1.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Reloaded.Memory/9.4.1.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "K4os.Compression.LZ4/1.3.8.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "K4os.Hash.xxHash/1.0.8.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Extensions.Logging.Abstractions/6.0.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

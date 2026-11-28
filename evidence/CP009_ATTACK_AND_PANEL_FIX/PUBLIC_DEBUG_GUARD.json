@@ -1,0 +1,17 @@
+{
+  "public_commands_absent": [
+    "debug:kit",
+    "debug:materials",
+    "debug:spells",
+    "debug:recall",
+    "debug:cooldowns"
+  ],
+  "developer_commands_present": [
+    "debug:kit",
+    "debug:materials",
+    "debug:spells",
+    "debug:recall",
+    "debug:cooldowns"
+  ],
+  "runtime": "NOT_RETESTED"
+}

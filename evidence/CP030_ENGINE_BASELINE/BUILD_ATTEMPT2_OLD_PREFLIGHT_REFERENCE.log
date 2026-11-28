@@ -1,0 +1,45 @@
+msbuild 버전 18.10.1-1.26427.6+3cd27c13e(.NET Framework용)
+
+  1>Checking Build System
+  Building Custom Rule G:/SkyrimDev/TTTD/evidence/CP030_ENGINE_BASELINE/CANDIDATE/Native/CMakeLists.txt
+  Building Custom Rule G:/SkyrimDev/TTTD/evidence/CP030_ENGINE_BASELINE/CANDIDATE/Native/CMakeLists.txt
+  Building Custom Rule G:/SkyrimDev/TTTD/evidence/CP030_ENGINE_BASELINE/CANDIDATE/Native/CMakeLists.txt
+  Building Custom Rule G:/SkyrimDev/TTTD/evidence/CP030_ENGINE_BASELINE/CANDIDATE/Native/CMakeLists.txt
+  Building Custom Rule G:/SkyrimDev/TTTD/evidence/CP030_ENGINE_BASELINE/CANDIDATE/Native/CMakeLists.txt
+  export_balance.cpp
+  cmake_pch.cxx
+  economy_tests.cpp
+  settings_io_tests.cpp
+  cmake_pch.cxx
+  TTTDBalanceExport.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\Release\TTTDBalanceExport.exe
+  TTTDEconomyTests.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\Release\TTTDEconomyTests.exe
+  TTTDSettingsTests.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\Release\TTTDSettingsTests.exe
+  math_tests.cpp
+  plugin.cpp
+G:\SkyrimDev\BasicAttackMagic\lib\commonlibsse-ng\include\RE\C\CombatBehaviorTreeConditionalNode.h(96,9): warning C4005: 'DECLARE_SPECIALIZATION': 매크로 재정의 [G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\TTTDNative.vcxproj]
+G:\SkyrimDev\BasicAttackMagic\lib\commonlibsse-ng\include\RE\C\CombatBehaviorTreeConditionalNode.h(96,9): warning C4005: 'DECLARE_SPECIALIZATION': 매크로 재정의 [G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\TTTDMathTests.vcxproj]
+  (소스 파일 '../CANDIDATE/Native/math_tests.cpp'을(를) 컴파일하는 중)
+      G:\SkyrimDev\BasicAttackMagic\lib\commonlibsse-ng\include\RE\C\CombatBehaviorTreeConditionalNode.h(62,9):
+      'DECLARE_SPECIALIZATION'의 이전 정의를 참조하십시오.
+  
+  (소스 파일 '../CANDIDATE/Native/plugin.cpp'을(를) 컴파일하는 중)
+      G:\SkyrimDev\BasicAttackMagic\lib\commonlibsse-ng\include\RE\C\CombatBehaviorTreeConditionalNode.h(62,9):
+      'DECLARE_SPECIALIZATION'의 이전 정의를 참조하십시오.
+  
+G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\CANDIDATE\Native\plugin.cpp(253,51): error C2039: 'Count': '`anonymous-namespace'::approvedVfx'의 멤버가 아닙니다. [G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\TTTDNative.vcxproj]
+  (소스 파일 '../CANDIDATE/Native/plugin.cpp'을(를) 컴파일하는 중)
+      G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\CANDIDATE\Native\engine_baseline_vfx.inl(3,11):
+      '`anonymous-namespace'::approvedVfx' 선언을 참조하십시오.
+  
+G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\CANDIDATE\Native\plugin.cpp(253,51): error C2065: 'Count': 선언되지 않은 식별자입니다. [G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\TTTDNative.vcxproj]
+  (소스 파일 '../CANDIDATE/Native/plugin.cpp'을(를) 컴파일하는 중)
+  
+G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\CANDIDATE\Native\plugin.cpp(253,78): error C2039: 'prototype': '`anonymous-namespace'::approvedVfx'의 멤버가 아닙니다. [G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\TTTDNative.vcxproj]
+  (소스 파일 '../CANDIDATE/Native/plugin.cpp'을(를) 컴파일하는 중)
+      G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\CANDIDATE\Native\engine_baseline_vfx.inl(3,11):
+      '`anonymous-namespace'::approvedVfx' 선언을 참조하십시오.
+  
+G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\CANDIDATE\Native\plugin.cpp(253,78): error C3861: 'prototype': 식별자를 찾을 수 없습니다. [G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\TTTDNative.vcxproj]
+  (소스 파일 '../CANDIDATE/Native/plugin.cpp'을(를) 컴파일하는 중)
+  
+  TTTDMathTests.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP030_ENGINE_BASELINE\BUILD\Release\TTTDMathTests.exe

@@ -1,0 +1,125 @@
+--- before/CMakeLists.txt
++++ after/CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required(VERSION 3.24)
+-project(TTTDNative VERSION 0.6.6 LANGUAGES CXX)
++project(TTTDNative VERSION 0.6.7 LANGUAGES CXX)
+ set(CMAKE_CXX_STANDARD 23)
+ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreadedDLL")
+ set(SDK "G:/SkyrimDev/BasicAttackMagic/lib/commonlibsse-ng" CACHE PATH "Read-only alandtse NG SDK")
+--- before/engine_art_vfx.inl
++++ after/engine_art_vfx.inl
+@@ -1,9 +1,8 @@
+-// CP034: game-proven ARTO ownership; approved geometry animated inside each scene.
++// CP036: actual ARTO requests are authoritative; prototype probes never block them.
+ // Presentation never applies damage or changes native projectile timing.
+ namespace approvedVfx {
+ RE::TESEffectShader* buffShader{};RE::TESObjectLIGH *warmLight{},*coldLight{};
+ std::array<RE::BGSArtObject*,3> auraArts{};std::array<RE::BGSArtObject*,30> attackArts{};
+-std::array<bool,30> artResources{};
+ enum class Mode {Round,Meteor,Flame,Charge,Aura};
+ struct Lease {
+  RE::NiPointer<RE::ModelReferenceEffect> effect;RE::ObjectRefHandle owner;RE::ProjectileHandle projectile;
+@@ -23,20 +22,20 @@
+ }
+ void finish(Lease& s){if(s.effect)s.effect->finished=true;s={};}
+ void cancel(Lease& s){if(s.effect)finish(s);else if(s.active)s.cancelled=true;}
+-void clear(){for(auto& s:leases)cancel(s);for(auto& s:lights)stopLight(s);}
+-void retireOwner(RE::ObjectRefHandle owner){for(auto& s:leases)if(s.owner==owner)cancel(s);for(auto& s:lights)if(s.owner==owner)stopLight(s);}
++void clear(){for(auto& s:leases)cancel(s);for(auto& s:lights)stopLight(s);maintenanceA::clear();}
++void retireOwner(RE::ObjectRefHandle owner){for(auto& s:leases)if(s.owner==owner)cancel(s);for(auto& s:lights)if(s.owner==owner)stopLight(s);maintenanceA::retire(owner);}
+ void submit(RE::PlayerCharacter* p,RE::BGSArtObject* art){
+  using Fn=void(*)(RE::TESObjectREFR*,RE::BGSArtObject*,float,RE::TESObjectREFR*,bool,bool,RE::NiAVObject*,bool);
+  static REL::Relocation<Fn> apply{REL::RelocationID(22289,22769)};apply(p,art,2.f,nullptr,false,false,p->Get3D(false),false);
+ }
+ void request(unsigned i,RE::ObjectRefHandle owner,Mode mode,RE::NiPoint3 point,RE::NiPoint3 direction,float span){
+  if(i>=leases.size())return;auto& s=leases[i];auto* form=i<30?attackArts[i]:auraArts[i-30];auto* player=RE::PlayerCharacter::GetSingleton();
+- if(!form||!player||!player->Get3D(false)||(i<30&&!artResources[i]))return;if(s.active&&(s.owner!=owner||s.mode!=mode)){cancel(s);return;}if(s.cancelled)return;
++ if(!form||!player||!player->Get3D(false))return;if(s.active&&(s.owner!=owner||s.mode!=mode)){cancel(s);return;}if(s.cancelled)return;
+  if(!s.active){s={};s.active=true;s.owner=owner;s.mode=mode;s.form=form;submit(player,form);
+   SKSE::log::info("ART_REQUEST slot={} form={:08X} mode={} owner={:08X} returnStatus=DISCARDED",i,form->GetFormID(),unsigned(mode),owner.get()?owner.get()->GetFormID():0);}
+  const float n=length(direction);s.position=point;s.direction=n>.001f?direction*(1/n):RE::NiPoint3{0,1,0};s.span=std::max(1.f,span);s.refresh=.2f;
+ }
+-void buff(Slot& slot,unsigned i,float){if(i>=3)return;if(slot.buff.left<=0){cancel(leases[30+i]);return;}auto t=slot.turret.get();if(t)request(30+i,slot.turret,Mode::Aura,t->GetPosition(),{0,1,0},1);}
++void buff(Slot& slot,unsigned i,float dt){maintenanceA::buff(slot,i,dt);}
+ void charge(Slot& slot,unsigned i,RE::NiPoint3 point,bool active,float){
+  if(i>=3)return;auto& s=leases[27+i];if(s.released)return;if(!active||!slot.charged||slot.cooldown>.6f){cancel(s);return;}
+  const bool cold=slot.kind==tttd::TurretKind::LongRange;
+@@ -105,13 +104,11 @@
+  for(unsigned i=0;i<attackArts.size();++i){auto* form=data->LookupForm<RE::BGSArtObject>(0x832+i,plugin);attackArts[i]=form;if(!form)continue;
+   const std::string expected=i<8?"TTTD\\CP035\\Rapid.nif":i<16?"TTTD\\CP035\\Ice.nif":i<24?"TTTD\\CP035\\Meteor.nif":i<27?"TTTD\\CP035\\Flame.nif":"TTTD\\CP035\\Charge.nif";
+   const char* model=form->GetModel();if(!model||expected!=model){SKSE::log::error("ART_MODEL_RECORD_MISMATCH slot={} expected={} actual={}",i,expected,model?model:"null");continue;}
+-  const std::string path=std::string("meshes\\")+model;auto found=checked.find(path);if(found!=checked.end()){artResources[i]=found->second;continue;}
+-  RE::NiPointer<RE::NiNode> prototype;RE::BSModelDB::DBTraits::ArgsType args{};auto result=RE::BSModelDB::Demand(path.c_str(),prototype,args);
+-  const bool ready=result==RE::BSResource::ErrorCode::kNone&&prototype&&prototype->GetObjectByName("AS_CirclePose");checked.emplace(path,ready);artResources[i]=ready;
++  const std::string path=std::string("meshes\\")+model;if(checked.contains(path))continue;checked.emplace(path,true);
+   RE::BSResourceNiBinaryStream stream(path.c_str());std::uint64_t hash=14695981039346656037ull;unsigned bytes=0;std::array<unsigned char,4096> buffer{};
+   for(unsigned block=0;block<128;++block){auto prior=stream.tell();bool full=stream.read(buffer.data(),unsigned(buffer.size()));unsigned count=std::min<unsigned>(stream.tell()-prior,unsigned(buffer.size()));for(unsigned k=0;k<count;++k){hash^=buffer[k];hash*=1099511628211ull;}bytes+=count;if(!full)break;}
+-  SKSE::log::info("ART_MODEL_PROBE_TOAM path={} error={} root={} pose={} bytes={} fnv64={:016X} streamError={} pixels=UNVERIFIED",path,int(result),bool(prototype),ready,bytes,hash,int(stream.lastError));
++  SKSE::log::info("ART_RESOURCE_BYTES path={} bytes={} fnv64={:016X} streamError={} modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED",path,bytes,hash,int(stream.lastError));
+  }
+- SKSE::log::info("ART_FORMS_CP035 forms={} resources={} runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}),std::all_of(artResources.begin(),artResources.end(),[](bool v){return v;}));
++ SKSE::log::info("ART_FORMS_CP036 forms={} probeBlocking=false actualRequestAndGet3D=AUTHORITY runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));
+ }
+ }
+--- before/maintenance_a.inl
++++ after/maintenance_a.inl
+@@ -0,0 +1,27 @@
++// Approved A: authored gold overlays follow the actual articulated metal parts.
++// Only per-reference NiAVObject pose/fade is changed; shared materials stay immutable.
++namespace maintenanceA {
++struct State {RE::ObjectRefHandle owner;RE::NiPointer<RE::NiAVObject> root;std::vector<RE::NiAVObject*> surfaces;RE::NiAVObject *contact{},*flow{};float age{},previous{};};
++std::array<State,3> states;
++void opacity(RE::NiAVObject* n,float a){if(!n)return;n->fadeAmount=a;n->SetAppCulled(a<=0);if(auto* node=n->AsNode())for(auto& c:node->GetChildren())if(c)opacity(c.get(),a);}
++void show(RE::NiAVObject* n,float a){if(!n)return;n->local.scale=a>0?1.f:.001f;opacity(n,a);}
++void stop(State& s){for(auto* n:s.surfaces)show(n,0);show(s.contact,0);show(s.flow,0);s={};}
++void clear(){for(auto& s:states)stop(s);}
++void retire(RE::ObjectRefHandle owner){for(auto& s:states)if(s.owner==owner)stop(s);}
++void collect(State& s,RE::NiAVObject* n,unsigned depth=0){
++ if(!n||depth>24)return;std::string_view name=n->name.c_str();
++ if(name=="HTBuffAContact"){s.contact=n;return;}if(name=="HTBuffAFlow"){s.flow=n;return;}
++ if(name.starts_with("HTBuffA")&&n->AsNode()){if(s.surfaces.size()<64)s.surfaces.push_back(n);return;}
++ if(auto* node=n->AsNode())for(auto& child:node->GetChildren())if(child)collect(s,child.get(),depth+1);
++}
++void buff(Slot& slot,unsigned i,float dt){
++ if(i>=states.size())return;auto& s=states[i];auto ref=slot.turret.get();auto* root=ref?ref->Get3D():nullptr;
++ if(slot.buff.left<=0||!root){stop(s);return;}
++ if(s.owner!=slot.turret||s.root.get()!=root){stop(s);s.owner=slot.turret;s.root.reset(root);collect(s,root);SKSE::log::info("BUFF_A_READY owner={:08X} surfaces={} contact={} flow={} pixels=UNVERIFIED",ref->GetFormID(),s.surfaces.size(),bool(s.contact),bool(s.flow));}
++ if(slot.buff.left>s.previous+.1f)s.age=0;s.previous=slot.buff.left;s.age+=std::clamp(dt,0.f,.1f);
++ float fade=std::min(1.f,slot.buff.left/.45f),pulse=.65f+.35f*std::pow(std::sin(s.age*3.f),2.f);
++ for(std::size_t k=0;k<s.surfaces.size();++k){float wave=std::clamp((s.age-.06f-float(k)*.025f)/.16f,0.f,1.f);show(s.surfaces[k],wave*pulse*fade);}
++ show(s.contact,std::max(0.f,1-s.age/.22f));show(s.flow,std::clamp((s.age-.04f)/.08f,0.f,1.f)*std::max(0.f,1-s.age/.65f));
++ RE::NiUpdateData update{};update.flags.set(RE::NiUpdateData::Flag::kDirty);root->Update(update);
++}
++}
+--- before/plugin.cpp
++++ after/plugin.cpp
+@@ -208,6 +208,7 @@
+  return nullptr;
+ }
+ #include "transport_runtime.inl"
++#include "maintenance_a.inl"
+ #include "engine_art_vfx.inl"
+ void publish() {
+  publishProxyInterfaces();
+@@ -533,9 +534,9 @@
+ }
+ bool supported(REL::Version v){return tttd::supportsRuntime(v);}
+ }
+-extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,6,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
++extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,7,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSE::QueryInterface* s,SKSE::PluginInfo* i) {
+- i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,6,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
++ i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,7,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
+ }
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* s) {
+  if(s->IsEditor()||!supported(s->RuntimeVersion()))return false;
+@@ -548,7 +549,7 @@
+   else if(!ec){auto owner=panelSettingsPath;panelSettingsPath=path->parent_path()/"TTTDSettings.ini";loadPanelSettings();panelSettingsPath=owner;if(!savePanelSettings())SKSE::log::error("PANEL_SETTINGS initial write failed");}
+   const auto utf8=panelSettingsPath.u8string();SKSE::log::info("PANEL_SETTINGS file={}",std::string_view(reinterpret_cast<const char*>(utf8.data()),utf8.size()));
+  }
+- SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.6-cp035 runtime={}",s->RuntimeVersion().string());
++ SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.7-cp036 runtime={}",s->RuntimeVersion().string());
+  if(!SKSE::GetTaskInterface()||!SKSE::GetMessagingInterface()||!SKSE::GetPapyrusInterface())return false;
+  SKSE::GetMessagingInterface()->RegisterListener(message);SKSE::GetPapyrusInterface()->Register(bind);
+  if(auto* serialization=SKSE::GetSerializationInterface()){

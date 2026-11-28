@@ -1,0 +1,402 @@
+--- before/CMakeLists.txt
++++ after/CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required(VERSION 3.24)
+-project(TTTDNative VERSION 0.6.4 LANGUAGES CXX)
++project(TTTDNative VERSION 0.6.5 LANGUAGES CXX)
+ set(CMAKE_CXX_STANDARD 23)
+ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreadedDLL")
+ set(SDK "G:/SkyrimDev/BasicAttackMagic/lib/commonlibsse-ng" CACHE PATH "Read-only alandtse NG SDK")
+--- before/engine_adapters.hpp
++++ after/engine_adapters.hpp
+@@ -15,6 +15,15 @@
+  data.speedMult*=desired/current;data.linearVelocity=velocity;return true;
+ }
+ struct SkillDamage {float smithing,enchanting,multiplier;};
++// Complete an owned launch after engine model preparation. Keep the engine's
++// elapsed time and travelled distance; do not turn misses into direct damage.
++template<class ProjectileType>
++bool restoreFlightState(ProjectileType* p,RE::NiPoint3 initial,float budget,float gravity,float damage,bool rapid){
++ if(!p||!std::isfinite(budget)||budget<=0||!std::isfinite(gravity)||gravity<0||!std::isfinite(damage)||damage<0)return false;
++ auto& d=p->GetProjectileRuntimeData();if(!std::isfinite(d.livingTime)||d.livingTime<0)return false;
++ initial.z-=gravity*d.livingTime;if(!setLaunchVelocity(p,initial,45000.f))return false;
++ d.range=budget;if(rapid)d.weaponDamage=damage;return true;
++}
+ // ActorValueOwner is a runtime-varying subobject, not Actor's primary vtable.
+ // Keep this template independently testable with a receiver that forbids direct AV calls.
+ template<class ActorType>
+--- before/engine_art_vfx.inl
++++ after/engine_art_vfx.inl
+@@ -1,108 +1,103 @@
+-// Arcana/EngineCircle ownership: submit -> exact target/form -> 3D -> pose -> retire.
+-// Native projectiles and damage remain independent of presentation readiness.
++// CP034: game-proven ARTO ownership; approved geometry animated inside each scene.
++// Presentation never applies damage or changes native projectile timing.
+ namespace approvedVfx {
+ RE::TESEffectShader* buffShader{};RE::TESObjectLIGH *warmLight{},*coldLight{};
+-std::array<RE::BGSArtObject*,3> auraArts{};
+-std::array<RE::BGSArtObject*,30> attackArts{};
+-enum class Mode {Pulse,Meteor,Flame,Charge,Aura};
++std::array<RE::BGSArtObject*,3> auraArts{};std::array<RE::BGSArtObject*,30> attackArts{};
++enum class Mode {Round,Meteor,Flame,Charge,Aura};
+ struct Lease {
+  RE::NiPointer<RE::ModelReferenceEffect> effect;RE::ObjectRefHandle owner;RE::ProjectileHandle projectile;
+- RE::BGSArtObject* form{};Mode mode{};RE::NiPoint3 position{},direction{0,1,0};
+- float wait{},visibleAge{},refresh{},length{1},width{1};bool active{},cancelled{},posed{},modelLogged{};
++ RE::BGSArtObject* form{};Mode mode{};RE::NiPoint3 position{},direction{0,1,0},from{},to{};
++ float wait{},visibleAge{},refresh{},span{1},progress{},tailAge{},duration{.12f};
++ bool active{},cancelled{},posed{},cold{},released{},ended{};
++ std::unordered_map<std::string,RE::NiAVObject*> nodes;tttd::VisualTrail trail;
+ };
+ std::array<Lease,33> leases{};
++struct LightLease {RE::ObjectRefHandle owner,reference;float left{},retry{};bool cold{};};std::array<LightLease,3> lights{};
++void stopLight(LightLease& s){if(auto p=s.reference.get()){p->Disable();p->SetDelete(true);}s={};}
++void shine(unsigned i,RE::ObjectRefHandle owner,RE::NiPoint3 point,bool cold){
++ if(i>=3)return;auto& s=lights[i];if(s.owner!=owner||s.cold!=cold)stopLight(s);s.owner=owner;s.cold=cold;s.left=.18f;
++ auto p=s.reference.get();if(!p&&s.retry<=0){s.retry=.5f;auto t=owner.get();auto* base=cold?coldLight:warmLight;if(!t||!base)return;
++  auto placed=t->PlaceObjectAtMe(base,false);if(placed){placed->SetActivationBlocked(true);s.reference=placed->CreateRefHandle();p=s.reference.get();}}
++ if(p){p->SetPosition(point);p->Update3DPosition(true);}
++}
+ void finish(Lease& s){if(s.effect)s.effect->finished=true;s={};}
+ void cancel(Lease& s){if(s.effect)finish(s);else if(s.active)s.cancelled=true;}
+-void clear(){for(auto& s:leases)cancel(s);}
+-void retireOwner(RE::ObjectRefHandle owner){for(auto& s:leases)if(s.owner==owner)cancel(s);}
+-// Exact final TOAM EngineArtRequest contract. EAX/AL is not a defined status.
++void clear(){for(auto& s:leases)cancel(s);for(auto& s:lights)stopLight(s);}
++void retireOwner(RE::ObjectRefHandle owner){for(auto& s:leases)if(s.owner==owner)cancel(s);for(auto& s:lights)if(s.owner==owner)stopLight(s);}
+ void submit(RE::PlayerCharacter* p,RE::BGSArtObject* art){
+  using Fn=void(*)(RE::TESObjectREFR*,RE::BGSArtObject*,float,RE::TESObjectREFR*,bool,bool,RE::NiAVObject*,bool);
+- static REL::Relocation<Fn> apply{REL::RelocationID(22289,22769)};
+- apply(p,art,2.f,nullptr,false,false,p->Get3D(false),false);
++ static REL::Relocation<Fn> apply{REL::RelocationID(22289,22769)};apply(p,art,2.f,nullptr,false,false,p->Get3D(false),false);
+ }
+-void request(unsigned i,RE::ObjectRefHandle owner,Mode mode,RE::NiPoint3 pos,RE::NiPoint3 direction,float span,float width){
+- if(i>=leases.size())return;auto& s=leases[i];auto* form=i<30?attackArts[i]:auraArts[i-30];
+- auto* player=RE::PlayerCharacter::GetSingleton();if(!form||!player||!player->Get3D(false))return;
+- if(s.active&&(s.owner!=owner||s.mode!=mode)){cancel(s);return;}
+- if(s.cancelled)return;
++void request(unsigned i,RE::ObjectRefHandle owner,Mode mode,RE::NiPoint3 point,RE::NiPoint3 direction,float span){
++ if(i>=leases.size())return;auto& s=leases[i];auto* form=i<30?attackArts[i]:auraArts[i-30];auto* player=RE::PlayerCharacter::GetSingleton();
++ if(!form||!player||!player->Get3D(false))return;if(s.active&&(s.owner!=owner||s.mode!=mode)){cancel(s);return;}if(s.cancelled)return;
+  if(!s.active){s={};s.active=true;s.owner=owner;s.mode=mode;s.form=form;submit(player,form);
+   SKSE::log::info("ART_REQUEST slot={} form={:08X} mode={} owner={:08X} returnStatus=DISCARDED",i,form->GetFormID(),unsigned(mode),owner.get()?owner.get()->GetFormID():0);}
+- const float n=length(direction);s.position=pos;s.direction=n>.001f?direction*(1/n):RE::NiPoint3{0,1,0};s.length=std::max(1.f,span);s.width=width;s.refresh=.2f;
++ const float n=length(direction);s.position=point;s.direction=n>.001f?direction*(1/n):RE::NiPoint3{0,1,0};s.span=std::max(1.f,span);s.refresh=.2f;
+ }
+-void buff(Slot& s,unsigned i,float){
+- if(i>=3)return;if(s.buff.left<=0){cancel(leases[30+i]);return;}auto t=s.turret.get();if(!t)return;
+- request(30+i,s.turret,Mode::Aura,t->GetPosition(),{0,1,0},1,1.7f);
++void buff(Slot& slot,unsigned i,float){if(i>=3)return;if(slot.buff.left<=0){cancel(leases[30+i]);return;}auto t=slot.turret.get();if(t)request(30+i,slot.turret,Mode::Aura,t->GetPosition(),{0,1,0},1);}
++void charge(Slot& slot,unsigned i,RE::NiPoint3 point,bool active,float){
++ if(i>=3)return;auto& s=leases[27+i];if(s.released)return;if(!active||!slot.charged||slot.cooldown>.6f){cancel(s);return;}
++ const bool cold=slot.kind==tttd::TurretKind::LongRange;
++ if(!s.active&&attackArts[27+i])attackArts[27+i]->SetModel(cold?"TTTD\\CP034\\ColdCharge.nif":"TTTD\\CP034\\WarmCharge.nif");
++ request(27+i,slot.turret,Mode::Charge,point,{0,1,0},1);if(s.active){s.cold=cold;s.progress=std::clamp(1.f-slot.cooldown/.6f,0.f,1.f);shine(i,slot.turret,point,cold);}
+ }
+-void charge(Slot& s,unsigned i,RE::NiPoint3 point,bool active,float){
+- if(i>=3)return;if(!active||!s.charged||s.cooldown>.6f){cancel(leases[27+i]);return;}
+- // This private slot owns its form. Select before submission, never while bound.
+- if(!leases[27+i].active&&attackArts[27+i])attackArts[27+i]->SetModel(s.kind==tttd::TurretKind::Howitzer?"TTTD\\CP031\\Meteor.nif":"TTTD\\CP031\\Charge.nif");
+- const float progress=std::clamp(1.f-s.cooldown/.6f,0.f,1.f);
+- request(27+i,s.turret,Mode::Charge,point,{0,1,0},1,.15f+.6f*progress);
+-}
+-void flame(Slot& s,unsigned i,RE::NiPoint3 point,RE::NiPoint3 direction,float range,bool active,float){
+- if(i>=3)return;if(!active){cancel(leases[24+i]);return;}
+- request(24+i,s.turret,Mode::Flame,point,direction,range,1.f);
+-}
++void flame(Slot& slot,unsigned i,RE::NiPoint3 point,RE::NiPoint3 direction,float range,bool active,float){if(i>=3)return;if(!active){cancel(leases[24+i]);return;}request(24+i,slot.turret,Mode::Flame,point,direction,range);shine(i,slot.turret,point+leases[24+i].direction*75.f,false);}
+ void shot(RE::TESObjectREFR* owner,RE::ProjectileHandle projectile,tttd::TurretKind kind,RE::NiPoint3 from,RE::NiPoint3 to){
+  if(!owner||kind==tttd::TurretKind::Heavy)return;
++ for(unsigned i=27;i<30;++i){auto& s=leases[i];if(s.active&&s.owner==owner->CreateRefHandle()&&!s.cancelled){s.released=true;s.tailAge=0;}}
+  const unsigned begin=kind==tttd::TurretKind::Rapid?0:kind==tttd::TurretKind::LongRange?8:16;
+- for(unsigned i=begin;i<begin+8;++i)if(!leases[i].active){
+-  request(i,owner->CreateRefHandle(),kind==tttd::TurretKind::Howitzer?Mode::Meteor:Mode::Pulse,from,to-from,length(to-from),kind==tttd::TurretKind::Rapid?.55f:1.3f);
+-  leases[i].projectile=projectile;return;
++ for(unsigned i=begin;i<begin+8;++i)if(!leases[i].active){request(i,owner->CreateRefHandle(),kind==tttd::TurretKind::Howitzer?Mode::Meteor:Mode::Round,from,to-from,length(to-from));
++  auto& s=leases[i];s.projectile=projectile;s.from=from;s.to=to;s.cold=kind==tttd::TurretKind::LongRange;s.duration=std::clamp(length(to-from)/6500.f,.08f,.14f);return;}
++ SKSE::log::warn("ART_SHOT_CAP kind={} limit=8",unsigned(kind));
++}
++void alpha(RE::NiAVObject* n,float value){if(!n)return;n->fadeAmount=value;n->SetAppCulled(value<=0);if(auto* node=n->AsNode())for(auto& c:node->GetChildren())if(c)alpha(c.get(),value);}
++RE::NiPoint3 unit(RE::NiPoint3 v,RE::NiPoint3 fallback={0,1,0}){float n=length(v);return n>.001f?v*(1/n):fallback;}
++RE::NiPoint3 cross(RE::NiPoint3 a,RE::NiPoint3 b){return {a.y*b.z-a.z*b.y,a.z*b.x-a.x*b.z,a.x*b.y-a.y*b.x};}
++RE::NiMatrix3 frame(RE::NiPoint3 y,RE::NiPoint3 up={0,0,1}){y=unit(y);auto x=unit(cross(y,up),{1,0,0});auto z=unit(cross(x,y),{0,0,1});RE::NiMatrix3 m;
++ const float a[3]{x.x,x.y,x.z},b[3]{y.x,y.y,y.z},c[3]{z.x,z.y,z.z};for(int r=0;r<3;r++){m.entry[r][0]=a[r];m.entry[r][1]=b[r];m.entry[r][2]=c[r];}return m;}
++RE::NiAVObject* node(Lease& s,const std::string& name){auto found=s.nodes.find(name);if(found!=s.nodes.end())return found->second;auto* root=s.effect?s.effect->Get3D():nullptr;auto* n=root?root->GetObjectByName(name.c_str()):nullptr;s.nodes[name]=n;return n;}
++void part(Lease& s,const std::string& name,RE::NiPoint3 point,RE::NiPoint3 direction,float width,float height,float opacity,RE::NiCamera* cam,bool card=true){
++ auto* n=node(s,name);if(!n||!n->parent)return;auto rotation=card?frame(cam?cam->world.translate-point:RE::NiPoint3{0,-1,0},direction):frame(direction);
++ if(card)for(int r=0;r<3;r++){rotation.entry[r][0]*=width;rotation.entry[r][2]*=height;}
++ RE::NiTransform desired;desired.translate=point;desired.rotate=rotation;desired.scale=card?1.f:width;auto local=tttd::artLocalPose(n->parent->world,desired);
++ if(!local){alpha(n,0);return;}n->local=*local;alpha(n,std::clamp(opacity,0.f,1.f));
++}
++std::string label(const char* prefix,unsigned i){return std::format("{}{:02}",prefix,i);}
++void history(Lease& s,RE::NiPoint3 point){s.trail.push(point,s.wait);}
++std::optional<RE::NiPoint3> past(const Lease& s,float age){return s.trail.at(s.wait-age);}
++bool pose(Lease& s,RE::NiCamera* cam){
++ auto* root=s.effect?s.effect->Get3D():nullptr;if(!root)return false;RE::NiUpdateData update{};update.flags.set(RE::NiUpdateData::Flag::kDirty);root->Update(update);auto* axis=node(s,"AS_CirclePose");if(!axis||!axis->parent)return false;
++ RE::NiTransform desired;desired.translate=s.position;desired.rotate.MakeZRotation(0.f);desired.scale=s.mode==Mode::Aura?1.7f:1.f;auto local=tttd::artLocalPose(axis->parent->world,desired);if(!local)return false;axis->local=*local;root->Update(update);
++ if(s.mode==Mode::Round){float f=std::clamp(s.visibleAge/s.duration,0.f,1.f);part(s,"Core",s.from+(s.to-s.from)*f,s.direction,s.cold?1.05f:.8f,1,1,cam,false);
++  if(s.cold)part(s,"Release",s.from,{0,0,1},70,70,std::max(0.f,1-s.visibleAge/.06f),cam);
++ }else if(s.mode==Mode::Charge){float p=s.progress,release=s.released?std::max(0.f,1-s.tailAge/.12f):0;
++  part(s,"Core",s.position,{0,0,1},10+48*p*p,10+48*p*p,s.released?release:.45f+.55f*p,cam);part(s,"Release",s.position,{0,0,1},70+100*(1-release),70+100*(1-release),release,cam);
++  for(unsigned i=0;i<18;++i){float f=std::fmod(i/18.f+s.wait*1.7f,1.f),a=i*2.399963f+s.wait*5,r=55*(1-f)+3;auto point=s.position+RE::NiPoint3{std::cos(a)*r,std::sin(a)*r*.3f,std::sin(a+.5f)*r};part(s,label("Gather",i),point,{0,0,1},7+9*p,7+9*p,s.released?0:.85f,cam);}
++ }else if(s.mode==Mode::Flame){auto right=unit(cross(s.direction,{0,0,1}),{1,0,0});part(s,"Core",s.position+s.direction*18,{0,0,1},65,65,1,cam);
++  for(unsigned i=0;i<40;++i){float f=std::fmod(i/40.f+s.visibleAge/.34f,1.f),a=i*2.399963f+s.visibleAge*9;auto point=s.position+s.direction*(s.span*f)+right*(std::sin(a)*(5+42*f))+RE::NiPoint3{0,0,24*f+std::cos(a)*23*f};float fade=s.visibleAge>=f*.34f?std::min(1.f,f*12)*std::min(1.f,(1-f)*6):0,size=22+38*f;part(s,label("Fire",i),point,unit(s.direction+RE::NiPoint3{0,0,.3f}),size,size*2.1f,fade,cam);}
++  for(unsigned i=0;i<12;++i){float f=std::fmod(i/12.f+s.visibleAge/.45f,1.f),a=i*2.399963f;part(s,label("Spark",i),s.position+s.direction*(s.span*f)+right*(std::sin(a)*f*50)+RE::NiPoint3{0,0,50*f},unit(s.direction+RE::NiPoint3{0,0,.4f}),3,12,1-f,cam);}
++ }else if(s.mode==Mode::Meteor){part(s,"Core",s.position,s.direction,85,1,s.ended?0:1,cam,false);
++  for(unsigned i=0;i<14;++i){float a=i*2.399963f+s.visibleAge*9;part(s,label("Head",i),s.position+RE::NiPoint3{std::cos(a)*12,0,std::sin(a)*12},s.direction*(-1),24,44,s.ended?0:.95f,cam);}
++  for(unsigned i=0;i<32;++i){float age=.025f+i/31.f*.35f;auto p=past(s,age);float a=i*2.399963f+s.visibleAge*4;part(s,label("Wake",i),p.value_or(s.position)+RE::NiPoint3{std::cos(a)*age*28,0,std::sin(a)*age*28},s.direction*(-1),30-age*32,50-age*50,p?(1-age/.43f)*std::max(0.f,1-s.tailAge/.43f):0,cam);}
++  for(unsigned i=0;i<12;++i){float age=.1f+i/11.f*.4f;auto p=past(s,age);part(s,label("Smoke",i),p.value_or(s.position)+RE::NiPoint3{std::sin(i*2.4f)*age*60,0,age*60},{0,0,1},35+age*100,40+age*90,p?.5f*(1-age/.6f)*std::max(0.f,1-s.tailAge/.5f):0,cam);}
++  for(unsigned i=0;i<14;++i){float age=.02f+i/13.f*.38f;auto p=past(s,age);part(s,label("Spark",i),p.value_or(s.position)+RE::NiPoint3{std::sin(i*2.4f)*age*90,0,std::cos(i*2.4f)*age*90},s.direction*(-1),3,10,p?(1-age/.45f)*std::max(0.f,1-s.tailAge/.45f):0,cam);}
++ }
++ root->Update(update);root->UpdateWorldBound();return true;
++}
++void tick(float dt,RE::NiCamera* cam){
++ if(!std::isfinite(dt)||dt<=0)return;dt=std::min(dt,.1f);auto* p=RE::PlayerCharacter::GetSingleton();if(!p)return;
++ for(auto& s:lights){s.retry=std::max(0.f,s.retry-dt);s.left-=dt;if(s.owner&&(!s.owner.get()||s.left<=0))stopLight(s);}
++ bool pending=false;for(auto& s:leases)if(s.active){s.wait+=dt;s.refresh-=dt;if(!s.effect&&s.wait<2.2f)pending=true;}
++ if(pending)if(auto* lists=RE::ProcessLists::GetSingleton())lists->ForEachModelEffect([&](RE::ModelReferenceEffect* effect){if(!effect||effect->finished||effect->target.get().get()!=p)return RE::BSContainer::ForEachResult::kContinue;
++  for(auto& s:leases)if(s.active&&!s.effect&&s.form==effect->artObject){s.effect.reset(effect);SKSE::log::info("ART_EFFECT slot={} cancelled={} has3D={}",&s-leases.data(),s.cancelled,effect->Get3D()!=nullptr);if(s.cancelled)effect->finished=true;break;}return RE::BSContainer::ForEachResult::kContinue;});
++ for(auto& s:leases)if(s.active){const auto i=unsigned(&s-leases.data());if(s.cancelled){if(s.effect||s.wait>=2.2f)finish(s);continue;}if(!s.owner.get()||(s.effect&&s.effect->finished)){cancel(s);continue;}
++  if(s.mode==Mode::Charge&&s.released){s.tailAge+=dt;if(s.tailAge>.12f){cancel(s);continue;}}else if((s.mode==Mode::Aura||s.mode==Mode::Charge||s.mode==Mode::Flame)&&s.refresh<=0){cancel(s);continue;}
++  if(s.mode==Mode::Meteor){auto projectile=s.projectile.get();if(!projectile){s.ended=true;s.tailAge+=dt;if(s.tailAge>.5f){cancel(s);continue;}}else{auto* model=projectile->Get3D();s.position=model?model->world.translate:projectile->GetPosition();s.direction=unit(projectile->GetProjectileRuntimeData().linearVelocity,s.direction);history(s,s.position);}}
++  if(!s.effect||!s.effect->Get3D()){if(s.wait>=1.8f){SKSE::log::warn("ART_TIMEOUT slot={} model={}",i,s.form?s.form->GetModel():"null");cancel(s);}continue;}s.effect->lifetime=s.effect->age+2.f;
++  if(!pose(s,cam)){if(s.wait>=1.8f){SKSE::log::warn("ART_POSE_TIMEOUT slot={}",i);cancel(s);}continue;}if(!s.posed){s.posed=true;SKSE::log::info("ART_FIRST_POSE slot={} wait={} model={} pixels=UNVERIFIED",i,s.wait,s.form->GetModel());}s.visibleAge+=dt;if(s.mode==Mode::Round&&s.visibleAge>s.duration)finish(s);
+  }
+ }
+-void alpha(RE::NiAVObject* n,float value){if(!n)return;n->fadeAmount=value;n->SetAppCulled(value<=0);if(auto* node=n->AsNode())for(auto& c:node->GetChildren())if(c)alpha(c.get(),value);}
+-RE::NiMatrix3 frame(RE::NiPoint3 direction){
+- RE::NiPoint3 x{direction.y,-direction.x,0};float n=length(x);x=n>.001f?x*(1/n):RE::NiPoint3{1,0,0};
+- RE::NiPoint3 z{x.y*direction.z-x.z*direction.y,x.z*direction.x-x.x*direction.z,x.x*direction.y-x.y*direction.x};
+- const std::array<float,3> side{x.x,x.y,x.z},forward{direction.x,direction.y,direction.z},up{z.x,z.y,z.z};
+- RE::NiMatrix3 m;for(int r=0;r<3;r++){m.entry[r][0]=side[r];m.entry[r][1]=forward[r];m.entry[r][2]=up[r];}return m;
++void resolve(RE::TESDataHandler* data){for(unsigned i=0;i<attackArts.size();++i){auto* form=data->LookupForm<RE::BGSArtObject>(0x832+i,plugin);attackArts[i]=form;if(form)form->SetModel(i<8?"TTTD\\CP034\\Rapid.nif":i<16?"TTTD\\CP034\\Ice.nif":i<24?"TTTD\\CP034\\Meteor.nif":i<27?"TTTD\\CP034\\Flame.nif":"TTTD\\CP034\\ColdCharge.nif");}
++ SKSE::log::info("ART_FORMS_CP034 ready={} artDirection=CP026 runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));}
+ }
+-bool pose(Lease& s){
+- auto* root=s.effect?s.effect->Get3D():nullptr;if(!root)return false;RE::NiUpdateData update{};root->Update(update);
+- const bool beam=s.mode==Mode::Pulse||s.mode==Mode::Flame;
+- auto* axis=root->GetObjectByName(beam?"AS_BeamAxis":"AS_CirclePose");if(!axis||!axis->parent)return false;
+- const auto parent=axis->parent->world;if(!std::isfinite(parent.scale)||std::abs(parent.scale)<.001f)return false;
+- auto rotation=frame(s.direction);
+- if(beam){for(int r=0;r<3;r++){rotation.entry[r][0]*=s.width;rotation.entry[r][1]*=s.length/512.f;rotation.entry[r][2]*=s.width;}}
+- RE::NiTransform desired;desired.translate=s.position;desired.rotate=rotation;desired.scale=beam?1.f:s.width;
+- auto local=tttd::artLocalPose(parent,desired);if(!local)return false;axis->local=*local;
+- root->Update(update);alpha(root,s.mode==Mode::Pulse?std::clamp(1.f-s.visibleAge/.14f,0.f,1.f):1.f);
+- return true;
+-}
+-void resourceProof(){
+- static bool done=false;if(done)return;done=true;
+- for(const char* path:{"meshes\\TOAM\\VFX\\Beams\\Beam_Body_Unit_Static.nif","meshes\\TTTD\\CP030_ControlBeam.nif","meshes\\TOAM\\Arcana\\VFX\\Arcana_Beam.nif","meshes\\TTTD\\CP031\\Aura.nif","meshes\\TTTD\\CP031\\Beam.nif"}){
+-  RE::BSResourceNiBinaryStream stream(path);std::uint64_t hash=14695981039346656037ull;unsigned bytes=0;std::array<unsigned char,4096> buffer{};
+-  for(unsigned block=0;block<128;++block){const auto prior=stream.tell();const bool full=stream.read(buffer.data(),unsigned(buffer.size()));const auto count=std::min<unsigned>(stream.tell()-prior,unsigned(buffer.size()));for(unsigned k=0;k<count;++k){hash^=buffer[k];hash*=1099511628211ull;}bytes+=count;if(!full)break;}
+-  SKSE::log::info("ART_RESOURCE_BYTES path={} bytes={} fnv64={:016X} error={}",path,bytes,hash,int(stream.lastError));
+- }
+-}
+-void tick(float dt,RE::NiCamera*){
+- if(!std::isfinite(dt)||dt<=0)return;dt=std::min(dt,.1f);auto* p=RE::PlayerCharacter::GetSingleton();if(!p)return;
+- bool pending=false;for(auto& s:leases)if(s.active){s.wait+=dt;s.refresh-=dt;if(!s.effect&&s.wait<2.2f)pending=true;}
+- // One bounded request window and one ProcessLists pass, independent of tower count.
+- if(pending)if(auto* lists=RE::ProcessLists::GetSingleton())lists->ForEachModelEffect([&](RE::ModelReferenceEffect* effect){
+-  if(!effect||effect->finished||effect->target.get().get()!=p)return RE::BSContainer::ForEachResult::kContinue;
+-  for(auto& s:leases)if(s.active&&!s.effect&&s.form==effect->artObject){s.effect.reset(effect);SKSE::log::info("ART_EFFECT slot={} cancelled={} has3D={}",&s-leases.data(),s.cancelled,effect->Get3D()!=nullptr);if(s.cancelled)effect->finished=true;break;}
+-  return RE::BSContainer::ForEachResult::kContinue;
+- });
+- for(auto& s:leases)if(s.active){
+-  const auto i=unsigned(&s-leases.data());if(s.cancelled){if(s.effect||s.wait>=2.2f)finish(s);continue;}
+-  if(!s.owner.get()||(s.effect&&s.effect->finished)){cancel(s);continue;}
+-  if((s.mode==Mode::Aura||s.mode==Mode::Charge||s.mode==Mode::Flame)&&s.refresh<=0){cancel(s);continue;}
+-  if(s.mode==Mode::Meteor){auto projectile=s.projectile.get();if(!projectile){cancel(s);continue;}
+-   auto* model=projectile->Get3D();s.position=model?model->world.translate:projectile->GetPosition();auto v=projectile->GetProjectileRuntimeData().linearVelocity;const float n=length(v);if(n>1)s.direction=v*(1/n);s.width=.8f;}
+-  if(!s.effect||!s.effect->Get3D()){
+-   if(s.wait>=1.8f){SKSE::log::warn("ART_TIMEOUT slot={} phase={} model={}",i,s.effect?"MODEL_3D":"EFFECT_ACQUIRE",s.form?s.form->GetModel():"null");resourceProof();cancel(s);}continue;
+-  }
+-  s.effect->lifetime=s.effect->age+2.f;
+-  if(!pose(s)){if(s.wait>=1.8f){SKSE::log::warn("ART_POSE_TIMEOUT slot={}",i);cancel(s);}continue;}
+-  if(!s.posed){s.posed=true;SKSE::log::info("ART_FIRST_POSE slot={} wait={} pixels=UNVERIFIED",i,s.wait);}
+-  s.visibleAge+=dt;if(s.mode==Mode::Pulse&&s.visibleAge>.14f)finish(s);
+- }
+-}
+-void resolve(RE::TESDataHandler* data){for(unsigned i=0;i<attackArts.size();++i)attackArts[i]=data->LookupForm<RE::BGSArtObject>(0x832+i,plugin);SKSE::log::info("ART_FORMS_CP031 ready={}",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));}
+-}
+--- before/math_tests.cpp
++++ after/math_tests.cpp
+@@ -2,6 +2,7 @@
+ #include "turret_math.hpp"
+ #include "ballistic_budget.hpp"
+ #include "art_pose.hpp"
++#include "visual_trail.hpp"
+ #include "engine_adapters.hpp"
+ #include "turret_profiles.hpp"
+ #include "runtime_policy.hpp"
+@@ -26,7 +27,7 @@
+  float GetActorValue(RE::ActorValue)=delete;
+ };
+ struct TestProjectile {
+- struct Runtime {float speedMult=1;RE::NiPoint3 linearVelocity{};} data;
++ struct Runtime {float speedMult=1;RE::NiPoint3 linearVelocity{};float range=600,livingTime=.03f,weaponDamage=0,distanceMoved=20;} data;
+  float GetSpeed(){return 1000*data.speedMult;}
+  Runtime& GetProjectileRuntimeData(){return data;}
+ };
+@@ -35,6 +36,12 @@
+  ++positioned;return sound==expectedSound&&x==1.25f&&y==-240.5f&&z==73.125f;
+ }
+ bool adapterTests(){
++ {TestProjectile p;p.data.range=641.7954f;p.data.distanceMoved=494.64603f;p.data.livingTime=.32f;
++  if(!tttd::restoreFlightState(&p,{0,500,600},1777.3969f,980,7,false)||std::abs(p.data.linearVelocity.z-286.4f)>.01f||p.data.range!=1777.3969f||p.data.distanceMoved!=494.64603f||p.data.livingTime!=.32f)return false;
++  if(!tttd::restoreFlightState(&p,{0,25000,0},700,0,49.5f,true)||p.data.weaponDamage!=49.5f||p.data.distanceMoved!=494.64603f)return false;
++  if(tttd::restoreFlightState(&p,{0,1000,0},std::numeric_limits<float>::quiet_NaN(),0,7,true))return false;
++  std::cout<<"PASS observed CP031 clipped-range regression, post-model gravity, physical damage restoration, retained elapsed time/distance and invalid-input guards\n";
++ }
+  TestProjectile projectile;
+  if(!tttd::setLaunchVelocity(&projectile,{0,1800,0})||std::abs(projectile.GetSpeed()-1800)>.01f||projectile.data.linearVelocity.y!=1800)return false;
+  if(!tttd::setLaunchVelocity(&projectile,{0,1800,0})||std::abs(projectile.GetSpeed()-1800)>.01f)return false;
+@@ -52,6 +59,14 @@
+ }
+ }
+ int main(){
++ {tttd::VisualTrail trail;if(trail.at(0))return 123;
++  trail.push({0,0,100},.03f);trail.push({10,0,120},.05f);auto p=trail.at(.04f);
++  if(!p||std::abs(p->x-5)>.001f||std::abs(p->z-110)>.001f||trail.at(.02f)||trail.at(.06f))return 124;
++  trail.push({1000,0,0},.04f);if(trail.count!=2)return 125;
++  for(int i=6;i<100;i++)trail.push({float(i),0,0},i*.01f);
++  if(trail.count!=64||trail.at(.1f)||!trail.at(.98f))return 126;
++  std::cout<<"PASS meteor trail interpolation, no pre-launch/future particles, monotonic timestamps, bounded history after long flight\n";
++ }
+  unsigned poseCases=0;
+  for(float heading:{0.f,.7f,2.4f})for(float scale:{.75f,1.f,1.7f})for(float movement:{-250.f,0.f,480.f}){
+   RE::NiTransform parent,desired;parent.rotate.MakeZRotation(heading);parent.scale=scale;parent.translate={movement,160.f,90.f};
+--- before/plugin.cpp
++++ after/plugin.cpp
+@@ -16,6 +16,7 @@
+ #include "placement_hook.hpp"
+ #include "ballistic_budget.hpp"
+ #include "art_pose.hpp"
++#include "visual_trail.hpp"
+ #include "runtime_policy.hpp"
+ #include "progression.hpp"
+ #include "core_forms.hpp"
+@@ -206,6 +207,7 @@
+  if(auto* node=n->AsNode())for(auto& c:node->GetChildren())if(c)if(auto* out=camera(c.get()))return out;
+  return nullptr;
+ }
++#include "transport_runtime.inl"
+ #include "engine_art_vfx.inl"
+ void publish() {
+  publishProxyInterfaces();
+@@ -299,7 +301,7 @@
+ #if TTTD_DEVELOPER_FEATURES
+   skillBackup.reset();
+ #endif
+-  tttd::placement::clear();approvedVfx::clear();projectileProbes.clear();tttd::trace::clear();victims.clear();tauntRequests.clear();serial=0;publish();last=Clock::now();if(resume)tttd::collision::resume();ready=resume;SKSE::log::info("WORLD_RESET epoch={} resumed={} collisionActive=false",next,resume);
++  tttd::placement::clear();approvedVfx::clear();transport::clear();projectileProbes.clear();tttd::trace::clear();victims.clear();tauntRequests.clear();serial=0;publish();last=Clock::now();if(resume)tttd::collision::resume();ready=resume;SKSE::log::info("WORLD_RESET epoch={} resumed={} collisionActive=false",next,resume);
+  });
+ }
+ void pollPanelEscape(){static bool held=false;const bool down=(::GetAsyncKeyState(VK_ESCAPE)&0x8000)!=0;DWORD process{};::GetWindowThreadProcessId(::GetForegroundWindow(),&process);if((panelVisible||wheelVisible)&&down&&!held&&process==::GetCurrentProcessId()){auto generation=epoch.load();SKSE::GetTaskInterface()->AddUITask([generation]{if(generation!=epoch)return;if(wheelVisible)closeWheel(true);else if(panelVisible)closePanel();SKSE::log::info("PANEL_ESCAPE native UI-task fallback");});}held=down;}
+@@ -324,7 +326,7 @@
+    SKSE::log::info("CORE_BOOTSTRAP workshop={} level={} capacity={}",p->HasSpell(panel),p->GetLevel(),effectiveCapacity(progress));
+   }
+  }
+- tickProjectileProbes(elapsed);tttd::trace::tick(elapsed);tickTaunts(elapsed);updateHostileTargets(p);tickRetired(elapsed);tickWrench(p,dt);
++ transport::tick(elapsed);tickProjectileProbes(elapsed);tttd::trace::tick(elapsed);tickTaunts(elapsed);updateHostileTargets(p);tickRetired(elapsed);tickWrench(p,dt);
+  auto* pc=RE::PlayerCamera::GetSingleton();auto* cam=pc?camera(pc->cameraRoot.get()):nullptr;approvedVfx::tick(dt,cam);
+  std::string markers="[";
+  for(size_t idx=0;idx<slots.size();idx++) {
+@@ -421,6 +423,7 @@
+      if(result&&(s.kind==tttd::TurretKind::LongRange||s.kind==tttd::TurretKind::Howitzer)){s.charged=false;s.chargeTime=0;}
+      if(result){result.get()->GetProjectileRuntimeData().range=travelBudget;tttd::trace::begin(result,a.get(),static_cast<unsigned>(s.kind),origin,plannedFlight,travelBudget);approvedVfx::shot(t.get(),result,s.kind,origin,origin+d);}
+      if(result&&s.kind==tttd::TurretKind::Rapid){auto projectile=result.get();auto& runtime=projectile->GetProjectileRuntimeData();runtime.range=profile.range;runtime.distanceMoved=0;const float norm=length(d);if(norm>.01f&&!tttd::setLaunchVelocity(projectile.get(),d*(profile.projectileSpeed/norm),30000.f))SKSE::log::warn("RAPID_SPEED_SETUP failed speed={}",projectile->GetSpeed());runtime.weaponDamage=profile.baseDamage*skills->multiplier*s.buff.multiplier()*(panelSettings.damagePercent/100.f);}
++     if(result){auto norm=length(d);auto velocity=lobVelocity.value_or(norm>.01f?d*(profile.projectileSpeed/norm):RE::NiPoint3{});transport::watch(result,s.kind,origin,velocity,travelBudget,g,profile.baseDamage*skills->multiplier*s.buff.multiplier()*(panelSettings.damagePercent/100.f));}
+      if(result&&lobVelocity){auto missile=result.get();if(!tttd::setLaunchVelocity(missile.get(),*lobVelocity)){
+        SKSE::log::error("MORTAR velocity setup failed; retiring projectile");if(missile){missile->Disable();missile->SetDelete(true);}s.cooldown=.5f;return;
+       }}
+@@ -530,9 +533,9 @@
+ }
+ bool supported(REL::Version v){return tttd::supportsRuntime(v);}
+ }
+-extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,4,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
++extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,5,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSE::QueryInterface* s,SKSE::PluginInfo* i) {
+- i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,4,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
++ i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,5,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
+ }
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* s) {
+  if(s->IsEditor()||!supported(s->RuntimeVersion()))return false;
+@@ -545,7 +548,7 @@
+   else if(!ec){auto owner=panelSettingsPath;panelSettingsPath=path->parent_path()/"TTTDSettings.ini";loadPanelSettings();panelSettingsPath=owner;if(!savePanelSettings())SKSE::log::error("PANEL_SETTINGS initial write failed");}
+   const auto utf8=panelSettingsPath.u8string();SKSE::log::info("PANEL_SETTINGS file={}",std::string_view(reinterpret_cast<const char*>(utf8.data()),utf8.size()));
+  }
+- SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.4-cp031 runtime={}",s->RuntimeVersion().string());
++ SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.5-cp034 runtime={}",s->RuntimeVersion().string());
+  if(!SKSE::GetTaskInterface()||!SKSE::GetMessagingInterface()||!SKSE::GetPapyrusInterface())return false;
+  SKSE::GetMessagingInterface()->RegisterListener(message);SKSE::GetPapyrusInterface()->Register(bind);
+  if(auto* serialization=SKSE::GetSerializationInterface()){
+--- before/shot_trace.hpp
++++ after/shot_trace.hpp
+@@ -12,7 +12,7 @@
+ inline thread_local RE::FormID processingProjectile{};inline thread_local std::uint32_t processingHandle{};
+ struct ContactScope {RE::FormID previous;std::uint32_t previousHandle;ContactScope(RE::FormID id,std::uint32_t handle):previous(processingProjectile),previousHandle(processingHandle){processingProjectile=id;processingHandle=handle;}~ContactScope(){processingProjectile=previous;processingHandle=previousHandle;}};
+ inline void enqueue(Event e){std::lock_guard guard(eventLock);if(events.size()<256)events.push_back(e);else ++dropped;}
+-struct Shot {std::uint64_t id;RE::FormID reference;RE::ProjectileHandle handle;RE::ActorHandle target;unsigned kind;RE::NiPoint3 start,last;float age{},nextSample{},deadline{},before{},budget{};bool loaded{},gone{},impact{},stalled{};float goneAge{};};
++struct Shot {std::uint64_t id;RE::FormID reference;RE::ProjectileHandle handle;RE::ActorHandle target;unsigned kind;RE::NiPoint3 start,last;float age{},nextSample{},deadline{},before{},budget{};bool loaded{},gone{},impact{},stalled{};float goneAge{};RE::FormID contactTarget{};};
+ inline std::vector<Shot> shots;inline std::uint64_t sequence{};
+ inline void clear(){shots.clear();std::lock_guard guard(eventLock);events.clear();}
+ inline void begin(RE::ProjectileHandle h,RE::Actor* target,unsigned kind,RE::NiPoint3 start,float flightTime,float budget){
+@@ -23,7 +23,7 @@
+ inline void tick(float dt){
+  std::vector<Event> incoming;{std::lock_guard guard(eventLock);incoming.swap(events);}
+  for(const auto& e:incoming){auto shot=std::find_if(shots.begin(),shots.end(),[&](const auto& s){return s.reference==e.projectile && e.nativeHandle && s.handle.native_handle()==e.nativeHandle;});if(shot==shots.end())continue;
+-  if(e.type==0){shot->impact=true;SKSE::log::info("SHOT_CONTACT id={} ref={:08X} target={:08X} point=({},{},{}) age={}",shot->id,e.projectile,e.target,e.point.x,e.point.y,e.point.z,shot->age);}
++  if(e.type==0){shot->impact=true;shot->contactTarget=e.target;auto intended=shot->target.get();SKSE::log::info("SHOT_CONTACT id={} ref={:08X} target={:08X} point=({},{},{}) age={} intended={:08X} intendedMatch={}",shot->id,e.projectile,e.target,e.point.x,e.point.y,e.point.z,shot->age,intended?intended->GetFormID():0,intended&&intended->GetFormID()==e.target);}
+   else SKSE::log::info("SHOT_DAMAGE_CHAIN id={} ref={:08X} victim={:08X} requestedDamage={} chain=forwarded result=NOT_PROVEN",shot->id,e.projectile,e.target,e.damage);
+  }
+  for(auto& s:shots){s.age+=dt;auto p=s.handle.get();
+--- before/transport_runtime.inl
++++ after/transport_runtime.inl
+@@ -0,0 +1,23 @@
++// One post-model-initialization correction. Never reset distance each frame or
++// apply fallback damage: native collision and resistance retain damage ownership.
++namespace transport {
++struct Pending {RE::ProjectileHandle handle;RE::NiPoint3 origin,velocity;float budget{},gravity{},age{},damage{};tttd::TurretKind kind;};
++std::vector<Pending> pending;
++void clear(){pending.clear();}
++void watch(RE::ProjectileHandle handle,tttd::TurretKind kind,RE::NiPoint3 origin,RE::NiPoint3 velocity,float budget,float gravity,float damage){
++ if(pending.size()<64)pending.push_back({handle,origin,velocity,budget,gravity,0,damage,kind});
++ else SKSE::log::warn("TRANSPORT_CAP limit=64");
++}
++void tick(float dt){
++ for(auto& s:pending){s.age+=dt;auto p=s.handle.get();if(!p){s.age=2;continue;}auto& d=p->GetProjectileRuntimeData();
++  if(!p->Get3D()||!d.flags.all(RE::Projectile::Flags::kInited)||d.flags.any(RE::Projectile::Flags::kDestroyed,RE::Projectile::Flags::kProcessedImpacts))continue;
++  const float before=d.range,beforeSpeed=p->GetSpeed(),beforeDamage=d.weaponDamage;
++  // User traces prove pre-ready range changes. Restore the recorded budget once
++  // after model preparation; retain distance already consumed by the engine.
++  if(!tttd::restoreFlightState(p.get(),s.velocity,s.budget,s.gravity,s.damage,s.kind==tttd::TurretKind::Rapid)){SKSE::log::warn("TRANSPORT_READY invalid flight state ref={:08X}",p->GetFormID());s.age=2;continue;}
++  SKSE::log::info("TRANSPORT_READY ref={:08X} handle={:08X} kind={} age={} life={} rangeBefore={} rangeAfter={} moved={} speedBefore={} speedAfter={} damageBefore={} damageAfter={} once=true",p->GetFormID(),s.handle.native_handle(),unsigned(s.kind),s.age,d.livingTime,before,d.range,d.distanceMoved,beforeSpeed,p->GetSpeed(),beforeDamage,d.weaponDamage);
++  s.age=2;
++ }
++ std::erase_if(pending,[](const auto& s){return s.age>=1.5f;});
++}
++}
+--- before/visual_trail.hpp
++++ after/visual_trail.hpp
+@@ -0,0 +1,21 @@
++#pragma once
++#include <RE/Skyrim.h>
++#include <array>
++#include <optional>
++#include <cmath>
++namespace tttd {
++// A bounded history of positions actually occupied by a native projectile.
++// No extrapolation to the muzzle or beyond the last flight sample.
++struct VisualTrail {
++ struct Sample {RE::NiPoint3 point;float time;};std::array<Sample,64> samples{};unsigned count{};
++ void push(RE::NiPoint3 p,float time){
++  if(!std::isfinite(time)||!std::isfinite(p.x)||!std::isfinite(p.y)||!std::isfinite(p.z)||(count&&time<=samples[count-1].time))return;
++  if(count==samples.size()){for(unsigned i=1;i<count;++i)samples[i-1]=samples[i];--count;}samples[count++]={p,time};
++ }
++ std::optional<RE::NiPoint3> at(float time)const{
++  if(!count||!std::isfinite(time)||time<samples[0].time||time>samples[count-1].time)return {};
++  for(unsigned i=1;i<count;++i)if(samples[i].time>=time){auto& a=samples[i-1];auto& b=samples[i];return a.point+(b.point-a.point)*((time-a.time)/(b.time-a.time));}
++  return samples[count-1].point;
++ }
++};
++}

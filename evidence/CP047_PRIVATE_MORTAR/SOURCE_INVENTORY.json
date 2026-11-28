@@ -1,0 +1,49 @@
+[
+  {
+    "kind": "Spark",
+    "source": "G:\\SkyrimDev\\TTTD\\evidence\\CP047_PRIVATE_MORTAR\\VANILLA\\meshes\\mps\\mpsfireballsparktrail.nif",
+    "sha256": "d8195d89efb05535396e29f9217302ac7590fe3fdaa785c03fd4612a98b0b16c",
+    "blocks": 38,
+    "refs": [
+      {
+        "block": 21,
+        "type": "BSEffectShaderProperty",
+        "path": "textures\\effects\\FXGlowySparks.dds"
+      }
+    ],
+    "addonBlocks": []
+  },
+  {
+    "kind": "Smoke",
+    "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\[PBR] CS Particle Patch\\meshes\\MPS\\MPSFireBallSmokeTrail.nif",
+    "sha256": "2f0d44ac6d88496035610622b2bcff0606f3db53d20f72e6968fe68ac0c987a4",
+    "blocks": 38,
+    "refs": [
+      {
+        "block": 21,
+        "type": "BSEffectShaderProperty",
+        "path": "textures\\effects\\MagicIceWisps.dds"
+      }
+    ],
+    "addonBlocks": []
+  },
+  {
+    "kind": "Fire",
+    "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\[LED]Embers XD\\meshes\\MPS\\MPSFireBoltFire01.nif",
+    "sha256": "9ab4ff2bb3575c0a8bed555fcfc22747eb741f4d952fff8b31b81ba1c5412251",
+    "blocks": 42,
+    "refs": [
+      {
+        "block": 12,
+        "type": "BSEffectShaderProperty",
+        "path": "textures\\EmbersHD\\mx_fireanim04loop.dds"
+      },
+      {
+        "block": 32,
+        "type": "BSEffectShaderProperty",
+        "path": "textures\\EmbersHD\\mx_lightglow02.dds"
+      }
+    ],
+    "addonBlocks": []
+  }
+]

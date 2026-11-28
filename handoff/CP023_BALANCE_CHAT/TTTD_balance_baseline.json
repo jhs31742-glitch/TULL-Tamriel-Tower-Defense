@@ -1,0 +1,1011 @@
+{
+  "sourceVersion": "0.5.8-cp023",
+  "pointCap": 50,
+  "fullPointCost": 50,
+  "mortarMinimumRange": 480,
+  "profiles": [
+    {
+      "kind": 0,
+      "id": "Rapid",
+      "baseDamage": 10,
+      "rate": 6,
+      "range": 2200,
+      "health": 300,
+      "maxDamage": 13,
+      "maxRate": 7.44,
+      "maxRange": 2860,
+      "maxHealth": 585
+    },
+    {
+      "kind": 1,
+      "id": "Heavy",
+      "baseDamage": 18,
+      "rate": 4,
+      "range": 900,
+      "health": 1000,
+      "maxDamage": 23.4,
+      "maxRate": 4,
+      "maxRange": 1170,
+      "maxHealth": 1495
+    },
+    {
+      "kind": 2,
+      "id": "LongRange",
+      "baseDamage": 19.8,
+      "rate": 1,
+      "range": 3300,
+      "health": 220,
+      "maxDamage": 25.74,
+      "maxRate": 1.24,
+      "maxRange": 4290,
+      "maxHealth": 481
+    },
+    {
+      "kind": 3,
+      "id": "Mortar",
+      "baseDamage": 20,
+      "rate": 0.8,
+      "range": 2640,
+      "health": 350,
+      "maxDamage": 26,
+      "maxRate": 0.992,
+      "maxRange": 3432,
+      "maxHealth": 650
+    }
+  ],
+  "upgrades": [
+    {
+      "id": "capacity",
+      "label": "동시 설치 한도",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 50,
+          "smith": 20,
+          "enchant": 10,
+          "perk": 0,
+          "cost": [
+            2,
+            4,
+            0,
+            0,
+            100
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 75,
+          "smith": 30,
+          "enchant": 20,
+          "perk": 0,
+          "cost": [
+            4,
+            8,
+            0,
+            0,
+            200
+          ]
+        }
+      ]
+    },
+    {
+      "id": "all_life",
+      "label": "공용 포탑 지속시간",
+      "pointsPerRank": 0,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 30,
+          "smith": 0,
+          "enchant": 20,
+          "perk": 0,
+          "cost": [
+            1,
+            0,
+            0,
+            1,
+            75
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 55,
+          "smith": 0,
+          "enchant": 30,
+          "perk": 0,
+          "cost": [
+            2,
+            0,
+            0,
+            2,
+            150
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 80,
+          "smith": 0,
+          "enchant": 40,
+          "perk": 781975,
+          "cost": [
+            3,
+            0,
+            0,
+            3,
+            225
+          ]
+        },
+        {
+          "rank": 4,
+          "sum": 105,
+          "smith": 0,
+          "enchant": 50,
+          "perk": 781975,
+          "cost": [
+            4,
+            0,
+            0,
+            4,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance_amount",
+      "label": "포탑 정비 숙련",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 30,
+          "smith": 15,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            5,
+            3,
+            0,
+            100
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 55,
+          "smith": 25,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            10,
+            6,
+            0,
+            200
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 80,
+          "smith": 35,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            0,
+            15,
+            9,
+            0,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance_time",
+      "label": "포탑 정비 지속시간",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 40,
+          "smith": 0,
+          "enchant": 15,
+          "perk": 0,
+          "cost": [
+            2,
+            0,
+            0,
+            1,
+            150
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 65,
+          "smith": 0,
+          "enchant": 25,
+          "perk": 0,
+          "cost": [
+            4,
+            0,
+            0,
+            2,
+            300
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 90,
+          "smith": 0,
+          "enchant": 35,
+          "perk": 781975,
+          "cost": [
+            6,
+            0,
+            0,
+            3,
+            450
+          ]
+        }
+      ]
+    },
+    {
+      "id": "all_durability",
+      "label": "공용 포탑 내구도",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 40,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            3,
+            0,
+            4,
+            0,
+            100
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 65,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            6,
+            0,
+            8,
+            0,
+            200
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 90,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            9,
+            0,
+            12,
+            0,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maintenance_repair",
+      "label": "정비 시 내구도 회복",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 50,
+          "smith": 20,
+          "enchant": 20,
+          "perk": 0,
+          "cost": [
+            3,
+            0,
+            0,
+            2,
+            200
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 75,
+          "smith": 30,
+          "enchant": 30,
+          "perk": 0,
+          "cost": [
+            6,
+            0,
+            0,
+            4,
+            400
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 100,
+          "smith": 40,
+          "enchant": 40,
+          "perk": 781975,
+          "cost": [
+            9,
+            0,
+            0,
+            6,
+            600
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t0_damage",
+      "label": "연사형 기본 피해량",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 30,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            2,
+            3,
+            0,
+            0,
+            80
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 55,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            4,
+            6,
+            0,
+            0,
+            160
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 80,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            6,
+            9,
+            0,
+            0,
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t0_rate",
+      "label": "연사형 사격 속도",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 40,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            3,
+            0,
+            100
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 65,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            6,
+            0,
+            200
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 90,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            0,
+            0,
+            9,
+            0,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t0_range",
+      "label": "연사형 사거리",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 50,
+          "smith": 0,
+          "enchant": 20,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            0,
+            2,
+            120
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 75,
+          "smith": 0,
+          "enchant": 30,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            0,
+            4,
+            240
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 100,
+          "smith": 0,
+          "enchant": 40,
+          "perk": 781975,
+          "cost": [
+            0,
+            0,
+            0,
+            6,
+            360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1_damage",
+      "label": "방사형 기본 피해량",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 30,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            2,
+            3,
+            0,
+            0,
+            80
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 55,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            4,
+            6,
+            0,
+            0,
+            160
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 80,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            6,
+            9,
+            0,
+            0,
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1_rate",
+      "label": "방사형 도발 범위 증가",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 40,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            3,
+            0,
+            100
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 65,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            6,
+            0,
+            200
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 90,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            0,
+            0,
+            9,
+            0,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t1_range",
+      "label": "방사형 사거리",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 50,
+          "smith": 0,
+          "enchant": 20,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            0,
+            2,
+            120
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 75,
+          "smith": 0,
+          "enchant": 30,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            0,
+            4,
+            240
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 100,
+          "smith": 0,
+          "enchant": 40,
+          "perk": 781975,
+          "cost": [
+            0,
+            0,
+            0,
+            6,
+            360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t2_damage",
+      "label": "장거리형 기본 피해량",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 30,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            2,
+            3,
+            0,
+            0,
+            80
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 55,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            4,
+            6,
+            0,
+            0,
+            160
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 80,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            6,
+            9,
+            0,
+            0,
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t2_rate",
+      "label": "장거리형 사격 속도",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 40,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            3,
+            0,
+            100
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 65,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            6,
+            0,
+            200
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 90,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            0,
+            0,
+            9,
+            0,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t2_range",
+      "label": "장거리형 사거리",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 50,
+          "smith": 0,
+          "enchant": 20,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            0,
+            2,
+            120
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 75,
+          "smith": 0,
+          "enchant": 30,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            0,
+            4,
+            240
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 100,
+          "smith": 0,
+          "enchant": 40,
+          "perk": 781975,
+          "cost": [
+            0,
+            0,
+            0,
+            6,
+            360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t3_damage",
+      "label": "박격포형 기본 피해량",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 30,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            2,
+            3,
+            0,
+            0,
+            80
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 55,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            4,
+            6,
+            0,
+            0,
+            160
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 80,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            6,
+            9,
+            0,
+            0,
+            240
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t3_rate",
+      "label": "박격포형 사격 속도",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 40,
+          "smith": 20,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            3,
+            0,
+            100
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 65,
+          "smith": 30,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            6,
+            0,
+            200
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 90,
+          "smith": 40,
+          "enchant": 0,
+          "perk": 832526,
+          "cost": [
+            0,
+            0,
+            9,
+            0,
+            300
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t3_range",
+      "label": "박격포형 사거리",
+      "pointsPerRank": 1,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 50,
+          "smith": 0,
+          "enchant": 20,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            0,
+            2,
+            120
+          ]
+        },
+        {
+          "rank": 2,
+          "sum": 75,
+          "smith": 0,
+          "enchant": 30,
+          "perk": 0,
+          "cost": [
+            0,
+            0,
+            0,
+            4,
+            240
+          ]
+        },
+        {
+          "rank": 3,
+          "sum": 100,
+          "smith": 0,
+          "enchant": 40,
+          "perk": 781975,
+          "cost": [
+            0,
+            0,
+            0,
+            6,
+            360
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unlock_1",
+      "label": "방사형 설계 해금",
+      "pointsPerRank": 0,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 50,
+          "smith": 0,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            4,
+            0,
+            1,
+            0,
+            250
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unlock_2",
+      "label": "장거리형 설계 해금",
+      "pointsPerRank": 0,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 100,
+          "smith": 0,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            6,
+            0,
+            2,
+            0,
+            500
+          ]
+        }
+      ]
+    },
+    {
+      "id": "unlock_3",
+      "label": "박격포형 설계 해금",
+      "pointsPerRank": 0,
+      "stages": [
+        {
+          "rank": 1,
+          "sum": 150,
+          "smith": 0,
+          "enchant": 0,
+          "perk": 0,
+          "cost": [
+            8,
+            0,
+            3,
+            0,
+            750
+          ]
+        }
+      ]
+    }
+  ],
+  "totalPurchases": 57,
+  "totalMaterials": [
+    130,
+    114,
+    120,
+    76,
+    13050
+  ]
+}

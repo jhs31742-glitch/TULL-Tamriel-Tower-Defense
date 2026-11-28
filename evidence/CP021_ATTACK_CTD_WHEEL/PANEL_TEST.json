@@ -1,0 +1,7 @@
+{
+  "pointCostTooltip": "PASS zero-point materials-only",
+  "previewLedger": "PASS excludes 3 unlocks and shared lifetime",
+  "budgetText": "PASS 50 total",
+  "javascriptErrors": [],
+  "runtime": "NOT_RUN"
+}

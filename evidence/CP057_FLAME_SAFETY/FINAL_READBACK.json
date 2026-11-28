@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "installedFiles": 276,
+  "unchangedExistingFiles": 272,
+  "protected": "ESP / INI / Hologram JSON / Beam / Meteor / all DDS / UI / profile preserved",
+  "winner": "TULL Tamriel Tower Defense - DEV",
+  "version": "0.6.23-cp057",
+  "backup": "G:\\SkyrimDev\\TTTD\\evidence\\CP057_FLAME_SAFETY\\TRANSACTION_BEFORE",
+  "packages": "reopened and hash-verified",
+  "runtime": "NOT_RUN; CTD and close-range gameplay not yet verified"
+}

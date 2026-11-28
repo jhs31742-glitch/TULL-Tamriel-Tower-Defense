@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Rapid",
+    "oldTree": "TREE_FAIL duplicate scene parent block=7",
+    "candidateTree": "PASS",
+    "geometryStyle": "IDENTICAL",
+    "sha256": "5b825313937fe2a9dbc0a7488fe4d9446d3ec075ef92b73b6210b2fb20ea29c8"
+  },
+  {
+    "name": "Ice",
+    "oldTree": "TREE_FAIL duplicate scene parent block=7",
+    "candidateTree": "PASS",
+    "geometryStyle": "IDENTICAL",
+    "sha256": "343a81df7539238fca6322b2c87f0230cfaf131f2b07458b769898e69e1e0fab"
+  },
+  {
+    "name": "Meteor",
+    "oldTree": "TREE_FAIL duplicate scene parent block=7",
+    "candidateTree": "PASS",
+    "geometryStyle": "IDENTICAL",
+    "sha256": "0cafcbe84ff42662a0e2bfa71195c284d3fd60612d1ec64003708d6bd6d0df88"
+  },
+  {
+    "name": "Flame",
+    "oldTree": "TREE_FAIL duplicate scene parent block=7",
+    "candidateTree": "PASS",
+    "geometryStyle": "IDENTICAL",
+    "sha256": "f780fe0015bcfd9f78c1455e4671b62bb32ead10dc3a2e0a6655f5ae58451c04"
+  },
+  {
+    "name": "Charge",
+    "oldTree": "TREE_FAIL duplicate scene parent block=7",
+    "candidateTree": "PASS",
+    "geometryStyle": "IDENTICAL",
+    "sha256": "9e69225d627f47cbff22327fd580cf2fc94448aecc7f89a97f59b0d33d71ab53"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "keyboard": "W S A D Z PASS",
+  "heldZ": "PASS release required",
+  "mouse": "all five PASS",
+  "locked": "PASS",
+  "escape": "PASS",
+  "editor": "drag scale save cancel PASS",
+  "viewport": "800x600 1280x720 1600x900 2560x1080 PASS",
+  "errors": [],
+  "runtime": "NOT_RUN"
+}

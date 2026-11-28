@@ -1,0 +1,69 @@
+msbuild 버전 18.10.1-1.26427.6+3cd27c13e(.NET Framework용)
+
+  hologram_author.cpp
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(636,85): warning C4244: '인수': '_Ty'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다. [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(636,85): warning C4244:         with [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(636,85): warning C4244:         [ [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(636,85): warning C4244:             _Ty=int [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(636,85): warning C4244:         ] [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+  (소스 파일 '../hologram_author.cpp'을(를) 컴파일하는 중)
+      G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(636,85):
+      템플릿 인스턴스화 컨텍스트(가장 오래된 인스턴스화 컨텍스트)가
+          G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\hologram_author.cpp(8,228):
+          컴파일되는 함수 템플릿 인스턴스화 'nifly::Vector3 &std::vector<nifly::Vector3,std::allocator<nifly::Vector3>>::emplace_back<int,int,int>(int &&,int &&,int &&)'에 대한 참조를 확인하세요.
+              G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\hologram_author.cpp(8,240):
+              'wmain'에서 'std::vector<nifly::Vector3,std::allocator<nifly::Vector3>>::emplace_back'에 대한 첫 번째 참조를 확인하세요.
+          G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vector(927,24):
+          컴파일되는 함수 템플릿 인스턴스화 '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_one_at_back<int,int,int>(int &&,int &&,int &&)'에 대한 참조를 확인하세요.
+          with
+          [
+              _Ty=nifly::Vector3
+          ]
+          G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vector(847,20):
+          컴파일되는 함수 템플릿 인스턴스화 '_Ty &std::vector<_Ty,std::allocator<_Ty>>::_Emplace_back_with_unused_capacity<int,int,int>(int &&,int &&,int &&)'에 대한 참조를 확인하세요.
+          with
+          [
+              _Ty=nifly::Vector3
+          ]
+          G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vector(865,27):
+          컴파일되는 함수 템플릿 인스턴스화 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,int,int,int>(_Alloc &,_Objty *const ,int &&,int &&,int &&)'에 대한 참조를 확인하세요.
+          with
+          [
+              _Alloc=std::allocator<nifly::Vector3>,
+              _Ty=nifly::Vector3,
+              _Objty=nifly::Vector3
+          ]
+          G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xmemory(730,14):
+          컴파일되는 함수 템플릿 인스턴스화 '_Ty *std::construct_at<_Objty,int,int,int>(_Ty *const ,int &&,int &&,int &&) noexcept(<expr>)'에 대한 참조를 확인하세요.
+          with
+          [
+              _Ty=nifly::Vector3,
+              _Objty=nifly::Vector3
+          ]
+  
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(647,94): warning C4244: '인수': '_Ty'에서 'float'(으)로 변환하면서 데이터가 손실될 수 있습니다. [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(647,94): warning C4244:         with [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(647,94): warning C4244:         [ [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(647,94): warning C4244:             _Ty=int [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(647,94): warning C4244:         ] [G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\hologram_author.vcxproj]
+  (소스 파일 '../hologram_author.cpp'을(를) 컴파일하는 중)
+      G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xutility(647,94):
+      템플릿 인스턴스화 컨텍스트(가장 오래된 인스턴스화 컨텍스트)가
+          G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\vector(865,27):
+          컴파일되는 함수 템플릿 인스턴스화 'void std::_Default_allocator_traits<_Alloc>::construct<_Ty,int,int,int>(_Alloc &,_Objty *const ,int &&,int &&,int &&)'에 대한 참조를 확인하세요.
+          with
+          [
+              _Alloc=std::allocator<nifly::Vector3>,
+              _Ty=nifly::Vector3,
+              _Objty=nifly::Vector3
+          ]
+          G:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.51.36231\include\xmemory(730,14):
+          컴파일되는 함수 템플릿 인스턴스화 '_Ty *std::construct_at<_Objty,int,int,int>(_Ty *const ,int &&,int &&,int &&) noexcept(false)'에 대한 참조를 확인하세요.
+          with
+          [
+              _Ty=nifly::Vector3,
+              _Objty=nifly::Vector3
+          ]
+  
+  hologram_author.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP044_INSTALL_HOLOGRAM\AUTHOR_BUILD\Release\hologram_author.exe
+  Building Custom Rule G:/SkyrimDev/TTTD/evidence/CP044_INSTALL_HOLOGRAM/CMakeLists.txt

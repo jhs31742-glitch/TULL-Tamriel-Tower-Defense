@@ -1,0 +1,41 @@
+[
+  {
+    "block": 82,
+    "texture": "textures\\effects\\GlowSlightFlash.dds",
+    "color": [
+      0.250980406999588,
+      0.250980406999588,
+      0.250980406999588,
+      1.0
+    ],
+    "gain": 1.0,
+    "gradient": "textures\\effects\\gradients\\GradFlame01.dds",
+    "at": 96
+  },
+  {
+    "block": 89,
+    "texture": "textures\\effects\\VaporTile01.dds",
+    "color": [
+      0.3882408142089844,
+      0.3882408142089844,
+      0.3882408142089844,
+      0.0
+    ],
+    "gain": 1.0,
+    "gradient": "textures\\effects\\gradients\\GradFireCloak01.dds",
+    "at": 92
+  },
+  {
+    "block": 98,
+    "texture": "textures\\effects\\FXfireAnim04loop.dds",
+    "color": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "gain": 1.3000000715255737,
+    "gradient": "textures\\effects\\gradients\\GradFlame01.dds",
+    "at": 97
+  }
+]

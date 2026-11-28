@@ -1,0 +1,1800 @@
+[
+  {
+    "tid": 219420,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 66.890625,
+    "code_at_rip": [
+      "ret ",
+      "int 0x2e",
+      "ret ",
+      "nop dword ptr [rax + rax]",
+      "mov r10, rcx",
+      "mov eax, 5",
+      "test byte ptr [0x7ffe0308], 1",
+      "jne 0x7ffc46770ea5",
+      "syscall ",
+      "ret ",
+      "int 0x2e",
+      "ret ",
+      "nop dword ptr [rax + rax]",
+      "mov r10, rcx",
+      "mov eax, 6",
+      "test byte ptr [0x7ffe0308], 1",
+      "jne 0x7ffc46770ec5",
+      "syscall ",
+      "ret ",
+      "int 0x2e",
+      "ret ",
+      "nop dword ptr [rax + rax]",
+      "mov r10, rcx",
+      "mov eax, 7",
+      "test byte ptr [0x7ffe0308], 1",
+      "jne 0x7ffc46770ee5",
+      "syscall ",
+      "ret ",
+      "int 0x2e",
+      "ret ",
+      "nop dword ptr [rax + rax]",
+      "mov r10, rcx",
+      "mov eax, 8"
+    ],
+    "stack_candidates_not_unwound": [
+      {
+        "at": "0x0",
+        "value": "KERNELBASE.dll+0x39d0e"
+      },
+      {
+        "at": "0x98",
+        "value": "SkyrimSE.exe+0x2f27be0"
+      },
+      {
+        "at": "0xa0",
+        "value": "SkyrimSE.exe+0x5b13a2"
+      },
+      {
+        "at": "0xd0",
+        "value": "hdtsmp64.dll+0x207680"
+      },
+      {
+        "at": "0xe0",
+        "value": "SLHandGuard.dll+0x4aa23"
+      },
+      {
+        "at": "0x110",
+        "value": "RecoilingBuns.dll+0x2aa44"
+      },
+      {
+        "at": "0x138",
+        "value": "hdtsmp64.dll+0x205a30"
+      },
+      {
+        "at": "0x140",
+        "value": "hdtsmp64.dll+0x42130"
+      },
+      {
+        "at": "0x150",
+        "value": "hdtsmp64.dll+0x205a30"
+      },
+      {
+        "at": "0x168",
+        "value": "hdtsmp64.dll+0x205a78"
+      },
+      {
+        "at": "0x1b8",
+        "value": "SkyrimSE.exe+0x2f3b710"
+      },
+      {
+        "at": "0x1c0",
+        "value": "AccuratePenetration.dll+0x17d8d4"
+      },
+      {
+        "at": "0x240",
+        "value": "SkyrimSE.exe+0x5b35c7"
+      },
+      {
+        "at": "0x280",
+        "value": "SLHandGuard.dll+0x3ff6a"
+      },
+      {
+        "at": "0x2b0",
+        "value": "hdtsmp64.dll+0x42ace"
+      },
+      {
+        "at": "0x2c0",
+        "value": "user32.dll+0x2419"
+      },
+      {
+        "at": "0x2f0",
+        "value": "SkyrimSE.exe+0x5af4f4"
+      },
+      {
+        "at": "0x360",
+        "value": "pathoftullbung.dll+0xd3f00"
+      },
+      {
+        "at": "0x380",
+        "value": "SkyrimSE.exe+0x5acc05"
+      },
+      {
+        "at": "0x3b0",
+        "value": "SkyrimSE.exe+0x134b17a"
+      },
+      {
+        "at": "0x3c0",
+        "value": "SkyrimSE.exe+0x134b231"
+      },
+      {
+        "at": "0x3c8",
+        "value": "SkyrimSE.exe+0x36db310"
+      },
+      {
+        "at": "0x3f0",
+        "value": "kernel32.dll+0x1259d"
+      }
+    ],
+    "registers": {
+      "Rip": "0x7ffc46770e84",
+      "Rsp": "0x12d82ffa58",
+      "Rax": "0x4",
+      "Rcx": "0x1f68",
+      "Rdx": "0x0",
+      "R8": "0x12d82feff8",
+      "R9": "0x12d82ff088",
+      "Rsi": "0x0",
+      "Rdi": "0x1f68",
+      "Rbx": "0x0",
+      "Rbp": "0x120e0189d00",
+      "R12": "0x0",
+      "R13": "0x0",
+      "R14": "0x1f68",
+      "R15": "0x12309b5b580"
+    }
+  },
+  {
+    "tid": 210320,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228556,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 226916,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.078125
+  },
+  {
+    "tid": 218404,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 224924,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 226736,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 202128,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0625
+  },
+  {
+    "tid": 229328,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212068,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212580,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228940,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.609375
+  },
+  {
+    "tid": 212600,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.515625
+  },
+  {
+    "tid": 212604,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.84375
+  },
+  {
+    "tid": 224380,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.734375
+  },
+  {
+    "tid": 220656,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 1.234375
+  },
+  {
+    "tid": 229056,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.625
+  },
+  {
+    "tid": 229136,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 1.171875
+  },
+  {
+    "tid": 228320,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.65625
+  },
+  {
+    "tid": 223472,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 1.03125
+  },
+  {
+    "tid": 224576,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.71875
+  },
+  {
+    "tid": 228812,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.03125
+  },
+  {
+    "tid": 229708,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229784,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 229844,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 5.78125
+  },
+  {
+    "tid": 229848,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229852,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229856,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229860,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229864,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229868,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229872,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229876,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229880,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229884,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229888,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229892,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229896,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229900,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 229904,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229908,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229912,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 229916,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229920,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229924,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229928,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229932,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229936,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229940,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 27.1875
+  },
+  {
+    "tid": 229952,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230008,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.015625,
+    "code_at_rip": [
+      "ret ",
+      "int 0x2e",
+      "ret ",
+      "nop dword ptr [rax + rax]",
+      "jmp 0x7ffc40010d72",
+      "add byte ptr [rax], al",
+      "add dh, dh",
+      "add al, 0x25",
+      "or byte ptr [rbx], al"
+    ],
+    "stack_candidates_not_unwound": [
+      {
+        "at": "0x0",
+        "value": "ntdll.dll+0x556d3"
+      },
+      {
+        "at": "0x20",
+        "value": "skse64_1_5_97.dll+0x10000"
+      },
+      {
+        "at": "0x30",
+        "value": "KERNELBASE.dll+0x4a3ed"
+      },
+      {
+        "at": "0x50",
+        "value": "msvcp140.dll+0x1850f"
+      },
+      {
+        "at": "0xb0",
+        "value": "TTTDNative.dll+0x1d670"
+      },
+      {
+        "at": "0xd8",
+        "value": "TTTDNative.dll+0x8dc78"
+      },
+      {
+        "at": "0x150",
+        "value": "TTTDNative.dll+0x11ef9"
+      },
+      {
+        "at": "0x180",
+        "value": "TTTDNative.dll+0x887b"
+      },
+      {
+        "at": "0x1b0",
+        "value": "ucrtbase.dll+0x29333"
+      },
+      {
+        "at": "0x1e0",
+        "value": "kernel32.dll+0x1259d"
+      },
+      {
+        "at": "0x210",
+        "value": "ntdll.dll+0x5af78"
+      }
+    ],
+    "registers": {
+      "Rip": "0x7ffc46771484",
+      "Rsp": "0x12dbaff8d8",
+      "Rax": "0x34",
+      "Rcx": "0x0",
+      "Rdx": "0x12dbaff9a0",
+      "R8": "0x12dbaff8d8",
+      "R9": "0x0",
+      "Rsi": "0x12d813f000",
+      "Rdi": "0x0",
+      "Rbx": "0x12dbaff9a0",
+      "Rbp": "0x5555555555555556",
+      "R12": "0x7ffffffffe0875be",
+      "R13": "0x7ffb0a58dc78",
+      "R14": "0x431bde82d7b634db",
+      "R15": "0x7fffffffffffffff"
+    }
+  },
+  {
+    "tid": 207728,
+    "rip": "SkyrimSE.exe+0xc33e0e",
+    "cpu_total_s": 33.171875,
+    "code_at_rip": [
+      "je 0x7ff75d343e49",
+      "mov rdx, qword ptr [rax]",
+      "test rdx, rdx",
+      "je 0x7ff75d343e40",
+      "mov rcx, qword ptr [r10 + 0x60]",
+      "cmp qword ptr [rdx + 0x60], rcx",
+      "jne 0x7ff75d343e40",
+      "mov ecx, dword ptr [rax + 0x10]",
+      "cmp ecx, dword ptr [r10 + 0xa0]",
+      "jg 0x7ff75d343e40",
+      "test r8, r8",
+      "je 0x7ff75d343e3d",
+      "cmp ecx, dword ptr [r8 + 0x10]",
+      "cmovg r8, rax",
+      "jmp 0x7ff75d343e40",
+      "mov r8, rax",
+      "cmp r9, 0x100",
+      "jb 0x7ff75d343e00",
+      "mov rax, r8",
+      "ret ",
+      "int3 ",
+      "int3 ",
+      "int3 ",
+      "test rcx, rcx",
+      "je 0x7ff75d343f61",
+      "push rbx",
+      "push rsi",
+      "push rdi",
+      "push r14",
+      "sub rsp, 0x38",
+      "mov qword ptr [rsp + 0x20], 0xfffffffffffffffe",
+      "mov r14, rcx",
+      "xor edi, edi",
+      "mov dword ptr [rsp + 0x60], edi",
+      "mov rcx, qword ptr [rcx]",
+      "mov eax, dword ptr [rcx + 0xd0]",
+      "shr eax, 1",
+      "not al",
+      "test al, 1",
+      "je 0x7ff75d343e8f"
+    ],
+    "stack_candidates_not_unwound": [
+      {
+        "at": "0x0",
+        "value": "SkyrimSE.exe+0xc32d2c"
+      },
+      {
+        "at": "0x38",
+        "value": "SkyrimSE.exe+0x2ff7784"
+      },
+      {
+        "at": "0x48",
+        "value": "SkyrimSE.exe+0x2ff7780"
+      },
+      {
+        "at": "0x50",
+        "value": "SkyrimSE.exe+0x2ff7788"
+      },
+      {
+        "at": "0x58",
+        "value": "SkyrimSE.exe+0x2ff77b0"
+      },
+      {
+        "at": "0x60",
+        "value": "SkyrimSE.exe+0xc32929"
+      },
+      {
+        "at": "0x68",
+        "value": "SkyrimSE.exe+0x2ff7701"
+      },
+      {
+        "at": "0x90",
+        "value": "SkyrimSE.exe+0x640085"
+      },
+      {
+        "at": "0xc8",
+        "value": "SkyrimSE.exe+0x2ff7820"
+      },
+      {
+        "at": "0xd0",
+        "value": "SkyrimSE.exe+0xc32a81"
+      },
+      {
+        "at": "0x100",
+        "value": "SkyrimSE.exe+0x2ff77d0"
+      },
+      {
+        "at": "0x118",
+        "value": "SkyrimSE.exe+0x2ff77b0"
+      },
+      {
+        "at": "0x120",
+        "value": "SkyrimSE.exe+0xc34c48"
+      },
+      {
+        "at": "0x178",
+        "value": "SkyrimSE.exe+0x2ff77b0"
+      },
+      {
+        "at": "0x180",
+        "value": "SkyrimSE.exe+0xc0d6bd"
+      },
+      {
+        "at": "0x1a8",
+        "value": "SkyrimSE.exe+0x2ff77b0"
+      },
+      {
+        "at": "0x1c0",
+        "value": "kernel32.dll+0x1259d"
+      },
+      {
+        "at": "0x1f0",
+        "value": "ntdll.dll+0x5af78"
+      }
+    ],
+    "registers": {
+      "Rip": "0x7ff75d343e0e",
+      "Rsp": "0x12db9ffb78",
+      "Rax": "0x7ff75f71deb0",
+      "Rcx": "0x12269a9f1a8",
+      "Rdx": "0x12269b008e0",
+      "R8": "0x7ff75f71d530",
+      "R9": "0xc1",
+      "Rsi": "0x0",
+      "Rdi": "0x7ff75f7077b0",
+      "Rbx": "0x12269b001e0",
+      "Rbp": "0x1",
+      "R12": "0x12269b001e0",
+      "R13": "0x7ff75f707780",
+      "R14": "0x1",
+      "R15": "0x7ff75f707784"
+    }
+  },
+  {
+    "tid": 205092,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.96875
+  },
+  {
+    "tid": 210616,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 1.359375
+  },
+  {
+    "tid": 199580,
+    "rip": "EngineFixes.dll+0xf0f1d",
+    "cpu_total_s": 34.875,
+    "code_at_rip": [
+      "mov rdx, rax",
+      "or rax, 1",
+      "cmp rax, 1",
+      "jne 0x7ffb32dd0f10",
+      "mov rax, qword ptr [rbx + 0x58]",
+      "mov qword ptr [r8], rax",
+      "mov qword ptr [rbx + 0x58], rdi",
+      "mov rbx, qword ptr [rsp + 0x40]",
+      "add rsp, 0x20",
+      "pop rdi",
+      "ret ",
+      "mov rax, qword ptr [rcx]",
+      "mov qword ptr [rdx + 0x40], rax",
+      "mov rax, qword ptr [rcx]",
+      "test rax, rax",
+      "je 0x7ffb32dd0f6c",
+      "mov rax, qword ptr [rax + 0x48]",
+      "mov qword ptr [rdx + 0x48], rax",
+      "mov rax, qword ptr [rcx]",
+      "mov qword ptr [rax + 0x48], rdx",
+      "mov rax, qword ptr [rdx + 0x48]",
+      "test rax, rax",
+      "je 0x7ffb32dd0f6f",
+      "mov qword ptr [rax + 0x40], rdx",
+      "ret ",
+      "mov qword ptr [rcx], rdx",
+      "ret ",
+      "mov qword ptr [rsp + 0x20], rbx",
+      "push rdi",
+      "sub rsp, 0x30",
+      "xor r11d, r11d",
+      "mov dword ptr [rsp + 0x20], 0xffffffff",
+      "mov word ptr [rsp + 0x24], r11w",
+      "mov rbx, rdx",
+      "mov rax, qword ptr [rsp + 0x20]"
+    ],
+    "stack_candidates_not_unwound": [
+      {
+        "at": "0x28",
+        "value": "EngineFixes.dll+0xf0c87"
+      },
+      {
+        "at": "0x88",
+        "value": "EngineFixes.dll+0xf149e"
+      },
+      {
+        "at": "0xb8",
+        "value": "SkyrimSE.exe+0xa15ec8"
+      },
+      {
+        "at": "0xd8",
+        "value": "EngineFixes.dll+0xf149e"
+      },
+      {
+        "at": "0x138",
+        "value": "SkyrimSE.exe+0x9f2493"
+      },
+      {
+        "at": "0x168",
+        "value": "SkyrimSE.exe+0xa151e8"
+      },
+      {
+        "at": "0x208",
+        "value": "SkyrimSE.exe+0x9ffaec"
+      },
+      {
+        "at": "0x218",
+        "value": "SkyrimSE.exe+0xa2754e"
+      },
+      {
+        "at": "0x248",
+        "value": "SkyrimSE.exe+0xa15569"
+      },
+      {
+        "at": "0x298",
+        "value": "SkyrimSE.exe+0x9ffbdf"
+      },
+      {
+        "at": "0x328",
+        "value": "SkyrimSE.exe+0xa15569"
+      }
+    ],
+    "registers": {
+      "Rip": "0x7ffb32dd0f1d",
+      "Rsp": "0x12dbdfd950",
+      "Rax": "0x125ffe65d00",
+      "Rcx": "0x673d",
+      "Rdx": "0x125ffe65c80",
+      "R8": "0x125ffe65c80",
+      "R9": "0x12392ea6b40",
+      "Rsi": "0x80",
+      "Rdi": "0x125ffe67f00",
+      "Rbx": "0x125ffe64000",
+      "Rbp": "0x7ffb32f26570",
+      "R12": "0x0",
+      "R13": "0x8",
+      "R14": "0x120e01dab00",
+      "R15": "0x0"
+    }
+  },
+  {
+    "tid": 227252,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 1.234375
+  },
+  {
+    "tid": 225540,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.96875
+  },
+  {
+    "tid": 229260,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 223280,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228224,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 184596,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 218460,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 224316,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229732,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229752,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 221348,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230036,
+    "rip": "ntdll.dll+0xa0f24",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230076,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228996,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 227484,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0625
+  },
+  {
+    "tid": 223004,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 202824,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 224588,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228328,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212160,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212116,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212644,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 205944,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212668,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 213320,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229964,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212040,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 199736,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230140,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 3.515625
+  },
+  {
+    "tid": 230136,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.03125
+  },
+  {
+    "tid": 227304,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.84375
+  },
+  {
+    "tid": 230096,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.328125
+  },
+  {
+    "tid": 230092,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.40625
+  },
+  {
+    "tid": 230112,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.421875
+  },
+  {
+    "tid": 230080,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.765625
+  },
+  {
+    "tid": 230064,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.921875
+  },
+  {
+    "tid": 228108,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.8125
+  },
+  {
+    "tid": 227100,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.28125
+  },
+  {
+    "tid": 184548,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.203125
+  },
+  {
+    "tid": 230248,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.453125
+  },
+  {
+    "tid": 227452,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.421875
+  },
+  {
+    "tid": 212616,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.96875
+  },
+  {
+    "tid": 230404,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230408,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230412,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230432,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230448,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230452,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230456,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230460,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230576,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.03125
+  },
+  {
+    "tid": 230588,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230596,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230600,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230604,
+    "rip": "ntdll.dll+0xa0f24",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230612,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230616,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230620,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230676,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230760,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230912,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 230924,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.9375
+  },
+  {
+    "tid": 230928,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230932,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230996,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 231000,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231008,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.484375
+  },
+  {
+    "tid": 230476,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 16.046875
+  },
+  {
+    "tid": 230204,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230220,
+    "rip": "ntdll.dll+0xa0f24",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230192,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230360,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230356,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230352,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230364,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230368,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230372,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230380,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230384,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230388,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 230348,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229516,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229524,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229520,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230692,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 6.703125
+  },
+  {
+    "tid": 230696,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.359375
+  },
+  {
+    "tid": 230732,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230736,
+    "rip": "win32u.dll+0xad84",
+    "cpu_total_s": 0.328125
+  },
+  {
+    "tid": 229756,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231260,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231264,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231268,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231320,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212640,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229604,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230712,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230716,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230188,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230720,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231048,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231060,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231072,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231044,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 231040,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228796,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230948,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.890625
+  },
+  {
+    "tid": 197884,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 227468,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 207900,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 227664,
+    "rip": "ntdll.dll+0xa0f24",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 207252,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230208,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 198752,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 210696,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.203125
+  },
+  {
+    "tid": 223248,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.234375
+  },
+  {
+    "tid": 216868,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.296875
+  },
+  {
+    "tid": 223632,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.15625
+  },
+  {
+    "tid": 224720,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.203125
+  },
+  {
+    "tid": 224596,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.15625
+  },
+  {
+    "tid": 227212,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.140625
+  },
+  {
+    "tid": 225728,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 226828,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 226832,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 225744,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 220888,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 179384,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 226148,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.03125
+  },
+  {
+    "tid": 222692,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 227044,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 219920,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229208,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.109375
+  },
+  {
+    "tid": 211084,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.09375
+  },
+  {
+    "tid": 226116,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.109375
+  },
+  {
+    "tid": 225324,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.265625
+  },
+  {
+    "tid": 221588,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 227372,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 219272,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 223988,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 223348,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 218484,
+    "rip": "ntdll.dll+0xa1954",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 213084,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228508,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229348,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228828,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 213076,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 226340,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 227240,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228264,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 207648,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.125
+  },
+  {
+    "tid": 228976,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.140625
+  },
+  {
+    "tid": 201324,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.125
+  },
+  {
+    "tid": 227400,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.140625
+  },
+  {
+    "tid": 228904,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.171875
+  },
+  {
+    "tid": 213888,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.09375
+  },
+  {
+    "tid": 228236,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.0625
+  },
+  {
+    "tid": 223244,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.421875
+  },
+  {
+    "tid": 209928,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.046875
+  },
+  {
+    "tid": 228924,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 213336,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.03125
+  },
+  {
+    "tid": 161416,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.046875
+  },
+  {
+    "tid": 213316,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.328125
+  },
+  {
+    "tid": 227148,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.296875
+  },
+  {
+    "tid": 220376,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.03125
+  },
+  {
+    "tid": 226628,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.03125
+  },
+  {
+    "tid": 208568,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.046875
+  },
+  {
+    "tid": 212008,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.03125
+  },
+  {
+    "tid": 228072,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.375
+  },
+  {
+    "tid": 228372,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.359375
+  },
+  {
+    "tid": 231112,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.046875
+  },
+  {
+    "tid": 213672,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 220812,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 226928,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 109036,
+    "rip": "ntdll.dll+0xa0e84",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 226400,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230224,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 223324,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 222440,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229104,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 208760,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 224464,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 213560,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 222092,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 229292,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 199232,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 213476,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 213304,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 229412,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228544,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 220804,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 206560,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 209164,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 212476,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230532,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 210212,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228836,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 192908,
+    "rip": "ntdll.dll+0xa1484",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 224776,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 211824,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 227548,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 228300,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 206748,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 188956,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 227752,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 224372,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 225980,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230524,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 224384,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230536,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 202376,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.015625
+  },
+  {
+    "tid": 224172,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 220732,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230492,
+    "rip": "ntdll.dll+0xa49f4",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230564,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  },
+  {
+    "tid": 230552,
+    "rip": "ntdll.dll+0xa4a54",
+    "cpu_total_s": 0.0
+  }
+]

@@ -1,0 +1,73 @@
+{
+  "changedShaderBlocks": [
+    82,
+    89,
+    98
+  ],
+  "otherBlocks": "byte-identical",
+  "blockTypesAndFooter": "identical",
+  "geometry": "identical",
+  "textures": [
+    {
+      "source": "G:\\SkyrimDev\\TTTD\\evidence\\CP038_CHARGE_FLAME_MORTAR\\VANILLA_FLAME_TEXTURES\\textures\\effects\\glowslightflash.dds",
+      "output": "textures/TTTD/CP038/glowslightflash.dds",
+      "size": [
+        512,
+        512
+      ],
+      "mips": 10,
+      "alphaBefore": 28.523273468017578,
+      "alphaAfter": 40.27275466918945,
+      "sha256": "e1eda48c34581f836002c5fd3a31e24a4ed658270bd3fb5892874bac69c879ca"
+    },
+    {
+      "source": "G:\\SkyrimDev\\TTTD\\evidence\\CP038_CHARGE_FLAME_MORTAR\\VANILLA_FLAME_TEXTURES\\textures\\effects\\gradients\\gradflame01.dds",
+      "output": "textures/TTTD/CP038/gradflame01.dds",
+      "size": [
+        256,
+        64
+      ],
+      "mips": 9,
+      "alphaBefore": 58.9722900390625,
+      "alphaAfter": 75.718505859375,
+      "sha256": "dee90cb10c5dacc7f00ac7f5bc503ebbe55fd66145b98098f448601764bc829b"
+    },
+    {
+      "source": "G:\\SkyrimDev\\TTTD\\evidence\\CP038_CHARGE_FLAME_MORTAR\\VANILLA_FLAME_TEXTURES\\textures\\effects\\vaportile01.dds",
+      "output": "textures/TTTD/CP038/vaportile01.dds",
+      "size": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "alphaBefore": 103.29056739807129,
+      "alphaAfter": 143.08760738372803,
+      "sha256": "66bf24f3ceff0011407b4a4e3d181a4250e48ba021b6a1d745514a3c4bb64418"
+    },
+    {
+      "source": "G:\\SkyrimDev\\TTTD\\evidence\\CP038_CHARGE_FLAME_MORTAR\\VANILLA_FLAME_TEXTURES\\textures\\effects\\gradients\\gradfirecloak01.dds",
+      "output": "textures/TTTD/CP038/gradfirecloak01.dds",
+      "size": [
+        256,
+        64
+      ],
+      "mips": 9,
+      "alphaBefore": 138.79180908203125,
+      "alphaAfter": 155.5263671875,
+      "sha256": "b31e5fc6a6a2d9924dd32eb95c99c2e98f1bb641f053d8fa266095f1f1352c11"
+    },
+    {
+      "source": "G:\\SkyrimDev\\TTTD\\evidence\\CP038_CHARGE_FLAME_MORTAR\\VANILLA_FLAME_TEXTURES\\textures\\effects\\fxfireanim04loop.dds",
+      "output": "textures/TTTD/CP038/fxfireanim04loop.dds",
+      "size": [
+        2048,
+        1024
+      ],
+      "mips": 12,
+      "alphaBefore": 84.67453622817993,
+      "alphaAfter": 101.52409076690674,
+      "sha256": "3117dd7127e0aa1791ecec1307206de74c453f43497fbb8b10d0860e72aa368d"
+    }
+  ],
+  "sha256": "10495b5ba0a0e892c774d7156c29fc98e1837dd6efd2d87be953095d98d9aa74"
+}

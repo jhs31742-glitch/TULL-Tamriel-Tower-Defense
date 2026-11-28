@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "public_compiled_commands_absent": [
+    "debug:kit",
+    "debug:materials",
+    "debug:spells",
+    "debug:recall",
+    "debug:cooldowns"
+  ],
+  "game_rejection_test": "NOT_RUN"
+}

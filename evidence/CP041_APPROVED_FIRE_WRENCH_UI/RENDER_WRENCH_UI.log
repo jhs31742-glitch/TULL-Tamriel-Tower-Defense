@@ -1,0 +1,56 @@
+INFO:pynifly:PyNifly 27.0.0 registered
+Blender 4.5.1 LTS (hash b0a72b245dcf built 2025-07-29 06:36:07)
+RNA_float_set: NodeSocket.default_value not found.
+Fra:1 Mem:17.58M (Peak 17.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Area
+Fra:1 Mem:17.58M (Peak 17.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Area.002
+Fra:1 Mem:17.58M (Peak 17.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wrench_Gold_0
+Fra:1 Mem:17.58M (Peak 17.58M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Wrench_Crystal_0
+Fra:1 Mem:17.64M (Peak 17.64M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Area.003
+Fra:1 Mem:28.32M (Peak 28.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:27.62M (Peak 28.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:27.62M (Peak 28.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:27.62M (Peak 28.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:27.71M (Peak 28.33M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:29.93M (Peak 29.93M) | Time:00:00.01 | Mem:0.01M, Peak:0.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:29.93M (Peak 29.93M) | Time:00:00.01 | Mem:2.22M, Peak:2.22M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:29.93M (Peak 29.93M) | Time:00:00.01 | Mem:2.22M, Peak:2.22M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:29.93M (Peak 29.93M) | Time:00:00.01 | Mem:3.40M, Peak:3.40M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:29.93M (Peak 29.93M) | Time:00:00.01 | Mem:4.81M, Peak:5.99M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:29.93M (Peak 29.93M) | Time:00:00.01 | Mem:4.81M, Peak:5.99M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:33.17M (Peak 33.17M) | Time:00:00.01 | Mem:4.81M, Peak:5.99M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:33.17M (Peak 33.17M) | Time:00:00.01 | Mem:8.06M, Peak:8.06M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:33.17M (Peak 33.17M) | Time:00:00.01 | Mem:8.06M, Peak:8.06M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:33.17M (Peak 33.17M) | Time:00:00.01 | Mem:8.06M, Peak:8.06M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:33.17M (Peak 33.17M) | Time:00:00.01 | Mem:8.06M, Peak:8.06M | Scene, ViewLayer | Updating Images | Loading DW_Atlas_d.dds
+Fra:1 Mem:37.19M (Peak 37.19M) | Time:00:00.02 | Mem:12.06M, Peak:12.06M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:37.19M (Peak 37.19M) | Time:00:00.02 | Mem:12.06M, Peak:12.06M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:37.19M (Peak 37.19M) | Time:00:00.02 | Mem:12.14M, Peak:12.14M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:37.19M (Peak 37.19M) | Time:00:00.02 | Mem:12.14M, Peak:12.14M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:42.69M (Peak 46.41M) | Time:00:00.08 | Mem:17.65M, Peak:17.65M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:42.69M (Peak 46.41M) | Time:00:00.08 | Mem:17.65M, Peak:17.65M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:42.70M (Peak 46.41M) | Time:00:00.08 | Mem:17.57M, Peak:17.65M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:42.70M (Peak 46.41M) | Time:00:00.08 | Mem:17.65M, Peak:17.65M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:42.70M (Peak 46.41M) | Time:00:00.08 | Mem:17.65M, Peak:17.65M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:42.70M (Peak 46.41M) | Time:00:00.08 | Mem:17.65M, Peak:17.65M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:42.70M (Peak 46.41M) | Time:00:00.08 | Mem:17.65M, Peak:17.65M | Scene, ViewLayer | Sample 0/16
+Fra:1 Mem:101.50M (Peak 101.50M) | Time:00:00.16 | Remaining:00:01.17 | Mem:76.37M, Peak:76.37M | Scene, ViewLayer | Sample 1/16
+Fra:1 Mem:126.22M (Peak 163.30M) | Time:00:04.88 | Mem:76.37M, Peak:76.37M | Scene, ViewLayer | Sample 16/16
+Fra:1 Mem:126.22M (Peak 163.30M) | Time:00:04.88 | Mem:76.37M, Peak:76.37M | Scene, ViewLayer | Finished
+Fra:1 Mem:45.52M (Peak 163.30M) | Time:00:04.88 | Compositing
+Saved: 'G:\SkyrimDev\TTTD\evidence\CP041_APPROVED_FIRE_WRENCH_UI\UI_RENDERS\Wrench.png'
+Time: 00:05.09 (Saving: 00:00.15)
+
+CURRENT_NIF_TEXTURE_UI_RENDERS_COMPLETE
+
+Blender quit

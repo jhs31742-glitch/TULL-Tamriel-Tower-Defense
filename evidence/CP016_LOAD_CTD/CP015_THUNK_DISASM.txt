@@ -1,0 +1,163 @@
+00036e80 push rbx
+00036e82 push rbp
+00036e83 push rsi
+00036e84 push rdi
+00036e85 push r12
+00036e87 push r13
+00036e89 push r14
+00036e8b push r15
+00036e8d sub rsp, 0x38
+00036e91 mov r14, r8
+00036e94 mov r15, rdx
+00036e97 mov r13, rcx
+00036e9a lea rcx, [rip + 0x79777]
+00036ea1 call 0x180021d70
+00036ea6 mov rdi, rax
+00036ea9 mov rbp, qword ptr [rip + 0x79760]
+00036eb0 mov qword ptr [rsp + 0x20], rbp
+00036eb5 mov qword ptr [rsp + 0x28], rax
+00036eba test rax, rax
+00036ebd je 0x180036ec3
+00036ebf lock inc dword ptr [rax + 8]
+00036ec3 mov rdx, rdi
+00036ec6 xchg qword ptr [rip + 0x7974b], rdx
+00036ecd and dl, 3
+00036ed0 cmp dl, 2
+00036ed3 jne 0x180036ee2
+00036ed5 lea rcx, [rip + 0x7973c]
+00036edc call 0x1800667e1
+00036ee1 nop 
+00036ee2 test rbp, rbp
+00036ee5 je 0x180036f14
+00036ee7 lea rbx, [rbp + 0x18]
+00036eeb mov r8, r15
+00036eee mov rdx, rbx
+00036ef1 mov rcx, rbp
+00036ef4 call 0x180066770
+00036ef9 mov r12, rax
+00036efc mov r8, r14
+00036eff mov rdx, rbx
+00036f02 mov rcx, rbp
+00036f05 call 0x180066770
+00036f0a cmp r12, rbx
+00036f0d jne 0x180036f37
+00036f0f cmp rax, rbx
+00036f12 jne 0x180036f40
+00036f14 mov rax, qword ptr [rip + 0x7fc2d]
+00036f1b test rax, rax
+00036f1e je 0x18003706b
+00036f24 mov r8, r14
+00036f27 mov rdx, r15
+00036f2a mov rcx, r13
+00036f2d call rax
+00036f2f movzx ebx, al
+00036f32 jmp 0x18003706d
+00036f37 cmp rax, rbx
+00036f3a jne 0x18003705c
+00036f40 mov rsi, r15
+00036f43 cmp r12, rbx
+00036f46 cmovne rsi, r14
+00036f4a mov rbx, rsi
+00036f4d shr rbx, 0x38
+00036f51 mov r10, rsi
+00036f54 shr r10, 0x30
+00036f58 mov r9, rsi
+00036f5b shr r9, 0x28
+00036f5f mov r8, rsi
+00036f62 shr r8, 0x20
+00036f66 mov rdx, rsi
+00036f69 shr rdx, 0x18
+00036f6d mov rcx, rsi
+00036f70 shr rcx, 0x10
+00036f74 mov rax, rsi
+00036f77 shr rax, 8
+00036f7b movzx r11d, sil
+00036f7f movabs r12, 0xcbf29ce484222325
+00036f89 xor r11, r12
+00036f8c movabs r12, 0x100000001b3
+00036f96 imul r11, r12
+00036f9a movzx eax, al
+00036f9d xor r11, rax
+00036fa0 imul r11, r12
+00036fa4 movzx eax, cl
+00036fa7 xor r11, rax
+00036faa imul r11, r12
+00036fae movzx eax, dl
+00036fb1 xor r11, rax
+00036fb4 imul r11, r12
+00036fb8 movzx eax, r8b
+00036fbc xor r11, rax
+00036fbf imul r11, r12
+00036fc3 movzx eax, r9b
+00036fc7 xor r11, rax
+00036fca imul r11, r12
+00036fce movzx eax, r10b
+00036fd2 xor r11, rax
+00036fd5 imul r11, r12
+00036fd9 xor r11, rbx
+00036fdc imul r11, r12
+00036fe0 mov rcx, qword ptr [rbp + 0x48]
+00036fe4 and rcx, r11
+00036fe7 add rcx, rcx
+00036fea mov r8, qword ptr [rbp + 0x30]
+00036fee mov rax, qword ptr [r8 + rcx*8 + 8]
+00036ff3 mov rdx, qword ptr [rbp + 0x20]
+00036ff7 cmp rax, rdx
+00036ffa je 0x180037036
+00036ffc mov rcx, qword ptr [r8 + rcx*8]
+00037000 cmp rsi, qword ptr [rax + 0x10]
+00037004 je 0x180037015
+00037006 cmp rax, rcx
+00037009 je 0x180037036
+0003700b mov rax, qword ptr [rax + 8]
+0003700f cmp rsi, qword ptr [rax + 0x10]
+00037013 jne 0x180037006
+00037015 test rax, rax
+00037018 cmove rax, rdx
+0003701c cmp rax, rdx
+0003701f je 0x180037036
+00037021 cmp byte ptr [rax + 0x18], 0
+00037025 je 0x18003705c
+00037027 mov bl, 1
+00037029 lea rax, [rip + 0x7fb08]
+00037030 lock inc qword ptr [rax]
+00037034 jmp 0x18003706d
+00037036 lea rcx, [rsi + 0x2c]
+0003703a call 0x180041f30
+0003703f cmp eax, 0x21
+00037042 ja 0x180036f14
+00037048 movabs rcx, 0x340000100
+00037052 bt rcx, rax
+00037056 jae 0x180036f14
+0003705c xor bl, bl
+0003705e lea rax, [rip + 0x7fadb]
+00037065 lock inc qword ptr [rax]
+00037069 jmp 0x18003706d
+0003706b mov bl, 1
+0003706d test rdi, rdi
+00037070 je 0x18003709e
+00037072 mov esi, 0xffffffff
+00037077 mov eax, esi
+00037079 lock xadd dword ptr [rdi + 8], eax
+0003707e cmp eax, 1
+00037081 jne 0x18003709e
+00037083 mov rax, qword ptr [rdi]
+00037086 mov rcx, rdi
+00037089 call qword ptr [rax]
+0003708b lock xadd dword ptr [rdi + 0xc], esi
+00037090 cmp esi, 1
+00037093 jne 0x18003709e
+00037095 mov rax, qword ptr [rdi]
+00037098 mov rcx, rdi
+0003709b call qword ptr [rax + 8]
+0003709e movzx eax, bl
+000370a1 add rsp, 0x38
+000370a5 pop r15
+000370a7 pop r14
+000370a9 pop r13
+000370ab pop r12
+000370ad pop rdi
+000370ae pop rsi
+000370af pop rbp
+000370b0 pop rbx
+000370b1 ret 

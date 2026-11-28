@@ -1,0 +1,19 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:/새 폴더/Captures/Skyrim Special Edition 2026-11-28 00-30-19.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp41isom
+    creation_time   : 2026-11-27T15:36:48.000000Z
+    artist          : Microsoft Game DVR
+    title           : Skyrim Special Edition
+  Duration: 00:06:32.04, start: 0.000000, bitrate: 5935 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(progressive), 1600x900 [SAR 1:1 DAR 16:9], 5781 kb/s, 24.14 fps, 59.94 tbr, 30k tbn, start 0.069433 (default)
+    Metadata:
+      creation_time   : 2026-11-27T15:36:48.000000Z
+      handler_name    : VideoHandler
+      encoder         : AVC Coding
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      creation_time   : 2026-11-27T15:36:48.000000Z
+      handler_name    : SoundHandler
+At least one output file must be specified

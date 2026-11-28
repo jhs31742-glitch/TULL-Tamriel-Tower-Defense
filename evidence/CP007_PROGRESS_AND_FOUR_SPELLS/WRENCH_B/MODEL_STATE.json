@@ -1,0 +1,9 @@
+{
+  "concept": "B approved by user 2026-11-19",
+  "source": "DW_Wrench_B.blend",
+  "weapon_animation": "OneHandMace",
+  "skill": "OneHanded",
+  "keyword": "WeapTypeMace 01E714:Skyrim.esm",
+  "status": "actual editable model; NIF/WEAP export and game pose not yet verified",
+  "rejected_sources": "R0/R1 not reused as grip/head"
+}

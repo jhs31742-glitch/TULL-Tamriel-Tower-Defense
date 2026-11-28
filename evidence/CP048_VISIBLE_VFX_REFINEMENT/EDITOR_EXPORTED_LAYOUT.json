@@ -1,0 +1,93 @@
+{
+  "schema": "TTTD_HOLOGRAM_LAYOUT_1",
+  "units": "Skyrim game units; Euler XYZ degrees",
+  "origin": "actorFeet",
+  "axes": {
+    "x": "right",
+    "y": "forward",
+    "z": "up"
+  },
+  "rotationOrder": "BaseNormalFrame * Rz * Ry * Rx",
+  "views": {
+    "firstPerson": {
+      "position": [
+        -44,
+        70,
+        91
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 0.65,
+      "size": [
+        36,
+        1,
+        48
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "thirdPerson": {
+      "position": [
+        -22,
+        26,
+        87
+      ],
+      "normal": [
+        0,
+        1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": 1,
+      "size": [
+        44,
+        1,
+        62
+      ],
+      "basis": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "changedOld": [
+    "meta.ini",
+    "TULL Tamriel Tower Defense.esp",
+    "SKSE/Plugins/TTTDNative.dll"
+  ],
+  "added": [
+    "RELEASE_NOTES_CP040_KO.md",
+    "meshes/TTTD/CP040/ChargeRing.nif"
+  ],
+  "winding": [
+    {
+      "name": "BEAM_Core_Mesh",
+      "outward": 2048,
+      "degenerate": 0
+    },
+    {
+      "name": "BEAM_GlowIn_Mesh",
+      "outward": 2048,
+      "degenerate": 0
+    },
+    {
+      "name": "BEAM_GlowShell_Mesh",
+      "outward": 2048,
+      "degenerate": 0
+    },
+    {
+      "name": "BEAM_Halo_Mesh",
+      "outward": 2048,
+      "degenerate": 0
+    }
+  ],
+  "protected": "all non-target installed and native files unchanged; MO2 profile unchanged"
+}

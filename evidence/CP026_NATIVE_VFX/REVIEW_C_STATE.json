@@ -1,0 +1,37 @@
+{
+  "maintenance_surface_buff": "USER_ACCEPTED_2026-11-21",
+  "accepted_buff_gif_sha256": "5d85d979d55fbe9beaf55421c2e250ff86e39d87720dc7770301b204f3c1c408",
+  "maintenance_runtime": "NOT_IMPLEMENTED",
+  "attack_visuals": "REVIEW_C_PENDING",
+  "superseded_mortar": "Round orb and rigid attached tail rejected by user",
+  "superseded_flame": "Dense continuous tongue rejected by user",
+  "new_assets": "Three fresh NIF sprite cards and authored DDS; emitter/trajectory motion is offline preview code only",
+  "runtime": "NOT_RUN",
+  "installed_writes": false,
+  "outputs": [
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP026_NATIVE_VFX\\PREVIEWS_C\\FLAME_C.gif",
+      "source_frames": 48,
+      "encoded_frames": 48,
+      "total_duration_ms": 3840,
+      "sha256": "6eb8d30ab30c1b6f10145d1bfd0264dd5709add6869a02e16ac44ec1767efd2d",
+      "changed_pixels_mean": 8.090818106312293
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP026_NATIVE_VFX\\PREVIEWS_C\\MORTAR_C.gif",
+      "source_frames": 48,
+      "encoded_frames": 44,
+      "total_duration_ms": 3840,
+      "sha256": "dd898b4facc15f237aedda68919ff56d0500bb4590ba49da6e3e99ddfa3aad9e",
+      "changed_pixels_mean": 2.0951910299003322
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP026_NATIVE_VFX\\PREVIEWS_C\\FROST_C.gif",
+      "source_frames": 48,
+      "encoded_frames": 45,
+      "total_duration_ms": 3840,
+      "sha256": "7f00064168b0f3d383a104f8a7289921f4b0907fbbb5b75a1130b0bcfefe8207",
+      "changed_pixels_mean": 4.005610465116279
+    }
+  ]
+}

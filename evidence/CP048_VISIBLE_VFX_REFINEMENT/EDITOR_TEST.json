@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "views": "independent positions/scale/width/height, matching installed baseline",
+  "undo": "PASS",
+  "export": "both views roundtrip",
+  "persistence": "PASS",
+  "fileLink": "user action only, mock read/write verified, external changes rejected",
+  "gameLayout": "not changed by tests",
+  "errors": []
+}

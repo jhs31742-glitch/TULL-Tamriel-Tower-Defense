@@ -1,0 +1,11 @@
+{
+  "exports": [
+    "SKSEPlugin_Load",
+    "SKSEPlugin_Query",
+    "SKSEPlugin_Version"
+  ],
+  "publicDebugCommandsAbsent": 7,
+  "DEV_SHA256": "7bf73e815d94bfb5599917f3d1cc2b9e5a6ab2a90c5eae688169c9c548d59119",
+  "PUBLIC_SHA256": "f9ac4a0a6939bd50538929d1484efe2e6f3ca6cdc029ce1c28523251be219e99",
+  "gameVerification": "USER_QA_PENDING"
+}

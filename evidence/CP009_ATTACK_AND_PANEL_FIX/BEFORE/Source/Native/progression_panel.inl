@@ -1,0 +1,158 @@
+// Included inside the plugin namespace. Engine mutations run only in the main task queue.
+PrismaView panelView{};
+bool panelDom{},panelWanted{};
+std::atomic_bool panelCreating{false};
+std::string jsonString(std::string_view in){
+ std::string out="\"";for(unsigned char c:in){if(c=='\"'||c=='\\'){out+='\\';out+=c;}else if(c=='\n')out+="\\n";else if(c>=32)out+=c;}return out+'\"';
+}
+auto materialForms(){
+ std::array<RE::TESBoundObject*,7> out{};auto* data=RE::TESDataHandler::GetSingleton();
+ for(unsigned i=0;i<7;++i)out[i]=data->LookupForm<RE::TESBoundObject>(tttd::growth::materialIDs[i],"Skyrim.esm");return out;
+}
+auto materialCounts(RE::PlayerCharacter* player,const std::array<RE::TESBoundObject*,7>& forms){
+ std::array<std::uint32_t,7> counts{};auto inv=player->GetInventoryCounts();
+ for(unsigned i=0;i<7;++i)if(forms[i]){auto it=inv.find(forms[i]);if(it!=inv.end())counts[i]=std::max(0,it->second);}return counts;
+}
+bool hasPerk(RE::PlayerCharacter* player,std::uint32_t id){
+ if(!id)return true;auto* perk=RE::TESDataHandler::GetSingleton()->LookupForm<RE::BGSPerk>(id,"Skyrim.esm");return perk&&player->HasPerk(perk);
+}
+std::string panelSnapshot(std::string_view message={}){
+ using namespace tttd::growth;
+ auto* player=RE::PlayerCharacter::GetSingleton();auto skill=tttd::readSkillDamage(player);if(!player||!skill)return {};
+ auto s=currentGrowth();auto counts=materialCounts(player,materialForms());
+ std::string out=std::format("{{\"version\":4,\"dev\":{},\"runtime\":{},\"playerLevel\":{},\"points\":{{\"earned\":{},\"spent\":{},\"available\":{}}},\"skills\":{{\"smithing\":{},\"enchanting\":{}}},\"starter\":{},\"capacity\":{},\"baseLifetime\":{},\"message\":{},\"materials\":[",
+  bool(TTTD_DEVELOPER_FEATURES),jsonString(REL::Module::get().version().string()),player->GetLevel(),s.earned,s.spent,available(s),skill->smithing,skill->enchanting,bool(s.starter),effectiveCapacity(s),30+5*s.ranks[AllLife],jsonString(message));
+ for(unsigned i=0;i<7;++i){if(i)out+=",";out+=std::format("{{\"id\":{},\"name\":{},\"count\":{}}}",jsonString(materialKeys[i]),jsonString(materialNames[i]),counts[i]);}
+ out+=std::format("],\"wrenchClaimed\":{},\"towers\":[",bool(s.toolClaimed));
+ constexpr std::array<std::string_view,4> names{"연사형","대구경형","장거리형","박격포형"};
+ for(unsigned k=0;k<4;++k){auto p=tttd::growth::profile(s,static_cast<tttd::TurretKind>(k));if(k)out+=",";out+=std::format("{{\"name\":{},\"unlocked\":{},\"damage\":{},\"rate\":{},\"rangePct\":{},\"lifetime\":{}}}",jsonString(names[k]),bool((s.unlocked|debugMask.load())&(1u<<k)),p.baseDamage*skill->multiplier,p.shotsPerSecond,p.range/22.f,lifetime(s,p.kind));}
+ out+="],\"upgrades\":[";
+ for(unsigned i=0;i<26;++i){auto o=offer(s,i);if(i)out+=",";
+  out+=std::format("{{\"id\":{},\"label\":{},\"description\":{},\"group\":{},\"kind\":{},\"rank\":{},\"max\":{},\"points\":1,\"canBuy\":{},\"reason\":{},\"requirements\":[",
+   jsonString(o.id),jsonString(o.label),jsonString(o.description),jsonString(o.kind<0?"global":"tower"),o.kind,o.rank,o.max,canBuy(s,o,skill->smithing,skill->enchanting,hasPerk(player,o.needs.perk),counts),jsonString(o.rank>=o.max?"최대 단계":"요구 조건·포인트·재료 확인"));
+  bool comma=false;auto req=[&](std::string label,bool met){if(comma)out+=",";comma=true;out+=std::format("{{\"label\":{},\"met\":{}}}",jsonString(label),met);};
+  if(!o.owned)req(o.kind<0?"전장 강화 능력 해금":"해당 포탑 설계 해금",false);
+  if(o.needs.sum)req(std::format("제련 + 마법부여 합산 {:.0f} 이상",o.needs.sum),skill->smithing+skill->enchanting>=o.needs.sum);
+  if(o.needs.smith)req(std::format("제련 {:.0f} 이상",o.needs.smith),skill->smithing>=o.needs.smith);
+  if(o.needs.enchant)req(std::format("마법부여 {:.0f} 이상",o.needs.enchant),skill->enchanting>=o.needs.enchant);
+  if(o.needs.perk)req(o.needs.perk==0xCB40E?"드웨머 제련 퍽":"마법부여사 퍽",hasPerk(player,o.needs.perk));
+  out+="],\"cost\":[";comma=false;
+  for(unsigned m=0;m<7;++m)if(o.cost[m]){if(comma)out+=",";comma=true;out+=std::format("{{\"id\":{},\"name\":{},\"need\":{},\"have\":{}}}",jsonString(materialKeys[m]),jsonString(materialNames[m]),o.cost[m],counts[m]);}out+="]}";
+ }
+ out+=std::format("],\"wrench\":{{\"amount\":{},\"duration\":{}}},\"power\":{{\"amount\":{},\"duration\":{},\"remaining\":{},\"unlocked\":{}}},\"active\":[",100*buffAmount(s,false),buffTime(s,false),100*buffAmount(s,true),buffTime(s,true),powerCooldown.load(),bool(s.power));
+ bool comma=false;for(auto& slot:slots)if(slot.turret.get()&&slot.left>0){if(comma)out+=",";comma=true;out+=std::format("{{\"kind\":{},\"name\":{},\"remaining\":{},\"wrenchCooldown\":{},\"buffRemaining\":{},\"buffBonus\":{}}}",static_cast<unsigned>(slot.kind),jsonString(names[static_cast<unsigned>(slot.kind)]),slot.left,slot.buff.wrenchCD,slot.buff.left,slot.buff.amount*100);}return out+"]}";
+}
+void updatePanel(std::string_view notice={}){
+ auto payload=panelSnapshot(notice);auto e=epoch.load();
+ if(payload.empty())return;
+ SKSE::GetTaskInterface()->AddUITask([payload=std::move(payload),e]{if(e==epoch&&prisma&&panelView&&panelDom&&panelVisible)prisma->InteropCall(panelView,"TTTDPanelUpdate",payload.c_str());});
+}
+void closePanel(){
+ panelVisible=false;
+ if(!prisma)return;
+ SKSE::GetTaskInterface()->AddUITask([]{panelWanted=false;if(panelView&&prisma->IsValid(panelView)){prisma->Unfocus(panelView);prisma->Hide(panelView);}});
+}
+bool payMaterials(RE::PlayerCharacter* player,const tttd::growth::Offer& o){
+ auto forms=materialForms();auto before=materialCounts(player,forms);
+ for(unsigned i=0;i<7;++i)if(o.cost[i]&&(!forms[i]||before[i]<o.cost[i]))return false;
+ for(unsigned i=0;i<7;++i)if(o.cost[i])player->RemoveItem(forms[i],o.cost[i],RE::ITEM_REMOVE_REASON::kRemove,nullptr,nullptr);
+ auto after=materialCounts(player,forms);bool success=true;
+ for(unsigned i=0;i<7;++i)if(after[i]+o.cost[i]!=before[i])success=false;
+ if(!success){for(unsigned i=0;i<7;++i)if(forms[i]&&after[i]<before[i])player->AddObjectToContainer(forms[i],nullptr,before[i]-after[i],nullptr);}
+ return success;
+}
+void grantUnlocked(RE::PlayerCharacter* player,const tttd::growth::State& s){
+ auto* data=RE::TESDataHandler::GetSingleton();for(unsigned k=0;k<4;++k)if((s.unlocked|debugMask.load())&(1u<<k))if(auto* spell=data->LookupForm<RE::SpellItem>(0x81C+k,plugin))player->AddSpell(spell);
+ if(s.power||debugPower)if(auto* spell=data->LookupForm<RE::SpellItem>(tttd::forms::boostPower,plugin))player->AddSpell(spell);
+}
+void syncProgressNative(RE::StaticFunctionTag*){
+ auto e=epoch.load();SKSE::GetTaskInterface()->AddTask([e]{
+  if(e!=epoch||!ready)return;auto* player=RE::PlayerCharacter::GetSingleton();if(!player)return;
+  auto state=currentGrowth();auto* data=RE::TESDataHandler::GetSingleton();
+  for(unsigned k=0;k<4;++k)if(auto* spell=data->LookupForm<RE::SpellItem>(0x81C+k,plugin)){
+   if((state.unlocked|debugMask.load())&(1u<<k)){if(!player->HasSpell(spell))player->AddSpell(spell);}
+   else if(player->HasSpell(spell))player->RemoveSpell(spell);
+  }
+  if(auto* power=data->LookupForm<RE::SpellItem>(tttd::forms::boostPower,plugin)){
+   if(state.power||debugPower){if(!player->HasSpell(power))player->AddSpell(power);}
+   else if(player->HasSpell(power))player->RemoveSpell(power);
+  }
+ });
+}
+void panelCommand(std::string token){
+ if(!panelVisible||!ready)return;
+ if(token=="close"){closePanel();return;}
+ auto* player=RE::PlayerCharacter::GetSingleton();if(!player||player->IsDead()||!player->Get3D())return;
+ if(token=="refresh"){updatePanel();return;}
+ if(token.starts_with("debug:")){
+#if TTTD_DEVELOPER_FEATURES
+  if(token=="debug:kit"){
+   debugMask=15;debugCapacity=3;debugPower=true;grantUnlocked(player,currentGrowth());
+   if(auto* tool=RE::TESDataHandler::GetSingleton()->LookupForm<RE::TESObjectWEAP>(tttd::forms::wrench,plugin)){auto inv=player->GetInventoryCounts();if(!inv.contains(tool)||inv[tool]<1)player->AddObjectToContainer(tool,nullptr,1,nullptr);}
+   updatePanel("코어 시험: 4종 주문·스패너·전장 강화·설치3기. 정식 해금/포인트는 유지되며 시험 권한은 로드 시 해제됩니다.");
+  }
+  else if(token=="debug:materials"){auto forms=materialForms();for(auto* form:forms)if(form)player->AddObjectToContainer(form,nullptr,100,nullptr);updatePanel("시험 재료를 100개씩 지급했습니다.");}
+  else if(token=="debug:spells"){debugMask=15;grantUnlocked(player,currentGrowth());updatePanel("4종 주문 시험 지급 · 정식 해금과 포인트는 유지됩니다.");}
+  else if(token=="debug:recall"){for(auto& s:slots)retire(s);publish();updatePanel("설치 포탑 회수 완료");}
+  else if(token=="debug:cooldowns"){powerCooldown=0;for(auto& s:slots)s.buff={};updatePanel("강화·쿨다운 초기화 완료");}
+#else
+  SKSE::log::warn("Rejected developer command in public build");
+#endif
+  return;
+ }
+ if(token=="claim:wrench"||token=="claim:rapid"){
+  const bool toolRequest=token=="claim:wrench";auto state=currentGrowth();
+  if((toolRequest&&state.toolClaimed)||(!toolRequest&&state.starter)){updatePanel("이미 1회 지급이 완료되었습니다.");return;}
+  auto* data=RE::TESDataHandler::GetSingleton();
+  if(toolRequest){auto* tool=data->LookupForm<RE::TESObjectWEAP>(tttd::forms::wrench,plugin);if(!tool){updatePanel("스패너 레코드 연결 확인 필요");return;}
+   auto inv=player->GetInventoryCounts();if(!inv.contains(tool)||inv[tool]<1)player->AddObjectToContainer(tool,nullptr,1,nullptr);
+   inv=player->GetInventoryCounts();if(!inv.contains(tool)||inv[tool]<1){updatePanel("스패너 지급 확인 실패 · 수령 상태 유지");return;}
+  }else{auto* spell=data->LookupForm<RE::SpellItem>(0x81C,plugin);if(!spell){updatePanel("기본 주문 연결 확인 필요");return;}if(!player->HasSpell(spell))player->AddSpell(spell);if(!player->HasSpell(spell)){updatePanel("주문 지급 확인 실패 · 수령 상태 유지");return;}}
+  {std::lock_guard lock(growthLock);tttd::growth::claim(growth,toolRequest);}updatePanel(toolRequest?"스패너 1회 지급 완료":"연사형 주문 지급 · 업그레이드 개방");return;
+ }
+ if(!token.starts_with("buy:"))return;
+ auto s=currentGrowth();auto skill=tttd::readSkillDamage(player);if(!skill)return;
+ for(unsigned i=0;i<26;++i){auto o=tttd::growth::offer(s,i);if(token.substr(4)!=o.id)continue;
+  auto counts=materialCounts(player,materialForms());
+  if(!tttd::growth::canBuy(s,o,skill->smithing,skill->enchanting,hasPerk(player,o.needs.perk),counts)){updatePanel("요구 조건·포인트·재료를 확인하십시오.");return;}
+  // Ensure spell records exist before charging an unlock transaction.
+  if(i>=22){auto id=i<25?0x81C+(i-21):tttd::forms::boostPower;if(!RE::TESDataHandler::GetSingleton()->LookupForm<RE::SpellItem>(id,plugin)){updatePanel("해금 주문 레코드 확인 필요");return;}}
+  auto candidate=s;if(!tttd::growth::commit(candidate,i))return;
+  if(!payMaterials(player,o)){updatePanel("재료 소비 실패 · 소비 재료 복구 처리");return;}
+  {std::lock_guard lock(growthLock);growth=candidate;}grantUnlocked(player,candidate);updatePanel(o.label+" 투자 완료");return;
+ }
+}
+void panelListener(const char* input){
+ if(!input||!panelVisible)return;const auto size=strnlen_s(input,65);if(size==0||size>64)return;
+ std::string token(input,size);if(token.find_first_not_of("abcdefghijklmnopqrstuvwxyz0123456789_:")!=std::string::npos)return;
+ auto e=epoch.load();SKSE::GetTaskInterface()->AddTask([token=std::move(token),e]{if(e==epoch)panelCommand(token);});
+}
+void openPanelNative(RE::StaticFunctionTag*){
+ auto e=epoch.load();SKSE::GetTaskInterface()->AddUITask([e]{
+  if(e!=epoch||!ready||!prisma)return;
+  if(prisma->HasAnyActiveFocus()&&(!panelView||!prisma->HasFocus(panelView)))return;
+  panelWanted=true;
+  if(!panelView){
+   if(panelCreating.exchange(true))return;
+   panelView=prisma->CreateView("TTTD/panel.html",[](PrismaView v){
+    panelView=v;panelDom=true;panelCreating=false;
+    if(!panelWanted){prisma->Hide(v);return;}
+    prisma->Show(v);panelVisible=prisma->Focus(v,true,false);if(!panelVisible){panelWanted=false;prisma->Hide(v);return;}
+    auto e=epoch.load();SKSE::GetTaskInterface()->AddTask([e]{if(e==epoch&&panelVisible)updatePanel();});
+   });
+   if(!panelView){panelCreating=false;return;}
+   prisma->RegisterJSListener(panelView,"tttdCommand",panelListener);return;
+  }
+  if(panelDom){prisma->Show(panelView);panelVisible=prisma->Focus(panelView,true,false);if(!panelVisible){panelWanted=false;prisma->Hide(panelView);return;}SKSE::GetTaskInterface()->AddTask([e]{if(e==epoch&&panelVisible)updatePanel();});}
+ });
+}
+void buffAllNative(RE::StaticFunctionTag*){
+ auto e=epoch.load();SKSE::GetTaskInterface()->AddTask([e]{
+  if(e!=epoch||!ready)return;
+  if(powerCooldown>0){const auto text=std::format("TTTD: Overdrive cooldown {:.0f}s",std::ceil(powerCooldown.load()));RE::SendHUDMessage::ShowHUDMessage(text.c_str());return;}
+  auto state=currentGrowth();if(!state.power&&!debugPower)return;
+  bool any=false;for(auto& slot:slots)if(slot.turret.get()&&slot.left>0){slot.buff.apply(state,true);slot.left=slot.total=tttd::growth::lifetime(state,slot.kind);any=true;}
+  if(any){powerCooldown=60;publish();SKSE::log::info("FLEET_OVERDRIVE damageBonus={} duration={}",tttd::growth::buffAmount(state,true),tttd::growth::buffTime(state,true));RE::SendHUDMessage::ShowHUDMessage("TTTD: All towers overdriven");}
+  else RE::SendHUDMessage::ShowHUDMessage("TTTD: No deployed towers");
+ });
+}

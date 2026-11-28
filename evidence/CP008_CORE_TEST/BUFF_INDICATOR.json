@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "Rapid",
+    "body_unchanged": true,
+    "indicator": "normally hidden glow annulus, native instance scale controls it",
+    "triangles_added": 256
+  },
+  {
+    "kind": "Heavy",
+    "body_unchanged": true,
+    "indicator": "normally hidden glow annulus, native instance scale controls it",
+    "triangles_added": 256
+  },
+  {
+    "kind": "LongRange",
+    "body_unchanged": true,
+    "indicator": "normally hidden glow annulus, native instance scale controls it",
+    "triangles_added": 256
+  },
+  {
+    "kind": "Howitzer",
+    "body_unchanged": true,
+    "indicator": "normally hidden glow annulus, native instance scale controls it",
+    "triangles_added": 256
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "Old": "G:\\SkyrimDev\\TTTD\\assets\\Data\\TTTD.esp",
+    "New": "G:\\SkyrimDev\\TTTD\\assets\\Data\\TULL Tamriel Tower Defense.esp",
+    "SHA256": "9E44039DD33EAB12001FB1F1AE5ED0DDD72C140266FB3A8A601E5E5326237926"
+  },
+  {
+    "Old": "G:\\SkyrimDev\\TTTD\\assets\\Data\\SEQ\\TTTD.seq",
+    "New": "G:\\SkyrimDev\\TTTD\\assets\\Data\\SEQ\\TULL Tamriel Tower Defense.seq",
+    "SHA256": "4AFDB5F6DFCBC03310F8EA1F56C5211B58BFB88BE6CE9F327AD2A6694338C4DF"
+  },
+  {
+    "Old": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\TTTD.esp",
+    "New": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\TULL Tamriel Tower Defense.esp",
+    "SHA256": "9E44039DD33EAB12001FB1F1AE5ED0DDD72C140266FB3A8A601E5E5326237926"
+  },
+  {
+    "Old": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\SEQ\\TTTD.seq",
+    "New": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\SEQ\\TULL Tamriel Tower Defense.seq",
+    "SHA256": "4AFDB5F6DFCBC03310F8EA1F56C5211B58BFB88BE6CE9F327AD2A6694338C4DF"
+  }
+]

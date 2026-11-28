@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "meshes": [
+    {
+      "path": "meshes/TTTD/CP047/MortarSpark.nif",
+      "sha256": "82b175d19ebc6d3151c5c7bb8ea26f821c9198dd1f07910f71711ba97fae9884",
+      "changedBlocks": [
+        21
+      ],
+      "blockCount": 38
+    },
+    {
+      "path": "meshes/TTTD/CP047/MortarSmoke.nif",
+      "sha256": "841ddddf1c46c28cd0c6f15d8cc884c35ef74f3f9960fd772f1bb3aadc48130f",
+      "changedBlocks": [
+        21
+      ],
+      "blockCount": 38
+    },
+    {
+      "path": "meshes/TTTD/CP047/MortarFire.nif",
+      "sha256": "a4875c30017f080b8339b4adaf03efd721662014798cb71ecd5481e0d85354b1",
+      "changedBlocks": [
+        12,
+        32
+      ],
+      "blockCount": 42
+    },
+    {
+      "path": "meshes/TTTD/CP031/Meteor.nif",
+      "sha256": "2c3a7533105724c342f191b4015c2c487278298128edfdec221cf621bb767510",
+      "changedBlocks": [
+        74,
+        75,
+        87
+      ],
+      "blockCount": 89
+    }
+  ],
+  "textures": [
+    {
+      "source": "G:\\SkyrimDev\\TTTD\\evidence\\CP047_PRIVATE_MORTAR\\VANILLA\\textures\\effects\\fxglowysparks.dds",
+      "path": "textures/TTTD/CP047/FXGlowySparks.dds",
+      "sha256": "528c88a0135be99a5b628ddf0c536ec2ae7828e6058a9f10caf946f9380dd274"
+    },
+    {
+      "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\[LED]Better Dragon Breath ALL INCLUDED\\textures\\effects\\MagicIceWisps.dds",
+      "path": "textures/TTTD/CP047/MagicIceWisps.dds",
+      "sha256": "ebd29a4b492a123b1a1e45101ac3d4ff27b2d705242a604dc3a6fc621071415d"
+    },
+    {
+      "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\[LED]Embers XD\\textures\\EmbersHD\\mx_fireanim04loop.dds",
+      "path": "textures/TTTD/CP047/mx_fireanim04loop.dds",
+      "sha256": "8fc39497d307a458e87b122bcba50e1f052a81b859a002676b55b44b9c6dbc11"
+    },
+    {
+      "source": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\[LED]Embers XD\\textures\\EmbersHD\\mx_lightglow02.dds",
+      "path": "textures/TTTD/CP047/mx_lightglow02.dds",
+      "sha256": "3a4b417e5386d3b12892283da1163dce55263eba301451f8a2254d0773dcc2e2"
+    }
+  ],
+  "nodes": [
+    {
+      "block": 74,
+      "old": 5,
+      "new": 1001
+    },
+    {
+      "block": 75,
+      "old": 6,
+      "new": 1002
+    },
+    {
+      "block": 87,
+      "old": 35,
+      "new": 1003
+    }
+  ],
+  "changes": "four shader blocks DDS strings; three BSValueNode int values only; other bytes identical",
+  "runtime": "NOT_TESTED"
+}

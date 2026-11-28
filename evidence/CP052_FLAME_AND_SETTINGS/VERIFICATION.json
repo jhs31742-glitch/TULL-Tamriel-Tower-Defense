@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "nifChangedBlocks": [
+    92,
+    95,
+    115
+  ],
+  "reachableEmbeddedParticles": 97,
+  "reachableExternalADDN": [],
+  "independentNifNodes": 19,
+  "nativeChanges": [
+    "CMakeLists.txt",
+    "engine_art_vfx.inl",
+    "plugin.cpp",
+    "progression_panel.inl"
+  ],
+  "flamePose": "transform/bounds-only; no controller update or synthetic clock",
+  "runtime": "NOT_LAUNCHED; particle output and art acceptance unverified"
+}

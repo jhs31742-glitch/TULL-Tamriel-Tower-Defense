@@ -1,0 +1,26 @@
+{
+  "version": "0.6.8-cp037",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "564dfbc67b6698370b8ebb27b567ce10441676c06fbc11d6070a81c1c160a79e",
+  "ESP": "85e5995f90d6e3eacf736dffe3fddbeb0e45869eee079ed7d9d2bf9a055964cb",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "3/3 each; short-pulse regression included",
+  "ESPscope": "only Model.File on 30 ARTO",
+  "maintenance": "USER_CONFIRMED_CHANGED; source and 5 meshes SHA-identical",
+  "carriers": "4 files byte-identical to CP031",
+  "profiles": "SHA-identical",
+  "runtime": "USER_TEST_PENDING; NO_GAME_LAUNCH",
+  "damage": "NOT_VERIFIED; gameplay source unchanged",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.8-cp037 DEV Update Candidate.zip",
+      "sha256": "cb00a58a2ca32c531adf3eace861035ffd8cecee08cc60fe48dadff2dd132403"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.8-cp037 PUBLIC Update Candidate.zip",
+      "sha256": "f3a87842e748fa90fd6d80cb6f603c112ce63b5380d094c258440a85058f47ca"
+    }
+  ]
+}

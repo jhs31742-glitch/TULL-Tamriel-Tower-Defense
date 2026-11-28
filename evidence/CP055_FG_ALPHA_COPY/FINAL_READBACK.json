@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "installedFiles": 242,
+  "unchangedPreviousFiles": 239,
+  "FGAssets": "all byte-identical CP054",
+  "profile": "unchanged",
+  "provider": "TULL Tamriel Tower Defense - DEV",
+  "runtime": "NOT_RUN; alpha creation and F-G pixels pending"
+}

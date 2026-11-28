@@ -1,0 +1,8 @@
+{
+  "installedDLL": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\SKSE\\Plugins\\TTTDNative.dll",
+  "sha256": "b9b4d1512fdd8166bbb589a7249569dc259fbdf08c88ebc616c398ef1ebe778a",
+  "bytes": 766976,
+  "incident": "crash_20261120_213108_422_pid103080",
+  "verdict": "TTTD collision hook is a priority suspect; not confirmed",
+  "gameOrModChanges": "NONE"
+}

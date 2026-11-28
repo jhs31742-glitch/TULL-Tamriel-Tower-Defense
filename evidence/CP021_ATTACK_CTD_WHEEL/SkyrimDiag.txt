@@ -1,0 +1,261 @@
+SkyrimDiag 리포트
+빠른 답
+  게임이 튕겼습니다(CTD). 의심되는 모드: UFGNative.dll — 가능성 중간
+  해볼 일: UFGNative.dll 모드를 끄거나 업데이트한 뒤 다시 플레이해 보세요.
+  확실하지 않은 이유: 튕긴 곳은 다른 파일이고 단서가 이 모드를 가리키지만, 확신할 만큼 강하지는 않습니다.
+  어떻게 튕겼나: 이미 사라졌거나 만들어진 적 없는 오브젝트를 쓰다가 튕겼습니다(null 포인터).
+
+자세한 분석
+덤프: <redacted>\SkyrimDiag_Crash_20261121_105414_626.dmp
+결론: 알려진 크래시 메커니즘 [ACCESS_VIOLATION_NULL]: 접근 위반의 대상 주소가 NULL 근처입니다. 초기화 누락, 해제 후 접근 등 구체적인 근본 원인은 추가 후보 근거가 필요합니다. (패턴 일치 신뢰도: 중간). 근본 원인 후보 판단: 크래시 위치가 게임 본체(EXE)이며, Tullius 콜스택이 DLL 후보 UFGNative.dll을(를) 가리킵니다. 이는 스택 스캔만으로 얻은 단서보다 강한 신호입니다. (신뢰도: 중간)
+세이브: Save109_D0828366_0_EC97 (캡처 전에 불러오기 끝남)
+경로 마스킹 적용: 1
+온라인 심볼 소스 허용: 0
+온라인 심볼 소스 사용: 0
+DbgHelp 경로: <redacted>\dbghelp.dll
+DbgHelp 버전: 6.2.22621.5471
+DIA 사용 가능: 1
+DIA 경로: <redacted>\msdia140.dll
+심볼 캐시 준비: 1
+심볼 런타임 저하: 0
+IncidentId: crash_20261121_105414_626_pid100604
+CaptureKind: crash
+CaptureProfileBaseMode: default
+CaptureProfileCodeSegments: 1 (game_and_stacks)
+CaptureProfileProcessThreadData: 1
+CaptureProfileFullMemoryInfo: 1
+CaptureProfileModuleHeaders: 0
+CaptureProfileIndirectMemory: 0
+CaptureProfileIgnoreInaccessibleMemory: 0
+CaptureProfileFullMemory: 0
+RecaptureTriggered: 0
+RecaptureTargetProfile: none
+RecaptureReasons: 
+Incident manifest: <redacted>\SkyrimDiag_Incident_Crash_20261121_105414_626.json
+크래시 버킷 키: CTD3-898d5716438db2a2
+크래시 버킷 버전: 3
+플러그인 스캔: 1
+SKSE 로그: status=matched skse=2.0.20 checked=238 loaded=236 not_loaded=0 time_checked=1
+
+ExceptionCode: 0xc0000005
+ExceptionAddress: 0x7ff69bad25a7
+ThreadId: 173212
+Module+Offset: SkyrimSE.exe+0x7525a7
+예외 명령어: mov byte ptr [r13+0x48] (41 C6 45 48 01), write 0x49, r13=0x1 -> null_pointer
+덤프 오브젝트:
+  RCX: PlayerCharacter "에델" [0x00000014] (base TESNPC [0x00000007] Skyrim.esm)
+  RSI: Character "TTTD 포탑" [0xFF0043CE] (base TESNPC [0xFE4E4827] TULL Tamriel Tower Defense.esp)
+  RDI: ArrowProjectile "TTTD Bullet" [0xFF0043D4] (base BGSProjectile [0xFE4E4805] TULL Tamriel Tower Defense.esp)
+  RSP+2B0: TESObjectREFR [0xFE34484F] Unnamed Arena.esp (base TESObjectSTAT [0x020056EB] Dawnguard.esm)
+  R15: hkpAllCdPointTempCollector (SkyrimSE.exe)
+  RSP+100: TESObjectWEAP "사냥용 활" [0x00013985] Skyrim.esm
+  RSP+140: BSFadeNode (SkyrimSE.exe)
+  RSP+2B8: ?$_Ref_count_obj2@V?$duration@_JU?$ratio@$00$0DLJKMKAA@@std@@@chrono@std@@@std (SanguineSymphony.dll)
+  RSP+798: BSFadeNode (SkyrimSE.exe)
+  RSP+5F0: DirectionalMovementHandler (TrueDirectionalMovement.dll)
+NextAction: Tullius 콜스택이 DLL 후보 UFGNative.dll을(를) 가리킵니다. 게임 본체·시스템 DLL을 넓게 점검하기 전에 먼저 확인하세요.
+StateFlags: 1
+HasBlackbox: 1
+HasWCT: 0
+메모리: 사용 가능 RAM 12.2/31.9 GB, 커밋 57.7/71.0 GB (81%), 게임 커밋 13.36 GB, 워킹셋 3.11 GB
+GPU: NVIDIA GeForce RTX 4070 SUPER, VRAM 2.17/10.97 GB(예산 대비 20%), 공유 메모리 0.09 GB
+그래픽 드라이버 기록: 게임 시작 이후 없음
+후보 개수: 5
+콜스택 기반 후보: 1
+
+행동 우선 후보:
+  * UFGNative.dll [중간]
+  * CoreImpactFramework.dll [낮음]
+  * RicochetFramework.dll [낮음]
+
+근거:
+- [중간] 알려진 크래시 메커니즘: ACCESS_VIOLATION_NULL
+  접근 위반의 대상 주소가 NULL 근처입니다. 초기화 누락, 해제 후 접근 등 구체적인 근본 원인은 추가 후보 근거가 필요합니다.
+- [높음] 예외 파라미터 분석
+  접근 위반: 쓰기 주소=0x49
+- [높음] 예외를 낸 명령어가 한 일(덤프에서 해독)
+  SkyrimSE.exe+0x7525a7의 명령어(mov)가 [r13+0x48]에 1바이트를 쓰려 했는데 r13가 0에 가까운 0x1였습니다. 이미 사라졌거나 만들어진 적 없는 오브젝트를 썼다는 뜻입니다(null 포인터).
+- [낮음] 크래시 당시 레지스터·스택이 가리킨 오브젝트(덤프에서 읽음)
+  RCX: PlayerCharacter "에델" [0x00000014] (base TESNPC [0x00000007] Skyrim.esm) | RSI: Character "TTTD 포탑" [0xFF0043CE] (base TESNPC [0xFE4E4827] TULL Tamriel Tower Defense.esp) | RDI: ArrowProjectile "TTTD Bullet" [0xFF0043D4] (base BGSProjectile [0xFE4E4805] TULL Tamriel Tower Defense.esp) | RSP+2B0: TESObjectREFR [0xFE34484F] Unnamed Arena.esp (base TESObjectSTAT [0x020056EB] Dawnguard.esm) | R15: hkpAllCdPointTempCollector (SkyrimSE.exe)
+- [중간] 콜스택(대표 스레드) 상위 프레임
+  tid=173212: SkyrimSE.exe+0x7525a7 | UFGNative.dll+0x921fb | CoreImpactFramework.dll!Events::MainEvent::OnArrowCollisionTemplate+0x42 [Main.hpp:127] | RicochetFramework.dll!Events::MainEvent::OnArrowCollisionTemplate+0x411 [Main.hpp:129] | ...
+- [중간] 콜스택 기반 유력 후보
+  UFGNative.dll, CoreImpactFramework.dll, RicochetFramework.dll
+- [중간] 최근 로드된 리소스(메쉬/애니) 기록
+  [hkx] meshes\actors\character\animations\patch_1.5\paired_2hwkillmovehackfrombehind.hkx, [hkx] meshes\actors\character\animations\patch_1.5\paired_2hwkillmoveheadbutt.hkx, [hkx] meshes\actors\character\animations\paired_2hwkillmoveb.hkx, [nif] meshes\tttd\tttd_bullet.nif
+- [낮음] 크래시 직전/직후 로드된 리소스(메쉬/애니) 추정
+  -47ms [nif] meshes\tttd\tttd_bullet.nif | -827ms [hkx] meshes\actors\character\animations\paired_2hwkillmoveb.hkx | -829ms [hkx] meshes\actors\character\animations\patch_1.5\paired_2hwkillmoveheadbutt.hkx | -831ms [hkx] meshes\actors\character\animations\patch_1.5\paired_2hwkillmovehackfrombehind.hkx
+- [낮음] 시점 근처 리소스를 제공한 모드(상관분석)
+  War Hammer Killmove (4), [LED]Leviathan Animations II - Male Idle Walk And Run (3), TULL Tamriel Tower Defense - DEV (1)
+- [낮음] 캡처 당시 메모리
+  사용 가능 RAM 12.2/31.9 GB, 커밋 57.7/71.0 GB (81%), 게임 커밋 13.36 GB, 워킹셋 3.11 GB | NVIDIA GeForce RTX 4070 SUPER, VRAM 2.17/10.97 GB(예산 대비 20%), 공유 메모리 0.09 GB
+- [중간] 끊김/프레임 드랍(히치) 감지
+  count=10, max=27420ms, p95=4427ms
+- [낮음] 히치 시점 근처 리소스를 제공한 모드(상관분석)
+  Legacy of the Dragonborn V6.10.1 resourse patch (1), Vel'dun UI 1.0.5 (1)
+- [중간] 프리징/큰 히치 직전 상황
+  MenuOpen(BTPS Ovelay Menu) → MenuOpen(BTPS Menu) → SaveLoadEnd(loaded) → MenuOpen(resistWidget) → MenuOpen(goldWidget) → PerfHitch(hitch=4.4s flags=None interval=100ms)
+- [중간] 크래시 이력 패턴
+  CommunityShaders.dll: 16회 중 4회 등장, 1위 4회
+  SexLabLifetimeProgression.dll: 16회 중 2회 등장, 1위 2회
+  SLHandGuard.dll: 16회 중 6회 등장, 1위 1회
+
+권장 조치(체크리스트):
+- [모드 점검] 유력 후보 모드를 업데이트/재설치하고 재현 여부를 확인하세요.
+- [로드 순서] 모드 의존성 충돌 가능성이 있으니 LOOT으로 로드 순서를 정리하세요.
+- [기본] ExceptionCode=0xC0000005(접근 위반)입니다. 보통 DLL 후킹/메모리 접근 문제로 발생합니다.
+- [행동 우선 후보] Tullius 콜스택이 DLL 후보 UFGNative.dll을(를) 가리킵니다. 게임 본체·시스템 DLL을 넓게 점검하기 전에 먼저 확인하세요.
+- [메쉬/애니] 이 덤프에는 최근 로드된 리소스(.nif/.hkx/.tri) 기록이 포함되어 있습니다. '최근 로드된 리소스' 항목을 확인하세요.
+- [충돌] 같은 파일을 제공하는 모드가 2개 이상이면 충돌 가능성이 큽니다. MO2에서 우선순위(모드 순서) 조정/비활성화로 재현 여부 확인
+- [점검] 크래시 위치가 게임 본체(EXE)입니다. 이것만으로는 원인을 가릴 수 없습니다. 엔진이 처리하던 플러그인 데이터(ESP/ESM·메시) 문제일 수도, Address Library/SKSE 버전 불일치나 DLL 훅 문제일 수도 있습니다.
+- [점검] 최근 추가/업데이트한 SKSE 플러그인(DLL)부터 하나씩 제외하며 재현 여부 확인
+- [트러블슈팅] 이 크래시 유형에 대한 단계별 체크리스트(5단계)를 확인하세요.
+
+콜스택(대표, tid=173212):
+  SkyrimSE.exe+0x7525a7
+  UFGNative.dll+0x921fb
+  CoreImpactFramework.dll!Events::MainEvent::OnArrowCollisionTemplate+0x42 [Main.hpp:127]
+  RicochetFramework.dll!Events::MainEvent::OnArrowCollisionTemplate+0x411 [Main.hpp:129]
+  SanguineSymphony.dll!Events::MainEvent::OnArrowCollisionTemplate+0x42 [Main.hpp:113]
+  valhallaCombat.dll+0x1c7c5
+  SkyrimSE.exe+0x7515bf
+  SkyrimSE.exe+0x7513e3
+  SkyrimSE.exe+0x75132a
+  SkyrimSE.exe+0x7453a8
+  SkyrimSE.exe+0x7321ae
+  po3_SplashesOfSkyrim.dll!Splashes::ProjectileManager<RE::ArrowProjectile,3>::Update::thunk+0x24 [Manager.h:112]
+
+후보(callstack):
+- [중간] UFGNative.dll score=12
+  콜스택 상위 프레임에서 가중치=12, 최초 깊이=1
+  path=<redacted>\UFGNative.dll
+- [낮음] CoreImpactFramework.dll score=8
+  콜스택 상위 프레임에서 가중치=8, 최초 깊이=2
+  path=<redacted>\CoreImpactFramework.dll
+- [낮음] RicochetFramework.dll score=4
+  콜스택 상위 프레임에서 가중치=4, 최초 깊이=3
+  path=<redacted>\RicochetFramework.dll
+- [낮음] SanguineSymphony.dll score=4
+  콜스택 상위 프레임에서 가중치=4, 최초 깊이=4
+  path=<redacted>\SanguineSymphony.dll
+- [낮음] valhallaCombat.dll score=4
+  콜스택 상위 프레임에서 가중치=4, 최초 깊이=5
+  path=<redacted>\valhallaCombat.dll
+
+최근 리소스(.nif/.hkx/.tri):
+  providers: 크래시 당시의 MO2 프로필 기준 (TuLED (SL))
+  (마지막 40개 / 전체 120개. 전체 목록은 *_SkyrimDiagSummary.json에 있습니다)
+- t_ms=405252 tid=37648 [nif] meshes\magic\po3_strangerunes\conjure_l.nif providers=Runic Arts - Strange runes visual overhaul
+- t_ms=416127 tid=37648 [nif] meshes\tttd\towers\tttd_rapid.nif providers=TULL Tamriel Tower Defense - DEV
+- t_ms=416273 tid=37648 [nif] meshes\actors\dwarvenspherecenturion\character assets\steamspherefx.nif providers=Little Things, Particle Patch (conflict)
+- t_ms=417253 tid=37648 [nif] meshes\tttd\towers\tttd_rapid.nif providers=TULL Tamriel Tower Defense - DEV
+- t_ms=417346 tid=37648 [nif] meshes\actors\dwarvenspherecenturion\character assets\steamspherefx.nif providers=Little Things, Particle Patch (conflict)
+- t_ms=417608 tid=37648 [nif] meshes\magic\po3_strangerunes\conjure_l.nif providers=Runic Arts - Strange runes visual overhaul
+- t_ms=419188 tid=37648 [nif] meshes\tttd\towers\tttd_rapid.nif providers=TULL Tamriel Tower Defense - DEV
+- t_ms=419284 tid=37648 [nif] meshes\actors\dwarvenspherecenturion\character assets\steamspherefx.nif providers=Little Things, Particle Patch (conflict)
+- t_ms=419317 tid=37648 [nif] meshes\magic\po3_strangerunes\conjure_l.nif providers=Runic Arts - Strange runes visual overhaul
+- t_ms=431878 tid=37648 [nif] meshes\weapons\newarmoury\quarterstaffs\forswornstaff.nif providers=Animated Armoury
+- t_ms=431898 tid=37648 [nif] meshes\clothes\forswornarmor\forswornboots_0.nif providers=Body Slide Output, HIMBO V5 - BG-DG-DB Refits, Tempered Skins for Males - SOS Full, Fur Shader Armors (conflict)
+- t_ms=431900 tid=37648 [nif] meshes\clothes\forswornarmor\forswornboots_1.nif providers=Body Slide Output, HIMBO V5 - BG-DG-DB Refits, Tempered Skins for Males - SOS Full, Fur Shader Armors (conflict)
+- t_ms=431901 tid=37648 [nif] meshes\clothes\forswornarmor\1stpersonforsworngauntlets_0.nif providers=Body Slide Output, HIMBO V5 - BG-DG-DB Refits, Fur Shader Armors (conflict)
+- t_ms=431903 tid=37648 [nif] meshes\clothes\forswornarmor\1stpersonforsworngauntlets_1.nif providers=Body Slide Output, HIMBO V5 - BG-DG-DB Refits, Fur Shader Armors (conflict)
+- t_ms=431905 tid=37648 [nif] meshes\clothes\forswornarmor\forswornarmor_0.nif providers=Body Slide Output, HIMBO V5 - BG-DG-DB Refits, Fur Shader Armors (conflict)
+- t_ms=431910 tid=37648 [nif] meshes\clothes\forswornarmor\forswornarmor_1.nif providers=Body Slide Output, HIMBO V5 - BG-DG-DB Refits, Fur Shader Armors (conflict)
+- t_ms=431914 tid=37648 [nif] meshes\clothes\forswornarmor\forswornhelmet_0.nif providers=Fur Shader Armors
+- t_ms=431924 tid=37648 [nif] meshes\clothes\forswornarmor\forswornhelmet_1.nif providers=Fur Shader Armors
+- t_ms=431929 tid=37648 [tri] meshes\actors\character\character assets\mouth\mouthhuman.tri providers=Expressive Facial Animation - Male Edition
+- t_ms=431930 tid=37648 [tri] meshes\actors\character\character assets\malehead.tri providers=Expressive Facial Animation - Male Edition
+- t_ms=431932 tid=37648 [tri] meshes\actors\character\character assets\faceparts\maleheadmaskleftside.tri providers=Expressive Facial Animation - Male Edition
+- t_ms=431933 tid=37648 [tri] meshes\actors\character\character assets\eyesmale.tri providers=Expressive Facial Animation - Male Edition
+- t_ms=431934 tid=37648 [tri] meshes\actors\character\character assets\faceparts\maleheadbrows.tri providers=Expressive Facial Animation - Male Edition
+- t_ms=431935 tid=37648 [tri] meshes\actors\character\character assets\beards\humanbeardshort04.tri providers=Expressive Facial Animation - Male Edition
+- t_ms=431937 tid=37648 [hkx] meshes\actors\character\animations\male\mt_walkright.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431938 tid=37648 [hkx] meshes\actors\character\animations\male\mt_walkleft.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431939 tid=37648 [hkx] meshes\actors\character\animations\male\mt_walkforwardright.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431939 tid=37648 [hkx] meshes\actors\character\animations\male\mt_walkforwardleft.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431939 tid=37648 [hkx] meshes\actors\character\animations\male\mt_walkforward.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431940 tid=37648 [hkx] meshes\actors\character\animations\male\mt_runright.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431940 tid=37648 [hkx] meshes\actors\character\animations\male\mt_runleft.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431941 tid=37648 [hkx] meshes\actors\character\animations\male\mt_runforwardright.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431941 tid=37648 [hkx] meshes\actors\character\animations\male\mt_runforwardleft.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431941 tid=37648 [hkx] meshes\actors\character\animations\male\mt_runforward.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=431942 tid=37648 [hkx] meshes\actors\character\animations\male\mt_idle.hkx providers=Leviathan Animations II - Male Idle Walk And Run
+- t_ms=432680 tid=37648 [hkx] meshes\actors\character\animations\patch_1.5\paired_2hwkillmovechopkick.hkx providers=War Hammer Killmove
+- t_ms=432682 tid=37648 [hkx] meshes\actors\character\animations\patch_1.5\paired_2hwkillmovehackfrombehind.hkx providers=War Hammer Killmove
+- t_ms=432684 tid=37648 [hkx] meshes\actors\character\animations\patch_1.5\paired_2hwkillmoveheadbutt.hkx providers=War Hammer Killmove
+- t_ms=432686 tid=37648 [hkx] meshes\actors\character\animations\paired_2hwkillmoveb.hkx providers=War Hammer Killmove
+- t_ms=433466 tid=37648 [nif] meshes\tttd\tttd_bullet.nif providers=TULL Tamriel Tower Defense - DEV
+
+설치 환경 메모(이번 사고보다 설치에 관한 것이라 매번 나올 수 있음):
+- [중간] 캡처 프로필 메타데이터
+  이 덤프는 crash 캡처 프로필로 수집되었습니다 (base_mode=default, code_segments=1, process_thread_data=1, full_memory_info=1, full_memory=0).
+- [중간] 동일 파일을 여러 모드가 제공(충돌 가능)
+  meshes\actors\dwarvenspherecenturion\character assets\spherecenturion.nif <= Golden Dwemer Pipeworks Redone - Patches, [SL]More Nasty Critters SE | meshes\actors\dwarvenspherecenturion\character assets\steamspherefx.nif <= [LED]Little Things, Particle Patch | meshes\actors\dwarvenspherecenturion\character assets\steamspherefx.nif <= [LED]Little Things, Particle Patch | meshes\actors\dwarvenspherecenturion\character assets\steamspherefx.nif <= [LED]Little Things, Particle Patch
+
+이벤트: 823개, 433.5초 (MenuClose 262, ThreadCreate 223, MenuOpen 191, ModuleLoad 69, ThreadExit 51, PerfHitch 10, Heartbeat 7, LoadEnd 3, LoadStart 2, SessionStart 1, Note 1, SaveLoadStart 1, SaveLoadEnd 1, Crash 1)
+
+최근 이벤트(최신이 마지막):
+  (마지막 60개 / 전체 823개. 전체 목록은 *_SkyrimDiagBlackbox.jsonl에 있습니다)
+[763] t_ms=376501.1 tid=118060 MenuOpen | playtimeWidget
+[764] t_ms=376501.3 tid=118060 MenuOpen | gametimeWidget
+[765] t_ms=376501.5 tid=118060 MenuOpen | equipWidget_STB
+[766] t_ms=376501.9 tid=118060 MenuClose | resistWidget
+[767] t_ms=376502.1 tid=118060 MenuClose | goldWidget
+[768] t_ms=376502.3 tid=118060 MenuClose | weightWidget
+[769] t_ms=376502.5 tid=118060 MenuClose | lvlWidget
+[770] t_ms=376502.7 tid=118060 MenuClose | shoutWidget
+[771] t_ms=376502.9 tid=118060 MenuClose | playtimeWidget
+[772] t_ms=376503.1 tid=118060 MenuClose | gametimeWidget
+[773] t_ms=376503.3 tid=118060 MenuClose | equipWidget_STB
+[774] t_ms=376505.6 tid=118060 MenuOpen | Cursor Menu
+[775] t_ms=376506.1 tid=118060 MenuClose | Cursor Menu
+[776] t_ms=376508.2 tid=118060 MenuOpen | Cursor Menu
+[777] t_ms=380490.5 tid=118060 MenuClose | MagicMenu
+[778] t_ms=380493.7 tid=118060 MenuClose | Cursor Menu
+[779] t_ms=380494.0 tid=118060 MenuOpen | resistWidget
+[780] t_ms=380494.4 tid=118060 MenuOpen | goldWidget
+[781] t_ms=380494.7 tid=118060 MenuOpen | weightWidget
+[782] t_ms=380495.0 tid=118060 MenuOpen | lvlWidget
+[783] t_ms=380495.3 tid=118060 MenuOpen | shoutWidget
+[784] t_ms=380495.7 tid=118060 MenuOpen | playtimeWidget
+[785] t_ms=380496.1 tid=118060 MenuOpen | gametimeWidget
+[786] t_ms=380496.4 tid=118060 MenuOpen | equipWidget_STB
+[787] t_ms=382265.2 tid=118060 MenuOpen | PrismaUI_FocusMenu
+[788] t_ms=382267.9 tid=118060 MenuOpen | Cursor Menu
+[789] t_ms=387590.2 tid=118060 Heartbeat | flags=InMenu
+[790] t_ms=389005.0 tid=175512 MenuClose | PrismaUI_FocusMenu
+[791] t_ms=389005.8 tid=175512 MenuClose | Cursor Menu
+[792] t_ms=389783.1 tid=165640 MenuOpen | TweenMenu
+[793] t_ms=389787.7 tid=165640 MenuOpen | Cursor Menu
+[794] t_ms=389788.5 tid=165640 MenuClose | resistWidget
+[795] t_ms=389788.8 tid=165640 MenuClose | goldWidget
+[796] t_ms=389789.0 tid=165640 MenuClose | weightWidget
+[797] t_ms=389789.3 tid=165640 MenuClose | lvlWidget
+[798] t_ms=389789.5 tid=165640 MenuClose | shoutWidget
+[799] t_ms=389789.7 tid=165640 MenuClose | playtimeWidget
+[800] t_ms=389790.0 tid=165640 MenuClose | gametimeWidget
+[801] t_ms=389790.2 tid=165640 MenuClose | equipWidget_STB
+[802] t_ms=390355.4 tid=118060 MenuClose | TweenMenu
+[803] t_ms=390356.5 tid=118060 MenuClose | Cursor Menu
+[804] t_ms=390356.9 tid=118060 MenuOpen | resistWidget
+[805] t_ms=390357.2 tid=118060 MenuOpen | goldWidget
+[806] t_ms=390357.6 tid=118060 MenuOpen | weightWidget
+[807] t_ms=390357.9 tid=118060 MenuOpen | lvlWidget
+[808] t_ms=390358.2 tid=118060 MenuOpen | shoutWidget
+[809] t_ms=390358.5 tid=118060 MenuOpen | playtimeWidget
+[810] t_ms=390358.8 tid=118060 MenuOpen | gametimeWidget
+[811] t_ms=390359.1 tid=118060 MenuOpen | equipWidget_STB
+[812] t_ms=390711.6 tid=175512 MenuOpen | FavoritesMenu
+[813] t_ms=390715.8 tid=175512 MenuOpen | Cursor Menu
+[814] t_ms=392748.5 tid=118060 MenuClose | FavoritesMenu
+[815] t_ms=392750.5 tid=118060 MenuClose | Cursor Menu
+[816] t_ms=406385.1 tid=173212 MenuOpen | HitMarker
+[817] t_ms=407166.4 tid=165640 MenuClose | HitMarker
+[818] t_ms=430907.1 tid=166980 MenuOpen | Console
+[819] t_ms=430910.7 tid=166980 MenuOpen | Cursor Menu
+[820] t_ms=431999.8 tid=118060 MenuClose | Console
+[821] t_ms=432000.5 tid=118060 MenuClose | Cursor Menu
+[822] t_ms=433512.9 tid=173212 Crash a=3221225477 b=140697150498215 c=0 d=0
+
+진단 로그:
+  [Data] address_db/skyrimse_functions.json has no entry for game_version 1.0.0.0

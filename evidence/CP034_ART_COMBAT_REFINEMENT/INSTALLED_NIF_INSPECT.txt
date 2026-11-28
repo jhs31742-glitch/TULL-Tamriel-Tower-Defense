@@ -1,0 +1,58 @@
+nif inspect — profile 'TuLED (SL)'  (6 meshes)
+
+[!] 1 archive(s) could NOT be read this build — a mesh present only in these may read as ABSENT below:
+  - The Modern Scrolls - Textures.bsa (loaded by The Modern Scrolls.esp): could not read the archive table — Strings section was not able to be read
+
+meshes/TTTD/CP034/Rapid.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 9 — NiNode x3, BSEffectShaderProperty x2, BSTriShape x2, NiAlphaProperty x2
+  unknown blocks: none
+  shapes (2): 'Rapid_AmberEnvelope', 'Rapid_WhiteCore'
+  nodes: 3  (pass sections=nodes for the tree)
+
+meshes/TTTD/CP034/Ice.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 13 — NiNode x4, BSEffectShaderProperty x3, BSTriShape x3, NiAlphaProperty x3
+  unknown blocks: none
+  shapes (3): 'Ice_Crystal', 'Ice_WhiteSpine', 'CP026_ColdCharge'
+  nodes: 4  (pass sections=nodes for the tree)
+
+meshes/TTTD/CP034/ColdCharge.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 82 — NiNode x22, BSEffectShaderProperty x20, BSTriShape x20, NiAlphaProperty x20
+  unknown blocks: none
+  shapes (20): 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge', 'CP026_ColdCharge'
+  nodes: 22  (pass sections=nodes for the tree)
+
+meshes/TTTD/CP034/WarmCharge.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 82 — NiNode x22, BSEffectShaderProperty x20, BSTriShape x20, NiAlphaProperty x20
+  unknown blocks: none
+  shapes (20): 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge'
+  nodes: 22  (pass sections=nodes for the tree)
+
+meshes/TTTD/CP034/Flame.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 214 — NiNode x55, BSEffectShaderProperty x53, BSTriShape x53, NiAlphaProperty x53
+  unknown blocks: none
+  shapes (53): 'CP026_WarmCharge', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge'
+  nodes: 55  (pass sections=nodes for the tree)
+
+meshes/TTTD/CP034/Meteor.nif
+  read from: "TULL Tamriel Tower Defense - DEV" (loose)
+  providers (1): "TULL Tamriel Tower Defense - DEV" (loose)
+  version: Gamebryo File Format, Version 20.2.0.7  user 12 stream 100  [Skyrim SE]
+  blocks: 327 — BSEffectShaderProperty x84, BSTriShape x84, NiAlphaProperty x84, NiNode x75
+  unknown blocks: none
+  shapes (84): 'Meteor_MoltenInterior', 'Meteor_Crust_0', 'Meteor_Crust_1', 'Meteor_Crust_2', 'Meteor_Crust_3', 'Meteor_Crust_4', 'Meteor_Crust_5', 'Meteor_Crust_6', 'Meteor_Crust_7', 'Meteor_Crust_8', 'Meteor_Crust_9', 'Meteor_Crust_10', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Fire', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_Smoke', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge', 'CP026_WarmCharge'
+  nodes: 75  (pass sections=nodes for the tree)

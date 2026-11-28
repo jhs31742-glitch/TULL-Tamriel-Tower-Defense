@@ -1,0 +1,15 @@
+{
+  "flame_C": "USER_ACCEPTED",
+  "longrange_C": "USER_ACCEPTED",
+  "maintenance_B": "USER_ACCEPTED",
+  "mortar_D": "REVIEW_PENDING",
+  "tail_revision": "Three distinct rear endpoints; no shared tail point. Front strands bow around fire and stay open.",
+  "mortar_muzzle": "Warm charge gathering before release flash",
+  "runtime": "NOT_RUN",
+  "installed_writes": false,
+  "source_frames": 56,
+  "encoded_frames": 52,
+  "duration_ms": 4480,
+  "gif_sha256": "4a1434fffc0e4c3eba8227ba543413c48d98c6be50678da9e0b66b2007eba74c",
+  "approval_scope": "Art direction only; not engine visibility or gameplay pass."
+}

@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "common_A_chassis_identical": "NOT_COMPARED_SINGLE_PROTOTYPE",
+  "reports": [
+    {
+      "kind": "Howitzer",
+      "shapes": 31,
+      "triangles": 163124,
+      "negative_closed_components": [],
+      "zero_uv_triangles": 0,
+      "sha256": "61b5632782647962dcfef7d96a54dd496f5c505f9636afa52412af86d2643f76"
+    }
+  ],
+  "game_validation": "NOT_RUN"
+}

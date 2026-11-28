@@ -1,0 +1,552 @@
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\CMakeLists.txt
++++ G:\SkyrimDev\TTTD\Source\Native\CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required(VERSION 3.24)
+-project(TTTDNative VERSION 0.5.8 LANGUAGES CXX)
++project(TTTDNative VERSION 0.5.9 LANGUAGES CXX)
+ set(CMAKE_CXX_STANDARD 23)
+ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreadedDLL")
+ set(SDK "G:/SkyrimDev/BasicAttackMagic/lib/commonlibsse-ng" CACHE PATH "Read-only alandtse NG SDK")
+@@ -31,3 +31,4 @@
+ 
+ add_executable(TTTDBalanceExport ../Tools/export_balance.cpp)
+ target_compile_options(TTTDBalanceExport PRIVATE /utf-8)
++
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\combat_runtime.inl
++++ G:\SkyrimDev\TTTD\Source\Native\combat_runtime.inl
+@@ -13,7 +13,7 @@
+ void acceptCombatProxy(RE::StaticFunctionTag*,RE::TESObjectREFR* visual,RE::Actor* actor){
+  if(!visual||!actor||!actor->GetFormID()){SKSE::log::error("PROXY_ACCEPT rejected incomplete actor");return;}auto vh=visual->CreateRefHandle();auto ah=actor->GetHandle();const auto generation=epoch.load();
+  SKSE::GetTaskInterface()->AddTask([vh,ah,generation]{auto actor=ah.get();if(!actor)return;auto found=std::find_if(slots.begin(),slots.end(),[&](const Slot& s){return s.turret==vh&&s.proxyPending;});
+- if(generation!=epoch||found==slots.end()||!proxyActor(actor.get())){quarantineProxy(actor.get());return;}actor->SetActivationBlocked(true);actor->SetScale(.75f);found->proxy=ah;found->proxyPending=false;found->proxyWait=0;SKSE::log::info("PROXY_ACCEPT actor={:08X} visual={:08X}",actor->GetFormID(),vh.get()?vh.get()->GetFormID():0);
++ if(generation!=epoch||found==slots.end()||!proxyActor(actor.get())){quarantineProxy(actor.get());return;}actor->SetActivationBlocked(true);actor->SetScale(.75f);found->proxy=ah;found->proxyPending=false;found->proxyWait=0;publishProxyInterfaces();installProxyEffectGuard(actor.get());SKSE::log::info("PROXY_ACCEPT actor={:08X} visual={:08X}",actor->GetFormID(),vh.get()?vh.get()->GetFormID():0);
+  });
+ }
+ bool tickProxy(Slot& s,RE::PlayerCharacter* p,const tttd::growth::State& progress,float dt){
+@@ -35,12 +35,25 @@
+ }
+ 
+ void repairProxy(Slot& s,const tttd::growth::State& progress){auto a=s.proxy.get();auto* values=a?a->AsActorValueOwner():nullptr;if(!values||a->IsDead())return;const float current=health(s),amount=std::min(s.maxHealth-current,s.maxHealth*tttd::growth::repairFraction(progress));if(amount>0)values->RestoreActorValue(RE::ActorValue::kHealth,amount);SKSE::log::info("MAINTENANCE_REPAIR actor={:08X} before={} after={} fraction={}",a->GetFormID(),current,health(s),tttd::growth::repairFraction(progress));}
++struct TauntRequest{RE::ActorHandle enemy,proxy;float age{};bool reported{};};
++std::unordered_map<RE::FormID,TauntRequest> tauntRequests;
++void tickTaunts(float elapsed){
++ for(auto& [id,request]:tauntRequests){request.age+=elapsed;if(!request.reported&&request.age>=.4f){auto enemy=request.enemy.get();const bool matched=enemy&&enemy->GetActorRuntimeData().currentCombatTarget==request.proxy;SKSE::log::info("TAUNT_RESULT enemy={:08X} actualTargetMatched={} delay={}",id,matched,request.age);request.reported=true;}}
++ std::erase_if(tauntRequests,[](const auto& item){return item.second.age>=2.f||!item.second.enemy.get()||!item.second.proxy.get();});
++}
++void tickFlameTaunt(Slot& slot,const tttd::growth::State& progress,float dt){
++ slot.tauntTick-=dt;if(slot.tauntTick>0)return;slot.tauntTick=.5f;
++ auto visual=slot.turret.get();auto proxy=slot.proxy.get();if(!visual||!proxy||!slot.proxyFiltered)return;
++ auto radius=tttd::growth::profile(progress,slot.kind);radius.range=tttd::growth::tauntRange(progress);unsigned requests=0;
++ if(auto* list=RE::ProcessLists::GetSingleton())list->ForEachHighActor([&](RE::Actor* candidate){
++  if(valid(candidate,visual.get(),radius)&&candidate->GetActorRuntimeData().currentCombatTarget!=slot.proxy&&!tauntRequests.contains(candidate->GetFormID()))if(controllerCall("TauntCombatProxy",candidate,proxy.get())){tauntRequests[candidate->GetFormID()]={candidate->GetHandle(),slot.proxy};++requests;}
++  return RE::BSContainer::ForEachResult::kContinue;
++ });if(requests)SKSE::log::info("TAUNT_REQUEST count={} radius={} independentOfFireCone=true",requests,radius.range);
++}
+ void flamePulse(Slot& s,const tttd::growth::State& progress,RE::PlayerCharacter* p,const RE::NiPoint3& origin,RE::NiPoint3 direction,float power){
+- auto visual=s.turret.get();auto proxy=s.proxy.get();if(!visual||!proxy||!flameDamage)return;auto* caster=proxy->GetMagicCaster(RE::MagicSystem::CastingSource::kInstant);if(!caster)return;const float norm=length(direction);if(norm<1)return;direction=direction*(1/norm);const auto profile=tttd::growth::profile(progress,s.kind);unsigned hits=0,taunts=0;
+- auto tauntProfile=profile;tauntProfile.range=std::max(profile.range,tttd::growth::tauntRange(progress));
++ auto visual=s.turret.get();auto proxy=s.proxy.get();if(!visual||!proxy||!flameDamage)return;auto* caster=proxy->GetMagicCaster(RE::MagicSystem::CastingSource::kInstant);if(!caster)return;const float norm=length(direction);if(norm<1)return;direction=direction*(1/norm);const auto profile=tttd::growth::profile(progress,s.kind);unsigned hits=0;
+  if(auto* list=RE::ProcessLists::GetSingleton())list->ForEachHighActor([&](RE::Actor* candidate){
+-  if(!valid(candidate,visual.get(),tauntProfile))return RE::BSContainer::ForEachResult::kContinue;auto point=aimpoint(candidate),delta=point-origin;const float distance=length(delta);if(distance<=profile.range&&distance>0&&(delta.x*direction.x+delta.y*direction.y+delta.z*direction.z)/distance>=.9238795f&&clear(visual.get(),origin,point)){const float magnitude=profile.baseDamage/profile.shotsPerSecond*power;caster->CastSpellImmediate(flameDamage,true,candidate,1.f,false,magnitude,p);victims[candidate->GetFormID()]={Clock::now(),xp()};++hits;}
+-  if(length(candidate->GetPosition()-visual->GetPosition())<=tttd::growth::tauntRange(progress)&&candidate->GetActorRuntimeData().currentCombatTarget!=s.proxy){if(controllerCall("TauntCombatProxy",candidate,proxy.get()))++taunts;}
++  if(!valid(candidate,visual.get(),profile))return RE::BSContainer::ForEachResult::kContinue;auto point=aimpoint(candidate),delta=point-origin;const float distance=length(delta);if(distance<=profile.range&&distance>0&&(delta.x*direction.x+delta.y*direction.y+delta.z*direction.z)/distance>=.9238795f&&clear(visual.get(),origin,point)){const float magnitude=profile.baseDamage/profile.shotsPerSecond*power;caster->CastSpellImmediate(flameDamage,true,candidate,1.f,false,magnitude,p);victims[candidate->GetFormID()]={Clock::now(),xp()};++hits;}
+   return RE::BSContainer::ForEachResult::kContinue;
+- });if(s.shot%12==0)SKSE::log::info("FLAME_PULSE hits={} taunts={} phase={} radius={}",hits,taunts,s.flamePhase,tttd::growth::tauntRange(progress));
++ });if(s.shot%12==0)SKSE::log::info("FLAME_PULSE hits={} phase={} damageRange={}",hits,s.flamePhase,profile.range);
+ }
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\magic_model_preflight.inl
++++ G:\SkyrimDev\TTTD\Source\Native\magic_model_preflight.inl
+@@ -1,10 +1,12 @@
+ // Main-thread, once per process. Hold engine-loaded prototypes so projectile resource creation
+ // is not racing the first request for an uncached private NIF. This adds no damage path or hook.
+-std::array<RE::NiPointer<RE::NiNode>,4> magicModelCache;
++std::array<RE::NiPointer<RE::NiNode>,5> magicModelCache;
+ bool magicModelsAttempted{};
+ void prewarmMagicModels(){
+  if(magicModelsAttempted)return;magicModelsAttempted=true;
+- constexpr std::array paths{"meshes\\TTTD\\VFX\\FlameSpray.nif","meshes\\TTTD\\VFX\\IceLance.nif","meshes\\TTTD\\VFX\\MortarOrb.nif","meshes\\TTTD\\VFX\\FrostCharge.nif"};
++ // Demand resolves model paths beneath meshes itself (SE engine DemandEntry).
++ // Keep the known-working rapid asset as a control for the very same call.
++ constexpr std::array paths{"TTTD\\VFX\\FlameSpray.nif","TTTD\\VFX\\IceLance.nif","TTTD\\VFX\\MortarOrb.nif","TTTD\\VFX\\FrostCharge.nif","TTTD\\TTTD_Bullet.nif"};
+  for(unsigned i=0;i<paths.size();++i){RE::BSModelDB::DBTraits::ArgsType args{};const auto result=RE::BSModelDB::Demand(paths[i],magicModelCache[i],args);
+   SKSE::log::info("MAGIC_MODEL_PREFLIGHT path={} error={} root={} pixels=UNVERIFIED",paths[i],static_cast<std::int32_t>(result),bool(magicModelCache[i]));
+  }
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\math_tests.cpp
++++ G:\SkyrimDev\TTTD\Source\Native\math_tests.cpp
+@@ -50,6 +50,15 @@
+ }
+ }
+ int main(){
++ // Moving-target lead must intersect the projectile sphere, including equal-speed
++ // linear cases. Uncatchable or stale long flights must retain unpredicted aim.
++ for(auto velocity:{RE::NiPoint3{250,0,0},RE::NiPoint3{0,-300,0},RE::NiPoint3{100,200,75}}){
++  RE::NiPoint3 offset{0,1800,100};float time=tttd::interceptTime(offset,velocity,1800);
++  auto point=offset+velocity*time;float distance=std::sqrt(point.x*point.x+point.y*point.y+point.z*point.z);
++  if(time<=0||std::abs(distance-1800*time)>.02f)return 71;
++ }
++ if(tttd::interceptTime(RE::NiPoint3{0,1800,0},RE::NiPoint3{0,2000,0},1800)!=0)return 72;
++ if(std::abs(tttd::interceptTime(RE::NiPoint3{0,1800,0},RE::NiPoint3{0,-1800,0},1800)-.5f)>.001f)return 73;
+  {std::array<float,2>a{-2,.5f},b{2,.5f};if(!tttd::clipRangeLine(a,b)||a[0]!=0||b[0]!=1)return 101;a={-2,-2};b={-1,-1};if(tttd::clipRangeLine(a,b))return 102;a={.5f,-2};b={.5f,2};if(!tttd::clipRangeLine(a,b)||a[1]!=0||b[1]!=1)return 103;}
+  {
+   auto before=tttd::placement::ignoreFriendlyImpact;auto arrowBefore=tttd::placement::originalArrow;auto missileBefore=tttd::placement::original;
+@@ -118,15 +127,15 @@
+  }
+  if(!tttd::supportsRuntime({1,5,97,0})||!tttd::supportsRuntime({1,6,1170,0})||tttd::supportsRuntime({1,6,640,0}))return 20;
+  using namespace tttd::growth;State state;
+- if(!valid(state)||capacity(state)!=1||lifetime(state,tttd::TurretKind::Rapid)!=30||durability(state,tttd::TurretKind::Heavy)!=1000)return 21;
++ if(!valid(state)||capacity(state)!=1||lifetime(state,tttd::TurretKind::Rapid)!=30||durability(state,tttd::TurretKind::Heavy)!=1200)return 21;
+  if(!claim(state,true)||!state.power||!state.toolClaimed||state.spent||claim(state,true))return 22;
+  if(!claim(state,false)||claim(state,false)||state.unlocked!=1)return 23;
+  syncLevel(state,43);syncLevel(state,20);if(state.earned!=43)return 24;syncLevel(state,1000);if(state.earned!=50)return 25;
+  if(!commit(state,Capacity)||!commit(state,Capacity)||capacity(state)!=3||commit(state,Capacity))return 26;
+  if(!commit(state,AllLife)||lifetime(state,tttd::TurretKind::Heavy)!=35||lifetime(state,tttd::TurretKind::Rapid)!=35)return 27;
+- if(!commit(state,AllDurability)||std::abs(durability(state,tttd::TurretKind::Rapid)-385)>.01f||std::abs(durability(state,tttd::TurretKind::Heavy)-1155)>.01f)return 28;
++ if(!commit(state,AllDurability)||std::abs(durability(state,tttd::TurretKind::Rapid)-385)>.01f||std::abs(durability(state,tttd::TurretKind::Heavy)-1375)>.01f)return 28;
+  if(isOffer(9)||isOffer(13)||isOffer(17)||isOffer(21)||isOffer(25)||commit(state,9))return 29;
+- if(!commit(state,typeRank(0,Damage))||std::abs(tttd::growth::profile(state,tttd::TurretKind::Rapid).baseDamage-11)>.01f||commit(state,typeRank(1,Damage)))return 30;
++ if(!commit(state,typeRank(0,Damage))||std::abs(tttd::growth::profile(state,tttd::TurretKind::Rapid).baseDamage-7.7f)>.01f||commit(state,typeRank(1,Damage)))return 30;
+  if(!commit(state,22)||!commit(state,typeRank(1,Rate))||tttd::growth::profile(state,tttd::TurretKind::Heavy).shotsPerSecond!=4||std::abs(tauntRange(state)-990)>.01f)return 31;
+  if(!commit(state,Repair)||!commit(state,Repair)||!commit(state,Repair)||std::abs(repairFraction(state)-.9f)>.0001f||commit(state,Repair))return 32;
+  if(!commit(state,MaintenanceStrength)||!commit(state,MaintenanceTime)||buffAmount(state,false)!=buffAmount(state,true)||buffTime(state,false)!=buffTime(state,true))return 33;
+@@ -189,3 +198,4 @@
+  std::cout<<"PASS "<<cases<<" SE/AE SDK matrix aim cases; elevation limits; skill multipliers; ActorValueOwner receiver and null/NaN guards; scalar audio ABI\n";
+ }
+ 
++
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\moving_target.inl
++++ G:\SkyrimDev\TTTD\Source\Native\moving_target.inl
+@@ -0,0 +1,19 @@
++// Main-thread samples of actor base motion. Animation/bone movement is deliberately
++// excluded from velocity so a dragon's flapping wings cannot produce false lead.
++void sampleTargetMotion(Slot& slot,RE::Actor* actor,float elapsed){
++ if(!actor){slot.motionSampled=false;slot.targetVelocity={};slot.motionTarget={};return;}
++ const auto position=actor->GetPosition();const auto handle=actor->GetHandle();
++ if(slot.motionSampled&&handle==slot.motionTarget&&elapsed>.001f&&elapsed<.25f){
++  auto velocity=(position-slot.previousTargetPosition)*(1.f/elapsed);
++  if(length(velocity)<=2500)slot.targetVelocity=slot.targetVelocity*.5f+velocity*.5f;else slot.targetVelocity={};
++ }else slot.targetVelocity={};
++ slot.previousTargetPosition=position;slot.motionTarget=handle;slot.motionSampled=true;
++}
++RE::NiPoint3 predictedTarget(const Slot& slot,RE::Actor* actor,const tttd::TurretProfile& profile,const RE::NiPoint3& origin,float g){
++ const auto point=targetPoint(actor,profile);if(slot.kind==tttd::TurretKind::Heavy)return point;
++ if(profile.trajectory==tttd::Trajectory::HighArc){
++  auto predicted=point;for(unsigned i=0;i<3;++i){auto d=predicted-origin;auto arc=tttd::limitedLob(std::hypot(d.x,d.y),d.z,g);if(!arc)return point;predicted=point+slot.targetVelocity*std::min(arc->time,2.5f);}return predicted;
++ }
++ auto* projectile=shotProjectiles[static_cast<unsigned>(slot.kind)];const float speed=projectile?projectile->data.speed:profile.projectileSpeed;
++ return point+slot.targetVelocity*tttd::interceptTime(point-origin,slot.targetVelocity,speed);
++}
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\plugin.cpp
++++ G:\SkyrimDev\TTTD\Source\Native\plugin.cpp
+@@ -38,11 +38,12 @@
+ struct Slot {
+  tttd::TurretKind kind=tttd::TurretKind::Rapid;
+  RE::ObjectRefHandle turret; RE::ActorHandle target,proxy;
+- float chargeTime{};bool charged{};float maxHealth{},lastHealth{},proxyWait{},boundaryTick{},flamePhase{};bool proxyPending{},proxyFiltered{},flameAudio{};RE::BSSoundHandle flameSound;
++ float chargeTime{};bool charged{};float maxHealth{},lastHealth{},proxyWait{},boundaryTick{},flamePhase{},tauntTick{};bool proxyPending{},proxyFiltered{},flameAudio{};RE::BSSoundHandle flameSound;
+  bool owned{};float modelWait{};
+  tttd::growth::Buff buff;
+  float left{},total{},yaw{},pitch{},spin{},speed{},recoil{},scan{},cooldown{};
+  unsigned shot{},flashBarrel{};float flash{};bool fireProbeLogged{};std::uint64_t serial{};
++ RE::ActorHandle motionTarget;RE::NiPoint3 previousTargetPosition{},targetVelocity{};bool motionSampled{};
+ };
+ std::array<Slot,3> slots{};
+ std::uint64_t serial=0;
+@@ -152,10 +153,11 @@
+ }
+ float length(RE::NiPoint3 p) { return std::sqrt(p.x*p.x+p.y*p.y+p.z*p.z); }
+ RE::NiPoint3 aimpoint(RE::Actor* a) {
++ if(auto* root=a->Get3D()){for(const char* name:{"NPC Spine2 [Spn2]","NPC Spine1 [Spn1]","NPC COM [COM ]"})if(auto* bone=root->GetObjectByName(name)){auto p=bone->world.translate;if(std::isfinite(p.x)&&std::isfinite(p.y)&&std::isfinite(p.z)&&length(p-a->GetPosition())<2500)return p;}}
+  auto p=a->GetPosition(); p.z+=a->TESObjectREFR::GetHeight()*.6f; return p;
+ }
+ RE::NiPoint3 targetPoint(RE::Actor* a,const tttd::TurretProfile& profile){
+- if(profile.trajectory==tttd::Trajectory::HighArc){auto point=a->GetPosition();point.z+=8;return point;}
++ if(profile.trajectory==tttd::Trajectory::HighArc&&!a->AsActorState()->IsFlying()){auto point=a->GetPosition();point.z+=8;return point;}
+  return aimpoint(a);
+ }
+ bool ignored(RE::COL_LAYER l) {
+@@ -188,6 +190,7 @@
+  return a&&a!=p&&!proxyActor(a)&&!a->IsDead()&&!a->IsDisabled()&&a->Get3D()&&!a->IsChild()&&!a->IsGhost()&&!a->IsPlayerTeammate()&&a->IsHostileToActor(p)&&a->GetWorldspace()==t->GetWorldspace()&&length(a->GetPosition()-t->GetPosition())<=profile.range;
+ }
+ void quarantineProxy(RE::Actor*,RE::TESObjectREFR* visual=nullptr);
++#include "proxy_guard.inl"
+ #include "combat_runtime.inl"
+ float approach(float a,float b,float step,bool wrap=false) {
+  float d=b-a; if(wrap)d=std::remainder(d,2*pi); return a+std::clamp(d,-step,step);
+@@ -204,6 +207,7 @@
+  return nullptr;
+ }
+ void publish() {
++ publishProxyInterfaces();
+  std::lock_guard lock(publishedLock);
+  for(size_t i=0;i<3;i++) { auto t=slots[i].turret.get(); published[i]={t?t->GetFormID():0,slots[i].left}; }
+ }
+@@ -245,6 +249,7 @@
+  if(!tttd::collision::original.load(std::memory_order_acquire)){SKSE::log::error("DEPLOY_REJECT collision filter unavailable");return;}auto* player=RE::PlayerCharacter::GetSingleton();auto index=static_cast<std::size_t>(kind);
+  const auto progress=currentGrowth();
+  if(!((progress.unlocked|debugMask.load())&(1u<<index))){SKSE::log::info("DEPLOY_REJECT locked kind={}",index);return;}
++ if(index)prewarmMagicModels();
+  auto* cell=RE::TESForm::LookupByID<RE::TESObjectCELL>(cellID);
+  if(!player||player->IsDead()||!player->Get3D()||!cell||!cell->IsAttached()||!turretBases[index]||length(point-player->GetPosition())>6500)return;
+  if(cell->IsInteriorCell()&&cell!=player->GetParentCell())return;
+@@ -270,6 +275,7 @@
+ bool arcClear(RE::TESObjectREFR* ref,RE::NiPoint3 from,RE::NiPoint3 velocity,float g,float time){
+  auto prior=from;for(int i=1;i<=16;i++){float t=time*i/16;auto next=from+velocity*t;next.z-=.5f*g*t*t;if(!clear(ref,prior,next))return false;prior=next;}return true;
+ }
++#include "moving_target.inl"
+ #include "wrench_runtime.inl"
+ void sendUI(std::string payload) {
+  {std::lock_guard lock(uiLock);uiMessage=std::move(payload);}
+@@ -291,7 +297,7 @@
+ #if TTTD_DEVELOPER_FEATURES
+   skillBackup.reset();
+ #endif
+-  tttd::placement::clear();projectileProbes.clear();frostChargeProbes.clear();victims.clear();serial=0;publish();last=Clock::now();if(resume)tttd::collision::resume();ready=resume;SKSE::log::info("WORLD_RESET epoch={} resumed={} collisionActive=false",next,resume);
++  tttd::placement::clear();projectileProbes.clear();frostChargeProbes.clear();victims.clear();tauntRequests.clear();serial=0;publish();last=Clock::now();if(resume)tttd::collision::resume();ready=resume;SKSE::log::info("WORLD_RESET epoch={} resumed={} collisionActive=false",next,resume);
+  });
+ }
+ void pollPanelEscape(){static bool held=false;const bool down=(::GetAsyncKeyState(VK_ESCAPE)&0x8000)!=0;DWORD process{};::GetWindowThreadProcessId(::GetForegroundWindow(),&process);if((panelVisible||wheelVisible)&&down&&!held&&process==::GetCurrentProcessId()){auto generation=epoch.load();SKSE::GetTaskInterface()->AddUITask([generation]{if(generation!=epoch)return;if(wheelVisible)closeWheel(true);else if(panelVisible)closePanel();SKSE::log::info("PANEL_ESCAPE native UI-task fallback");});}held=down;}
+@@ -316,7 +322,7 @@
+    SKSE::log::info("CORE_BOOTSTRAP workshop={} level={} capacity={}",p->HasSpell(panel),p->GetLevel(),effectiveCapacity(progress));
+   }
+  }
+- tickProjectileProbes(elapsed);tickFrostChargeProbes(elapsed);updateHostileTargets(p);tickRetired(elapsed);tickWrench(p,dt);
++ tickProjectileProbes(elapsed);tickFrostChargeProbes(elapsed);tickTaunts(elapsed);updateHostileTargets(p);tickRetired(elapsed);tickWrench(p,dt);
+  auto* pc=RE::PlayerCamera::GetSingleton();auto* cam=pc?camera(pc->cameraRoot.get()):nullptr;
+  std::string markers="[";
+  for(size_t idx=0;idx<slots.size();idx++) {
+@@ -328,6 +334,7 @@
+   s.buff.tick(elapsed);
+   if(!t->Get3D()){s.modelWait+=elapsed;if(s.modelWait>5)retire(s);continue;}
+   s.modelWait=0;
++  if(s.kind==tttd::TurretKind::Heavy)tickFlameTaunt(s,progress,dt);
+   auto* root=t->Get3D();auto* yaw=root->GetObjectByName("HTYaw");auto* pitch=root->GetObjectByName("HTPitch");auto* spin=root->GetObjectByName("HTBarrelSpin");auto* recoil=root->GetObjectByName("HTRecoil");
+   if(auto* aura=root->GetObjectByName("HTBuffAura")){aura->local.scale=s.buff.left>0?1.f+.025f*std::sin(s.left*4):.001f;world(aura);}
+   if(!yaw||!pitch||!spin||!recoil||!yaw->parent){s.left=0;SKSE::log::error("Missing articulation nodes");continue;}
+@@ -348,18 +355,21 @@
+    if(next!=s.target)SKSE::log::info("TARGET turret={:08X} actor={:08X} turretPtr={} actorPtr={}",t->GetFormID(),best?best->GetFormID():0,static_cast<void*>(t.get()),static_cast<void*>(best));
+    s.target=next;a=s.target.get();
+   }
++  sampleTargetMotion(s,a.get(),elapsed);
+   bool firing=false;if(!a)s.flamePhase=0;
+   if(a&&valid(a.get(),t.get(),profile)) {
+-   auto delta=targetPoint(a.get(),profile)-pitch->world.translate;
++   const float g=profile.trajectory==tttd::Trajectory::HighArc?gravity(t.get()):0;
++   const auto predicted=predictedTarget(s,a.get(),profile,pitch->world.translate,g);
++   auto delta=predicted-pitch->world.translate;
+    auto local=yaw->parent->world.rotate.Transpose()*delta;
+    auto aim=tttd::solve(local.x,local.y,local.z);
+-   const float g=profile.trajectory==tttd::Trajectory::HighArc?gravity(t.get()):0;
+    if(profile.trajectory==tttd::Trajectory::HighArc){auto arc=tttd::limitedLob(std::hypot(local.x,local.y),local.z,g);if(arc){aim.pitch=-arc->elevation;aim.withinElevation=true;}else aim.withinElevation=false;}
+    float wantedYaw=aim.yaw,wantedPitch=aim.pitch;
+    s.yaw=approach(s.yaw,wantedYaw,pi*dt,true);s.pitch=approach(s.pitch,wantedPitch,(profile.trajectory==tttd::Trajectory::HighArc?pi/18:pi)*dt);
+    yaw->local.rotate.EulerAnglesToAxesZXY(0,0,s.yaw);pitch->local.rotate.EulerAnglesToAxesZXY(s.pitch,0,0);
+    world(yaw);
+    bool aligned=std::abs(std::remainder(wantedYaw-s.yaw,2*pi))<.035f&&std::abs(wantedPitch-s.pitch)<.035f&&aim.withinElevation;
++   // Resource diagnostics must not silently disable an otherwise valid engine shot.
+    if(s.kind!=tttd::TurretKind::Rapid)prewarmMagicModels();
+    auto* muzzle=root->GetObjectByName("HTMuzzle1");auto firePoint=muzzle?muzzle->world.translate:pitch->world.translate;
+    if(s.kind==tttd::TurretKind::Rapid&&muzzle&&spin->parent){auto point=spin->world.rotate.Transpose()*(muzzle->world.translate-spin->world.translate);point={0,point.y,std::hypot(point.x,point.z)};firePoint=spin->world.translate+spin->parent->world.rotate*point;}
+@@ -369,7 +379,7 @@
+     else if(s.cooldown<=.28f&&!s.charged&&frostChargeArt&&muzzle){submitFrostCharge(t.get(),muzzle);s.charged=true;s.chargeTime=.26f;SKSE::log::info("FROST_CHARGE turret={:08X}",t->GetFormID());}
+     s.chargeTime=std::max(0.f,s.chargeTime-dt);
+    }
+-   if(aligned&&muzzle&&bullet&&(profile.trajectory==tttd::Trajectory::HighArc||clear(t.get(),firePoint,targetPoint(a.get(),profile)))) {
++   if(aligned&&muzzle&&bullet&&(profile.trajectory==tttd::Trajectory::HighArc||clear(t.get(),firePoint,predicted))) {
+     firing=s.kind!=tttd::TurretKind::Heavy||tttd::growth::flameActive(s.flamePhase);
+     if(firing&&s.cooldown<=0&&s.speed>=profile.spinToFire&&profile.ready&&(s.kind!=tttd::TurretKind::LongRange||s.chargeTime<=0)) {
+      [&]{
+@@ -378,7 +388,7 @@
+       if(!s.fireProbeLogged)SKSE::log::error("FIRE_REJECT invalid ActorValueOwner or skill values turret={:08X}",t->GetFormID());
+       s.fireProbeLogged=true;s.cooldown=.5f;return;
+      }
+-     auto origin=firePoint;auto d=targetPoint(a.get(),profile)-origin;
++     auto origin=firePoint;auto d=predictedTarget(s,a.get(),profile,origin,g)-origin;
+      RE::Projectile::ProjectileRot rotation{-std::atan2(d.z,std::hypot(d.x,d.y)),std::atan2(d.x,d.y)};
+      std::optional<RE::NiPoint3> lobVelocity;
+      if(profile.trajectory==tttd::Trajectory::HighArc){
+@@ -395,7 +405,7 @@
+      if(s.kind==tttd::TurretKind::Rapid){if(!rapidAmmo||!rapidWeapon||!rapidProjectile){s.cooldown=.5f;return;}RE::Projectile::LaunchData physical(p,origin,rotation,rapidAmmo,rapidWeapon);launch=physical;launch.projectileBase=rapidProjectile;}
+ 
+      if(!shotProjectiles[static_cast<unsigned>(s.kind)]){s.cooldown=.5f;return;}launch.projectileBase=shotProjectiles[static_cast<unsigned>(s.kind)];
+-     if(s.kind!=tttd::TurretKind::Rapid)launch.castingSource=RE::MagicSystem::CastingSource::kInstant;
++ if(s.kind!=tttd::TurretKind::Rapid)launch.castingSource=RE::MagicSystem::CastingSource::kInstant;
+      launch.parentCell=t->GetParentCell();launch.desiredTarget=lobVelocity?nullptr:a.get();launch.autoAim=false;launch.alwaysHit=false;launch.deferInitialization=false;launch.useOrigin=true;
+      launch.power=(panelSettings.damagePercent/100.f)*skills->multiplier*(profile.baseDamage/bulletMagnitudes[static_cast<std::size_t>(s.kind)])*s.buff.multiplier();
+      if(s.kind==tttd::TurretKind::Heavy||s.kind==tttd::TurretKind::Rapid)launch.power=1;
+@@ -501,7 +511,7 @@
+    turretBases[i]=data->LookupForm<RE::TESObjectACTI>(baseIDs[i],plugin);placementForms[i]=data->LookupForm<RE::BGSProjectile>(static_cast<std::uint32_t>(0x814+i),plugin);
+    SKSE::log::info("DATA_PROFILE kind={} shot={} base={} deployProjectile={}",i,bool(bullets[i]),bool(turretBases[i]),bool(placementForms[i]));
+   }
+-  tttd::placement::ignoreFriendlyImpact=ignoreFriendlyProjectile;tttd::placement::filterContactsFor=filterOwnProjectileContacts;tttd::placement::installArrowSafety();installWrenchDamageGuard();tttd::collision::install();tttd::placement::install(placementForms,[](tttd::TurretKind kind,const RE::NiPoint3& point,RE::FormID cell){auto e=epoch.load();SKSE::GetTaskInterface()->AddTask([kind,point,cell,e]{if(ready&&e==epoch)deploy(kind,point,cell);});});tttd::placement::installContactSafety();
++  tttd::placement::ignoreFriendlyImpact=ignoreFriendlyProjectile;tttd::placement::filterContactsFor=filterOwnProjectileContacts;tttd::placement::installArrowSafety();installWrenchDamageGuard();installWrenchHitScope();tttd::collision::install();tttd::placement::install(placementForms,[](tttd::TurretKind kind,const RE::NiPoint3& point,RE::FormID cell){auto e=epoch.load();SKSE::GetTaskInterface()->AddTask([kind,point,cell,e]{if(ready&&e==epoch)deploy(kind,point,cell);});});tttd::placement::installContactSafety();
+   SKSE::log::info("DATA_LOADED sound={} prisma={}",bool(sound),bool(prisma));
+   if(auto* events=RE::ScriptEventSourceHolder::GetSingleton()){events->AddEventSink(&deathSink);events->AddEventSink(&wrenchHitSink);}
+   if(auto* actions=SKSE::GetActionEventSource())actions->AddEventSink(&wrenchActionSink);
+@@ -513,9 +523,9 @@
+ }
+ bool supported(REL::Version v){return tttd::supportsRuntime(v);}
+ }
+-extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,5,8,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
++extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,5,9,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSE::QueryInterface* s,SKSE::PluginInfo* i) {
+- i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,5,8,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
++ i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,5,9,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
+ }
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* s) {
+  if(s->IsEditor()||!supported(s->RuntimeVersion()))return false;
+@@ -528,7 +538,7 @@
+   else if(!ec){auto owner=panelSettingsPath;panelSettingsPath=path->parent_path()/"TTTDSettings.ini";loadPanelSettings();panelSettingsPath=owner;if(!savePanelSettings())SKSE::log::error("PANEL_SETTINGS initial write failed");}
+   const auto utf8=panelSettingsPath.u8string();SKSE::log::info("PANEL_SETTINGS file={}",std::string_view(reinterpret_cast<const char*>(utf8.data()),utf8.size()));
+  }
+- SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.5.8 runtime={}",s->RuntimeVersion().string());
++ SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.5.9 runtime={}",s->RuntimeVersion().string());
+  if(!SKSE::GetTaskInterface()||!SKSE::GetMessagingInterface()||!SKSE::GetPapyrusInterface())return false;
+  SKSE::GetMessagingInterface()->RegisterListener(message);SKSE::GetPapyrusInterface()->Register(bind);
+  if(auto* serialization=SKSE::GetSerializationInterface()){
+@@ -545,3 +555,5 @@
+ 
+ 
+ 
++
++
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\progression.hpp
++++ G:\SkyrimDev\TTTD\Source\Native\progression.hpp
+@@ -59,7 +59,7 @@
+ inline float repairFraction(const State& s){return .3f*s.ranks[Repair];}
+ inline float durabilityFlat(const State& s){return 50.f*s.ranks[AllDurability];}
+ inline float durabilityPercent(const State& s){return 10.f*s.ranks[AllDurability];}
+-inline float durability(const State& s,TurretKind k){constexpr std::array<float,4> base{300,1000,220,350};return (base[static_cast<unsigned>(k)]+durabilityFlat(s))*(1+durabilityPercent(s)/100);}
++inline float durability(const State& s,TurretKind k){constexpr std::array<float,4> base{300,1200,220,260};return (base[static_cast<unsigned>(k)]+durabilityFlat(s))*(1+durabilityPercent(s)/100);}
+ inline float tauntRange(const State& s){return 900.f*(1+.1f*s.ranks[typeRank(1,Rate)]);}
+ inline TurretProfile profile(const State& s,TurretKind kind){auto p=tttd::profile(kind);const auto k=static_cast<unsigned>(kind);p.baseDamage*=1+.1f*s.ranks[typeRank(k,Damage)];if(kind!=TurretKind::Heavy)p.shotsPerSecond*=1+.08f*s.ranks[typeRank(k,Rate)];p.range*=1+.1f*s.ranks[typeRank(k,Range)];return p;}
+ inline bool flameActive(float phase){return std::fmod(std::max(0.f,phase),3.5f)<3.f;}
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\progression_panel.inl
++++ G:\SkyrimDev\TTTD\Source\Native\progression_panel.inl
+@@ -39,8 +39,8 @@
+  for(unsigned i=0;i<5;++i){if(i)out+=",";out+=std::format("{{\"id\":{},\"name\":{},\"count\":{}}}",jsonString(materialKeys[i]),jsonString(materialNames[i]),counts[i]);}
+  out+=std::format("],\"wrenchClaimed\":{},\"towers\":[",bool(s.toolClaimed));
+  constexpr std::array<std::string_view,4> names{"연사형","방사형","장거리형","박격포형"};
+- for(unsigned k=0;k<4;++k){auto p=tttd::growth::profile(s,static_cast<tttd::TurretKind>(k));if(k)out+=",";out+=std::format("{{\"name\":{},\"unlocked\":{},\"damage\":{},\"rate\":{},\"rangePct\":{},\"lifetime\":{},\"durability\":{},\"tauntRange\":{}}}",jsonString(names[k]),bool((s.unlocked|debugMask.load())&(1u<<k)),p.baseDamage*skill->multiplier*(panelSettings.damagePercent/100.f),p.shotsPerSecond,p.range/22.f,lifetime(s,p.kind),durability(s,p.kind)*(panelSettings.durabilityPercent/100.f),tauntRange(s));}
+- out+=std::format("],\"sharedDurability\":{{\"flat\":{},\"percent\":{}}},\"repairPercent\":{},\"buildVersion\":\"0.5.8-cp023\",\"upgrades\":[",durabilityFlat(s),durabilityPercent(s),100*repairFraction(s));
++ for(unsigned k=0;k<4;++k){auto p=tttd::growth::profile(s,static_cast<tttd::TurretKind>(k));if(k)out+=",";out+=std::format("{{\"name\":{},\"unlocked\":{},\"damage\":{},\"rate\":{},\"rangePct\":{},\"lifetime\":{},\"durability\":{},\"tauntRange\":{}}}",jsonString(names[k]),bool((s.unlocked|debugMask.load())&(1u<<k)),p.baseDamage*skill->multiplier*(panelSettings.damagePercent/100.f),p.shotsPerSecond,p.range/(tttd::profiles[0].range/100.f),lifetime(s,p.kind),durability(s,p.kind)*(panelSettings.durabilityPercent/100.f),tauntRange(s));}
++ out+=std::format("],\"sharedDurability\":{{\"flat\":{},\"percent\":{}}},\"repairPercent\":{},\"buildVersion\":\"0.5.9-cp024\",\"upgrades\":[",durabilityFlat(s),durabilityPercent(s),100*repairFraction(s));
+  bool offerComma=false;for(unsigned i=0;i<25;++i){if(!isOffer(i))continue;auto o=offer(s,i);if(offerComma)out+=",";offerComma=true;
+   out+=std::format("{{\"id\":{},\"label\":{},\"description\":{},\"group\":{},\"kind\":{},\"rank\":{},\"max\":{},\"points\":{},\"canBuy\":{},\"reason\":{},\"requirements\":[",
+    jsonString(o.id),jsonString(o.label),jsonString(o.description),jsonString(o.kind<0?(i==MaintenanceStrength||i==MaintenanceTime||i==Repair?"maintenance":"global"):"tower"),o.kind,o.rank,o.max,o.points,canBuy(s,o,skill->smithing,skill->enchanting,hasPerk(player,o.needs.perk),counts),jsonString(o.rank>=o.max?"최대 단계":"요구 조건·포인트·재료 확인"));
+@@ -209,3 +209,4 @@
+ 
+ 
+ 
++
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\proxy_guard.inl
++++ G:\SkyrimDev\TTTD\Source\Native\proxy_guard.inl
+@@ -0,0 +1,41 @@
++// Only pointers obtained through the SDK's runtime-aware secondary-base accessors.
++// Hooks never iterate the mutable main-thread slot array or recover Actor by an offset.
++struct OwnedProxyInterfaces {RE::MagicTarget* magic{};RE::ActorValueOwner* values{};};
++using ProxyInterfaces=std::array<OwnedProxyInterfaces,3>;
++std::atomic<std::shared_ptr<const ProxyInterfaces>> ownedProxyInterfaces;
++std::atomic_uint64_t rejectedProxyEffects{},rejectedWrenchExtras{};
++thread_local unsigned approvedProxyDamage{};
++struct ApprovedProxyDamage {ApprovedProxyDamage(){++approvedProxyDamage;}~ApprovedProxyDamage(){--approvedProxyDamage;}};
++bool ownsMagicTarget(RE::MagicTarget* target){auto state=ownedProxyInterfaces.load(std::memory_order_acquire);return target&&state&&std::any_of(state->begin(),state->end(),[&](auto p){return p.magic==target;});}
++bool ownsValueOwner(RE::ActorValueOwner* target){auto state=ownedProxyInterfaces.load(std::memory_order_acquire);return target&&state&&std::any_of(state->begin(),state->end(),[&](auto p){return p.values==target;});}
++bool blocksProxyEffect(const RE::Effect* effect){
++ if(!effect||!effect->baseEffect)return false;auto* base=effect->baseEffect;
++ if(!base->IsHostile()&&!base->IsDetrimental())return false;
++ // An instantaneous Health hit remains damageable. Lasting damage and status
++ // effects (including dual Health/SpeedMult frost effects) are rejected as a unit.
++ using A=RE::EffectArchetype;const auto& data=base->data;
++ const bool health=data.primaryAV==RE::ActorValue::kHealth;
++ const bool direct=data.archetype==A::kValueModifier||data.archetype==A::kAbsorb;
++ const bool secondaryDamage=data.secondaryAV==RE::ActorValue::kHealth||data.secondaryAV==RE::ActorValue::kMagicka||data.secondaryAV==RE::ActorValue::kStamina||data.secondaryAV==RE::ActorValue::kNone;
++ const bool dual=data.archetype==A::kDualValueModifier&&secondaryDamage;
++ return effect->effectItem.duration>0||!health||(!direct&&!dual);
++}
++using AddTargetFunction=bool(*)(RE::MagicTarget*,RE::MagicTarget::AddTargetData&);
++std::atomic<AddTargetFunction> previousAddTarget{};
++bool proxyAddTarget(RE::MagicTarget* target,RE::MagicTarget::AddTargetData& data){
++ if(ready.load(std::memory_order_acquire)&&ownsMagicTarget(target)&&blocksProxyEffect(data.effect)){++rejectedProxyEffects;return false;}
++ auto prior=previousAddTarget.load(std::memory_order_acquire);return prior?prior(target,data):false;
++}
++// Guard the secondary table identities against the live, owned actor before installation.
++bool installProxyEffectGuard(RE::Actor* actor){
++ if(previousAddTarget.load())return true;
++ auto* magic=actor?actor->GetMagicTarget():nullptr;REL::Relocation<std::uintptr_t> table{RE::VTABLE_Character[4]};
++ if(!magic||*reinterpret_cast<std::uintptr_t*>(magic)!=table.address()){SKSE::log::error("PROXY_MAGIC_GUARD table mismatch; not patched");return false;}
++ auto prior=reinterpret_cast<AddTargetFunction*>(table.address())[1];if(!prior)return false;
++ previousAddTarget.store(prior,std::memory_order_release);table.write_vfunc(1,proxyAddTarget);
++ SKSE::log::info("PROXY_MAGIC_GUARD Character MagicTarget[4] slot=1 SE/AE verified");return true;
++}
++void publishProxyInterfaces(){
++ auto state=std::make_shared<ProxyInterfaces>();for(unsigned i=0;i<slots.size();++i)if(auto actor=slots[i].proxy.get())(*state)[i]={actor->GetMagicTarget(),actor->AsActorValueOwner()};
++ ownedProxyInterfaces.store(std::move(state),std::memory_order_release);
++}
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\turret_math.hpp
++++ G:\SkyrimDev\TTTD\Source\Native\turret_math.hpp
+@@ -7,6 +7,15 @@
+ struct Aim {float yaw,pitch; bool withinElevation;};
+ struct Ballistic {float elevation,time;};
+ struct Lob {float elevation,time,speed;};
++template<class V>float interceptTime(V offset,V velocity,float speed,float limit=2.5f){
++ auto dot=[](V a,V b){return a.x*b.x+a.y*b.y+a.z*b.z;};
++ if(!std::isfinite(speed)||speed<=0)return 0;
++ const double a=dot(velocity,velocity)-double(speed)*speed,b=2*dot(offset,velocity),c=dot(offset,offset);
++ double t=-1;
++ if(std::abs(a)<1e-6){if(std::abs(b)>1e-6)t=-c/b;}
++ else{const double discriminant=b*b-4*a*c;if(discriminant>=0){const double root=std::sqrt(discriminant),t1=(-b-root)/(2*a),t2=(-b+root)/(2*a);if(t1>0)t=t1;if(t2>0&&(t<0||t2<t))t=t2;}}
++ return std::isfinite(t)&&t>0&&t<=limit?float(t):0.f;
++}
+ inline std::optional<Lob> limitedLob(float horizontal,float vertical,float gravity){
+  constexpr double rad=std::numbers::pi/180;
+  if(!std::isfinite(horizontal)||!std::isfinite(vertical)||!std::isfinite(gravity)||horizontal<80||gravity<=0)return {};
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\turret_profiles.hpp
++++ G:\SkyrimDev\TTTD\Source\Native\turret_profiles.hpp
+@@ -4,7 +4,7 @@
+ #include <string_view>
+ namespace tttd {
+ enum class TurretKind:std::uint8_t {Rapid,Heavy,LongRange,Howitzer};
+-inline constexpr float mortarMinimumRange=480.f;
++inline constexpr float mortarMinimumRange=350.f;
+ enum class Trajectory:std::uint8_t {Direct,HighArc};
+ struct TurretProfile {
+  TurretKind kind;std::string_view name;Trajectory trajectory;
+@@ -14,10 +14,10 @@
+  bool ready; // A prototype profile is not an implemented in-game weapon.
+ };
+ inline constexpr std::array<TurretProfile,4> profiles{{
+- {TurretKind::Rapid,"Rapid",Trajectory::Direct,2200,10,6,28,15,2,25000,0,0x807,"TTTD/Towers/TTTD_Rapid.nif",true},
+- {TurretKind::Heavy,"Heavy",Trajectory::Direct,900,18,4.f,0,0,5,18000,0,0x811,"TTTD/Towers/TTTD_Heavy.nif",true},
+- {TurretKind::LongRange,"LongRange",Trajectory::Direct,3300,19.8f,1.f,0,0,4,40000,0,0x812,"TTTD/Towers/TTTD_LongRange.nif",true},
+- {TurretKind::Howitzer,"Mortar",Trajectory::HighArc,2640,20,.8f,0,0,0,2200,180,0x813,"TTTD/Towers/TTTD_Howitzer.nif",true}
++ {TurretKind::Rapid,"Rapid",Trajectory::Direct,700,7,6,28,15,2,25000,0,0x807,"TTTD/Towers/TTTD_Rapid.nif",true},
++ {TurretKind::Heavy,"Heavy",Trajectory::Direct,700,18,4.f,0,0,5,18000,0,0x811,"TTTD/Towers/TTTD_Heavy.nif",true},
++ {TurretKind::LongRange,"LongRange",Trajectory::Direct,1230,90,.35f,0,0,4,40000,0,0x812,"TTTD/Towers/TTTD_LongRange.nif",true},
++ {TurretKind::Howitzer,"Mortar",Trajectory::HighArc,1050,44,.6f,0,0,0,2200,180,0x813,"TTTD/Towers/TTTD_Howitzer.nif",true}
+ }};
+ constexpr const TurretProfile& profile(TurretKind kind){return profiles[static_cast<std::size_t>(kind)];}
+ }
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\wrench_hit_scope.inl
++++ G:\SkyrimDev\TTTD\Source\Native\wrench_hit_scope.inl
+@@ -0,0 +1,38 @@
++// Same melee callsite audited in Magicka Blade, with its two distinct flat ABIs.
++// This wraps the captured chain; it never edits another plugin's code or HitData.
++thread_local RE::ActorValueOwner* wrenchHitValueOwner{};
++RE::TESObjectWEAP* guardedWrench{};
++struct WrenchHitScope {
++ RE::ActorValueOwner* previous=wrenchHitValueOwner;
++ WrenchHitScope(RE::Actor* target,RE::Actor* attacker,RE::TESObjectWEAP* weapon){
++  wrenchHitValueOwner=ready.load(std::memory_order_acquire)&&target&&attacker&&attacker->IsPlayerRef()&&guardedWrench&&weapon==guardedWrench&&ownsValueOwner(target->AsActorValueOwner())?target->AsActorValueOwner():nullptr;
++ }
++ ~WrenchHitScope(){wrenchHitValueOwner=previous;}
++};
++using WrenchHitSE=void(*)(RE::ScriptEventSourceHolder*,RE::NiPointer<RE::TESObjectREFR>&,RE::NiPointer<RE::TESObjectREFR>&,RE::FormID,RE::FormID,RE::HitData&);
++using WrenchHitAE=void(*)(RE::AIProcess*,RE::HitData&);
++WrenchHitSE previousWrenchHitSE{};WrenchHitAE previousWrenchHitAE{};
++void wrenchHitSE(RE::ScriptEventSourceHolder* holder,RE::NiPointer<RE::TESObjectREFR>& target,RE::NiPointer<RE::TESObjectREFR>& attacker,RE::FormID source,RE::FormID projectile,RE::HitData& data){
++ WrenchHitScope scope(target?target->As<RE::Actor>():nullptr,attacker?attacker->As<RE::Actor>():nullptr,projectile?nullptr:data.weapon);
++ if(previousWrenchHitSE)previousWrenchHitSE(holder,target,attacker,source,projectile,data);
++}
++void wrenchHitAE(RE::AIProcess* process,RE::HitData& data){
++ auto attacker=data.aggressor.get();WrenchHitScope scope(process?process->GetUserData():nullptr,attacker.get(),data.weapon);
++ if(previousWrenchHitAE)previousWrenchHitAE(process,data);
++}
++SKSE::Trampoline wrenchHitTrampoline{"TTTDWrenchHitScope"};
++bool installWrenchHitScope(){
++ if(previousWrenchHitSE||previousWrenchHitAE)return true;
++ guardedWrench=RE::TESDataHandler::GetSingleton()->LookupForm<RE::TESObjectWEAP>(tttd::forms::wrench,plugin);
++ static REL::Relocation<std::uintptr_t> entry{REL::RelocationID(37633,38586)};
++ const auto address=entry.address()+REL::VariantOffset(0x16A,0xFA,0).offset();
++ // Allow the normal E8 call and existing E8 trampoline chains, reject other edits.
++ if(*reinterpret_cast<const std::uint8_t*>(address)!=0xE8){SKSE::log::error("WRENCH_HIT_SCOPE unknown callsite opcode; skipped");return false;}
++ std::int32_t displacement{};std::memcpy(&displacement,reinterpret_cast<const void*>(address+1),4);const auto destination=address+5+displacement;
++ MEMORY_BASIC_INFORMATION memory{};constexpr DWORD executable=PAGE_EXECUTE|PAGE_EXECUTE_READ|PAGE_EXECUTE_READWRITE|PAGE_EXECUTE_WRITECOPY;
++ if(!VirtualQuery(reinterpret_cast<const void*>(destination),&memory,sizeof(memory))||memory.State!=MEM_COMMIT||(memory.Protect&(PAGE_GUARD|PAGE_NOACCESS))||!(memory.Protect&executable)){SKSE::log::error("WRENCH_HIT_SCOPE non-executable predecessor; skipped");return false;}
++ wrenchHitTrampoline.create(32);
++ if(REL::Module::IsAE())previousWrenchHitAE=reinterpret_cast<WrenchHitAE>(wrenchHitTrampoline.write_call<5>(address,wrenchHitAE));
++ else previousWrenchHitSE=reinterpret_cast<WrenchHitSE>(wrenchHitTrampoline.write_call<5>(address,wrenchHitSE));
++ SKSE::log::info("WRENCH_HIT_SCOPE SE37633+16A/AE38586+FA runtimeAE={} predecessor={:X}",REL::Module::IsAE(),destination);return true;
++}
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\NATIVE_BEFORE\wrench_runtime.inl
++++ G:\SkyrimDev\TTTD\Source\Native\wrench_runtime.inl
+@@ -1,23 +1,55 @@
+-// Engine hit target and flags are authoritative. Do not run a second geometric hit volume.
++// Engine events and a bounded visual-body assist converge on one consumed swing.
+ struct WrenchSwing {bool active{},consumed{},power{},left{};float remaining{};Clock::time_point started{};} wrenchSwing;
+ std::atomic_bool wrenchDamageWindow{false};
++#include "wrench_hit_scope.inl"
++void applyWrenchHit(RE::ActorHandle target,bool power);
++using ModValueFunction=void(*)(RE::ActorValueOwner*,RE::ACTOR_VALUE_MODIFIER,RE::ActorValue,float);
++std::atomic<ModValueFunction> previousProxyModValue{};
++void proxyModValue(RE::ActorValueOwner* owner,RE::ACTOR_VALUE_MODIFIER modifier,RE::ActorValue value,float delta){
++ if(!approvedProxyDamage&&owner&&owner==wrenchHitValueOwner&&modifier==RE::ACTOR_VALUE_MODIFIER::kDamage&&value==RE::ActorValue::kHealth&&delta<0){++rejectedWrenchExtras;return;}
++ if(auto prior=previousProxyModValue.load(std::memory_order_acquire))prior(owner,modifier,value,delta);
++}
++void installProxyValueGuard(RE::Actor* actor){
++ if(previousProxyModValue.load())return;auto* values=actor?actor->AsActorValueOwner():nullptr;REL::Relocation<std::uintptr_t> table{RE::VTABLE_Character[5]};
++ if(!values||*reinterpret_cast<std::uintptr_t*>(values)!=table.address()){SKSE::log::error("WRENCH_AV_GUARD table mismatch; not patched");return;}
++ auto prior=reinterpret_cast<ModValueFunction*>(table.address())[6];if(!prior)return;previousProxyModValue.store(prior,std::memory_order_release);table.write_vfunc(6,proxyModValue);
++ SKSE::log::info("WRENCH_AV_GUARD Character ActorValueOwner[5] slot=6 SE/AE verified");
++}
+ void beginWrenchSwing(bool left){
+  auto* player=RE::PlayerCharacter::GetSingleton();if(!ready||!player||player->IsDead())return;
+  auto* tool=RE::TESDataHandler::GetSingleton()->LookupForm<RE::TESObjectWEAP>(tttd::forms::wrench,plugin);if(!tool||player->GetEquippedObject(left)!=tool)return;
+  auto now=Clock::now();if(wrenchSwing.active&&now-wrenchSwing.started<std::chrono::milliseconds(150))return;
+  wrenchSwing={true,false,player->IsPowerAttacking(),left,1.f,now};wrenchDamageWindow=true;
++ for(auto& slot:slots)if(auto actor=slot.proxy.get())installProxyValueGuard(actor.get());
+  SKSE::log::info("WRENCH_SWING power={} left={} engineHit=true",wrenchSwing.power,left);
+ }
+ void tickWrench(RE::PlayerCharacter* player,float dt){
+  if(!wrenchSwing.active){wrenchDamageWindow=false;return;}wrenchSwing.remaining-=dt;
+  auto* tool=RE::TESDataHandler::GetSingleton()->LookupForm<RE::TESObjectWEAP>(tttd::forms::wrench,plugin);
+- if(wrenchSwing.remaining<=0||!tool||player->GetEquippedObject(wrenchSwing.left)!=tool){wrenchSwing.active=false;wrenchDamageWindow=false;}
++ if(wrenchSwing.remaining<=0||!tool||player->GetEquippedObject(wrenchSwing.left)!=tool){wrenchSwing.active=false;wrenchDamageWindow=false;return;}
++ wrenchSwing.power=wrenchSwing.power||player->IsPowerAttacking();
++ for(auto& slot:slots)if(auto actor=slot.proxy.get())installProxyValueGuard(actor.get());
++ const float age=std::chrono::duration<float>(Clock::now()-wrenchSwing.started).count();
++ if(wrenchSwing.consumed||age<.16f||age>.45f)return;
++ // Short melee reach, actual visible body, forward sector and world-geometry LOS.
++ // This fixes the small hidden actor collider without hitting through walls or at range.
++ RE::ActorHandle nearest;float best=std::numeric_limits<float>::max();auto start=player->GetPosition()+RE::NiPoint3{0,0,60};
++ const auto forward=RE::NiPoint3{std::sin(player->GetAngleZ()),std::cos(player->GetAngleZ()),0};
++ for(auto& slot:slots){auto visual=slot.turret.get();auto actor=slot.proxy.get();if(!visual||!actor||slot.left<=0)continue;
++  auto center=visual->GetPosition()+RE::NiPoint3{0,0,50};auto delta=center-start;const float horizontal=std::hypot(delta.x,delta.y);
++  if(horizontal>175||std::abs(delta.z)>90||horizontal<1||(delta.x*forward.x+delta.y*forward.y)/horizontal<.7071f||!clear(player,start,center))continue;
++  if(horizontal<best){best=horizontal;nearest=slot.proxy;}
++ }
++ if(nearest){SKSE::log::info("WRENCH_ASSIST reach={} power={}",best,wrenchSwing.power);applyWrenchHit(nearest,wrenchSwing.power);}
+ }
+ void applyWrenchHit(RE::ActorHandle target,bool power){
+  if(!ready||!wrenchSwing.active||wrenchSwing.consumed)return;
+  auto it=std::find_if(slots.begin(),slots.end(),[&](const Slot& s){return s.proxy==target&&s.left>0;});if(it==slots.end())return;
+  wrenchSwing.consumed=true;auto ref=it->turret.get();const auto id=ref?ref->GetFormID():0;
+  if(power){retire(*it);publish();SKSE::log::info("WRENCH_DISMANTLE turret={:08X} engineHit=true",id);return;}
++ // One point per accepted normal swing, outside ordinary weapon scaling/resistance.
++ // Leave a living maintenance target at >=1 HP so repairing it cannot kill it first.
++ if(auto actor=it->proxy.get())if(auto* values=actor->AsActorValueOwner()){ApprovedProxyDamage allow;const float applied=std::min(1.f,std::max(0.f,health(*it)-1.f));if(applied>0)values->ModActorValue(RE::ACTOR_VALUE_MODIFIER::kDamage,RE::ActorValue::kHealth,-applied);SKSE::log::info("WRENCH_FIXED_DAMAGE actor={:08X} applied={}",actor->GetFormID(),applied);}
+  auto progress=currentGrowth();if(it->buff.apply(progress,false)){repairProxy(*it,progress);it->left=it->total=tttd::growth::lifetime(progress,it->kind);publish();SKSE::log::info("WRENCH_BUFF turret={:08X} damageBonus={} buffSeconds={} life={}",id,it->buff.amount,it->buff.left,it->left);}
+  else SKSE::log::info("WRENCH_COOLDOWN turret={:08X} remaining={}",id,it->buff.wrenchCD);
+ }
+@@ -43,7 +75,8 @@
+ std::atomic<HealthDamageFunction> previousHealthDamage{};
+ void wrenchHealthDamage(RE::Actor* target,RE::Actor* attacker,float damage){
+  const bool maintenance=ready.load(std::memory_order_acquire)&&wrenchDamageWindow.load(std::memory_order_acquire)&&attacker&&attacker->GetFormID()==0x14&&proxyActor(target);
+- if(auto prior=previousHealthDamage.load(std::memory_order_acquire))prior(target,attacker,maintenance?0.f:damage);
++ // Legitimate enemy damage retains the original chain even during a player swing.
++ if(auto prior=previousHealthDamage.load(std::memory_order_acquire)){if(maintenance)prior(target,attacker,0.f);else{ApprovedProxyDamage allow;prior(target,attacker,damage);}}
+ }
+ bool installWrenchDamageGuard(){
+  if(previousHealthDamage.load())return true;REL::Relocation<std::uintptr_t> table{RE::VTABLE_Character[0]};
+--- G:\SkyrimDev\TTTD\evidence\CP024_COMBAT_CORE\SCRIPTS_BEFORE\TTTDController.psc
++++ G:\SkyrimDev\TTTD\Source\Scripts\TTTDController.psc
+@@ -169,7 +169,9 @@
+ EndFunction
+ 
+ Function TauntCombatProxy(Actor enemyRef, Actor turretRef)
+-    If enemyRef && turretRef
++    If enemyRef && turretRef && enemyRef.GetCombatTarget() != turretRef
++        ; StartCombat alone can retain a target from an existing fight.
++        enemyRef.StopCombat()
+         enemyRef.StartCombat(turretRef)
+     EndIf
+ EndFunction

@@ -1,0 +1,12 @@
+{
+  "newARTO": 30,
+  "existingChangedModelOnly": [
+    "0x82f",
+    "0x830",
+    "0x831"
+  ],
+  "existingOtherBodies": "byte-identical",
+  "gameplayRecords": "byte-identical",
+  "profile": "unchanged; TTTD inactive",
+  "authoring": "houseCARL authored ARTO; structured project writer composes isolated inactive ESP"
+}

@@ -1,0 +1,38 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'E:\새 폴더\Captures\Skyrim Special Edition 2026-11-20 22-46-03.mp4':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp41isom
+    creation_time   : 2026-11-20T13:46:44.000000Z
+    artist          : Microsoft Game DVR
+    title           : Skyrim Special Edition
+  Duration: 00:00:43.10, start: 0.000000, bitrate: 7264 kb/s
+  Stream #0:0[0x1](und): Video: h264 (Main) (avc1 / 0x31637661), yuv420p(progressive), 1600x900 [SAR 1:1 DAR 16:9], 6944 kb/s, 28.41 fps, 60 tbr, 30k tbn, start 0.050000 (default)
+    Metadata:
+      creation_time   : 2026-11-20T13:46:44.000000Z
+      handler_name    : VideoHandler
+      encoder         : AVC Coding
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)
+    Metadata:
+      creation_time   : 2026-11-20T13:46:44.000000Z
+      handler_name    : SoundHandler
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> mjpeg (native))
+Press [q] to stop, [?] for help
+Output #0, image2, to 'G:\SkyrimDev\TTTD\evidence\CP018_RUNTIME_POLISH\video_%02d.jpg':
+  Metadata:
+    major_brand     : mp42
+    minor_version   : 0
+    compatible_brands: mp41isom
+    title           : Skyrim Special Edition
+    artist          : Microsoft Game DVR
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Video: mjpeg, yuv420p(pc, progressive), 480x270 [SAR 1:1 DAR 16:9], q=2-31, 200 kb/s, 0.17 fps, 0.17 tbn (default)
+    Metadata:
+      encoder         : Lavc63.1.102 mjpeg
+      creation_time   : 2026-11-20T13:46:44.000000Z
+      handler_name    : VideoHandler
+    Side data:
+      CPB properties: bitrate max/min/avg: 0/0/200000 buffer size: 0 vbv_delay: N/A
+frame=    3 fps=0.0 q=1.6 size=N/A time=00:00:18.00 bitrate=N/A speed=  35x elapsed=0:00:00.51    frame=    6 fps=5.9 q=1.6 size=N/A time=00:00:36.00 bitrate=N/A speed=35.2x elapsed=0:00:01.02    [out#0/image2 @ 000001d650a397c0] video:277KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+frame=    7 fps=6.1 q=1.6 Lsize=N/A time=00:00:42.00 bitrate=N/A speed=36.6x elapsed=0:00:01.14    

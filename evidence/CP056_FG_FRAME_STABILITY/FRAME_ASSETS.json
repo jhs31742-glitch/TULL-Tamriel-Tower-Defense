@@ -1,0 +1,194 @@
+[
+  {
+    "index": 0,
+    "path": "textures/TTTD/CP056/FG_Frame_00.dds",
+    "sha256": "e7b4a24411d87472c1ab4c348342c7175a881d2362c68ac189aa74c71786c942",
+    "mips": 9
+  },
+  {
+    "index": 1,
+    "path": "textures/TTTD/CP056/FG_Frame_01.dds",
+    "sha256": "5a363e174ce9252f39a270e66fe1258b34069c55461d9b5fdaf0fc10c2ad66c5",
+    "mips": 9
+  },
+  {
+    "index": 2,
+    "path": "textures/TTTD/CP056/FG_Frame_02.dds",
+    "sha256": "9c644a684884f939b97614f490e32572ff7441f65c9d3ba993d5d07d17b43ce0",
+    "mips": 9
+  },
+  {
+    "index": 3,
+    "path": "textures/TTTD/CP056/FG_Frame_03.dds",
+    "sha256": "728c4de799dc2f1a5a4fd9591c2bdfb70cd47e3a1f5a96201ea4e5cd627e42ac",
+    "mips": 9
+  },
+  {
+    "index": 4,
+    "path": "textures/TTTD/CP056/FG_Frame_04.dds",
+    "sha256": "1446492555223130c1179933b8ef4992a91eaa8241a38ad55047c646a77d4bcd",
+    "mips": 9
+  },
+  {
+    "index": 5,
+    "path": "textures/TTTD/CP056/FG_Frame_05.dds",
+    "sha256": "19d959c1a8ab2ff762218f8ae96db40d7672980213bcf123cf2728d177672372",
+    "mips": 9
+  },
+  {
+    "index": 6,
+    "path": "textures/TTTD/CP056/FG_Frame_06.dds",
+    "sha256": "16b0175f5f1f5d8c58e062c95b8175d5e3c3b5b339339a9c025642451fce0ab1",
+    "mips": 9
+  },
+  {
+    "index": 7,
+    "path": "textures/TTTD/CP056/FG_Frame_07.dds",
+    "sha256": "f1b9a6b32aa64fc66602d0df6743e9df5eca432c33ce1500b900a20342347732",
+    "mips": 9
+  },
+  {
+    "index": 8,
+    "path": "textures/TTTD/CP056/FG_Frame_08.dds",
+    "sha256": "8c435d2043ed9f89c432f7f31a8c1971765f3187c87cb9ad2c4f17ffdfe91cbd",
+    "mips": 9
+  },
+  {
+    "index": 9,
+    "path": "textures/TTTD/CP056/FG_Frame_09.dds",
+    "sha256": "b96b8968a0db5f58df5646235a0d5391ca78e9d6132df736e4be308cacbdc8cc",
+    "mips": 9
+  },
+  {
+    "index": 10,
+    "path": "textures/TTTD/CP056/FG_Frame_10.dds",
+    "sha256": "406ab4b7aa2d7b172cdd96cc9803264be7b342cd1dd7112b0bcfe9cb1db2f549",
+    "mips": 9
+  },
+  {
+    "index": 11,
+    "path": "textures/TTTD/CP056/FG_Frame_11.dds",
+    "sha256": "9b6688ea4ec3bf4dc925eed415e54f2a441e3007facab1560720b34caa6d42ed",
+    "mips": 9
+  },
+  {
+    "index": 12,
+    "path": "textures/TTTD/CP056/FG_Frame_12.dds",
+    "sha256": "717487da23849e4d504fa3005d72dfbff2e84b04bd96c0d513302d336dcf63a8",
+    "mips": 9
+  },
+  {
+    "index": 13,
+    "path": "textures/TTTD/CP056/FG_Frame_13.dds",
+    "sha256": "130b633706cafec5095c26012293f4133c60107ead3b8790a8f884226aa62cf5",
+    "mips": 9
+  },
+  {
+    "index": 14,
+    "path": "textures/TTTD/CP056/FG_Frame_14.dds",
+    "sha256": "e799b85bd703299d01f4bfe4120f491e0c5a215cc42da6244f188f2b5fd45eef",
+    "mips": 9
+  },
+  {
+    "index": 15,
+    "path": "textures/TTTD/CP056/FG_Frame_15.dds",
+    "sha256": "eece42f10829d864e55aefef1ce59bdb3d3e7b603c17dfc3cc5f73f0d38ffeef",
+    "mips": 9
+  },
+  {
+    "index": 16,
+    "path": "textures/TTTD/CP056/FG_Frame_16.dds",
+    "sha256": "3910d396ae530fb4e396e67541dcb45186282b45bdb5e431dc6c2611bb651ae7",
+    "mips": 9
+  },
+  {
+    "index": 17,
+    "path": "textures/TTTD/CP056/FG_Frame_17.dds",
+    "sha256": "01c57d852219a9a2f15cab90687603a3fb69970d345bdf067cd4bdecbc4d7069",
+    "mips": 9
+  },
+  {
+    "index": 18,
+    "path": "textures/TTTD/CP056/FG_Frame_18.dds",
+    "sha256": "8cd35a24fd3f44957bf9d6cf57fe6c0244f732e918e066f87c57cbf5ede78031",
+    "mips": 9
+  },
+  {
+    "index": 19,
+    "path": "textures/TTTD/CP056/FG_Frame_19.dds",
+    "sha256": "e64fa1ced6dc94fee58d1d5ad8e9ced05af644427edf3f21e2d152340152d7e1",
+    "mips": 9
+  },
+  {
+    "index": 20,
+    "path": "textures/TTTD/CP056/FG_Frame_20.dds",
+    "sha256": "b6c6edd2ae5de15ad51431ec89adffc5012c67c7202bde08bf10bdf57a714fa3",
+    "mips": 9
+  },
+  {
+    "index": 21,
+    "path": "textures/TTTD/CP056/FG_Frame_21.dds",
+    "sha256": "3bb21269743e9a9f9ece037879d17bce29add789a7bf3966940e6ae383246914",
+    "mips": 9
+  },
+  {
+    "index": 22,
+    "path": "textures/TTTD/CP056/FG_Frame_22.dds",
+    "sha256": "74f149f326a1cfc1a69acfc29ccd0a1217ec3575cd55dfa4dbb454c087aa66a0",
+    "mips": 9
+  },
+  {
+    "index": 23,
+    "path": "textures/TTTD/CP056/FG_Frame_23.dds",
+    "sha256": "981a76af763d804577201a76cdfdf86aad692aaa0e4e426d2bfcfbbc44346e03",
+    "mips": 9
+  },
+  {
+    "index": 24,
+    "path": "textures/TTTD/CP056/FG_Frame_24.dds",
+    "sha256": "d716a63a4ee4938ff56f280d40e08037c178e5da557348955a7ae56c547e114c",
+    "mips": 9
+  },
+  {
+    "index": 25,
+    "path": "textures/TTTD/CP056/FG_Frame_25.dds",
+    "sha256": "caaec91a2a946d2048725acfaeb7ca247f6a2f2ec1366989d6ab48a2339f8ca2",
+    "mips": 9
+  },
+  {
+    "index": 26,
+    "path": "textures/TTTD/CP056/FG_Frame_26.dds",
+    "sha256": "2636214c6d928623f7582c652481ef1925c5fae15af06fa58b3bdab7da35bfa2",
+    "mips": 9
+  },
+  {
+    "index": 27,
+    "path": "textures/TTTD/CP056/FG_Frame_27.dds",
+    "sha256": "196ff5121a8da63d01df8e70c96cb7c29881fd7cc84030a582cfd32e23cb6a05",
+    "mips": 9
+  },
+  {
+    "index": 28,
+    "path": "textures/TTTD/CP056/FG_Frame_28.dds",
+    "sha256": "2ecff32cdd9334cc7c20fa457880b2aaa6848f4e3808368af299575ea8c75bcc",
+    "mips": 9
+  },
+  {
+    "index": 29,
+    "path": "textures/TTTD/CP056/FG_Frame_29.dds",
+    "sha256": "f92f0c72481dd602392b6678a49920141d9585b0c10e1a480b4b69caef3176ff",
+    "mips": 9
+  },
+  {
+    "index": 30,
+    "path": "textures/TTTD/CP056/FG_Frame_30.dds",
+    "sha256": "45e626f2f0c78ac394d8617f676eeada64c65cb9e698364659845bc473929919",
+    "mips": 9
+  },
+  {
+    "index": 31,
+    "path": "textures/TTTD/CP056/FG_Frame_31.dds",
+    "sha256": "02711936680e5ab1d11107c3e0c5db4ca6a0bc2094ffa9ef8f34ba472d7441ae",
+    "mips": 9
+  }
+]

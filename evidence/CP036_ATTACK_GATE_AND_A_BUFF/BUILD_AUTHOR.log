@@ -1,0 +1,6 @@
+msbuild 버전 18.10.1-1.26427.6+3cd27c13e(.NET Framework용)
+
+  author_attack.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP036_ATTACK_GATE_AND_A_BUFF\AUTHOR_BUILD\Release\author_attack.exe
+  audit_tree.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP036_ATTACK_GATE_AND_A_BUFF\AUTHOR_BUILD\Release\audit_tree.exe
+  author_buff.cpp
+  author_buff.vcxproj -> G:\SkyrimDev\TTTD\evidence\CP036_ATTACK_GATE_AND_A_BUFF\AUTHOR_BUILD\Release\author_buff.exe

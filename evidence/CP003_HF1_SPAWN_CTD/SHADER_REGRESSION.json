@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "before_rejected": [
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP003_HF1_SPAWN_CTD\\BEFORE\\TTTD_HoverTurret.nif",
+      "generated_shapes": 3,
+      "issues": [
+        "HTFlashGeometry1: Glow_Map flag with non-GlowShader type",
+        "HTFlashGeometry1: missing diffuse map",
+        "HTFlashGeometry1: missing normal map",
+        "HTFlashGeometry1: missing glow map",
+        "HTFlashGeometry1: degenerate UV triangle 0",
+        "HTFlashGeometry1: degenerate UV triangle 1",
+        "HTFlashGeometry1: degenerate UV triangle 2",
+        "HTFlashGeometry1: degenerate UV triangle 3",
+        "HTFlashGeometry1: degenerate UV triangle 4",
+        "HTFlashGeometry1: degenerate UV triangle 5",
+        "HTFlashGeometry1: degenerate UV triangle 6",
+        "HTFlashGeometry1: degenerate UV triangle 7",
+        "HTFlashGeometry2: Glow_Map flag with non-GlowShader type",
+        "HTFlashGeometry2: missing diffuse map",
+        "HTFlashGeometry2: missing normal map",
+        "HTFlashGeometry2: missing glow map",
+        "HTFlashGeometry2: degenerate UV triangle 0",
+        "HTFlashGeometry2: degenerate UV triangle 1",
+        "HTFlashGeometry2: degenerate UV triangle 2",
+        "HTFlashGeometry2: degenerate UV triangle 3",
+        "HTFlashGeometry2: degenerate UV triangle 4",
+        "HTFlashGeometry2: degenerate UV triangle 5",
+        "HTFlashGeometry2: degenerate UV triangle 6",
+        "HTFlashGeometry2: degenerate UV triangle 7",
+        "HTFlashGeometry3: Glow_Map flag with non-GlowShader type",
+        "HTFlashGeometry3: missing diffuse map",
+        "HTFlashGeometry3: missing normal map",
+        "HTFlashGeometry3: missing glow map",
+        "HTFlashGeometry3: degenerate UV triangle 0",
+        "HTFlashGeometry3: degenerate UV triangle 1",
+        "HTFlashGeometry3: degenerate UV triangle 2",
+        "HTFlashGeometry3: degenerate UV triangle 3",
+        "HTFlashGeometry3: degenerate UV triangle 4",
+        "HTFlashGeometry3: degenerate UV triangle 5",
+        "HTFlashGeometry3: degenerate UV triangle 6",
+        "HTFlashGeometry3: degenerate UV triangle 7"
+      ]
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP003_HF1_SPAWN_CTD\\BEFORE\\TTTD_Bullet.nif",
+      "generated_shapes": 1,
+      "issues": [
+        "TTTDTracer: Glow_Map flag with non-GlowShader type",
+        "TTTDTracer: missing diffuse map",
+        "TTTDTracer: missing normal map",
+        "TTTDTracer: missing glow map",
+        "TTTDTracer: degenerate UV triangle 0",
+        "TTTDTracer: degenerate UV triangle 1",
+        "TTTDTracer: degenerate UV triangle 2",
+        "TTTDTracer: degenerate UV triangle 3",
+        "TTTDTracer: degenerate UV triangle 4",
+        "TTTDTracer: degenerate UV triangle 5",
+        "TTTDTracer: degenerate UV triangle 6",
+        "TTTDTracer: degenerate UV triangle 7"
+      ]
+    }
+  ],
+  "after_accepted": [
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\TTTD_HoverTurret.nif",
+      "generated_shapes": 3,
+      "issues": []
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\TTTD_Bullet.nif",
+      "generated_shapes": 1,
+      "issues": []
+    }
+  ],
+  "game_retest": "PENDING"
+}

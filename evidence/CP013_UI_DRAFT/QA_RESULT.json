@@ -1,0 +1,17 @@
+{
+  "scope": "UI_DRAFT_ONLY",
+  "allNumericUpgradeDescriptions": true,
+  "stageValues": "30/60/90 and rank3 inline90% passed",
+  "maintenanceClaimPair": true,
+  "sharedOnlyDurability": true,
+  "flameTauntUpgradeSample": true,
+  "baselineRates": [
+    6,
+    2,
+    1,
+    0.8
+  ],
+  "userLayoutPreserved": true,
+  "newIndependentBlocks": 5,
+  "fonts": 50
+}

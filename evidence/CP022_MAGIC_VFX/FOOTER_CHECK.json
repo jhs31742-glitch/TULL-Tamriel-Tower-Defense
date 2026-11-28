@@ -1,0 +1,22 @@
+[
+  {
+    "name": "FlameSpray.nif",
+    "oldFooter": "0100000000000000",
+    "newFooter": "0100000000000000"
+  },
+  {
+    "name": "IceLance.nif",
+    "oldFooter": "0100000000000000",
+    "newFooter": "0100000000000000"
+  },
+  {
+    "name": "MortarOrb.nif",
+    "oldFooter": "0100000000000000",
+    "newFooter": "0100000000000000"
+  },
+  {
+    "name": "FrostCharge.nif",
+    "oldFooter": "0100000000000000",
+    "newFooter": "0100000000000000"
+  }
+]

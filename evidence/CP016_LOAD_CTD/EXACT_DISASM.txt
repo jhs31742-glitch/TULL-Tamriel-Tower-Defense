@@ -1,0 +1,47 @@
+crash bytes: 83a2869182b78ba5
+-- RVA dd6780 --
+-- RVA b27570 --
+00b27570 xchg ecx, eax
+00b27571 call 0xf6e2a5a5
+00b27576 movsd dword ptr [rdi], dword ptr [rsi]
+00b27577 mov eax, 0xbc62ba53
+00b2757c pop rdx
+00b2757d mov ah, 0x60
+00b2757f fisub dword ptr [rsi]
+00b27581 movabs byte ptr [0x84a388f338003e45], al
+00b2758a sar esi, cl
+00b2758c jrcxz 0x140b2752a
+00b2758e nop 
+00b2758f stc 
+00b27590 pushfq 
+00b27591 xchg byte ptr [rbp + 0x2d], dh
+00b27594 and dword ptr [rdx - 0x487d6e7a], 0xffffff8b
+00b2759c movsd dword ptr [rdi], dword ptr [rsi]
+00b2759d sbb edi, dword ptr [rsi + 0x5d]
+00b275a0 mov bh, 0xf6
+00b275a2 jp 0x140b27579
+00b275a4 push rbx
+00b275a5 jne 0x140b275c4
+00b275a7 insb byte ptr [rdi], dx
+-- RVA b27595 --
+00b27595 and dword ptr [rdx - 0x487d6e7a], 0xffffff8b
+00b2759c movsd dword ptr [rdi], dword ptr [rsi]
+00b2759d sbb edi, dword ptr [rsi + 0x5d]
+00b275a0 mov bh, 0xf6
+00b275a2 jp 0x140b27579
+00b275a4 push rbx
+00b275a5 jne 0x140b275c4
+00b275a7 insb byte ptr [rdi], dx
+-- RVA dd6930 --
+00dd6930 movabs al, byte ptr [0x7e6814304768db0a]
+00dd6939 in eax, dx
+00dd693a jb 0x140dd6951
+00dd693c mov eax, 0x9a5cbdad
+00dd6941 push rsp
+00dd6942 cmp bh, byte ptr [rbx + rsi*8 + 0x64]
+00dd6946 loope 0x140dd6900
+00dd6948 retf 0xe41b
+00dd694b mov esi, 0x673795a3
+00dd6950 cwde 
+00dd6951 xor cl, cl
+00dd6954 add al, 3

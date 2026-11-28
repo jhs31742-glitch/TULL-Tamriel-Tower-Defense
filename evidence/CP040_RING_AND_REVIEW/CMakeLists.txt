@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.24)
+project(TTTD_ChargeRingAuthor LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 20)
+add_executable(charge_author charge_author.cpp)
+target_include_directories(charge_author PRIVATE G:/SkyrimDev/BasicAttackMagic/parallel/S03_NIF_ASSEMBLY/generator/vendor/nifly/include G:/SkyrimDev/BasicAttackMagic/parallel/S03_NIF_ASSEMBLY/generator/vendor/nifly/external/half G:/SkyrimDev/BasicAttackMagic/parallel/S03_NIF_ASSEMBLY/generator/vendor/nifly/external)
+target_link_libraries(charge_author PRIVATE G:/SkyrimDev/BasicAttackMagic/parallel/S03_NIF_ASSEMBLY/work/build/nifly/src/nifly.lib)
+target_compile_options(charge_author PRIVATE /utf-8 /EHsc)

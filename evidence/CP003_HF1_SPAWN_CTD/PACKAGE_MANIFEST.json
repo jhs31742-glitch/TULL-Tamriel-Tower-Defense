@@ -1,0 +1,152 @@
+[
+  {
+    "path": "DESIGN_DIRECTION_KO.md",
+    "size": 3424,
+    "sha256": "3a784435c884bdd79dc1087fe90a33f3fc69909e504089806f4de67b98a824e7",
+    "installed_identical": true
+  },
+  {
+    "path": "meshes/TTTD/MagMuzzle.nif",
+    "size": 681,
+    "sha256": "2edc38d70120f5bcbe4aee223fb4f84380b6796c5623713b2273c5479b4e7f41",
+    "installed_identical": true
+  },
+  {
+    "path": "meshes/TTTD/TTTD_Bullet.nif",
+    "size": 1386,
+    "sha256": "64213d9e792b07e0154aa61443699ad8c3701ecc49db5979ed81bb0829e49607",
+    "installed_identical": true
+  },
+  {
+    "path": "meshes/TTTD/TTTD_HoverTurret.nif",
+    "size": 3355258,
+    "sha256": "e30fb736ca10cb85c80349f5c9d7d6e350e5eb6573d0a582b6b6df0f9f9f3e5b",
+    "installed_identical": true
+  },
+  {
+    "path": "PrismaUI/views/TTTD/index.html",
+    "size": 1390,
+    "sha256": "7131a355a02350497432013b193940cc8faeb19a3892e6c8c9002dede88e00c4",
+    "installed_identical": true
+  },
+  {
+    "path": "README_TTTD_KO.md",
+    "size": 9116,
+    "sha256": "73e65377461ad2b6744dc2ce87c0eaff614e81ea6c77bc632decedafef9fb254",
+    "installed_identical": true
+  },
+  {
+    "path": "Scripts/TTTDController.pex",
+    "size": 7952,
+    "sha256": "37b1e1d4aff3e9a1716f59b8a2c66f73fa7302a911f85fd54be6e146c26826a8",
+    "installed_identical": true
+  },
+  {
+    "path": "Scripts/TTTDDeployEffect.pex",
+    "size": 743,
+    "sha256": "2206446426da26eb337c3dcac6a8ce28187265fe3b02cc17f3d3b1b15fe2672e",
+    "installed_identical": true
+  },
+  {
+    "path": "Scripts/TTTDNative.pex",
+    "size": 800,
+    "sha256": "cd9b01a97773a7803fefaeb44b8bf0ac32abece8929c79b134fa1f10e8b414d9",
+    "installed_identical": true
+  },
+  {
+    "path": "Scripts/TTTDPlayerAlias.pex",
+    "size": 674,
+    "sha256": "a3570aab897efe23e91682012d29b806fe4f6c14b618f622676e2884da77bc5c",
+    "installed_identical": true
+  },
+  {
+    "path": "SEQ/TULL Tamriel Tower Defense.seq",
+    "size": 4,
+    "sha256": "4afdb5f6dfcbc03310f8ea1f56c5211b58bfb88be6ce9f327ad2a6694338c4df",
+    "installed_identical": true
+  },
+  {
+    "path": "SKSE/Plugins/TTTDNative.dll",
+    "size": 614400,
+    "sha256": "89e3c42511c7543487012115ff62469f2a16468463675c9a0e533665fd9ee1ad",
+    "installed_identical": true
+  },
+  {
+    "path": "sound/fx/TTTD/wpn_assaultcarb_fire_3d_01.wav",
+    "size": 161352,
+    "sha256": "7cded77d38780db23c5cc79d6f50d24dbd972ad9a4626c59f4a04590540c226e",
+    "installed_identical": true
+  },
+  {
+    "path": "sound/fx/TTTD/wpn_assaultcarb_fire_3d_02.wav",
+    "size": 159434,
+    "sha256": "1ff503c6e8bd332c93ba64d7c1020a0ce2b9d13bf722100da8e83af6c796ef5d",
+    "installed_identical": true
+  },
+  {
+    "path": "sound/fx/TTTD/wpn_assaultcarb_fire_3d_03.wav",
+    "size": 138374,
+    "sha256": "ee5713f7b1f5255594b43555d0ddd9e23f83605364849053882ac05130d5711c",
+    "installed_identical": true
+  },
+  {
+    "path": "Source/Scripts/TTTDController.psc",
+    "size": 7277,
+    "sha256": "f66394f128cc76e467b8c3b1f36201bf056d444669dc28a19aac721359c0c3a6",
+    "installed_identical": true
+  },
+  {
+    "path": "Source/Scripts/TTTDDeployEffect.psc",
+    "size": 295,
+    "sha256": "6ff749c8bca504100f4739f6458ae0b7a0c2a27b7f58fe0d659abd8361a0de95",
+    "installed_identical": true
+  },
+  {
+    "path": "Source/Scripts/TTTDNative.psc",
+    "size": 265,
+    "sha256": "9184daffb4adcff569f494cf6707626f50c605ceab243dee11e71b4c6ff8006b",
+    "installed_identical": true
+  },
+  {
+    "path": "Source/Scripts/TTTDPlayerAlias.psc",
+    "size": 204,
+    "sha256": "5b6a6d641184db7f44b9a77d8176ad820cf72f1a3ca8bb7acd7c4ac69046fae7",
+    "installed_identical": true
+  },
+  {
+    "path": "textures/TTTD/HT_Atlas_d.dds",
+    "size": 1398256,
+    "sha256": "8c183256dccc33157bae056f02c81b2dc11c4087ecbb12d5a9145a88ae211a3c",
+    "installed_identical": true
+  },
+  {
+    "path": "textures/TTTD/HT_Atlas_g.dds",
+    "size": 1398256,
+    "sha256": "7db2b0f6471941261e8575f22b225119f7142d3be3124a4c0c42d34203622fd7",
+    "installed_identical": true
+  },
+  {
+    "path": "textures/TTTD/HT_Atlas_n.dds",
+    "size": 1398256,
+    "sha256": "8e462cd767b69ad266f0427df014c5913992c1dabfdc397e27b09f1273caf988",
+    "installed_identical": true
+  },
+  {
+    "path": "textures/TTTD/TTTD_Flash_d.dds",
+    "size": 176,
+    "sha256": "50e9a49e6691f95046911cc1b0b0fe4a42816fca55f4d267656d86af8583a6ac",
+    "installed_identical": true
+  },
+  {
+    "path": "THIRD_PARTY_NOTICES.txt",
+    "size": 4351,
+    "sha256": "d595b76a56f1fd5bb00c36d3790f882748c52345c8f209c4bc0d2c3d2aa800f0",
+    "installed_identical": true
+  },
+  {
+    "path": "TULL Tamriel Tower Defense.esp",
+    "size": 2409,
+    "sha256": "3b4a1e7e25565a65aeec18211362a42a0d0cc1922a5fb2899f1753a27e2787af",
+    "installed_identical": true
+  }
+]

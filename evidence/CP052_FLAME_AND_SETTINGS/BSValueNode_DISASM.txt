@@ -1,0 +1,45 @@
+descriptor 0x1e9dee0
+vtable 0x17874c0
+SLOT 0x19 target 0x140d38ce0
+140d38ce0: adc dword ptr [rbp + 0x3e], ebp
+140d38ce3: mov word ptr [rsi - 0x27], es
+140d38ce6: xchg ebx, eax
+140d38ce7: jl 0x140d38c6f
+140d38ce9: lahf 
+SLOT 0x1e target 0x140c613e0
+140c613e0: pushfq 
+140c613e1: and bh, byte ptr [rbp + 0x3cb466b7]
+140c613e7: movsd dword ptr [rdi], dword ptr [rsi]
+140c613e8: mov esp, 0x8dea1cb4
+SLOT 0x30 target 0x140d39060
+140d39060: sub ch, bl
+140d39062: test eax, 0x32e8074a
+140d39067: and byte ptr [r10 - 0x7c], spl
+140d3906b: lahf 
+140d3906c: xchg esp, eax
+140d3906d: movsb byte ptr [rdi], byte ptr [rsi]
+140d3906e: adc dl, byte ptr [rax - 0x5ebf955f]
+140d39074: test ebx, edi
+140d39076: pop rsi
+140d39077: in eax, dx
+140d39078: call ptr [rsi - 0xc3646d]
+140d3907e: sbb r12, r8
+140d39081: jbe 0x140d39018
+140d39083: cwde 
+140d39084: std 
+140d39085: ret 0x37b3
+SLOT 0x35 target 0x140c57b80
+140c57b80: xchg dword ptr [rdi - 0x6f393e1f], edx
+140c57b86: push -0x7b9a41fd
+140c57b8b: cmpsb byte ptr [rsi], byte ptr [rdi]
+140c57b8c: scasd eax, dword ptr [rdi]
+140c57b8d: adc byte ptr [rdx + 0x5aaccc63], ah
+140c57b93: or byte ptr [rcx - 0xb], ch
+140c57b96: mov ebp, 0xb8dfc487
+140c57b9b: fdiv st(1)
+140c57b9d: lodsb al, byte ptr [rsi]
+140c57b9e: test dword ptr [rdx + rbp*8 + 0x794ee1de], 0xed38e7f1
+140c57ba9: outsd dx, dword ptr [rsi]
+140c57baa: mov ebp, 0x6ba9cb72
+140c57baf: push rbx
+140c57bb0: jge 0x140c57b9a

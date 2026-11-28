@@ -1,0 +1,1931 @@
+Skyrim SSE v1.5.97
+CrashLoggerSSE v1-15-0-0 Oct 12 2024 11:33:37
+
+Unhandled exception "EXCEPTION_ACCESS_VIOLATION" at 0x7FF7DD00139C SkyrimSE.exe+0C6139C	call [rax+0x10]
+Exception Flags: 0x00000000
+Number of Parameters: 2
+Access Violation: Tried to read memory at 0x000000000010
+
+SYSTEM SPECS:
+	OS: Microsoft Windows 11 Home v10.0.22631
+	CPU: AuthenticAMD AMD Ryzen 5 5600X 6-Core Processor             
+	GPU #1: Nvidia NVIDIA GeForce RTX 4070 SUPER
+	GPU #2: Nvidia NVIDIA GeForce RTX 4070 SUPER
+	GPU #3: Microsoft Basic Render Driver
+	PHYSICAL MEMORY: 18.82 GB/31.93 GB
+	GPU MEMORY: 4.25/10.97 GB
+
+PROBABLE CALL STACK:
+	[ 0] 0x7FF7DD00139C SkyrimSE.exe+0C6139C -> 69160+0x1C	call [rax+0x10]
+	[ 1] 0x7FF7DD06A7B3 SkyrimSE.exe+0CCA7B3 -> 70909+0x4D3	mov r9, rax
+	[ 2] 0x7FF7DD067740 SkyrimSE.exe+0CC7740 -> 70880+0x60	movzx esi, al
+	[ 3] 0x7FF7DD06290A SkyrimSE.exe+0CC290A -> 70797+0x5A	inc ebx
+	[ 4] 0x7FF7DD00150A SkyrimSE.exe+0C6150A -> 69162+0x6A	mov rbx, [rsp+0x30]
+	[ 5] 0x7FF7DCFF7195 SkyrimSE.exe+0C57195 -> 68918+0x15	mov rcx, [rbx+0x40]
+	[ 6] 0x7FF7DCFF8F4A SkyrimSE.exe+0C58F4A -> 68959+0x1A	mov rdx, rdi
+	[ 7] 0x7FF7DCFF2851 SkyrimSE.exe+0C52851 -> 68836+0x31	mov rsi, [rsp+0x38]
+	[ 8] 0x7FF7DC5C26DD SkyrimSE.exe+02226DD -> 17274+0x2CD	mov rbx, rax
+	[ 9] 0x7FF7DC5AA050 SkyrimSE.exe+020A050 -> 16528+0x20	mov rcx, [rbx+0x80]
+	[10] 0x7FF7DC4E7203 SkyrimSE.exe+0147203 -> 12902+0x103	test al, al
+	[11] 0x7FF7DCFAD6BD SkyrimSE.exe+0C0D6BD -> 67147+0x3D	mov rcx, [0x00007FF7DF30B9D8]
+	[12] 0x7FFC44F5259D KERNEL32.DLL+001259D
+	[13] 0x7FFC4548AF78    ntdll.dll+005AF78
+
+REGISTERS:
+	RAX 0x0                (size_t) [0]
+	RCX 0x2439D2DC28C      (void*)
+	RDX 0x7FF7DF3B4B58     (void* -> SkyrimSE.exe+3014B58	enter 0xB128, 0xDD)
+	RBX 0x2439D2DC28C      (void*)
+	RSP 0x7C66CCEBC0       (void*)
+	RBP 0x7C66CCEC70       (void*)
+	RSI 0x0                (size_t) [0]
+	RDI 0x7FF7DF3B4B58     (void* -> SkyrimSE.exe+3014B58	enter 0xB128, 0xDD)
+	R8  0xD8537C           (size_t) [14177148]
+	R9  0xC5BA3B           (size_t) [12958267]
+	R10 0xD8537CEE         (size_t) [3629350126]
+	R11 0x7C66CCEBF8       (void*)
+	R12 0x242C5386308      (void*)
+	R13 0x2439D365A80      (NiControllerSequence*)
+	R14 0x242C53851C0      (void*)
+	R15 0x0                (size_t) [0]
+
+STACK:
+	[RSP+0   ] 0x0                (size_t) [0]
+	[RSP+8   ] 0x7C66CCEBF0       (void*)
+	[RSP+10  ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+18  ] 0x2437780F500      (NiAlphaProperty*)
+	[RSP+20  ] 0x2439CA221C8      (void*)
+	[RSP+28  ] 0x7FF7DD06A7B3     (void* -> SkyrimSE.exe+0CCA7B3	mov r9, rax)
+	[RSP+30  ] 0x0                (size_t) [0]
+	[RSP+38  ] 0x243476A9C03      (void*)
+	[RSP+40  ] 0x0                (size_t) [0]
+	[RSP+48  ] 0x2437780F500      (NiAlphaProperty*)
+	[RSP+50  ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+58  ] 0x2439CB8AF80      (BSTriShape*)
+		Name: "BrightGlowMesh01:0"
+		RTTIName: "BSTriShape"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Checking Parent: 0
+			Name: "BrightGlowMesh01"
+			RTTIName: "NiBillboardNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Checking Parent: 0
+				Name: "AS_BeamAxis"
+				RTTIName: "NiNode"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+				Checking Parent: 0
+					Name: "FireSprayFX01"
+					RTTIName: "BSFadeNode"
+					ExtraData[0] Name: "BGED"
+					ExtraData[1] Name: "BSX"
+					Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "BrightGlowMesh01:0"
+	[RSP+60  ] 0x0                (size_t) [0]
+	[RSP+68  ] 0x0                (size_t) [0]
+	[RSP+70  ] 0x8                (size_t) [8]
+	[RSP+78  ] 0x24300000000      (void*)
+	[RSP+80  ] 0x2439CA02980      (NiMultiTargetTransformController*)
+	[RSP+88  ] 0x7FF7DCFF2DA9     (void* -> SkyrimSE.exe+0C52DA9	mov ecx, [rdi+0x04])
+	[RSP+90  ] 0x240511DAB90      (void*)
+	[RSP+98  ] 0x242C5386308      (void*)
+	[RSP+A0  ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+A8  ] 0x7C66CCEC98       (void*)
+	[RSP+B0  ] 0x0                (size_t) [0]
+	[RSP+B8  ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+C0  ] 0x0                (size_t) [0]
+	[RSP+C8  ] 0x2439D365A80      (NiControllerSequence*)
+	[RSP+D0  ] 0x2437791B150      (NiDefaultAVObjectPalette*)
+	[RSP+D8  ] 0x2437816B200      (NiControllerManager*)
+	[RSP+E0  ] 0x7C66CCEF40       (void*)
+	[RSP+E8  ] 0x7FF7DD067740     (void* -> SkyrimSE.exe+0CC7740	movzx esi, al)
+	[RSP+F0  ] 0x2439D365A80      (NiControllerSequence*)
+	[RSP+F8  ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+100 ] 0x2437791B150      (NiDefaultAVObjectPalette*)
+	[RSP+108 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+110 ] 0x7C66CCEF40       (void*)
+	[RSP+118 ] 0x7FF7DD068C75     (void* -> SkyrimSE.exe+0CC8C75	mov rdx, [rbx+0x28])
+	[RSP+120 ] 0x7C66CCEF40       (void*)
+	[RSP+128 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+130 ] 0x2437791B150      (NiDefaultAVObjectPalette*)
+	[RSP+138 ] 0x243779183B0      (NiTransformInterpolator*)
+	[RSP+140 ] 0x21E237BC         (size_t) [568473532]
+	[RSP+148 ] 0x24300000000      (void*)
+	[RSP+150 ] 0x7C66CCEF40       (void*)
+	[RSP+158 ] 0x0                (size_t) [0]
+	[RSP+160 ] 0x2437816B200      (NiControllerManager*)
+	[RSP+168 ] 0x2439D365A80      (NiControllerSequence*)
+	[RSP+170 ] 0x2437816B200      (NiControllerManager*)
+	[RSP+178 ] 0x7C66CCEF40       (void*)
+	[RSP+180 ] 0x0                (size_t) [0]
+	[RSP+188 ] 0x7FF7DD06290A     (void* -> SkyrimSE.exe+0CC290A	inc ebx)
+	[RSP+190 ] 0xA50E178F         (size_t) [2769164175]
+	[RSP+198 ] 0x0                (size_t) [0]
+	[RSP+1A0 ] 0x8ED101D7         (size_t) [2396062167]
+	[RSP+1A8 ] 0x7FF782BA2D83     (size_t) [140701026889091]
+	[RSP+1B0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+1B8 ] 0x7C66CCEF78       (void*)
+	[RSP+1C0 ] 0x7C66CCEF80       (void*)
+	[RSP+1C8 ] 0x240E418A9B0      (BGSArtObject*)
+		File: "TULL Tamriel Tower Defense.esp"
+		Flags: 0x00000008 kInitialized
+		FormID: 0xFE4EE84B
+		FormType: ArtObject (125)
+	[RSP+1D0 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+1D8 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+1E0 ] 0x7C66CCEF40       (void*)
+	[RSP+1E8 ] 0x7C66CCEF80       (void*)
+	[RSP+1F0 ] 0x2                (size_t) [2]
+	[RSP+1F8 ] 0x7FF7DD00150A     (void* -> SkyrimSE.exe+0C6150A	mov rbx, [rsp+0x30])
+	[RSP+200 ] 0xFFFFFFFFFFFFFF01 (size_t) [uint: 18446744073709551361 int: -255]
+	[RSP+208 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+210 ] 0x7C89E3D75D       (size_t) [534889355101]
+	[RSP+218 ] 0x2439C6606A0      (BSXFlags*)
+	[RSP+220 ] 0x7C66CCEF40       (void*)
+	[RSP+228 ] 0x7FF7DCFF7195     (void* -> SkyrimSE.exe+0C57195	mov rcx, [rbx+0x40])
+	[RSP+230 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+238 ] 0x7C66CCEF40       (void*)
+	[RSP+240 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+248 ] 0x7FF7DD62F7A0     (void* -> SkyrimSE.exe+128F7A0	mov rax, rbx)
+	[RSP+250 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+258 ] 0x7FF7DCFF8F4A     (void* -> SkyrimSE.exe+0C58F4A	mov rdx, rdi)
+	[RSP+260 ] 0x2439CB8A080      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+268 ] 0x7C66CCEF40       (void*)
+	[RSP+270 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+278 ] 0x0                (size_t) [0]
+	[RSP+280 ] 0x7C66CCEF40       (void*)
+	[RSP+288 ] 0x7FF7DCFF2851     (void* -> SkyrimSE.exe+0C52851	mov rsi, [rsp+0x38])
+	[RSP+290 ] 0x2439CB8A080      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+298 ] 0x2439CB8A080      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+2A0 ] 0x2439CA23280      (BSFadeNode*)
+		Name: "FireSprayFX01"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BGED"
+		ExtraData[1] Name: "BSX"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "FireSprayFX01"
+	[RSP+2A8 ] 0x0                (size_t) [0]
+	[RSP+2B0 ] 0x243846A20C0      (BGSArtObjectCloneTask*)
+	[RSP+2B8 ] 0x7FF7DC5C26DD     (void* -> SkyrimSE.exe+02226DD	mov rbx, rax)
+	[RSP+2C0 ] 0x0                (size_t) [0]
+	[RSP+2C8 ] 0x0                (size_t) [0]
+	[RSP+2D0 ] 0x242B1076800      (void*)
+	[RSP+2D8 ] 0x0                (size_t) [0]
+	[RSP+2E0 ] 0x29CAB0100        (size_t) [11218387200]
+	[RSP+2E8 ] 0x2407128C440      (void*)
+	[RSP+2F0 ] 0x6E61527961727053 (size_t) [7953729098192416851]
+	[RSP+2F8 ] 0x24071006567      (void*)
+	[RSP+300 ] 0x8000000200000000 (size_t) [uint: 9223372045444710400 int: -9223372028264841216]
+	[RSP+308 ] 0x2400000000D      (void*)
+	[RSP+310 ] 0x7FF700000002     (size_t) [140698833649666]
+	[RSP+318 ] 0x7C66CCEEB8       (char*) "ge"
+	[RSP+320 ] 0x10000            (size_t) [65536]
+	[RSP+328 ] 0x80               (size_t) [128]
+	[RSP+330 ] 0xFFFFFFFFFFFFFFFF (size_t) [uint: 18446744073709551615 int: -1]
+	[RSP+338 ] 0x2                (size_t) [2]
+	[RSP+340 ] 0x0                (size_t) [0]
+	[RSP+348 ] 0x0                (size_t) [0]
+	[RSP+350 ] 0x0                (size_t) [0]
+	[RSP+358 ] 0x2439CEB2680      (void*)
+	[RSP+360 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+368 ] 0x7FF7DCDB588F     (void* -> SkyrimSE.exe+0A1588F	lea r8d, [rbx+0x0F])
+	[RSP+370 ] 0x24078024200      (void*)
+	[RSP+378 ] 0x7FF7DC4F0ACE     (void* -> SkyrimSE.exe+0150ACE	xor eax, eax)
+	[RSP+380 ] 0x2                (size_t) [2]
+	[RSP+388 ] 0x1009CEB26C0      (size_t) [1102144284352]
+	[RSP+390 ] 0xFA000000C2       (size_t) [1073741824194]
+	[RSP+398 ] 0x7FF7DE15348C     (void* -> SkyrimSE.exe+1DB348C	fisubr [rbp-0x52211042])
+	[RSP+3A0 ] 0x7C66CCEFC0       (void*)
+	[RSP+3A8 ] 0x2439D20C080      (void*)
+	[RSP+3B0 ] 0x14               (size_t) [20]
+	[RSP+3B8 ] 0x10000000000      (size_t) [1099511627776]
+	[RSP+3C0 ] 0xFE000000DE       (size_t) [1090921693406]
+	[RSP+3C8 ] 0x7FF7DE153488     (void* -> SkyrimSE.exe+1DB3488	fisubr [rbp-0x52211042])
+	[RSP+3D0 ] 0x2439CE6BF70      (void*)
+	[RSP+3D8 ] 0x2439D1C4080      (void*)
+	[RSP+3E0 ] 0x22400000001      (size_t) [2353642078209]
+	[RSP+3E8 ] 0x3F8000003F800000 (size_t) [4575657222473777152]
+	[RSP+3F0 ] 0x3F800000         (size_t) [1065353216]
+	[RSP+3F8 ] 0x7FF7DCDBCF94     (void* -> SkyrimSE.exe+0A1CF94	movsxd rcx, eax)
+	[RSP+400 ] 0x2439CE6BD80      (BShkbAnimationGraph*)
+		Project Name: "SprayRange"
+	[RSP+408 ] 0x7FF7DDA9AD80     (char*) "Et"
+	[RSP+410 ] 0x7C66CCF5D0       (void*)
+	[RSP+418 ] 0x0                (size_t) [0]
+	[RSP+420 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+428 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+430 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+438 ] 0x7FF7DCDBD5AD     (void* -> SkyrimSE.exe+0A1D5AD	or word ptr [rbx+0x102], 0x01)
+	[RSP+440 ] 0x2439D33E9F0      (hkbStateMachine::StateInfo*)
+	[RSP+448 ] 0x7C66CCF5D0       (void*)
+	[RSP+450 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+458 ] 0x1                (size_t) [1]
+	[RSP+460 ] 0x0                (size_t) [0]
+	[RSP+468 ] 0x7FF7DCDBC0E2     (void* -> SkyrimSE.exe+0A1C0E2	test bl, bl)
+	[RSP+470 ] 0x15               (size_t) [21]
+	[RSP+478 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+480 ] 0x48               (size_t) [72]
+	[RSP+488 ] 0x7FF7DCD9C459     (void* -> SkyrimSE.exe+09FC459	lea r8d, [rsi+0x0F])
+	[RSP+490 ] 0x2                (size_t) [2]
+	[RSP+498 ] 0x2                (size_t) [2]
+	[RSP+4A0 ] 0x0                (size_t) [0]
+	[RSP+4A8 ] 0x7C66CCF5D0       (void*)
+	[RSP+4B0 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+4B8 ] 0x0                (size_t) [0]
+	[RSP+4C0 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+4C8 ] 0x7FF7DCDB669C     (void* -> SkyrimSE.exe+0A1669C	mov r15, [rsp+0xC0])
+	[RSP+4D0 ] 0x1                (size_t) [1]
+	[RSP+4D8 ] 0x1                (size_t) [1]
+	[RSP+4E0 ] 0x1                (size_t) [1]
+	[RSP+4E8 ] 0x1                (size_t) [1]
+	[RSP+4F0 ] 0x2439CA7C800      (void*)
+	[RSP+4F8 ] 0x7FFBC8751453     (void* -> EngineFixes.dll+00F1453	mov rdi, [rsp+0x30] |  src\tbbmalloc\frontend.cpp:3194 scalable_aligned_free)
+	[RSP+500 ] 0x0                (size_t) [0]
+	[RSP+508 ] 0x2439CE6BD80      (BShkbAnimationGraph*)
+		Project Name: "SprayRange"
+	[RSP+510 ] 0x2439CA7C860      (void*)
+	[RSP+518 ] 0x7FF700000015     (size_t) [140698833649685]
+	[RSP+520 ] 0x7FF7DD8BF2A0     (void* -> SkyrimSE.exe+151F2A0	add [rax], al)
+	[RSP+528 ] 0x7FF7DCFA520A     (void* -> SkyrimSE.exe+0C0520A	xor eax, eax)
+	[RSP+530 ] 0x0                (size_t) [0]
+	[RSP+538 ] 0x7C66CCF1D8       (void*)
+	[RSP+540 ] 0x2439CE6BF70      (void*)
+	[RSP+548 ] 0x0                (size_t) [0]
+	[RSP+550 ] 0x3A               (size_t) [58]
+	[RSP+558 ] 0x7FF7DCE8F4FB     (void* -> SkyrimSE.exe+0AEF4FB	nop)
+	[RSP+560 ] 0x2439CEB2210      (void*)
+	[RSP+568 ] 0x3A               (size_t) [58]
+	[RSP+570 ] 0x7C66CCF220       (void*)
+	[RSP+578 ] 0x7FF7DD8BF2A0     (void* -> SkyrimSE.exe+151F2A0	add [rax], al)
+	[RSP+580 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+588 ] 0x7C66CCF1D8       (void*)
+	[RSP+590 ] 0x7C66CCF5D0       (void*)
+	[RSP+598 ] 0x7FFBC8750BB5     (void* -> EngineFixes.dll+00F0BB5	mov r8d, eax |  src\tbbmalloc\frontend.cpp:2574 rml::internal::MemoryPool::getTLS (mangled: ?getTLS@MemoryPool@internal@rml@@QEAAPEAVTLSData@23@_N@Z))
+	[RSP+5A0 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+5A8 ] 0x7FFBC8750BB5     (void* -> EngineFixes.dll+00F0BB5	mov r8d, eax |  src\tbbmalloc\frontend.cpp:2574 rml::internal::MemoryPool::getTLS (mangled: ?getTLS@MemoryPool@internal@rml@@QEAAPEAVTLSData@23@_N@Z))
+	[RSP+5B0 ] 0x7C66CCF5D0       (void*)
+	[RSP+5B8 ] 0x7FFB4DEC59F3     (void* -> AnimationInjector.dll+00659F3	mov rbx, [rsp+0x1D0])
+	[RSP+5C0 ] 0x0                (size_t) [0]
+	[RSP+5C8 ] 0x7FF7DE195E70     (hkContainerHeapAllocator::Allocator*)
+	[RSP+5D0 ] 0x0                (size_t) [0]
+	[RSP+5D8 ] 0x0                (size_t) [0]
+	[RSP+5E0 ] 0x2439CEB1580      (void*)
+	[RSP+5E8 ] 0x2439CEB1580      (void*)
+	[RSP+5F0 ] 0x0                (size_t) [0]
+	[RSP+5F8 ] 0x7FF7DCD67CAC     (void* -> SkyrimSE.exe+09C7CAC	mov r8d, ebx)
+	[RSP+600 ] 0x7C66CCF5D0       (void*)
+	[RSP+608 ] 0x8                (size_t) [8]
+	[RSP+610 ] 0x8                (size_t) [8]
+	[RSP+618 ] 0x0                (size_t) [0]
+	[RSP+620 ] 0x2439CEB1580      (void*)
+	[RSP+628 ] 0x7FF7DCD6AE69     (void* -> SkyrimSE.exe+09CAE69	mov rbx, [rsp+0x40])
+	[RSP+630 ] 0x8                (size_t) [8]
+	[RSP+638 ] 0x8                (size_t) [8]
+	[RSP+640 ] 0x7FF7DDA9B540     (void* -> SkyrimSE.exe+16FB540	and ah, bh)
+	[RSP+648 ] 0x2439CEB0830      (void*)
+	[RSP+650 ] 0x7C66CCF5D0       (void*)
+	[RSP+658 ] 0x2439CEB0C80      (void*)
+	[RSP+660 ] 0x0                (size_t) [0]
+	[RSP+668 ] 0x7FF7DCD6AB07     (void* -> SkyrimSE.exe+09CAB07	mov r9d, [rdi+0x0C])
+	[RSP+670 ] 0x2439D33EBA0      (BGSGamebryoSequenceGenerator*)
+		Name: "mSprayStartSequence"
+		ID: 0x00000002
+	[RSP+678 ] 0x7C66CCF301       (void*)
+	[RSP+680 ] 0x0                (size_t) [0]
+	[RSP+688 ] 0x7FFBC8750BB5     (void* -> EngineFixes.dll+00F0BB5	mov r8d, eax |  src\tbbmalloc\frontend.cpp:2574 rml::internal::MemoryPool::getTLS (mangled: ?getTLS@MemoryPool@internal@rml@@QEAAPEAVTLSData@23@_N@Z))
+	[RSP+690 ] 0x2439CA7C860      (void*)
+	[RSP+698 ] 0x7FF7DCDB588F     (void* -> SkyrimSE.exe+0A1588F	lea r8d, [rbx+0x0F])
+	[RSP+6A0 ] 0x2439CEB0830      (void*)
+	[RSP+6A8 ] 0x2439D33EBA0      (BGSGamebryoSequenceGenerator*)
+		Name: "mSprayStartSequence"
+		ID: 0x00000002
+	[RSP+6B0 ] 0x7C66CCF5D0       (void*)
+	[RSP+6B8 ] 0x7FFBC8750BB5     (void* -> EngineFixes.dll+00F0BB5	mov r8d, eax |  src\tbbmalloc\frontend.cpp:2574 rml::internal::MemoryPool::getTLS (mangled: ?getTLS@MemoryPool@internal@rml@@QEAAPEAVTLSData@23@_N@Z))
+	[RSP+6C0 ] 0x0                (size_t) [0]
+	[RSP+6C8 ] 0x0                (size_t) [0]
+	[RSP+6D0 ] 0x2439CEB0830      (void*)
+	[RSP+6D8 ] 0x90               (size_t) [144]
+	[RSP+6E0 ] 0x7C66CCF5D0       (void*)
+	[RSP+6E8 ] 0x2439CEB0C80      (void*)
+	[RSP+6F0 ] 0x0                (size_t) [0]
+	[RSP+6F8 ] 0x0                (size_t) [0]
+	[RSP+700 ] 0x2439CEB0C80      (void*)
+	[RSP+708 ] 0x4                (size_t) [4]
+	[RSP+710 ] 0x7C66CCF3E1       (void*)
+	[RSP+718 ] 0x7FFBC875149E     (void* -> EngineFixes.dll+00F149E	mov rbx, rax |  src\tbbmalloc\frontend.cpp:3115 scalable_aligned_malloc)
+	[RSP+720 ] 0x2439CAA2AC0      (void*)
+	[RSP+728 ] 0x2439CEB0830      (void*)
+	[RSP+730 ] 0x2439CEB0830      (void*)
+	[RSP+738 ] 0x0                (size_t) [0]
+	[RSP+740 ] 0x2439CEB0830      (void*)
+	[RSP+748 ] 0x7FF7DCD67872     (void* -> SkyrimSE.exe+09C7872	mov [rdi], rbx)
+	[RSP+750 ] 0x2439CEB0830      (void*)
+	[RSP+758 ] 0x7C66CCF3E1       (void*)
+	[RSP+760 ] 0x90               (size_t) [144]
+	[RSP+768 ] 0x2439CEB0830      (void*)
+	[RSP+770 ] 0x0                (size_t) [0]
+	[RSP+778 ] 0x7FF7DCDB588F     (void* -> SkyrimSE.exe+0A1588F	lea r8d, [rbx+0x0F])
+	[RSP+780 ] 0x2439CEB0830      (void*)
+	[RSP+788 ] 0x0                (size_t) [0]
+	[RSP+790 ] 0x24300000004      (void*)
+	[RSP+798 ] 0x2439CEB0C80      (void*)
+	[RSP+7A0 ] 0x2439CEB1530      (void*)
+	[RSP+7A8 ] 0x7C66CCF510       (void*)
+	[RSP+7B0 ] 0x2439CEB0830      (void*)
+	[RSP+7B8 ] 0x2439CEB1580      (void*)
+	[RSP+7C0 ] 0x0                (size_t) [0]
+	[RSP+7C8 ] 0x2439CB716C0      (BSAnimationGraphManager*)
+	[RSP+7D0 ] 0x100000001        (size_t) [4294967297]
+	[RSP+7D8 ] 0x2407128C340      (void*)
+	[RSP+7E0 ] 0x2439CAA2980      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+7E8 ] 0x2407128C2C0      (void*)
+	[RSP+7F0 ] 0x8000000100000000 (size_t) [uint: 9223372041149743104 int: -9223372032559808512]
+	[RSP+7F8 ] 0x2407128C2C0      (void*)
+	[RSP+800 ] 0x24300000001      (void*)
+	[RSP+808 ] 0x7C66CCF3A8       (void*)
+	[RSP+810 ] 0x24300010000      (void*)
+	[RSP+818 ] 0x7FF700000080     (size_t) [140698833649792]
+	[RSP+820 ] 0xFFFFFFFFFFFFFFFF (size_t) [uint: 18446744073709551615 int: -1]
+	[RSP+828 ] 0x1                (size_t) [1]
+	[RSP+830 ] 0x2439CEAF000      (NiTPrimitiveArray<BSAnimNoteListener::BSAnimReceiverType *>*)
+	[RSP+838 ] 0x2439D33E4B0      (hkbStateMachine*)
+		Name: "SprayFXBehavior"
+		ID: 0x00000000
+	[RSP+840 ] 0x0                (size_t) [0]
+	[RSP+848 ] 0x2439CEB0830      (void*)
+	[RSP+850 ] 0x0                (size_t) [0]
+	[RSP+858 ] 0x7FF7DCDB3BA6     (void* -> SkyrimSE.exe+0A13BA6	mov r15, [rsp+0x50])
+	[RSP+860 ] 0x24300000001      (void*)
+	[RSP+868 ] 0x7FFBC87502F6     (void* -> EngineFixes.dll+00F02F6	mov r8d, [rdi+0x68])
+	[RSP+870 ] 0x1                (size_t) [1]
+	[RSP+878 ] 0x2439CEB0C80      (void*)
+	[RSP+880 ] 0x2439CEB1530      (void*)
+	[RSP+888 ] 0x7C66CCF510       (void*)
+	[RSP+890 ] 0x2439CEB1530      (void*)
+	[RSP+898 ] 0x7FF7DCD6A735     (void* -> SkyrimSE.exe+09CA735	test dword ptr [rbx+0x08], 0x80000000)
+	[RSP+8A0 ] 0x2439CB71600      (BSLightingShaderMaterialGlowmap*)
+		Feature: kGlowMap
+		Type: "kLighting"
+	[RSP+8A8 ] 0x2439CEB1530      (void*)
+	[RSP+8B0 ] 0x2439CEB1530      (void*)
+	[RSP+8B8 ] 0x7C66CCF5D0       (void*)
+	[RSP+8C0 ] 0x2439CAA2840      (hkbBehaviorGraph*)
+		Name: "SprayRangeBehavior.hkb"
+		ID: 0x0000FFFF
+	[RSP+8C8 ] 0x7FF7DCDEE3FF     (void* -> SkyrimSE.exe+0A4E3FF	mov ecx, [rsp+0xE8])
+	[RSP+8D0 ] 0x2439CEB1530      (void*)
+	[RSP+8D8 ] 0x0                (size_t) [0]
+	[RSP+8E0 ] 0x0                (size_t) [0]
+	[RSP+8E8 ] 0x2439CAA2840      (hkbBehaviorGraph*)
+		Name: "SprayRangeBehavior.hkb"
+		ID: 0x0000FFFF
+	[RSP+8F0 ] 0x2439CEB1580      (void*)
+	[RSP+8F8 ] 0x2439CEB0C80      (void*)
+	[RSP+900 ] 0x2439CEB1530      (void*)
+	[RSP+908 ] 0x7C66CCF510       (void*)
+	[RSP+910 ] 0x7C66CCF5D0       (void*)
+	[RSP+918 ] 0x7FFBC8751401     (void* -> EngineFixes.dll+00F1401	mov eax, ecx |  src\tbbmalloc\frontend.cpp:3194 scalable_aligned_free src\tbbmalloc\frontend.cpp:3115 scalable_aligned_free)
+	[RSP+920 ] 0x0                (size_t) [0]
+	[RSP+928 ] 0x243277B2000      (hkbVariableValueSet*)
+	[RSP+930 ] 0x2439CE859F0      (void*)
+	[RSP+938 ] 0x2407128C240      (void*)
+	[RSP+940 ] 0x2439CEB1530      (void*)
+	[RSP+948 ] 0x0                (size_t) [0]
+	[RSP+950 ] 0x0                (size_t) [0]
+	[RSP+958 ] 0xFFFFFFFF00000000 (size_t) [uint: 18446744069414584320 int: -4294967296]
+	[RSP+960 ] 0x7C66CCF7A8       (void*)
+	[RSP+968 ] 0x1                (size_t) [1]
+	[RSP+970 ] 0x24078024968      (char*) "g"
+	[RSP+978 ] 0x7FF7DD8D1D00     (char*) "
+"
+	[RSP+980 ] 0x2439CAA2840      (hkbBehaviorGraph*)
+		Name: "SprayRangeBehavior.hkb"
+		ID: 0x0000FFFF
+	[RSP+988 ] 0x7C66CCF5D0       (void*)
+	[RSP+990 ] 0x0                (size_t) [0]
+	[RSP+998 ] 0x7FF7DCD8FCA1     (void* -> SkyrimSE.exe+09EFCA1	mov [rsi+0x08], rbx)
+	[RSP+9A0 ] 0x0                (size_t) [0]
+	[RSP+9A8 ] 0x0                (size_t) [0]
+	[RSP+9B0 ] 0x0                (size_t) [0]
+	[RSP+9B8 ] 0x7FF700000080     (size_t) [140698833649792]
+	[RSP+9C0 ] 0x2439CE6BD80      (BShkbAnimationGraph*)
+		Project Name: "SprayRange"
+	[RSP+9C8 ] 0x7FF7DCE8F5D6     (void* -> SkyrimSE.exe+0AEF5D6	mov rax, [rsp+0x58])
+	[RSP+9D0 ] 0x3A               (size_t) [58]
+	[RSP+9D8 ] 0x24078024968      (char*) "g"
+	[RSP+9E0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+9E8 ] 0x2439CB71758      (void*)
+	[RSP+9F0 ] 0x0                (size_t) [0]
+	[RSP+9F8 ] 0x1                (size_t) [1]
+	[RSP+A00 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+A08 ] 0x7C66CCF778       (void*)
+	[RSP+A10 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+A18 ] 0x0                (size_t) [0]
+	[RSP+A20 ] 0x1                (size_t) [1]
+	[RSP+A28 ] 0x7FFBC87502F6     (void* -> EngineFixes.dll+00F02F6	mov r8d, [rdi+0x68] |  src\tbbmalloc\frontend.cpp:2544 rml::internal::Block::freeOwnObject (mangled: ?freeOwnObject@Block@internal@rml@@QEAAXPEAX@Z))
+	[RSP+A30 ] 0x0                (size_t) [0]
+	[RSP+A38 ] 0x0                (size_t) [0]
+	[RSP+A40 ] 0xFFFFFFFFFFFFFF00 (size_t) [uint: 18446744073709551360 int: -256]
+	[RSP+A48 ] 0x0                (size_t) [0]
+	[RSP+A50 ] 0x2439CEB0690      (void*)
+	[RSP+A58 ] 0x7FFBC8751453     (void* -> EngineFixes.dll+00F1453	mov rdi, [rsp+0x30] |  src\tbbmalloc\frontend.cpp:3194 scalable_aligned_free)
+	[RSP+A60 ] 0x7C66CCF7A8       (void*)
+	[RSP+A68 ] 0x1                (size_t) [1]
+	[RSP+A70 ] 0x2439CEB0690      (void*)
+	[RSP+A78 ] 0x2439CE841F0      (NiFloatInterpolator*)
+	[RSP+A80 ] 0x24384680E68      (ModelReferenceEffect*)
+	[RSP+A88 ] 0x7FF7DCFA520A     (void* -> SkyrimSE.exe+0C0520A	xor eax, eax)
+	[RSP+A90 ] 0x0                (size_t) [0]
+	[RSP+A98 ] 0x7C66CCF6A0       (void*)
+	[RSP+AA0 ] 0x7C66CCF6F9       (void*)
+	[RSP+AA8 ] 0x24384680E68      (ModelReferenceEffect*)
+	[RSP+AB0 ] 0x2439CEB0698      (void*)
+	[RSP+AB8 ] 0x7FF7DC890D08     (void* -> SkyrimSE.exe+04F0D08	nop)
+	[RSP+AC0 ] 0x24327020A00      (void*)
+	[RSP+AC8 ] 0x2439CB71708      (void*)
+	[RSP+AD0 ] 0x2439CB71710      (void*)
+	[RSP+AD8 ] 0x2439CB716C0      (BSAnimationGraphManager*)
+	[RSP+AE0 ] 0x0                (size_t) [0]
+	[RSP+AE8 ] 0x0                (size_t) [0]
+	[RSP+AF0 ] 0x0                (size_t) [0]
+	[RSP+AF8 ] 0x0                (size_t) [0]
+	[RSP+B00 ] 0x2439CB716C0      (BSAnimationGraphManager*)
+	[RSP+B08 ] 0x7FFBC87502F6     (void* -> EngineFixes.dll+00F02F6	mov r8d, [rdi+0x68] |  src\tbbmalloc\frontend.cpp:2544 rml::internal::Block::freeOwnObject (mangled: ?freeOwnObject@Block@internal@rml@@QEAAXPEAX@Z))
+	[RSP+B10 ] 0x0                (size_t) [0]
+	[RSP+B18 ] 0x7FF700000000     (size_t) [140698833649664]
+	[RSP+B20 ] 0x0                (size_t) [0]
+	[RSP+B28 ] 0x7FF7DD8C11A8     (void* -> SkyrimSE.exe+15211A8	sahf)
+	[RSP+B30 ] 0x2439CE68E00      (void*)
+	[RSP+B38 ] 0x7FFBC8751453     (void* -> EngineFixes.dll+00F1453	mov rdi, [rsp+0x30] |  src\tbbmalloc\frontend.cpp:3194 scalable_aligned_free)
+	[RSP+B40 ] 0x7C66CCF6A0       (void*)
+	[RSP+B48 ] 0x7FF7DD8C11A8     (void* -> SkyrimSE.exe+15211A8	sahf)
+	[RSP+B50 ] 0x2439CE68E00      (void*)
+	[RSP+B58 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+B60 ] 0x2439C655000      (void*)
+	[RSP+B68 ] 0x7FF7DCFA520A     (void* -> SkyrimSE.exe+0C0520A	xor eax, eax)
+	[RSP+B70 ] 0x0                (size_t) [0]
+	[RSP+B78 ] 0x7C66CCF7A8       (void*)
+	[RSP+B80 ] 0x0                (size_t) [0]
+	[RSP+B88 ] 0x0                (size_t) [0]
+	[RSP+B90 ] 0x0                (size_t) [0]
+	[RSP+B98 ] 0x0                (size_t) [0]
+	[RSP+BA0 ] 0x0                (size_t) [0]
+	[RSP+BA8 ] 0x0                (size_t) [0]
+	[RSP+BB0 ] 0x0                (size_t) [0]
+	[RSP+BB8 ] 0x0                (size_t) [0]
+	[RSP+BC0 ] 0x0                (size_t) [0]
+	[RSP+BC8 ] 0x0                (size_t) [0]
+	[RSP+BD0 ] 0x5                (size_t) [5]
+	[RSP+BD8 ] 0x24078024968      (char*) "g"
+	[RSP+BE0 ] 0x0                (size_t) [0]
+	[RSP+BE8 ] 0x0                (size_t) [0]
+	[RSP+BF0 ] 0x243846A20C0      (BGSArtObjectCloneTask*)
+	[RSP+BF8 ] 0x2408E4ABF80      (BackgroundProcessThread*)
+	[RSP+C00 ] 0x3                (size_t) [3]
+	[RSP+C08 ] 0x7FF7DC5AA050     (void* -> SkyrimSE.exe+020A050	mov rcx, [rbx+0x80])
+	[RSP+C10 ] 0x0                (size_t) [0]
+	[RSP+C18 ] 0x243846A20C0      (BGSArtObjectCloneTask*)
+	[RSP+C20 ] 0x24078024968      (char*) "g"
+	[RSP+C28 ] 0x2439C655000      (void*)
+	[RSP+C30 ] 0x243846A20C0      (BGSArtObjectCloneTask*)
+	[RSP+C38 ] 0x7FF7DC4E7203     (void* -> SkyrimSE.exe+0147203	test al, al)
+	[RSP+C40 ] 0x243846A20C0      (BGSArtObjectCloneTask*)
+	[RSP+C48 ] 0x0                (size_t) [0]
+	[RSP+C50 ] 0x0                (size_t) [0]
+	[RSP+C58 ] 0x298C             (size_t) [10636]
+	[RSP+C60 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+C68 ] 0x0                (size_t) [0]
+	[RSP+C70 ] 0x0                (size_t) [0]
+	[RSP+C78 ] 0x0                (size_t) [0]
+	[RSP+C80 ] 0x0                (size_t) [0]
+	[RSP+C88 ] 0x0                (size_t) [0]
+	[RSP+C90 ] 0x0                (size_t) [0]
+	[RSP+C98 ] 0x0                (size_t) [0]
+	[RSP+CA0 ] 0x2408E4ABF80      (BackgroundProcessThread*)
+	[RSP+CA8 ] 0x7FF7DCFAD6BD     (void* -> SkyrimSE.exe+0C0D6BD	mov rcx, [0x00007FF7DF30B9D8])
+	[RSP+CB0 ] 0x2                (size_t) [2]
+	[RSP+CB8 ] 0x2408E4ABF80      (BackgroundProcessThread*)
+	[RSP+CC0 ] 0x243846A20C0      (BGSArtObjectCloneTask*)
+	[RSP+CC8 ] 0x23E387FCAE8      (void*)
+	[RSP+CD0 ] 0x2408E4ABF80      (BackgroundProcessThread*)
+	[RSP+CD8 ] 0x0                (size_t) [0]
+	[RSP+CE0 ] 0x0                (size_t) [0]
+	[RSP+CE8 ] 0x7FFC44F5259D     (void* -> KERNEL32.DLL+001259D	mov ecx, eax)
+	[RSP+CF0 ] 0x0                (size_t) [0]
+	[RSP+CF8 ] 0x0                (size_t) [0]
+	[RSP+D00 ] 0x0                (size_t) [0]
+	[RSP+D08 ] 0x0                (size_t) [0]
+	[RSP+D10 ] 0x0                (size_t) [0]
+	[RSP+D18 ] 0x7FFC4548AF78     (void* -> ntdll.dll+005AF78	jmp 0x00007FFC4548AF99)
+	[RSP+D20 ] 0x0                (size_t) [0]
+	[RSP+D28 ] 0x0                (size_t) [0]
+	[RSP+D30 ] 0x0                (size_t) [0]
+	[RSP+D38 ] 0x0                (size_t) [0]
+	[RSP+D40 ] 0x0                (size_t) [0]
+	[RSP+D48 ] 0x0                (size_t) [0]
+	[RSP+D50 ] 0x9BB32C6700000000 (size_t) [uint: 11219359917603291136 int: -7227384156106260480]
+	[RSP+D58 ] 0x0                (size_t) [0]
+	[RSP+D60 ] 0x4F0FFFFFB30      (size_t) [5433133628208]
+	[RSP+D68 ] 0x7FFC42CA1A60     (void* -> KERNELBASE.dll+0181A60	mov [rsp+0x10], rbx)
+	[RSP+D70 ] 0x7C66CCDD00       (void*)
+	[RSP+D78 ] 0xF9B2F26C0E0000FF (size_t) [uint: 17992710007203823871 int: -454034066505727745]
+	[RSP+D80 ] 0x7FFCD9793607     (size_t) [140723957085703]
+	[RSP+D88 ] 0x7C66CCDD00       (void*)
+	[RSP+D90 ] 0x0                (size_t) [0]
+	[RSP+D98 ] 0x0                (size_t) [0]
+	[RSP+DA0 ] 0x0                (size_t) [0]
+	[RSP+DA8 ] 0x0                (size_t) [0]
+	[RSP+DB0 ] 0x0                (size_t) [0]
+	[RSP+DB8 ] 0x0                (size_t) [0]
+	[RSP+DC0 ] 0x0                (size_t) [0]
+	[RSP+DC8 ] 0x0                (size_t) [0]
+	[RSP+DD0 ] 0x0                (size_t) [0]
+	[RSP+DD8 ] 0x0                (size_t) [0]
+	[RSP+DE0 ] 0x0                (size_t) [0]
+	[RSP+DE8 ] 0x0                (size_t) [0]
+	[RSP+DF0 ] 0x0                (size_t) [0]
+	[RSP+DF8 ] 0x0                (size_t) [0]
+	[RSP+E00 ] 0x0                (size_t) [0]
+	[RSP+E08 ] 0x0                (size_t) [0]
+	[RSP+E10 ] 0x0                (size_t) [0]
+	[RSP+E18 ] 0x0                (size_t) [0]
+	[RSP+E20 ] 0x0                (size_t) [0]
+	[RSP+E28 ] 0x0                (size_t) [0]
+	[RSP+E30 ] 0x0                (size_t) [0]
+	[RSP+E38 ] 0x0                (size_t) [0]
+	[RSP+E40 ] 0x0                (size_t) [0]
+	[RSP+E48 ] 0x0                (size_t) [0]
+	[RSP+E50 ] 0x0                (size_t) [0]
+	[RSP+E58 ] 0x0                (size_t) [0]
+	[RSP+E60 ] 0x0                (size_t) [0]
+	[RSP+E68 ] 0x0                (size_t) [0]
+	[RSP+E70 ] 0x0                (size_t) [0]
+	[RSP+E78 ] 0x0                (size_t) [0]
+	[RSP+E80 ] 0x0                (size_t) [0]
+	[RSP+E88 ] 0x0                (size_t) [0]
+	[RSP+E90 ] 0x0                (size_t) [0]
+	[RSP+E98 ] 0x0                (size_t) [0]
+	[RSP+EA0 ] 0x0                (size_t) [0]
+	[RSP+EA8 ] 0x0                (size_t) [0]
+	[RSP+EB0 ] 0x0                (size_t) [0]
+	[RSP+EB8 ] 0x0                (size_t) [0]
+	[RSP+EC0 ] 0x0                (size_t) [0]
+	[RSP+EC8 ] 0x0                (size_t) [0]
+	[RSP+ED0 ] 0x0                (size_t) [0]
+	[RSP+ED8 ] 0x0                (size_t) [0]
+	[RSP+EE0 ] 0x0                (size_t) [0]
+	[RSP+EE8 ] 0x0                (size_t) [0]
+	[RSP+EF0 ] 0x0                (size_t) [0]
+	[RSP+EF8 ] 0x0                (size_t) [0]
+	[RSP+F00 ] 0x0                (size_t) [0]
+	[RSP+F08 ] 0x0                (size_t) [0]
+	[RSP+F10 ] 0x0                (size_t) [0]
+	[RSP+F18 ] 0x0                (size_t) [0]
+	[RSP+F20 ] 0x0                (size_t) [0]
+	[RSP+F28 ] 0x0                (size_t) [0]
+	[RSP+F30 ] 0x0                (size_t) [0]
+	[RSP+F38 ] 0x0                (size_t) [0]
+	[RSP+F40 ] 0x0                (size_t) [0]
+	[RSP+F48 ] 0x0                (size_t) [0]
+	[RSP+F50 ] 0x0                (size_t) [0]
+	[RSP+F58 ] 0x0                (size_t) [0]
+	[RSP+F60 ] 0x0                (size_t) [0]
+	[RSP+F68 ] 0x0                (size_t) [0]
+	[RSP+F70 ] 0x0                (size_t) [0]
+	[RSP+F78 ] 0x0                (size_t) [0]
+	[RSP+F80 ] 0x0                (size_t) [0]
+	[RSP+F88 ] 0x0                (size_t) [0]
+	[RSP+F90 ] 0x0                (size_t) [0]
+	[RSP+F98 ] 0x0                (size_t) [0]
+	[RSP+FA0 ] 0x0                (size_t) [0]
+	[RSP+FA8 ] 0x0                (size_t) [0]
+	[RSP+FB0 ] 0x0                (size_t) [0]
+	[RSP+FB8 ] 0x0                (size_t) [0]
+	[RSP+FC0 ] 0x0                (size_t) [0]
+	[RSP+FC8 ] 0x0                (size_t) [0]
+	[RSP+FD0 ] 0x0                (size_t) [0]
+	[RSP+FD8 ] 0x0                (size_t) [0]
+	[RSP+FE0 ] 0x0                (size_t) [0]
+	[RSP+FE8 ] 0x0                (size_t) [0]
+	[RSP+FF0 ] 0x0                (size_t) [0]
+	[RSP+FF8 ] 0x0                (size_t) [0]
+	[RSP+1000] 0x0                (size_t) [0]
+	[RSP+1008] 0x0                (size_t) [0]
+	[RSP+1010] 0x0                (size_t) [0]
+	[RSP+1018] 0x0                (size_t) [0]
+	[RSP+1020] 0x0                (size_t) [0]
+	[RSP+1028] 0x0                (size_t) [0]
+	[RSP+1030] 0x0                (size_t) [0]
+	[RSP+1038] 0x0                (size_t) [0]
+	[RSP+1040] 0x0                (size_t) [0]
+	[RSP+1048] 0x0                (size_t) [0]
+	[RSP+1050] 0x0                (size_t) [0]
+	[RSP+1058] 0x0                (size_t) [0]
+	[RSP+1060] 0x0                (size_t) [0]
+	[RSP+1068] 0x0                (size_t) [0]
+	[RSP+1070] 0x0                (size_t) [0]
+	[RSP+1078] 0x0                (size_t) [0]
+	[RSP+1080] 0x0                (size_t) [0]
+	[RSP+1088] 0x0                (size_t) [0]
+	[RSP+1090] 0x0                (size_t) [0]
+	[RSP+1098] 0x0                (size_t) [0]
+	[RSP+10A0] 0x0                (size_t) [0]
+	[RSP+10A8] 0x0                (size_t) [0]
+	[RSP+10B0] 0x0                (size_t) [0]
+	[RSP+10B8] 0x0                (size_t) [0]
+	[RSP+10C0] 0x0                (size_t) [0]
+	[RSP+10C8] 0x0                (size_t) [0]
+	[RSP+10D0] 0x0                (size_t) [0]
+	[RSP+10D8] 0x0                (size_t) [0]
+	[RSP+10E0] 0x0                (size_t) [0]
+	[RSP+10E8] 0x0                (size_t) [0]
+	[RSP+10F0] 0x0                (size_t) [0]
+	[RSP+10F8] 0x0                (size_t) [0]
+	[RSP+1100] 0x0                (size_t) [0]
+	[RSP+1108] 0x0                (size_t) [0]
+	[RSP+1110] 0x0                (size_t) [0]
+	[RSP+1118] 0x0                (size_t) [0]
+	[RSP+1120] 0x0                (size_t) [0]
+	[RSP+1128] 0x0                (size_t) [0]
+	[RSP+1130] 0x0                (size_t) [0]
+	[RSP+1138] 0x0                (size_t) [0]
+	[RSP+1140] 0x0                (size_t) [0]
+	[RSP+1148] 0x0                (size_t) [0]
+	[RSP+1150] 0x0                (size_t) [0]
+	[RSP+1158] 0x0                (size_t) [0]
+	[RSP+1160] 0x0                (size_t) [0]
+	[RSP+1168] 0x0                (size_t) [0]
+	[RSP+1170] 0x0                (size_t) [0]
+	[RSP+1178] 0x0                (size_t) [0]
+	[RSP+1180] 0x0                (size_t) [0]
+	[RSP+1188] 0x0                (size_t) [0]
+	[RSP+1190] 0x0                (size_t) [0]
+	[RSP+1198] 0x0                (size_t) [0]
+	[RSP+11A0] 0x0                (size_t) [0]
+	[RSP+11A8] 0x0                (size_t) [0]
+	[RSP+11B0] 0x0                (size_t) [0]
+	[RSP+11B8] 0x0                (size_t) [0]
+	[RSP+11C0] 0x0                (size_t) [0]
+	[RSP+11C8] 0x0                (size_t) [0]
+	[RSP+11D0] 0x0                (size_t) [0]
+	[RSP+11D8] 0x0                (size_t) [0]
+	[RSP+11E0] 0x0                (size_t) [0]
+	[RSP+11E8] 0x0                (size_t) [0]
+	[RSP+11F0] 0x0                (size_t) [0]
+	[RSP+11F8] 0x0                (size_t) [0]
+	[RSP+1200] 0x0                (size_t) [0]
+	[RSP+1208] 0x0                (size_t) [0]
+	[RSP+1210] 0x0                (size_t) [0]
+	[RSP+1218] 0x0                (size_t) [0]
+	[RSP+1220] 0x0                (size_t) [0]
+	[RSP+1228] 0x0                (size_t) [0]
+	[RSP+1230] 0x0                (size_t) [0]
+	[RSP+1238] 0x0                (size_t) [0]
+	[RSP+1240] 0x0                (size_t) [0]
+	[RSP+1248] 0x0                (size_t) [0]
+	[RSP+1250] 0x0                (size_t) [0]
+	[RSP+1258] 0x0                (size_t) [0]
+	[RSP+1260] 0x0                (size_t) [0]
+	[RSP+1268] 0x0                (size_t) [0]
+	[RSP+1270] 0x0                (size_t) [0]
+	[RSP+1278] 0x0                (size_t) [0]
+	[RSP+1280] 0x0                (size_t) [0]
+	[RSP+1288] 0x0                (size_t) [0]
+	[RSP+1290] 0x0                (size_t) [0]
+	[RSP+1298] 0x0                (size_t) [0]
+	[RSP+12A0] 0x0                (size_t) [0]
+	[RSP+12A8] 0x0                (size_t) [0]
+	[RSP+12B0] 0x0                (size_t) [0]
+	[RSP+12B8] 0x0                (size_t) [0]
+	[RSP+12C0] 0x0                (size_t) [0]
+	[RSP+12C8] 0x0                (size_t) [0]
+	[RSP+12D0] 0x0                (size_t) [0]
+	[RSP+12D8] 0x0                (size_t) [0]
+	[RSP+12E0] 0x0                (size_t) [0]
+	[RSP+12E8] 0x0                (size_t) [0]
+	[RSP+12F0] 0x0                (size_t) [0]
+	[RSP+12F8] 0x0                (size_t) [0]
+	[RSP+1300] 0x0                (size_t) [0]
+	[RSP+1308] 0x0                (size_t) [0]
+	[RSP+1310] 0x0                (size_t) [0]
+	[RSP+1318] 0x0                (size_t) [0]
+	[RSP+1320] 0x0                (size_t) [0]
+	[RSP+1328] 0x0                (size_t) [0]
+	[RSP+1330] 0x0                (size_t) [0]
+	[RSP+1338] 0x0                (size_t) [0]
+	[RSP+1340] 0x0                (size_t) [0]
+	[RSP+1348] 0x0                (size_t) [0]
+	[RSP+1350] 0x0                (size_t) [0]
+	[RSP+1358] 0x0                (size_t) [0]
+	[RSP+1360] 0x0                (size_t) [0]
+	[RSP+1368] 0x0                (size_t) [0]
+	[RSP+1370] 0x0                (size_t) [0]
+	[RSP+1378] 0x0                (size_t) [0]
+	[RSP+1380] 0x0                (size_t) [0]
+	[RSP+1388] 0x0                (size_t) [0]
+	[RSP+1390] 0x0                (size_t) [0]
+	[RSP+1398] 0x0                (size_t) [0]
+	[RSP+13A0] 0x0                (size_t) [0]
+	[RSP+13A8] 0x0                (size_t) [0]
+	[RSP+13B0] 0x0                (size_t) [0]
+	[RSP+13B8] 0x0                (size_t) [0]
+	[RSP+13C0] 0x0                (size_t) [0]
+	[RSP+13C8] 0x0                (size_t) [0]
+	[RSP+13D0] 0x0                (size_t) [0]
+	[RSP+13D8] 0x0                (size_t) [0]
+	[RSP+13E0] 0x0                (size_t) [0]
+	[RSP+13E8] 0x0                (size_t) [0]
+	[RSP+13F0] 0x0                (size_t) [0]
+	[RSP+13F8] 0x0                (size_t) [0]
+	[RSP+1400] 0x0                (size_t) [0]
+	[RSP+1408] 0x0                (size_t) [0]
+	[RSP+1410] 0x0                (size_t) [0]
+	[RSP+1418] 0x0                (size_t) [0]
+	[RSP+1420] 0x0                (size_t) [0]
+	[RSP+1428] 0x0                (size_t) [0]
+	[RSP+1430] 0x0                (size_t) [0]
+	[RSP+1438] 0x0                (size_t) [0]
+
+MODULES:
+	steam_api64.dll                                  0x000057F00000
+	X3DAudio1_7.dll                                  0x000057F40000
+	binkw64.dll                                      0x000180000000
+	large_sector_fix.dll                             0x023E053F0000
+	Paraglider.dll                                   0x023E0DAE0000
+	ShadowBoxing.dll                                 0x023EB6B30000
+	avrt.dll                                         0x023F99970000
+	SkyrimSE.exe                                     0x7FF7DC3A0000
+	nvngx_dlssnr.dll                                 0x7FFABEDC0000
+	MSAudDecMFT.dll                                  0x7FFAD0C50000
+	mfmp4srcsnk.dll                                  0x7FFAD0D40000
+	XAudio2_7.dll                                    0x7FFAD0F50000
+	sl.reflex.dll                                    0x7FFAD0FE0000
+	sl.pcl.dll                                       0x7FFAD1040000
+	nvngx_dlssg.dll                                  0x7FFAD10A0000
+	sl.dlss_g.dll                                    0x7FFAD17F0000
+	sl.common.dll                                    0x7FFAD1890000
+	sl.interposer.dll                                0x7FFAD1970000
+	sl.reflex.dll                                    0x7FFAD1A20000
+	sl.pcl.dll                                       0x7FFAD1A80000
+	nvngx_dlssg.dll                                  0x7FFAD1AE0000
+	nvngx_dlss.dll                                   0x7FFAD2220000
+	_nvngx.dll                                       0x7FFAD5A80000
+	sl.dlss.dll                                      0x7FFAD5C00000
+	sl.common.dll                                    0x7FFAD5C70000
+	gameoverlayrenderer64.dll                        0x7FFAD5D50000
+	wheeler.dll                                      0x7FFAD5F30000
+	UniversalHotkeyManager.dll                       0x7FFAD62C0000
+	UFGNative.dll                                    0x7FFAD6850000
+	UAPNG.dll                                        0x7FFAD6BA0000
+	TweenMenuOverhaul.dll                            0x7FFAD6E40000
+	tullmagickablade.dll                             0x7FFAD6F00000
+	TULL_NPCRangedCombatFix.dll                      0x7FFAD6FA0000
+	TTTDNative.dll                                   0x7FFAD7040000
+	TrueDirectionalMovement.dll                      0x7FFAD7150000
+	WebCore.dll                                      0x7FFAD7260000
+	TrueHUD.dll                                      0x7FFADA4D0000
+	TOAM.dll                                         0x7FFADA590000
+	TK_Dodge_RE.dll                                  0x7FFADA700000
+	TJDR.dll                                         0x7FFADA760000
+	StormLightning.dll                               0x7FFADA830000
+	STB_Widgets.dll                                  0x7FFADA890000
+	StayAtSystemPageSE.dll                           0x7FFADA9D0000
+	StaggerEffectFix.dll                             0x7FFADAA60000
+	SSMT_Fix.dll                                     0x7FFADAB40000
+	SSEDisplayTweaks.dll                             0x7FFADABB0000
+	SprintCancelsSneak.dll                           0x7FFADAC50000
+	SmoothCam.dll                                    0x7FFADAD30000
+	SoundRecordDistributor.dll                       0x7FFADBC20000
+	SmartTalk.dll                                    0x7FFADBD00000
+	SLHandGuard.dll                                  0x7FFADD560000
+	SlaveTatsNG.dll                                  0x7FFADD740000
+	SkyrimTransmogUI.dll                             0x7FFADD960000
+	SkyrimInputMethod.dll                            0x7FFADDA10000
+	SkyrimDiag.dll                                   0x7FFADDBE0000
+	SkyPatcher.dll                                   0x7FFADDDD0000
+	SkyParkourNG.dll                                 0x7FFADE010000
+	skee64.dll                                       0x7FFADE0D0000
+	SimpleDualSheath.dll                             0x7FFADE2C0000
+	SimpleBeheading.dll                              0x7FFADE350000
+	ShowPlayerInMenus.dll                            0x7FFADE520000
+	ShadowSceneNodeCrashFix.dll                      0x7FFADE590000
+	SexLabUtil.dll                                   0x7FFADE7A0000
+	SexLabLifetimeProgression.dll                    0x7FFADE870000
+	ScriptEffectArchetypeCrashFix.dll                0x7FFADE990000
+	ScrambledBugs.dll                                0x7FFADEA10000
+	ScrabsPapyrusExtender.dll                        0x7FFADEA70000
+	scattered-object-solution.dll                    0x7FFADEC00000
+	SCAR.dll                                         0x7FFADED10000
+	ScaleformTranslationPP.dll                       0x7FFADEEE0000
+	SanguineSymphony.dll                             0x7FFADEFF0000
+	samrim.dll                                       0x7FFADF210000
+	RimLightingFix.dll                               0x7FFADF570000
+	RicochetFramework.dll                            0x7FFADF5E0000
+	RemoveAllItemsFix.dll                            0x7FFADF870000
+	RecursionFPSFix.dll                              0x7FFADF900000
+	RecoilingBuns.dll                                0x7FFADF9E0000
+	RaceMenuPlayerRotation.dll                       0x7FFADFB20000
+	race-compatibility.dll                           0x7FFADFBF0000
+	QuickLootEE.dll                                  0x7FFADFC90000
+	QUI.dll                                          0x7FFADFD70000
+	QuestJournalOverhaul.dll                         0x7FFADFED0000
+	Ultralight.dll                                   0x7FFADFFA0000
+	UltralightCore.dll                               0x7FFAE0030000
+	PrismaUI.dll                                     0x7FFAE0300000
+	Precision.dll                                    0x7FFAE04D0000
+	po3_Tweaks.dll                                   0x7FFAE06B0000
+	po3_SplashesOfSkyrim.dll                         0x7FFAE07B0000
+	po3_SpellPerkItemDistributor.dll                 0x7FFAE0870000
+	po3_SandboxWhenIdle.dll                          0x7FFAE0A30000
+	po3_PhotoMode.dll                                0x7FFAE0AF0000
+	po3_PapyrusExtender.dll                          0x7FFAE0ED0000
+	po3_MainMenuVideo.dll                            0x7FFAE11D0000
+	po3_LockVariations.dll                           0x7FFAE1650000
+	po3_LightPlacer.dll                              0x7FFAE1780000
+	po3_KeywordItemDistributor.dll                   0x7FFAE1930000
+	po3_ItemEquipRestrictor.dll                      0x7FFAE1AD0000
+	po3_FloatingSubtitles.dll                        0x7FFAE1C00000
+	po3_FavoriteMiscItems.dll                        0x7FFAE1E90000
+	po3_EnhancedReanimation.dll                      0x7FFAE1F40000
+	po3_EnhancedInvisibility.dll                     0x7FFAE1FE0000
+	po3_DynamicLocationPopups.dll                    0x7FFAE2090000
+	po3_DualCastingFix.dll                           0x7FFAE2160000
+	po3_ConsolePlusPlus.dll                          0x7FFAE2200000
+	po3_BaseObjectSwapper.dll                        0x7FFAE22B0000
+	po3_AnimObjectSwapper.dll                        0x7FFAE2400000
+	PersistentFavorites.dll                          0x7FFAE24B0000
+	PerkEntryPointExtender.dll                       0x7FFAE2E40000
+	PayloadFramework.dll                             0x7FFAE2FC0000
+	pathoftullbung.dll                               0x7FFAE3060000
+	PapyrusUtil.dll                                  0x7FFAE38C0000
+	PapyrusTweaks.dll                                0x7FFAE3A50000
+	oxygenMeter2.dll                                 0x7FFAE3B50000
+	OverlayFpsHelper.dll                             0x7FFAE3C40000
+	OverlayFix.dll                                   0x7FFAE3CF0000
+	OStrandsPPABridge.dll                            0x7FFAE3DB0000
+	OpenAnimationReplacer.dll                        0x7FFAE3EE0000
+	NPCsUsePotions.dll                               0x7FFAE4290000
+	OSLAroused.dll                                   0x7FFAF1160000
+	OpenAnimationReplacer-IEDConditionExtensions.dll 0x7FFAF1210000
+	AppCore.dll                                      0x7FFAF4AD0000
+	skee64-memleak-patch.dll                         0x7FFB01D00000
+	PassiveWeaponEnchantmentRecharging.dll           0x7FFB02BF0000
+	NGIO-NG.dll                                      0x7FFB02C40000
+	NextGenDecapitations.dll                         0x7FFB02E30000
+	ParryingRPG.dll                                  0x7FFB03370000
+	OpenAnimationReplacer-DetectionPlugin.dll        0x7FFB033E0000
+	OBody.dll                                        0x7FFB05D20000
+	PairedAnimationImprovements.dll                  0x7FFB05F00000
+	OneClickPowerAttack.dll                          0x7FFB05F70000
+	NPCWaterAIFix.dll                                0x7FFB060E0000
+	NoFurnitureCamera.dll                            0x7FFB06160000
+	NoEnchantmentRestrictionRemake.dll               0x7FFB0B830000
+	NativeEditorIDFix.dll                            0x7FFB0B8E0000
+	MuSkeletonEditor.dll                             0x7FFB0B940000
+	MusicTypeDistributor.dll                         0x7FFB0BA30000
+	MumsTheWord.dll                                  0x7FFB0BAF0000
+	MuErinRace.dll                                   0x7FFB0BBA0000
+	sl.interposer.dll                                0x7FFB0BEA0000
+	zzzz_TypeMode.dll                                0x7FFB0BF50000
+	Weightless.dll                                   0x7FFB0C040000
+	MuJointFix.dll                                   0x7FFB0C160000
+	MuImpactFramework.dll                            0x7FFB0C230000
+	MuFacialExpressionExtended.dll                   0x7FFB0C300000
+	CONCRT140.dll                                    0x7FFB0C3F0000
+	MRCrashFix.dll                                   0x7FFB0C450000
+	MoreInformativeConsole.dll                       0x7FFB0C4B0000
+	mfgfix.dll                                       0x7FFB0C5E0000
+	MergeMapper.dll                                  0x7FFB0C6E0000
+	MediaKeysFix.dll                                 0x7FFB0C7C0000
+	MCO.dll                                          0x7FFB0C830000
+	MCMMemory.dll                                    0x7FFB0C8C0000
+	MCMHelper.dll                                    0x7FFB0CD30000
+	MaxsuIFrame.dll                                  0x7FFB0CE10000
+	MaxsuDetectionMeter.dll                          0x7FFB0CF20000
+	MaxsuCombatEscape.dll                            0x7FFB0D130000
+	MapMarkerFramework.dll                           0x7FFB0D1D0000
+	loki_DynamicAnimationCasting.dll                 0x7FFB0D2A0000
+	LocalMapUpgrade.dll                              0x7FFB0D440000
+	LoadingMenuOverhaul.dll                          0x7FFB0D610000
+	LoadAccel.dll                                    0x7FFB0D6B0000
+	LightingUtil.dll                                 0x7FFB0D8E0000
+	Lacrima.dll                                      0x7FFB0D9D0000
+	KreatE.dll                                       0x7FFB0E2A0000
+	WadeInWater.dll                                  0x7FFB0E8F0000
+	UnstackStolenItems.dll                           0x7FFB0E950000
+	valhallaCombat.dll                               0x7FFB47220000
+	KillmoveParalysisFix.dll                         0x7FFB472C0000
+	JContainers64.dll                                0x7FFB47360000
+	InventoryInjector.dll                            0x7FFB476A0000
+	IntuitiveDragonRideControl.dll                   0x7FFB47750000
+	InstantlySkipDialogueNG.dll                      0x7FFB47840000
+	InfinityUI.dll                                   0x7FFB478F0000
+	Inertia.dll                                      0x7FFB47A50000
+	ImmersiveEquipmentDisplays.dll                   0x7FFB47C30000
+	MaxsuAIProcessFix.dll                            0x7FFB48280000
+	IncrementalInjuries.dll                          0x7FFB482F0000
+	ImprovedCameraSE.dll                             0x7FFB48390000
+	HorsePower.dll                                   0x7FFB484D0000
+	HitMarker.dll                                    0x7FFB48570000
+	hdtsmp64.dll                                     0x7FFB485E0000
+	HazeSmoothCamCrosshair.dll                       0x7FFB48810000
+	HairPositionerUI.dll                             0x7FFB488F0000
+	HairPositioner.dll                               0x7FFB48990000
+	GrassCacheHelperNG.dll                           0x7FFB48A90000
+	gotobed.dll                                      0x7FFB48B50000
+	GearSpreader.dll                                 0x7FFB48BC0000
+	Fuz Ro D'oh.dll                                  0x7FFB48C30000
+	FreeFlyCam SSE.dll                               0x7FFB48CA0000
+	FormListManipulator.dll                          0x7FFB48CF0000
+	FO4GunProject.dll                                0x7FFB48DE0000
+	FireHurtsRE.dll                                  0x7FFB48F80000
+	FavoritesMenuEffectsDescription.dll              0x7FFB49010000
+	FastDecompressSkyrim.dll                         0x7FFB490B0000
+	FaceGenFixes.dll                                 0x7FFB49140000
+	Experience.dll                                   0x7FFB491D0000
+	EquipEnchantmentFix.dll                          0x7FFB49580000
+	DynDOLOD.DLL                                     0x7FFB49600000
+	DynamicInventoryIconInjector.dll                 0x7FFB496F0000
+	DynamicArmorVariants.dll                         0x7FFB49A10000
+	DualWieldParryingSKSE.dll                        0x7FFB49B30000
+	DtryKeyUtil.dll                                  0x7FFB49BA0000
+	DragonbornsBestiary.dll                          0x7FFB49C40000
+	DovahRiderCamera.dll                             0x7FFB49D20000
+	DodgeFramework.dll                               0x7FFB49D80000
+	dmenu.dll                                        0x7FFB49DF0000
+	DKAF.dll                                         0x7FFB49F50000
+	DismemberingFramework.dll                        0x7FFB49FD0000
+	DisableFollowerCollision.dll                     0x7FFB4A270000
+	DescriptionFramework.dll                         0x7FFB4A2D0000
+	CustomSkills.dll                                 0x7FFB4A3E0000
+	CrosshairRefEventsFix.dll                        0x7FFB4A520000
+	CRDW.dll                                         0x7FFB4A5B0000
+	CrashLogger.dll                                  0x7FFB4A670000
+	CoreImpactFramework.dll                          0x7FFB4A960000
+	ContextualCrosshair.dll                          0x7FFB4AC00000
+	ContainerItemDistributor.dll                     0x7FFB4ACA0000
+	ConsoleUtilSSE.dll                               0x7FFB4AD50000
+	ComprehensiveAttackRatePatch.dll                 0x7FFB4AEB0000
+	CompassNavigationOverhaul.dll                    0x7FFB4B060000
+	CommunityShaders.dll                             0x7FFB4B230000
+	CombatMusicFixNG.dll                             0x7FFB4CBB0000
+	CollisionSentinel.dll                            0x7FFB4CC50000
+	Cinema.dll                                       0x7FFB4CCF0000
+	CCExtender.dll                                   0x7FFB4D1E0000
+	cbp.dll                                          0x7FFB4D260000
+	CameraController.dll                             0x7FFB4D380000
+	BugFixesSSE.dll                                  0x7FFB4D3E0000
+	boundarrowctdfix.dll                             0x7FFB4D440000
+	BGSWaterCollisionCrashFix.dll                    0x7FFB4D4D0000
+	BetterThirdPersonSelection.dll                   0x7FFB4D570000
+	BetterJumpingSE.dll                              0x7FFB4D820000
+	BehaviorDataInjector.dll                         0x7FFB4D880000
+	BeardMaskFix.dll                                 0x7FFB4D9D0000
+	BackportedESLSupport.dll                         0x7FFB4DA70000
+	AttackTrails.dll                                 0x7FFB4DBA0000
+	AttackAnimationFlingFixNG.dll                    0x7FFB4DC90000
+	ArcheryTechniques.dll                            0x7FFB4DD70000
+	AnimationInjector.dll                            0x7FFB4DE60000
+	AudioSwitch.dll                                  0x7FFB4E740000
+	AnimationMotionRevolution.dll                    0x7FFB4E800000
+	WINHTTP.dll                                      0x7FFB4E970000
+	AccuratePenetration.dll                          0x7FFB5BD90000
+	AnimationLedgeBlockNG.dll                        0x7FFB5C200000
+	SKSEMenuFramework.dll                            0x7FFB5CDD0000
+	ArcheryLocationalDamage.dll                      0x7FFB5DE70000
+	AltTabFix.dll                                    0x7FFB5E000000
+	msvproc.dll                                      0x7FFB77180000
+	ResampleDmo.DLL                                  0x7FFB8F610000
+	DSOUND.DLL                                       0x7FFB8F6D0000
+	steamclient64.dll                                0x7FFB8F780000
+	mfperfhelper.dll                                 0x7FFB92F30000
+	msmpeg2vdec.dll                                  0x7FFB93060000
+	MFCORE.DLL                                       0x7FFB93480000
+	MFReadWrite.dll                                  0x7FFB93D50000
+	vstdlib_s64.dll                                  0x7FFBA2810000
+	WSOCK32.dll                                      0x7FFBA28A0000
+	tier0_s64.dll                                    0x7FFBA2F20000
+	usvfs_x64.dll                                    0x7FFBA6180000
+	AlphaBloodBlendingBug-Fix-NG.dll                 0x7FFBBC2C0000
+	AHZmoreHUDPlugin.dll                             0x7FFBBC440000
+	AnimSpeedSE.dll                                  0x7FFBBC510000
+	D3D12Core.dll                                    0x7FFBBCE40000
+	AnimationQueueFix.dll                            0x7FFBBF9D0000
+	d3d12.dll                                        0x7FFBBFA90000
+	AuroraFix.dll                                    0x7FFBC8430000
+	ACDNative.dll                                    0x7FFBC8490000
+	0_OStrands.dll                                   0x7FFBC8530000
+	EngineFixes.dll                                  0x7FFBC8660000
+	AnimatedStaticReload.dll                         0x7FFBC8970000
+	AlternateConversationCamera.dll                  0x7FFBCA7A0000
+	AHZmoreHUDInventory.dll                          0x7FFBCE810000
+	nvobjectloader64.dll                             0x7FFBD10E0000
+	nvcuda64.dll                                     0x7FFBD1F40000
+	DINPUT8.dll                                      0x7FFBD2C20000
+	imetip.dll                                       0x7FFBD3B10000
+	imjkapi.dll                                      0x7FFBD3C40000
+	nvdiagclt64.dll                                  0x7FFBD3C90000
+	imkrapi.dll                                      0x7FFBD3E20000
+	nvdxgdmal64.dll                                  0x7FFBD3E70000
+	imkrtip.dll                                      0x7FFBD4150000
+	DUI70.dll                                        0x7FFBD46E0000
+	winmmbase.dll                                    0x7FFBD4AF0000
+	FixToggleWalkRun.dll                             0x7FFBD5900000
+	SkyrimUncapper.dll                               0x7FFBD9AB0000
+	PriorityMod.dll                                  0x7FFBDAF20000
+	fiss.dll                                         0x7FFBDBE00000
+	aaaa_TypeMode.dll                                0x7FFBDC130000
+	mzinFunctionModule.dll                           0x7FFBDC710000
+	AddItemMenuSE.dll                                0x7FFBDC740000
+	ClassicSprinting.dll                             0x7FFBDC7D0000
+	skse64_1_5_97.dll                                0x7FFBDC8F0000
+	diskCacheEnabler.dll                             0x7FFBE1170000
+	ActorLimitFix.dll                                0x7FFBE2940000
+	_SplashScreen.dll                                0x7FFBE30B0000
+	MF.dll                                           0x7FFBE31D0000
+	BarterLimitFix.dll                               0x7FFBE55B0000
+	skse64_steam_loader.dll                          0x7FFBE5D80000
+	VoltekLib.MemoryManager.dll                      0x7FFBE8870000
+	VCOMP140.DLL                                     0x7FFBE8970000
+	VoltekLib.RelocationDatabase.dll                 0x7FFBE8BA0000
+	Windows.Media.dll                                0x7FFBEB660000
+	MFPlat.DLL                                       0x7FFBEC2E0000
+	MSVCP140_2.dll                                   0x7FFBEC760000
+	MSVCP140_ATOMIC_WAIT.dll                         0x7FFC00F20000
+	colorcnv.dll                                     0x7FFC019E0000
+	D3DSCache.dll                                    0x7FFC01BD0000
+	VoltekLib.UnicodeConverter.dll                   0x7FFC02510000
+	VoltekLib.Detours.dll                            0x7FFC02540000
+	d3dx9_42.dll                                     0x7FFC025C0000
+	XINPUT1_3.dll                                    0x7FFC02EC0000
+	MSVCP140_1.dll                                   0x7FFC03FA0000
+	Save&LoadAcceleratorForSKSECosaves.dll           0x7FFC065D0000
+	icu.dll                                          0x7FFC0A250000
+	textinputframework.dll                           0x7FFC0A980000
+	nvppex.dll                                       0x7FFC12EF0000
+	NvTelemetryBridge64.dll                          0x7FFC14340000
+	Windows.ApplicationModel.dll                     0x7FFC15120000
+	Windows.StateRepositoryPS.dll                    0x7FFC15390000
+	nvspcap64.dll                                    0x7FFC17CB0000
+	NvTelemetryAPI64.dll                             0x7FFC18FA0000
+	COMCTL32.dll                                     0x7FFC194D0000
+	nvwgf2umx.dll                                    0x7FFC1A420000
+	NvMemMapStoragex.dll                             0x7FFC208D0000
+	inputhost.dll                                    0x7FFC216C0000
+	XInput1_4.dll                                    0x7FFC21B10000
+	MSVCP140.dll                                     0x7FFC21B30000
+	VCRUNTIME140.dll                                 0x7FFC21BD0000
+	VCRUNTIME140_1.dll                               0x7FFC23440000
+	dbgcore.DLL                                      0x7FFC25D40000
+	gdiplus.dll                                      0x7FFC25D80000
+	msdmo.dll                                        0x7FFC25FB0000
+	nvgpucomp64.dll                                  0x7FFC27CF0000
+	MPR.dll                                          0x7FFC2E8B0000
+	MSIMG32.dll                                      0x7FFC2F340000
+	OLEACC.dll                                       0x7FFC2FEA0000
+	nvldumdx.dll                                     0x7FFC33840000
+	NvMessageBus.dll                                 0x7FFC33ED0000
+	RTWorkQ.DLL                                      0x7FFC343C0000
+	Windows.UI.dll                                   0x7FFC344F0000
+	CoreUIComponents.dll                             0x7FFC354C0000
+	twinapi.appcore.dll                              0x7FFC35AE0000
+	directxdatabasehelper.dll                        0x7FFC362A0000
+	nvapi64_impl.dll                                 0x7FFC36840000
+	nvapi64.dll                                      0x7FFC37270000
+	AUDIOSES.DLL                                     0x7FFC374B0000
+	CompPkgSup.DLL                                   0x7FFC376A0000
+	WINMM.dll                                        0x7FFC381C0000
+	windows.staterepositoryclient.dll                0x7FFC39B80000
+	D3DCOMPILER_47.dll                               0x7FFC39BC0000
+	dcomp.dll                                        0x7FFC39FB0000
+	CoreMessaging.dll                                0x7FFC3A630000
+	windows.staterepositorycore.dll                  0x7FFC3B190000
+	apphelp.dll                                      0x7FFC3B210000
+	WindowsCodecs.dll                                0x7FFC3B8B0000
+	MMDevApi.dll                                     0x7FFC3BB60000
+	UxTheme.dll                                      0x7FFC3C030000
+	fwpuclnt.dll                                     0x7FFC3C360000
+	drvstore.dll                                     0x7FFC3C560000
+	cryptnet.dll                                     0x7FFC3C8B0000
+	VERSION.dll                                      0x7FFC3C8F0000
+	wevtapi.dll                                      0x7FFC3CC30000
+	rasadhlp.dll                                     0x7FFC3CC90000
+	AppXDeploymentClient.dll                         0x7FFC3D3A0000
+	WINHTTP.DLL                                      0x7FFC3D4F0000
+	msvcp110_win.dll                                 0x7FFC3E5D0000
+	PROPSYS.dll                                      0x7FFC3E850000
+	policymanager.dll                                0x7FFC3E9A0000
+	dwmapi.dll                                       0x7FFC3EF10000
+	resourcepolicyclient.dll                         0x7FFC3F070000
+	dxcore.dll                                       0x7FFC3F180000
+	DWrite.dll                                       0x7FFC3F8F0000
+	dbghelp.dll                                      0x7FFC3FCA0000
+	d3d11.dll                                        0x7FFC3FF30000
+	dxgi.dll                                         0x7FFC40190000
+	windows.storage.dll                              0x7FFC40440000
+	HID.DLL                                          0x7FFC40D60000
+	IPHLPAPI.DLL                                     0x7FFC40FC0000
+	DNSAPI.dll                                       0x7FFC41030000
+	UMPDC.dll                                        0x7FFC41370000
+	POWRPROF.dll                                     0x7FFC41390000
+	Secur32.dll                                      0x7FFC41400000
+	rsaenh.dll                                       0x7FFC41570000
+	kernel.appcore.dll                               0x7FFC41610000
+	ntmarta.dll                                      0x7FFC41720000
+	SSPICLI.DLL                                      0x7FFC41870000
+	MSWSOCK.dll                                      0x7FFC41AF0000
+	gpapi.dll                                        0x7FFC41B80000
+	USERENV.dll                                      0x7FFC41BE0000
+	CRYPTBASE.DLL                                    0x7FFC41D40000
+	CRYPTSP.dll                                      0x7FFC41D50000
+	msasn1.dll                                       0x7FFC41DA0000
+	wldp.dll                                         0x7FFC41E10000
+	devobj.dll                                       0x7FFC42200000
+	cfgmgr32.DLL                                     0x7FFC42230000
+	profapi.dll                                      0x7FFC42470000
+	wintrust.dll                                     0x7FFC42540000
+	wintypes.dll                                     0x7FFC425C0000
+	msvcp_win.dll                                    0x7FFC42700000
+	ucrtbase.dll                                     0x7FFC427A0000
+	bcryptPrimitives.dll                             0x7FFC42980000
+	gdi32full.dll                                    0x7FFC42A00000
+	KERNELBASE.dll                                   0x7FFC42B20000
+	win32u.dll                                       0x7FFC42F00000
+	CRYPT32.dll                                      0x7FFC42F30000
+	bcrypt.dll                                       0x7FFC430A0000
+	MSCTF.dll                                        0x7FFC430D0000
+	combase.dll                                      0x7FFC43230000
+	RPCRT4.dll                                       0x7FFC43650000
+	USER32.dll                                       0x7FFC43770000
+	SHELL32.dll                                      0x7FFC43930000
+	NSI.dll                                          0x7FFC441D0000
+	SETUPAPI.dll                                     0x7FFC441E0000
+	sechost.dll                                      0x7FFC44660000
+	shcore.dll                                       0x7FFC44710000
+	PSAPI.DLL                                        0x7FFC44820000
+	clbcatq.dll                                      0x7FFC44830000
+	ole32.dll                                        0x7FFC44A10000
+	COMDLG32.dll                                     0x7FFC44D80000
+	msvcrt.dll                                       0x7FFC44E90000
+	KERNEL32.DLL                                     0x7FFC44F40000
+	OLEAUT32.dll                                     0x7FFC450D0000
+	GDI32.dll                                        0x7FFC451B0000
+	imagehlp.dll                                     0x7FFC451E0000
+	SHLWAPI.dll                                      0x7FFC45200000
+	WS2_32.dll                                       0x7FFC45270000
+	IMM32.dll                                        0x7FFC452F0000
+	ADVAPI32.dll                                     0x7FFC45330000
+	ntdll.dll                                        0x7FFC45430000
+
+SKSE PLUGINS:
+	0_OStrands.dll
+	_SplashScreen.dll v1.0.1
+	aaaa_TypeMode.dll v0.1
+	AccuratePenetration.dll
+	ACDNative.dll
+	ActorLimitFix.dll
+	AddItemMenuSE.dll
+	AHZmoreHUDInventory.dll v0.1.0.20
+	AHZmoreHUDPlugin.dll v4.1.2
+	AlphaBloodBlendingBug-Fix-NG.dll v1
+	AlternateConversationCamera.dll v2.4.6
+	AltTabFix.dll v2.0.1
+	AnimatedStaticReload.dll v1.0.1
+	AnimationInjector.dll v1.0.7
+	AnimationLedgeBlockNG.dll
+	AnimationMotionRevolution.dll
+	AnimationQueueFix.dll v1.0.1
+	AnimSpeedSE.dll
+	ArcheryLocationalDamage.dll v2.1
+	ArcheryTechniques.dll
+	AttackAnimationFlingFixNG.dll
+	AttackTrails.dll v2.2
+	AudioSwitch.dll
+	AuroraFix.dll v1
+	BackportedESLSupport.dll
+	BarterLimitFix.dll
+	BeardMaskFix.dll v1.0.1
+	BehaviorDataInjector.dll v0.1.3
+	BetterJumpingSE.dll
+	BetterThirdPersonSelection.dll v1
+	BGSWaterCollisionCrashFix.dll
+	boundarrowctdfix.dll v1
+	BugFixesSSE.dll
+	CameraController.dll
+	cbp.dll
+	CCExtender.dll v1.8
+	Cinema.dll
+	ClassicSprinting.dll
+	CollisionSentinel.dll
+	CombatMusicFixNG.dll v1.1
+	CommunityShaders.dll v2.10.1
+	CompassNavigationOverhaul.dll
+	ComprehensiveAttackRatePatch.dll v1.1.2.8
+	ConsoleUtilSSE.dll v1.5.1
+	ContainerItemDistributor.dll v2.1.3
+	ContextualCrosshair.dll v1.3.1
+	CoreImpactFramework.dll v1.2.8
+	CrashLogger.dll v1.15
+	CRDW.dll v1.1.4
+	CrosshairRefEventsFix.dll
+	CustomSkills.dll v3.1.1
+	DescriptionFramework.dll v3
+	DisableFollowerCollision.dll v1
+	diskCacheEnabler.dll
+	DismemberingFramework.dll v1.2.2
+	DKAF.dll v1
+	dmenu.dll v1.2.2
+	DodgeFramework.dll v1
+	DovahRiderCamera.dll
+	DragonbornsBestiary.dll
+	DtryKeyUtil.dll v1
+	DualWieldParryingSKSE.dll v1.7
+	DynamicArmorVariants.dll v1.0.5
+	DynamicInventoryIconInjector.dll
+	DynDOLOD.DLL v3.0.41
+	EngineFixes.dll v7.0.20
+	EquipEnchantmentFix.dll v1.3.6
+	Experience.dll v3.7
+	FaceGenFixes.dll v1.0.1
+	FastDecompressSkyrim.dll
+	FavoritesMenuEffectsDescription.dll
+	FireHurtsRE.dll v1.0.2
+	fiss.dll
+	FixToggleWalkRun.dll v1
+	FO4GunProject.dll
+	FormListManipulator.dll v1.8.1
+	FreeFlyCam SSE.dll
+	Fuz Ro D'oh.dll v1.7.12.1123
+	GearSpreader.dll v0.6
+	gotobed.dll v2.0.7
+	GrassCacheHelperNG.dll v1.0.1
+	HairPositioner.dll
+	HairPositionerUI.dll v1
+	HazeSmoothCamCrosshair.dll
+	hdtsmp64.dll v3.1.1
+	HitMarker.dll
+	HorsePower.dll v1
+	ImmersiveEquipmentDisplays.dll v1.7.4
+	ImprovedCameraSE.dll
+	IncrementalInjuries.dll v0.0.1
+	Inertia.dll v1.1
+	InfinityUI.dll v2.0.3
+	InstantlySkipDialogueNG.dll v1.1.1
+	IntuitiveDragonRideControl.dll
+	InventoryInjector.dll v1.1
+	JContainers64.dll v4.1.13
+	KillmoveParalysisFix.dll v1
+	KreatE.dll v1.3.3
+	Lacrima.dll v0.4
+	large_sector_fix.dll
+	LightingUtil.dll
+	LoadAccel.dll
+	LoadingMenuOverhaul.dll
+	LocalMapUpgrade.dll v3.1
+	loki_DynamicAnimationCasting.dll v3.2.3
+	MapMarkerFramework.dll v2.2.1
+	MaxsuAIProcessFix.dll v1
+	MaxsuCombatEscape.dll
+	MaxsuDetectionMeter.dll v1.1.1
+	MaxsuIFrame.dll v1.0.3
+	MCMHelper.dll v1.4
+	MCMMemory.dll
+	MCO.dll v1
+	MediaKeysFix.dll v1.0.1
+	MergeMapper.dll v1.5
+	mfgfix.dll v1
+	MoreInformativeConsole.dll v1.2.2
+	MRCrashFix.dll
+	MuErinRace.dll v1.4.18
+	MuFacialExpressionExtended.dll v0.4.2
+	MuImpactFramework.dll v0.9
+	MuJointFix.dll v2.1.2
+	MumsTheWord.dll v1.2.1
+	MusicTypeDistributor.dll v1.4
+	MuSkeletonEditor.dll v0.6.3
+	mzinFunctionModule.dll
+	NativeEditorIDFix.dll v1.2.2
+	NextGenDecapitations.dll v1.4.3
+	NGIO-NG.dll v1.5.11
+	NoEnchantmentRestrictionRemake.dll v3.0.1
+	NoFurnitureCamera.dll v1
+	NPCsUsePotions.dll v4.1.1
+	NPCWaterAIFix.dll
+	OBody.dll v4.3.7
+	OneClickPowerAttack.dll v1
+	OpenAnimationReplacer-DetectionPlugin.dll v2.1.2
+	OpenAnimationReplacer-IEDConditionExtensions.dll v1.0.2
+	OpenAnimationReplacer.dll v3.0.2
+	OSLAroused.dll v2.7.1
+	OStrandsPPABridge.dll
+	OverlayFix.dll v0.0.1
+	OverlayFpsHelper.dll
+	oxygenMeter2.dll v1.0.7
+	PairedAnimationImprovements.dll v1.0.2
+	PapyrusTweaks.dll v4.1.1
+	PapyrusUtil.dll
+	Paraglider.dll v1
+	ParryingRPG.dll v2.0.1
+	PassiveWeaponEnchantmentRecharging.dll
+	pathoftullbung.dll v1.0.5
+	PayloadFramework.dll v1
+	PerkEntryPointExtender.dll v1
+	PersistentFavorites.dll v0.3.1
+	po3_AnimObjectSwapper.dll v1.1
+	po3_BaseObjectSwapper.dll v3.4.1
+	po3_ConsolePlusPlus.dll v1.4
+	po3_DualCastingFix.dll v1
+	po3_DynamicLocationPopups.dll v1.0.1
+	po3_EnhancedInvisibility.dll v1.3
+	po3_EnhancedReanimation.dll v1.5.1
+	po3_FavoriteMiscItems.dll v3.7.1
+	po3_FloatingSubtitles.dll v3.1.1
+	po3_ItemEquipRestrictor.dll v1.4
+	po3_KeywordItemDistributor.dll v3.4
+	po3_LightPlacer.dll v4.2
+	po3_LockVariations.dll v4
+	po3_MainMenuVideo.dll v1.3.1
+	po3_PapyrusExtender.dll v6.5.2
+	po3_PhotoMode.dll v2.0.2
+	po3_SandboxWhenIdle.dll v1.3.1
+	po3_SpellPerkItemDistributor.dll v7.1.3
+	po3_SplashesOfSkyrim.dll v1.4
+	po3_Tweaks.dll v1.14.1
+	Precision.dll v2.0.4
+	PriorityMod.dll
+	PrismaUI.dll
+	QuestJournalOverhaul.dll
+	QUI.dll v0.3.2
+	QuickLootEE.dll v1.1
+	race-compatibility.dll
+	RaceMenuPlayerRotation.dll v1.2.1
+	RecoilingBuns.dll
+	RecursionFPSFix.dll v1.1
+	RemoveAllItemsFix.dll v1.1
+	RicochetFramework.dll v1.0.2
+	RimLightingFix.dll v1
+	samrim.dll
+	SanguineSymphony.dll v1.2.1
+	ScaleformTranslationPP.dll v1.8
+	SCAR.dll v1.0.6
+	scattered-object-solution.dll v1.1.1
+	ScrabsPapyrusExtender.dll v2.1.5
+	ScrambledBugs.dll
+	ScriptEffectArchetypeCrashFix.dll
+	SexLabLifetimeProgression.dll v1.0.6
+	SexLabUtil.dll
+	ShadowBoxing.dll
+	ShadowSceneNodeCrashFix.dll v1.1
+	ShowPlayerInMenus.dll v2.0.2
+	SimpleBeheading.dll v1.0.5
+	SimpleDualSheath.dll v1.5.7
+	skee64-memleak-patch.dll v1
+	skee64.dll
+	SKSEMenuFramework.dll v3.14
+	SkyParkourNG.dll v3.4
+	SkyPatcher.dll v1
+	SkyrimDiag.dll v0.2.76
+	SkyrimInputMethod.dll v1.1.3
+	SkyrimTransmogUI.dll
+	SkyrimUncapper.dll
+	SlaveTatsNG.dll v0.8.1
+	SLHandGuard.dll
+	SmartTalk.dll v1.0.5
+	SmoothCam.dll
+	SoundRecordDistributor.dll v1.5
+	SprintCancelsSneak.dll v1.2
+	SSEDisplayTweaks.dll v0.5.16
+	SSMT_Fix.dll v1.1.2
+	StaggerEffectFix.dll v1.0.1
+	StayAtSystemPageSE.dll v1.5
+	STB_Widgets.dll v1
+	StormLightning.dll
+	TJDR.dll
+	TK_Dodge_RE.dll
+	TOAM.dll v1.0.6
+	TrueDirectionalMovement.dll v2.2.6
+	TrueHUD.dll v1.1.9
+	TTTDNative.dll
+	TULL_NPCRangedCombatFix.dll
+	tullmagickablade.dll v1
+	TweenMenuOverhaul.dll
+	UAPNG.dll v2.8
+	UFGNative.dll
+	UniversalHotkeyManager.dll v1.1.2
+	UnstackStolenItems.dll
+	valhallaCombat.dll v1
+	WadeInWater.dll v1
+	Weightless.dll v1.3
+	wheeler.dll v1.3.3
+	zzzz_TypeMode.dll v0.1
+
+PLUGINS:
+	Light: 239	Regular: 174	Total: 413
+	[ 0]     Skyrim.esm
+	[ 1]     Update.esm
+	[ 2]     Dawnguard.esm
+	[ 3]     HearthFires.esm
+	[ 4]     Dragonborn.esm
+	[ 5]     ccBGSSSE001-Fish.esm
+	[ 6]     Heels Sound.esm
+	[ 7]     Campfire.esm
+	[ 8]     Unofficial Skyrim Special Edition Patch.esp
+	[ 9]     Unofficial Skyrim Modders Patch.esp
+	[ A]     Grand Solitude - The Walls of High King Erling.esp
+	[ B]     Embers XD.esm
+	[ C]     LegacyoftheDragonborn.esm
+	[ D]     LOTD_HUB.esp
+	[ E]     RaceCompatibility.esm
+	[ F]     Schlongs of Skyrim - Core.esm
+	[10]     High Poly Head.esm
+	[11]     ErinRace.esm
+	[12]     SGHairPackBase.esm
+	[13]     Sailable Ship.esm
+	[14]     SexLab.esm
+	[15]     SexLabAroused.esm
+	[16]     ZaZAnimationPack.esm
+	[17]     CreatureFramework.esm
+	[18]     Better Dynamic Snow SE - DisableRefs.esm
+	[19]     GKBWavesReborn.esp
+	[1A]     Obsidian Mountain Fogs.esm
+	[1B]     Natural Waterfalls.esp
+	[1C]     Vigilant.esm
+	[1D]     Unslaad.esm
+	[1E]     DAc0da.esm
+	[1F]     AKSkyrimUnderground.esm
+	[20]     FISS.esp
+	[21]     FO4WastelandWorld.esp
+	[22]     DynDOLOD.esm
+	[23]     True Light - Shadows and Ambient.esp
+	[24]     UIExtensions.esp
+	[25]     AHZmoreHUD.esp
+	[26]     PC Head Tracking - MCM.esp
+	[27]     PC Head Tracking - Patch.esp
+	[28]     Audio Overhaul Skyrim.esp
+	[29]     Immersive Sounds - Compendium.esp
+	[2A]     RaceCompatibilityUSKPOverride.esp
+	[2B]     Schlongs of Skyrim.esp
+	[2C]     SOS - Smurf Average Addon.esp
+	[2D]     SOS - VectorPlexus Regular Addon.esp
+	[2E]     SOS - VectorPlexus Muscular Addon.esp
+	[2F]     SOS - ERF - Futanari CBBE - Addon.esp
+	[30]     SGHairPackAIO.esp
+	[31]     KS Hairdo's.esp
+	[32]     Tullius Eyes.esp
+	[33]     LM's Vanilla Eyes Overhaul.esp
+	[34]     Ashe - Fire and Blood.esp
+	[35]     k101Daegon.esp
+	[36]     DU01DagothUrFollower.esp
+	[37]     Inigo.esp
+	[38]     0Kaidan.esp
+	[39]     BWB - Kaidan 2 Extra Dialogue.esp
+	[3A]     Kaidan - Immersive Features.esp
+	[3B]     018Auri.esp
+	[3C]     018InigoBanterPatch.esp
+	[3D]     018AuriVIGILANTpatch.esp
+	[3E]     018AuriKaidanBanter.esp
+	[3F]     BPUFXelzazFollower.esp
+	[40]     Full Random NPC Pack.esp
+	[41]     Paragliding.esp
+	[42]     HotKeySkill.esp
+	[43]     Attack_DXP.esp
+	[44]     ImmersiveInteractions.esp
+	[45]     TaberuAnimation.esp
+	[46]     GomaPeroLand.esp
+	[47]     Malignis Sound FX.esp
+	[48]     The Modern Scrolls.esp
+	[49]     GostedDimensionalRift.esp
+	[4A]     SLSO.esp
+	[4B]     IntelligentVoicedDirtyTalk.esp
+	[4C]     SLACS.esp
+	[4D]     RapeTattoos.esp
+	[4E]     Missives.esp
+	[4F]     SLAnimLoader.esp
+	[50]     SexLabDefeat.esp
+	[51]     SexLab Romance.esp
+	[52]     Cumshot.esp
+	[53]     FurnitureMarkerSex.esp
+	[54]     SexLab_Solutions.esp
+	[55]     sr_FillHerUp.esp
+	[56]     SexLabHorribleHarassment.esp
+	[57]     SexLab Approach.esp
+	[58]     BaboInteractiveDia.esp
+	[59]     AnubAnimObj.esp
+	[5A]     FlufyFoxAnimObjects.esp
+	[5B]     Landscape Fixes For Grass Mods.esp
+	[5C]     SMIM-SE-Merged-All.esp
+	[5D]     Northern Roads.esp
+	[5E]     ICRFixes.esp
+	[5F]     Footprints.esp
+	[60]     Nature of the Wild Lands.esp
+	[61]     XPMSE.esp
+	[62]     MoreNastyCritters.esp
+	[63]     mihailspiderdaedra.esp
+	[64]     RedBag's Falkreath.esp
+	[65]     RedBag's Morthal.esp
+	[66]     Whiterun Forest Borealis Lightweight.esp
+	[67]     Thuldor's Ivarstead.esp
+	[68]     Althir Arelion Bridged Riverwood.esp
+	[69]     RedBag's Rorikstead.esp
+	[6A]     Riften Expansion.esp
+	[6B]     Obsidian Weathers.esp
+	[6C]     Apocalypse - Magic of Skyrim.esp
+	[6D]     Odin - Skyrim Magic Overhaul.esp
+	[6E]     ForgottenMagic_Redone.esp
+	[6F]     Electromancer Hogwarts addon.esp
+	[70]     StrangeRunes.esp
+	[71]     The Amazing World of Bikini Armors REMASTERED.esp
+	[72]     NewArmoury.esp
+	[73]     [Dint999] BDOr_Guardian_WinterMGS.esp
+	[74]     AetheriumSwordsnArmor.esp
+	[75]     icebladeofthemonarch.esp
+	[76]     WZOblivionArtifacts.esp
+	[77]     PrvtIRoyalArmory.esp
+	[78]     Billyro's Weapons.esp
+	[79]     BDE_Armor.esp
+	[7A]     CVDNMaster.esp
+	[7B]     ShadowofMereth v 0.1.esp
+	[7C]     SekiroCombat_II.esp
+	[7D]     nwsFollowerFramework.esp
+	[7E]     I5K Treasure Hunt.esp
+	[7F]     Honeypopcorn Skyrim Overhaul.esp
+	[80]     HoneyPopcorn_Data_Addon(HDA).esp
+	[81]     HoneyPopcorn_Data_Addon(HDA)_Expansion.esp
+	[82]     The Adventurer's Guild.esp
+	[83]     VindictusGift1.esp
+	[84]     AzuraHouse.esp
+	[85]     ElysiumEstate.esp
+	[86]     NotEnoughAttackEffect.esp
+	[87]     ESouls.esp
+	[88]     AKSkyrimUnderground_AddOn.esp
+	[89]     AKSkyrimUnderGround_CF.esp
+	[8A]     Ordinator - Perks of Skyrim.esp
+	[8B]     Stances - Dynamic Weapon Movesets SE.esp
+	[8C]     ValhallaCombat.esp
+	[8D]     iNeed.esp
+	[8E]     KvSweets.esp
+	[8F]     DragonlingEggs.esp
+	[90]     NarrativeLoot Complete.esp
+	[91]     ForgottenArt.esp
+	[92]     UnreadBooksGlow.esp
+	[93]     DBM_RelicNotifications.esp
+	[94]     DBM_HUB_Vigilant_Patch.esp
+	[95]     AlternatePerspective.esp
+	[96]     Embers XD.esp
+	[97]     Window Shadows Ultimate.esp
+	[98]     Water for ENB (Shades of Skyrim).esp
+	[99]     WSU TuLED Patch.esp
+	[9A]     TuLED Solitude.esp
+	[9B]     Poser Hotkeys.esp
+	[9C]     The Hitchhiker's Guide to Skyrim.esp
+	[9D]     DM&SG.esp
+	[9E]     SexLabMatchMaker.esp
+	[9F]     TPSSkip.esp
+	[A0]     RM_AnimatedOverlays.esp
+	[A1]     CrownHelmetsRedux_Replacer.esp
+	[A2]     Skrub's Gun and Guns.esp
+	[A3]     SisterLacrima.esp
+	[A4]     starcraft_marine.esp
+	[A5]     FO4WastelandWorldComp.esp
+	[A6]     Haze_Arsenal.esp
+	[A7]     LED_Hoodu_Statues.esp
+	[A8]     LED-Ruins.esp
+	[A9]     NR-TuLED Patch.esp
+	[AA]     Synthesis - Patch.esp
+	[AB]     Synthesis - Patch2.esp
+	[AC]     DynDOLOD.esp
+	[AD]     SummonerOutfit.esp
+	[FE:  0] _ResourcePack.esl
+	[FE:  1] Navigator-NavFixes.esl
+	[FE:  2] ScriptFixesCompilation.esp
+	[FE:  3] RMB SPID - Core Definitions.esp
+	[FE:  4] Vanilla Script MicroOptimizations.esl
+	[FE:  5] TrueHUD.esl
+	[FE:  6] PenaltyMeters.esl
+	[FE:  7] skymojibase.esl
+	[FE:  8] OCF.esp
+	[FE:  9] SmoothCam.esl
+	[FE:  A] iWant Widgets.esl
+	[FE:  B] TES4WaitMenu.esl
+	[FE:  C] ECE Sliders for Racemenu.esl
+	[FE:  D] Expressive Facegen Morphs.esl
+	[FE:  E] kcf.esm
+	[FE:  F] Smooth Weapon.esm
+	[FE: 10] EVGAnimatedTraversal.esl
+	[FE: 11] OCPA.esl
+	[FE: 12] Dodge_MCO-DXP.esl
+	[FE: 13] DodgeFramework.esl
+	[FE: 14] Astral.esl
+	[FE: 15] Shockwave.esl
+	[FE: 16] 1NGarmor.esl
+	[FE: 17] 1WR.esl
+	[FE: 18] 1FlutedArmor.esl
+	[FE: 19] 1Markynaz.esl
+	[FE: 1A] RihadSwordsmanSet.esl
+	[FE: 1B] 1YsmirArmorSE.esl
+	[FE: 1C] 1FS.esl
+	[FE: 1D] WoodlandWizardRobe.esl
+	[FE: 1E] 1AncientImperial.esl
+	[FE: 1F] RunemasterMagic.esl
+	[FE: 20] Dismembering Framework.esm
+	[FE: 21] AegisAnuad.esl
+	[FE: 22] ColovianPrince.esl
+	[FE: 23] Dark Dreams.esl
+	[FE: 24] EastholdTotemicSet.esl
+	[FE: 25] FerrumNibenis.esl
+	[FE: 26] KvetchiMercenary.esl
+	[FE: 27] Peacekeeper Armour.esl
+	[FE: 28] RegalPaladinArmor.esl
+	[FE: 29] RiverWatchSet.esl
+	[FE: 2A] Seascale.esl
+	[FE: 2B] WayrestSellswordSet.esl
+	[FE: 2C] AncientBloodII.esl
+	[FE: 2D] Aero.esl
+	[FE: 2E] KittySpellPack02.esl
+	[FE: 2F] KittySpellPack01.esl
+	[FE: 30] Supernova.esl
+	[FE: 31] WildwakerMagic.esl
+	[FE: 32] StormCalling.esl
+	[FE: 33] WishMagic.esl
+	[FE: 34] Whiterun Has Walls.esm
+	[FE: 35] Whiterun Has Walls - Navmeshed.esm
+	[FE: 36] HSResources.esl
+	[FE: 37] KLBZazFixerSEClean.esl
+	[FE: 38] PGPatcher.esp
+	[FE: 39] ATLM.esp
+	[FE: 3A] ATLM - Level.esp
+	[FE: 3B] RocksDensityVanilla.esl
+	[FE: 3C] IcyFixesLite.esl
+	[FE: 3D] IceShaderDisabled.esl
+	[FE: 3E] IceLOD.esl
+	[FE: 3F] IMRPatchForVanillaAndBDS.esl
+	[FE: 40] Animated Ice Floes.esp
+	[FE: 41] Cathedral - 3D Mountain Flowers.esp
+	[FE: 42] Interesting Roads.esp
+	[FE: 43] Praedys_Soulcairn.esm
+	[FE: 44] Kanjs - AIO Books Patch.esl
+	[FE: 45] Kanjs - AIO Soup and Stew.esl
+	[FE: 46] AnimatedShips.esl
+	[FE: 47] Natural Waterfalls - Dawnguard.esp
+	[FE: 48] Natural Waterfalls - Dragonborn.esp
+	[FE: 49] SandboxWhenIdle.esp
+	[FE: 4A] Robber's Gorge Fixes.esp
+	[FE: 4B] FishingMapMarkers.esp
+	[FE: 4C] First Person Camera Height Fix.esp
+	[FE: 4D] Disable Havok Script Tweak Resource - Exclusions.esp
+	[FE: 4E] Hearthfires Houses Building Fix.esp
+	[FE: 4F] allowProgressBugFix.esp
+	[FE: 50] Proving Honor Companions Quest Progression Fix.esp
+	[FE: 51] Rock Traps Trigger Fixes.esp
+	[FE: 52] ATLM - Dungeons.esp
+	[FE: 53] bleedoutFix.esp
+	[FE: 54] College of Winterhold Quest Start Fixes.esp
+	[FE: 55] FormList-Patch-Collection_ITMs.esp
+	[FE: 56] HeelsFix.esp
+	[FE: 57] NPCInfiniteBlockFix.esp
+	[FE: 58] NIBF_SkyPatcher.esp
+	[FE: 59] BeardMaskFix.esp
+	[FE: 5A] defaultCubemapFix.esp
+	[FE: 5B] SeranaEyeFix.esp
+	[FE: 5C] zeroBountyHostilityFix.esp
+	[FE: 5D] Whiterun Imperial Camp Fixes.esp
+	[FE: 5E] dunPOISoldiersRaidOnStartTweak.esp
+	[FE: 5F] Dustmans Cairn Farkas Scene Fix.esp
+	[FE: 60] Unaggressive Dragon Priests Fix.esp
+	[FE: 61] NoBSAIProjectileDodge.esp
+	[FE: 62] HorseFix.esp
+	[FE: 63] Some Collision Camera.esp
+	[FE: 64] noCamColl_2_SE.esp
+	[FE: 65] DisableCinematicKills.esp
+	[FE: 66] CameraSwitchDuringDialogue.esp
+	[FE: 67] MuJointFixToggleSLandOstim.esp
+	[FE: 68] LegacyoftheDragonborn0.esp
+	[FE: 69] Fast Travel Crash Fix - Another way.esp
+	[FE: 6A] Dwarven Centurion Invulnerability Fix.esp
+	[FE: 6B] Imperial Thalmor Stormcloak Patrols Fixes.esp
+	[FE: 6C] SkyUI_SE.esp
+	[FE: 6D] MCMHelper.esp
+	[FE: 6E] McmRecorder.esp
+	[FE: 6F] JaxonzMCMKicker.esp
+	[FE: 70] BetterThirdPersonSelection.esp
+	[FE: 71] empitificator.esp
+	[FE: 72] skymoji.esp
+	[FE: 73] Soul-Cairn Objects Secured.esp
+	[FE: 74] WA_BathWidget.esp
+	[FE: 75] I4IconAddon.esp
+	[FE: 76] KIT.esp
+	[FE: 77] I4WeaponIconsOverhaul.esp
+	[FE: 78] I4ShoutIconsOverhaul.esp
+	[FE: 79] I4ArmorIconsOverhaul.esp
+	[FE: 7A] Diseases - I4.esp
+	[FE: 7B] BOOBIES_ImmersiveIcons.esp
+	[FE: 7C] ASS_IconsAddon.esp
+	[FE: 7D] PENIS_IconsAddon.esp
+	[FE: 7E] Standing Stones - I4.esp
+	[FE: 7F] ImprovedAlternateConversationCamera.esp
+	[FE: 80] EchoesofTamriel.esp
+	[FE: 81] PhotoMode.esp
+	[FE: 82] UntarnishedUI_Subtitle.esp
+	[FE: 83] UltimateImmersionToggle.esp
+	[FE: 84] FloatingSubtitles.esp
+	[FE: 85] Smart Talk - MCM.esp
+	[FE: 86] AddItemMenuSE.esp
+	[FE: 87] Dragonborns Bestiary.esp
+	[FE: 88] SkyInteract.esp
+	[FE: 89] b612.esp
+	[FE: 8A] FSMPM - The FSMP MCM.esp
+	[FE: 8B] HotkeyReminder.esp
+	[FE: 8C] Hotkey Reminder Prompt.esp
+	[FE: 8D] AOS_ISC_Integration.esp
+	[FE: 8E] Reverb Interior Sounds Expansion.esp
+	[FE: 8F] Reverb Interior Sounds Expansion_VolumeSlider_Rain.esp
+	[FE: 90] Reverb Interior Sounds Expansion_VolumeSlider_Thunder.esp
+	[FE: 91] Regional Sounds Expansion.esp
+	[FE: 92] BA_BardSongs_AIO.esp
+	[FE: 93] aptrgangr.esp
+	[FE: 94] Echolocating Falmer.esp
+	[FE: 95] Werewolf Footstep FX.esp
+	[FE: 96] IHSS.esp
+	[FE: 97] Revenant Spirits of the Soul Cairn.esp
+	[FE: 98] Murmurs and Mead.esp
+	[FE: 99] WhalesOffTheCoast.esp
+	[FE: 9A] WildwoodEchoes.esp
+	[FE: 9B] MurderOfSongbirds.esp
+	[FE: 9C] BlackreachEerieAmbience.esp
+	[FE: 9D] Crimson Nirnroot Sound Replacer.esp
+	[FE: 9E] Nordic Winds.esp
+	[FE: 9F] Ambient Warfare.esp
+	[FE: A0] Whispering Tomes of Apocrypha.esp
+	[FE: A1] RibbitRemix.esp
+	[FE: A2] Solstheim Exterior Soundscapes.esp
+	[FE: A3] Solstheim Exterior Soundscapes - All Maker Stones.esp
+	[FE: A4] Distant Rolling Thunder.esp
+	[FE: A5] DistantDragonRoars.esp
+	[FE: A6] VolkiharSoundscapeOverhaul.esp
+	[FE: A7] The Standing Sound Stones.esp
+	[FE: A8] Sounds of Towns and Cities.esp
+	[FE: A9] Yggdrasil Music.esp
+	[FE: AA] LORKHAN - UI Sound Effects.esp
+	[FE: AB] Nyghtfall_Combat_Only.esp
+	[FE: AC] Chapter II - Soundtrack mod by Dreyma Music.esp
+	[FE: AD] Heels Sound Volume.esp
+	[FE: AE] Cataphract - Armored Footsteps Rework -.esp
+	[FE: AF] RaceMenu.esp
+	[FE: B0] RaceMenuPlugin.esp
+	[FE: B1] RaceMenuMorphsCBBE.esp
+	[FE: B2] RaceMenuErinEarsPlugin.esp
+	[FE: B3] CBBE.esp
+	[FE: B4] 3BBB.esp
+	[FE: B5] HIMBO.esp
+	[FE: B6] RaceMenuMorphsHIMBO.esp
+	[FE: B7] OBody.esp
+	[FE: B8] BodyChange.esp
+	[FE: B9] SOSPhysicsManager.esp
+	[FE: BA] High Poly Head Vampire Fix.esp
+	[FE: BB] KSHairdosSMP.esp
+	[FE: BC] Tullius Hair 3 SMP.esp
+	[FE: BD] Tullius Hair 3 SMP2.esp
+	[FE: BE] Tullius Hair 3 SMP3.esp
+	[FE: BF] [Dint999] BDOr_Hairstyles.esp
+	[FE: C0] [Dint999] BDOr_Hairstyles Addons.esp
+	[FE: C1] [Stella]WigPackforErin.esp
+	[FE: C2] [Stella]Wigpackforerin2.esp
+	[FE: C3] [Stella]WigpackforErin3.esp
+	[FE: C4] [Stella]WigPackforErin4.esp
+	[FE: C5] [Stella]WigPackforErin5.esp
+	[FE: C6] SGEyebrows.esp
+	[FE: C7] ECE Brows.esp
+	[FE: C8] NiniBrows.esp
+	[FE: C9] ZhizhenBrows.esp
+	[FE: CA] Kyoe BanginBrows.esp
+	[FE: CB] HiPoly Pretty Face and Darker Eyebrows Standalone.esp
+	[FE: CC] Even More Brows HPH.esp
+	[FE: CD] KaliliesBrows.esp
+	[FE: CE] Tullius Eyes2.esp
+	[FE: CF] NiniEyes.esp
+	[FE: D0] zhizheneyes.esp
+	[FE: D1] TheEyesOfBeauty.esp
+	[FE: D2] MikanEyes All in one SE.esp
+	[FE: D3] Kala_Eyes.esp
+	[FE: D4] ErinEyes.esp
+	[FE: D5] FMS_FemaleMakeupSuite.esp
+	[FE: D6] Koralina's Makeup Tweaks.esp
+	[FE: D7] (SDZ21) Lovely Makeup.esp
+	[FE: D8] (SDZ21) Lovely Makeup 2.esp
+	[FE: D9] (SDZ21) Lovely Makeup 3.esp
+	[FE: DA] HavoksLipPatterns.esp
+	[FE: DB] LM's Vanilla Eyes - Artsick Meshes.esp
+	[FE: DC] Ashe - SMP_Hair.esp
+	[FE: DD] Ashe_Replacer.esp
+	[FE: DE] DaegonReplacerSmaffs.esp
+	[FE: DF] VindictorArmor.esp
+	[FE: E0] Niel_Follower.esp
+	[FE: E1] [Stella]PussycatSashaFollower.esp
+	[FE: E2] AE_StellarBlade_Doro.esp
+	[FE: E3] Rose_Follower_NG.esp
+	[FE: E4] Hoodu_Follower.esp
+	[FE: E5] Kaidan - Race Compatibility - IF.esp
+	[FE: E6] Kaidan Immersive Features - USSEP Patch.esp
+	[FE: E7] Kaidan and Inigo Meet.esp
+	[FE: E8] BWB - Kaidan 2 Dragon Bow.esp
+	[FE: E9] BWB - Kaidan Boots and Gloves.esp
+	[FE: EA] Kaidan - LotD Patch.esp
+	[FE: EB] Kaidan - LotD Patch - Museum Shipment Crate.esp
+	[FE: EC] Kaidan IF No Skylighting.esp
+	[FE: ED] auri_sexlab_patch.esp
+	[FE: EE] Pinne_Follower.esp

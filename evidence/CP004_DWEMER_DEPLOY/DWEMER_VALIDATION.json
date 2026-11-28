@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "common_A_chassis_identical": true,
+  "reports": [
+    {
+      "kind": "Rapid",
+      "shapes": 21,
+      "triangles": 33772,
+      "negative_closed_components": [],
+      "zero_uv_triangles": 0,
+      "sha256": "c4dcdd7c1b19b310957f3e050b5f3a1a5538f9c2cda3e5a1a0d041c6559083f1"
+    },
+    {
+      "kind": "Heavy",
+      "shapes": 19,
+      "triangles": 31824,
+      "negative_closed_components": [],
+      "zero_uv_triangles": 0,
+      "sha256": "017f1acd372d36b4c1a51cb366e3e8eaad06d62e10498f1f3b92f4eb15e72a73"
+    },
+    {
+      "kind": "LongRange",
+      "shapes": 19,
+      "triangles": 31392,
+      "negative_closed_components": [],
+      "zero_uv_triangles": 0,
+      "sha256": "55b8bc9be57fc32fd043061254dec2f83b27293c2a76758f7cffe85026154784"
+    },
+    {
+      "kind": "Howitzer",
+      "shapes": 19,
+      "triangles": 31824,
+      "negative_closed_components": [],
+      "zero_uv_triangles": 0,
+      "sha256": "e1492a42a388d887104976b8c52491feb42eae668e3cc9009b7ef476f2753cbd"
+    }
+  ],
+  "game_validation": "NOT_RUN"
+}

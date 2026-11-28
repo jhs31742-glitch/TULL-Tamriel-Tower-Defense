@@ -1,0 +1,96 @@
+[2026-11-20 12:15:00.673] [TTTD] [info] [plugin.cpp:383] TTTDNative 0.4.2 runtime=1-5-97-0
+[2026-11-20 12:17:51.142] [TTTD] [info] [plugin.cpp:361] DATA_PROFILE kind=0 shot=true base=true deployProjectile=true
+[2026-11-20 12:17:51.143] [TTTD] [info] [plugin.cpp:361] DATA_PROFILE kind=1 shot=true base=true deployProjectile=true
+[2026-11-20 12:17:51.143] [TTTD] [info] [plugin.cpp:361] DATA_PROFILE kind=2 shot=true base=true deployProjectile=true
+[2026-11-20 12:17:51.143] [TTTD] [info] [plugin.cpp:361] DATA_PROFILE kind=3 shot=true base=true deployProjectile=true
+[2026-11-20 12:17:51.143] [TTTD] [info] [placement_hook.hpp:65] DEPLOY_HOOK installed missile AddImpact slot=BD; chained previous=true
+[2026-11-20 12:17:51.143] [TTTD] [info] [plugin.cpp:364] DATA_LOADED sound=true prisma=true
+[2026-11-20 12:18:09.902] [TTTD] [info] [plugin.cpp:80] GROWTH_LOAD restored=false earned=0 spent=0 capacity=1
+[2026-11-20 12:18:12.696] [TTTD] [info] [plugin.cpp:210] CORE_BOOTSTRAP workshop=true level=43 capacity=1
+[2026-11-20 12:18:38.498] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=refresh visible=true ready=true
+[2026-11-20 12:18:50.501] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:18:58.833] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:19:08.385] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:19:40.452] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=claim:rapid visible=true ready=true
+[2026-11-20 12:19:48.697] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=claim:wrench visible=true ready=true
+[2026-11-20 12:20:35.781] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:20:51.740] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:22:02.147] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(-170.97191,-429.88013,0.3499567)
+[2026-11-20 12:22:02.152] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=0 ref=FF004229 point=(-170.97191,-429.88013,0.3499567)
+[2026-11-20 12:22:05.482] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(-330.064,-522.39685,0.34995696)
+[2026-11-20 12:22:05.488] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=0 ref=FF00422B point=(-330.064,-522.39685,0.34995696)
+[2026-11-20 12:22:07.560] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(-97.68785,-572.0224,0.3499567)
+[2026-11-20 12:22:07.565] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=0 ref=FF00422C point=(-97.68785,-572.0224,0.3499567)
+[2026-11-20 12:22:45.864] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:22:49.554] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(-167.65971,-431.33502,0.3499567)
+[2026-11-20 12:22:49.558] [TTTD] [info] [plugin.cpp:158] DEPLOY_REJECT spacing
+[2026-11-20 12:23:10.744] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(44.427742,-545.48553,0.3499567)
+[2026-11-20 12:23:10.751] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=0 ref=FF00422D point=(44.427742,-545.48553,0.3499567)
+[2026-11-20 12:23:15.414] [TTTD] [info] [plugin.cpp:241] TARGET turret=FF00422D actor=FF00422F turretPtr=0x1f4732ec4a0 actorPtr=0x1f3a12bae00
+[2026-11-20 12:23:16.539] [TTTD] [info] [plugin.cpp:280] FIRE_BEGIN turret=FF00422D target=FF00422F smithing=13 enchanting=90 power=2.2555556 muzzle=(-12.226498,-545.8483,73.48935)
+[2026-11-20 12:23:16.539] [TTTD] [info] [plugin.cpp:290] FIRST_SHOT turret=FF00422D target=FF00422F power=2.2555556 playerXP=627
+[2026-11-20 12:23:40.475] [TTTD] [info] [plugin.cpp:348] DEATH_AUDIT victim=FF00422F killer=00000014 playerCredit=true xpBeforeLastShot=627 xpAfterDeath=629
+[2026-11-20 12:24:16.882] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(572.4468,-246.84715,0.34995538)
+[2026-11-20 12:24:16.887] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=0 ref=FF0043E2 point=(572.4468,-246.84715,0.34995538)
+[2026-11-20 12:24:20.026] [TTTD] [info] [plugin.cpp:241] TARGET turret=FF0043E2 actor=FF0043E3 turretPtr=0x1f171512de0 actorPtr=0x1f3a12b9000
+[2026-11-20 12:24:21.125] [TTTD] [info] [plugin.cpp:280] FIRE_BEGIN turret=FF0043E2 target=FF0043E3 smithing=13 enchanting=90 power=2.2555556 muzzle=(515.8547,-249.14699,73.05351)
+[2026-11-20 12:24:21.125] [TTTD] [info] [plugin.cpp:290] FIRST_SHOT turret=FF0043E2 target=FF0043E3 power=2.2555556 playerXP=629
+[2026-11-20 12:24:49.116] [TTTD] [info] [plugin.cpp:348] DEATH_AUDIT victim=FF0043E3 killer=00000014 playerCredit=true xpBeforeLastShot=629 xpAfterDeath=631
+[2026-11-20 12:27:10.237] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=debug:spells visible=true ready=true
+[2026-11-20 12:27:19.078] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=debug:kit visible=true ready=true
+[2026-11-20 12:27:22.597] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:27:36.772] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=3 accepted=true point=(886.79254,-954.2702,0.34995618)
+[2026-11-20 12:27:36.777] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=3 ref=FF0043E4 point=(886.79254,-954.2702,0.34995618)
+[2026-11-20 12:27:39.444] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=3 accepted=true point=(961.03406,-1280.3524,0.34995618)
+[2026-11-20 12:27:39.449] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=3 ref=FF0043E5 point=(961.03406,-1280.3524,0.34995618)
+[2026-11-20 12:27:42.042] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=3 accepted=true point=(1057.9801,-1412.2327,0.34995618)
+[2026-11-20 12:27:42.049] [TTTD] [info] [plugin.cpp:158] DEPLOY_REJECT spacing
+[2026-11-20 12:27:44.797] [TTTD] [info] [plugin.cpp:241] TARGET turret=FF0043E4 actor=FF0043E6 turretPtr=0x1f47402dbc0 actorPtr=0x1f4733c5900
+[2026-11-20 12:27:44.797] [TTTD] [info] [plugin.cpp:241] TARGET turret=FF0043E5 actor=FF0043E6 turretPtr=0x1f474073b00 actorPtr=0x1f4733c5900
+[2026-11-20 12:27:45.759] [TTTD] [info] [plugin.cpp:280] FIRE_BEGIN turret=FF0043E4 target=FF0043E6 smithing=13 enchanting=90 power=0.1015 muzzle=(895.20264,-924.25183,110.93171)
+[2026-11-20 12:27:45.760] [TTTD] [info] [plugin.cpp:290] FIRST_SHOT turret=FF0043E4 target=FF0043E6 power=0.1015 playerXP=631
+[2026-11-20 12:27:45.760] [TTTD] [info] [plugin.cpp:280] FIRE_BEGIN turret=FF0043E5 target=FF0043E6 smithing=13 enchanting=90 power=0.1015 muzzle=(965.32477,-1249.6515,111.08455)
+[2026-11-20 12:27:45.760] [TTTD] [info] [plugin.cpp:290] FIRST_SHOT turret=FF0043E5 target=FF0043E6 power=0.1015 playerXP=631
+[2026-11-20 12:28:18.247] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=2 accepted=true point=(-44.710644,-96.24162,0.34995618)
+[2026-11-20 12:28:18.253] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=2 ref=FF0043E7 point=(-44.710644,-96.24162,0.34995618)
+[2026-11-20 12:28:18.301] [TTTD] [info] [plugin.cpp:241] TARGET turret=FF0043E7 actor=FF0043E6 turretPtr=0x1f4740734c0 actorPtr=0x1f4733c5900
+[2026-11-20 12:28:19.077] [TTTD] [info] [plugin.cpp:280] FIRE_BEGIN turret=FF0043E7 target=FF0043E6 smithing=13 enchanting=90 power=0.2977333 muzzle=(-85.48653,-191.28891,75.691795)
+[2026-11-20 12:28:19.077] [TTTD] [info] [plugin.cpp:290] FIRST_SHOT turret=FF0043E7 target=FF0043E6 power=0.2977333 playerXP=631
+[2026-11-20 12:28:21.937] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=2 accepted=true point=(-82.27762,418.5549,0.34995538)
+[2026-11-20 12:28:21.943] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=2 ref=FF0043E8 point=(-82.27762,418.5549,0.34995538)
+[2026-11-20 12:28:21.975] [TTTD] [info] [plugin.cpp:241] TARGET turret=FF0043E8 actor=FF0043E6 turretPtr=0x1f474071ee0 actorPtr=0x1f4733c5900
+[2026-11-20 12:28:22.371] [TTTD] [info] [plugin.cpp:280] FIRE_BEGIN turret=FF0043E8 target=FF0043E6 smithing=13 enchanting=90 power=0.2977333 muzzle=(-123.61724,323.75107,75.4183)
+[2026-11-20 12:28:22.371] [TTTD] [info] [plugin.cpp:290] FIRST_SHOT turret=FF0043E8 target=FF0043E6 power=0.2977333 playerXP=631
+[2026-11-20 12:28:45.829] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=1 accepted=true point=(306.2414,231.6334,0.34995538)
+[2026-11-20 12:28:45.834] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=1 ref=FF0043EA point=(306.2414,231.6334,0.34995538)
+[2026-11-20 12:28:52.516] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=2 accepted=true point=(263.51837,41.503376,0.34995538)
+[2026-11-20 12:28:52.523] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=2 ref=FF0043EB point=(263.51837,41.503376,0.34995538)
+[2026-11-20 12:28:56.923] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=3 accepted=true point=(363.8858,349.93356,0.34995538)
+[2026-11-20 12:28:56.929] [TTTD] [info] [plugin.cpp:158] DEPLOY_REJECT spacing
+[2026-11-20 12:29:19.384] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=3 accepted=true point=(218.03484,-135.47754,0.34995618)
+[2026-11-20 12:29:19.389] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=3 ref=FF0043EC point=(218.03484,-135.47754,0.34995618)
+[2026-11-20 12:29:55.439] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=debug:materials visible=true ready=true
+[2026-11-20 12:29:55.444] [TTTD] [info] [progression_panel.inl:104] MATERIAL_GRANT form=000DB8A2 before=1 after=101 expected=101 verified=true
+[2026-11-20 12:29:55.444] [TTTD] [info] [progression_panel.inl:104] MATERIAL_GRANT form=0005ACE4 before=12 after=112 expected=112 verified=true
+[2026-11-20 12:29:55.444] [TTTD] [info] [progression_panel.inl:104] MATERIAL_GRANT form=0005ACE5 before=10 after=110 expected=110 verified=true
+[2026-11-20 12:29:55.444] [TTTD] [info] [progression_panel.inl:104] MATERIAL_GRANT form=0005AD93 before=4 after=104 expected=104 verified=true
+[2026-11-20 12:29:55.444] [TTTD] [info] [progression_panel.inl:104] MATERIAL_GRANT form=000C8861 before=6 after=106 expected=106 verified=true
+[2026-11-20 12:29:55.444] [TTTD] [info] [progression_panel.inl:104] MATERIAL_GRANT form=000AEBF1 before=9 after=109 expected=109 verified=true
+[2026-11-20 12:29:55.444] [TTTD] [info] [progression_panel.inl:104] MATERIAL_GRANT form=000C8868 before=15 after=115 expected=115 verified=true
+[2026-11-20 12:29:58.825] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:30:07.471] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=refresh visible=true ready=true
+[2026-11-20 12:30:54.802] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=buy:t0_range visible=true ready=true
+[2026-11-20 12:30:57.017] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=buy:t0_range visible=true ready=true
+[2026-11-20 12:30:58.621] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=buy:t0_range visible=true ready=true
+[2026-11-20 12:31:06.367] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=buy:t0_life visible=true ready=true
+[2026-11-20 12:31:07.079] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=buy:t0_life visible=true ready=true
+[2026-11-20 12:31:08.489] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=buy:t0_life visible=true ready=true
+[2026-11-20 12:32:15.477] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:32:30.133] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(321.7916,-262.1093,0.34995618)
+[2026-11-20 12:32:30.139] [TTTD] [info] [plugin.cpp:158] DEPLOY_REJECT spacing
+[2026-11-20 12:32:51.256] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(721.3115,91.24421,0.34995538)
+[2026-11-20 12:32:51.263] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=0 ref=FF0043ED point=(721.3115,91.24421,0.34995538)
+[2026-11-20 12:34:12.359] [TTTD] [info] [progression_panel.inl:84] PANEL_COMMAND token=close visible=true ready=true
+[2026-11-20 12:34:22.124] [TTTD] [info] [progression_panel.inl:168] FLEET_OVERDRIVE damageBonus=0.3 duration=20
+[2026-11-20 12:34:48.903] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(843.7422,394.05545,0.34995538)
+[2026-11-20 12:34:48.909] [TTTD] [info] [plugin.cpp:172] DEPLOYED kind=0 ref=FF000A72 point=(843.7422,394.05545,0.34995538)

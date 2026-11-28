@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "method": "5 hemisphere contact rays, 13cm reach, 35% maximum shading; vertex colors recorded in SSE NIF",
+  "unique_samples": 111948,
+  "shapes": [
+    {
+      "shape": "HTHoverBase_Bronze_0",
+      "vertices": 29016,
+      "min": 0.6503063373996366,
+      "mean": 0.8463361273164993
+    },
+    {
+      "shape": "HTHoverBase_Gold_0",
+      "vertices": 60000,
+      "min": 0.6500024523298347,
+      "mean": 0.799293966827683
+    },
+    {
+      "shape": "HTHoverBase_Dark_0",
+      "vertices": 60000,
+      "min": 0.6500155654295738,
+      "mean": 0.7772478560265421
+    },
+    {
+      "shape": "HTHoverBase_Pale_0",
+      "vertices": 7920,
+      "min": 0.6615389747437663,
+      "mean": 0.8608919343830479
+    },
+    {
+      "shape": "HTHoverBase_Gold_1",
+      "vertices": 60000,
+      "min": 0.6500135170377619,
+      "mean": 0.7728667540673032
+    },
+    {
+      "shape": "HTHoverBase_Dark_1",
+      "vertices": 60000,
+      "min": 0.6500155655941224,
+      "mean": 0.7672347810708803
+    },
+    {
+      "shape": "HTHoverBase_Gold_2",
+      "vertices": 55128,
+      "min": 0.6500314094259054,
+      "mean": 0.8243086827398726
+    },
+    {
+      "shape": "HTHoverBase_Dark_2",
+      "vertices": 5052,
+      "min": 0.6500700307839977,
+      "mean": 0.8132022997704219
+    },
+    {
+      "shape": "HTHoverBase_Iron_0",
+      "vertices": 2580,
+      "min": 0.6508269174734149,
+      "mean": 0.7922904855153624
+    },
+    {
+      "shape": "HTRecoil_Bronze_0",
+      "vertices": 15564,
+      "min": 0.6523613099675949,
+      "mean": 0.8633708597073977
+    },
+    {
+      "shape": "HTRecoil_Gold_0",
+      "vertices": 12792,
+      "min": 0.654536850951039,
+      "mean": 0.8440264748048047
+    },
+    {
+      "shape": "HTRecoil_Iron_0",
+      "vertices": 5268,
+      "min": 0.6502918007309675,
+      "mean": 0.8119374516191549
+    },
+    {
+      "shape": "HTRecoil_Pale_0",
+      "vertices": 6120,
+      "min": 0.6514431843525157,
+      "mean": 0.823605020334552
+    },
+    {
+      "shape": "HTRecoil_Copper_0",
+      "vertices": 4608,
+      "min": 0.6531943030995675,
+      "mean": 0.824677545438369
+    },
+    {
+      "shape": "HTRecoil_Dark_0",
+      "vertices": 7104,
+      "min": 0.6530860953265801,
+      "mean": 0.7460896104430669
+    },
+    {
+      "shape": "HTPitch_Gold_0",
+      "vertices": 7848,
+      "min": 0.6502183769885541,
+      "mean": 0.8579770192554717
+    },
+    {
+      "shape": "HTPitch_Bronze_0",
+      "vertices": 8016,
+      "min": 0.6518405770712818,
+      "mean": 0.8140353609263945
+    },
+    {
+      "shape": "HTPitch_Dark_0",
+      "vertices": 1920,
+      "min": 0.67625225056321,
+      "mean": 0.8089750279779786
+    },
+    {
+      "shape": "HTPitch_Iron_0",
+      "vertices": 2280,
+      "min": 0.6997937046277981,
+      "mean": 0.8165035264530963
+    },
+    {
+      "shape": "HTYaw_Bronze_0",
+      "vertices": 12204,
+      "min": 0.6508563955522662,
+      "mean": 0.8467016363369385
+    },
+    {
+      "shape": "HTYaw_Gold_0",
+      "vertices": 27372,
+      "min": 0.6501490044747837,
+      "mean": 0.8093855885097334
+    },
+    {
+      "shape": "HTYaw_Dark_0",
+      "vertices": 6756,
+      "min": 0.650382502537552,
+      "mean": 0.74483716293417
+    },
+    {
+      "shape": "HTYaw_Iron_0",
+      "vertices": 13764,
+      "min": 0.6516484810218501,
+      "mean": 0.8390008659962288
+    },
+    {
+      "shape": "HTYaw_Copper_0",
+      "vertices": 3144,
+      "min": 0.6650684407339074,
+      "mean": 0.8508278850977747
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "runtime": "SE 1.5.97",
+  "native_version": "0.4.2",
+  "deploys_by_kind": {
+    "0": 7,
+    "1": 1,
+    "2": 3,
+    "3": 3
+  },
+  "first_shots": 6,
+  "player_credit_kills": 2,
+  "material_verified": 7,
+  "fleet_buffs": 1,
+  "tttd_wrench_swings": 0,
+  "pot_wrench_swing_events": 21,
+  "all_installed_files_match_cp009": true
+}

@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "actual_nif": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\Towers\\TTTD_Rapid.nif",
+  "sha256": "271e160939c404b8a4de89ac115e7ae67a28d671e654cd62bab25dff795147da",
+  "cases": 606,
+  "range_degrees": [
+    -15,
+    85
+  ],
+  "surface_intersections": [],
+  "limitations": [
+    "Discrete sweep, not continuous collision proof",
+    "Does not validate Skyrim node update, recoil timing or performance",
+    "Bearing assembly/muzzle alignment require in-game review"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "assets": [
+    {
+      "path": "meshes\\TTTD\\CP034\\ColdCharge.nif",
+      "blocks": 82,
+      "scene_objects": 42,
+      "groups": 20,
+      "sha256": "ca82c9ac40a04c332e595d052e72992208ed6f1a739eb915ea46fd932dd6e9b2"
+    },
+    {
+      "path": "meshes\\TTTD\\CP034\\Flame.nif",
+      "blocks": 214,
+      "scene_objects": 108,
+      "groups": 53,
+      "sha256": "942c8261b2dd2b7d58941c8b59eaa230a2c0d6f51b6e5af01a93bed631f01bb3"
+    },
+    {
+      "path": "meshes\\TTTD\\CP034\\Ice.nif",
+      "blocks": 13,
+      "scene_objects": 7,
+      "groups": 2,
+      "sha256": "c2f97ccf9946f064f8b3fa054a0eaa92817720a8f461be3f3433fb849457aab2"
+    },
+    {
+      "path": "meshes\\TTTD\\CP034\\Meteor.nif",
+      "blocks": 327,
+      "scene_objects": 159,
+      "groups": 73,
+      "sha256": "46c3b981bc3b58ecbdf5e8fdf1300864e113060b63c9d87d173e3ae8f4f5fd20"
+    },
+    {
+      "path": "meshes\\TTTD\\CP034\\Rapid.nif",
+      "blocks": 9,
+      "scene_objects": 5,
+      "groups": 1,
+      "sha256": "9d1392784c41a6e30d392ac19064e110a32a7790666392397d85ad3bb9717f96"
+    },
+    {
+      "path": "meshes\\TTTD\\CP034\\WarmCharge.nif",
+      "blocks": 82,
+      "scene_objects": 42,
+      "groups": 20,
+      "sha256": "664e16a418821aee28fe957d02e78eedb920013697093cd72a01412507ac5371"
+    }
+  ],
+  "unrelated_native_files": "byte-identical",
+  "runtime_policy": "SE1.5.97 + AE1.6.1170 unchanged",
+  "old_rapid_live_intended_contacts_with_unchanged_hp": [],
+  "game": "NOT_RUN; visual and damage success unverified"
+}

@@ -1,0 +1,15 @@
+-- RVA b27550 --
+00b27550 mov dword ptr [rdi - 0x69], esp
+-- RVA a7f7e0 --
+00a7f7e0 jno 0x140a7f7ff
+00a7f7e3 cwde 
+00a7f7e4 retf 0x3897
+00a7f7e7 movsd dword ptr [rdi], dword ptr [rsi]
+00a7f7e8 add byte ptr [rcx + 0x28], al
+00a7f7eb jnp 0x140a7f772
+00a7f7ee mov edx, 0xdb4e07ec
+00a7f7f3 in eax, dx
+00a7f7f4 out 0xf2, eax
+-- RVA a763a0 --
+00a763a0 add dword ptr [rdi], -0x78
+00a763a3 int3 

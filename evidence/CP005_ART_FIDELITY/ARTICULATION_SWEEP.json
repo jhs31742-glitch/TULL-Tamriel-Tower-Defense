@@ -1,0 +1,91 @@
+[
+  {
+    "kind": "Heavy",
+    "angles": [
+      {
+        "elevation": -15,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": -10,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": -5,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 0,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 5,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 10,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 15,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 20,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 25,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 30,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 35,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 40,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 45,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 50,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 55,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 60,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 65,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 70,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 75,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 80,
+        "intersection_pairs": []
+      },
+      {
+        "elevation": 85,
+        "intersection_pairs": []
+      }
+    ]
+  }
+]

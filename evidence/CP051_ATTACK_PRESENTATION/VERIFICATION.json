@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "reachableFlameADDN": [
+    1004
+  ],
+  "embeddedParticle97Reachable": false,
+  "worstCaseLiveParticles": 117,
+  "pool": 128,
+  "nativeChanged": [
+    "charge_surface.inl",
+    "CMakeLists.txt",
+    "engine_art_vfx.inl",
+    "plugin.cpp",
+    "progression_panel.inl"
+  ],
+  "ESP": "one own ADDN;87 existing records unchanged",
+  "models": "4 independent NIF loads;all DDS refs TTTD and present",
+  "charge": "same Beam resource;private folded textures and billboard core",
+  "tests": "4/4 each DEV/PUBLIC;UI10views and repair10/40/70/100 pass",
+  "game": "NOT_LAUNCHED; runtime unverified"
+}

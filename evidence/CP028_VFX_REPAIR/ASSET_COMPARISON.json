@@ -1,0 +1,104 @@
+{
+  "TOAM": {
+    "file": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TOAM_1.0.6_SE_AE_Main\\meshes\\TOAM\\VFX\\Beams\\Beam_Body_Unit_Static.nif",
+    "root": "NiNode",
+    "shader": "BSEffectShaderProperty",
+    "alpha": 4109
+  },
+  "TTTD_before": "BSLighting Glow; SRC_ALPHA/INV_SRC_ALPHA; white RGB membrane mask",
+  "TTTD_after": [
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Fire.nif",
+      "geometry_preserved": true,
+      "shapes": 1,
+      "shader": "BSEffectShaderProperty",
+      "sha256": "ffb31e467e2cceaa590f04a044ee3a5dc7babfb968a1d15c11a7e53780617bb4"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_ColdCharge.nif",
+      "geometry_preserved": true,
+      "shapes": 1,
+      "shader": "BSEffectShaderProperty",
+      "sha256": "f4f8b11d702d1a0365ca4440afc3baafaae9a9b5febc512c709a7f93151ed1db"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_WarmCharge.nif",
+      "geometry_preserved": true,
+      "shapes": 1,
+      "shader": "BSEffectShaderProperty",
+      "sha256": "51a5e278427ca32ee6177994c64fb3dabd9082c35830ea0fe01a2bca6a691d8b"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Muzzle.nif",
+      "geometry_preserved": true,
+      "shapes": 1,
+      "shader": "BSEffectShaderProperty",
+      "sha256": "6fce42782757aaf82218dbf8a3597cb946f867a266c0bf7ffffc4f0a956abdd4"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Smoke.nif",
+      "geometry_preserved": true,
+      "shapes": 1,
+      "shader": "BSEffectShaderProperty",
+      "sha256": "66fdce36aee05da9024a382ce898f88a3ad219b719e7ccdcc0a50036990cd84a"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Rapid.nif",
+      "geometry_preserved": true,
+      "shapes": 2,
+      "shader": "BSEffectShaderProperty",
+      "sha256": "b235560530322a2ce082225561b8d7fc6b7bbee360361f8a1790b9c97f9fb36d"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Ice.nif",
+      "geometry_preserved": true,
+      "shapes": 2,
+      "shader": "BSEffectShaderProperty",
+      "sha256": "53fcff758b41d333f36ee4e8067d173aaa3d2f4530303af6627adc5b5c991bbc"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Meteor.nif",
+      "geometry_preserved": true,
+      "shapes": 12,
+      "shader": "BSEffectShaderProperty",
+      "sha256": "d305a8e920951cc3f149dae4f7131e586ea8b313f58df69488d04348d79d448f"
+    }
+  ],
+  "maintenance_before_extrema": [
+    [
+      255,
+      255
+    ],
+    [
+      255,
+      255
+    ],
+    [
+      255,
+      255
+    ],
+    [
+      0,
+      226
+    ]
+  ],
+  "maintenance_after_extrema": [
+    [
+      0,
+      228
+    ],
+    [
+      0,
+      224
+    ],
+    [
+      0,
+      228
+    ],
+    [
+      0,
+      224
+    ]
+  ],
+  "runtime": "UNVERIFIED; file parsing is not engine rendering"
+}

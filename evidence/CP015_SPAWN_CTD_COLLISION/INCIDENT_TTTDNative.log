@@ -1,0 +1,18 @@
+[2026-11-20 17:48:34.254] [TTTD] [info] [plugin.cpp:420] TTTDNative 0.5.0 runtime=1-5-97-0
+[2026-11-20 17:51:25.037] [TTTD] [info] [plugin.cpp:397] DATA_PROFILE kind=0 shot=true base=true deployProjectile=true
+[2026-11-20 17:51:25.037] [TTTD] [info] [plugin.cpp:397] DATA_PROFILE kind=1 shot=true base=true deployProjectile=true
+[2026-11-20 17:51:25.037] [TTTD] [info] [plugin.cpp:397] DATA_PROFILE kind=2 shot=true base=true deployProjectile=true
+[2026-11-20 17:51:25.038] [TTTD] [info] [plugin.cpp:397] DATA_PROFILE kind=3 shot=true base=true deployProjectile=true
+[2026-11-20 17:51:25.038] [TTTD] [info] [placement_hook.hpp:65] DEPLOY_HOOK installed missile AddImpact slot=BD; chained previous=true
+[2026-11-20 17:51:25.038] [TTTD] [info] [plugin.cpp:400] DATA_LOADED sound=true prisma=true
+[2026-11-20 17:51:43.454] [TTTD] [info] [plugin.cpp:89] GROWTH_LOAD restored=false earned=0 spent=0 capacity=1
+[2026-11-20 17:51:46.418] [TTTD] [info] [plugin.cpp:232] CORE_BOOTSTRAP workshop=true level=43 capacity=1
+[2026-11-20 17:52:09.695] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=refresh visible=true ready=true
+[2026-11-20 17:52:26.255] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=claim:wrench visible=true ready=true
+[2026-11-20 17:52:30.744] [TTTD] [info] [progression_panel.inl:97] PANEL_COMMAND token=claim:rapid visible=true ready=true
+[2026-11-20 17:52:44.554] [TTTD] [info] [plugin.cpp:222] PANEL_ESCAPE native UI-task fallback
+[2026-11-20 17:53:11.640] [TTTD] [info] [wrench_runtime.inl:13] WRENCH_SWING power=false left=false
+[2026-11-20 17:53:12.284] [TTTD] [info] [wrench_runtime.inl:13] WRENCH_SWING power=false left=false
+[2026-11-20 17:53:16.969] [TTTD] [info] [placement_hook.hpp:51] DEPLOY_IMPACT kind=0 accepted=true point=(-451.4939,-543.53467,0.34995696)
+[2026-11-20 17:53:16.974] [TTTD] [error] [combat_runtime.inl:13] PROXY_SETUP dispatch failed dontMove=false restrained=false teammate=false
+[2026-11-20 17:53:16.975] [TTTD] [error] [plugin.cpp:187] DEPLOY_REJECT combat proxy failed

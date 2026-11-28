@@ -1,0 +1,11 @@
+{
+  "source": "G:\\SkyrimDev\\BasicAttackMagic\\tools\\formation_editor",
+  "engineSHA256": "bf90d5008168b4ff33b41fd432abed399f8b4bd6e8a6575efc1101e9f0d4d7bf",
+  "originalUntouched": true,
+  "adaptations": [
+    "isolated localStorage namespace",
+    "TTTD preset",
+    "rectangular blueprint marker drawing",
+    "TTTD JSON adapter"
+  ]
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_00",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_01",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_02",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_03",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_04",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_05",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_06",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_07",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_08",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_09",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_10",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_11",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_12",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_13",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_14",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_15",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Beam.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_16",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Meteor.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_17",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Meteor.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_18",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Meteor.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_19",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Meteor.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_20",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Meteor.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_21",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Meteor.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_22",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Meteor.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_23",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Meteor.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_24",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Flame.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_25",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Flame.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_26",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Flame.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_27",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Charge.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_28",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Charge.nif"
+      }
+    ]
+  },
+  {
+    "record_type": "ArtObject",
+    "editorid": "TTTD_CP031_Art_29",
+    "ops": [
+      {
+        "field_path": "FormVersion",
+        "value": "44"
+      },
+      {
+        "field_path": "Type",
+        "value": "MagicHitEffect"
+      },
+      {
+        "field_path": "Model.File",
+        "value": "TTTD\\CP031\\Charge.nif"
+      }
+    ]
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "version": "0.6.9-cp038",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "c94015c71852c7c67a3478e2419e08821b519674c3079ab05db062d93b4b8c23",
+  "ESP": "d569f97abf27235ec1aa5f206c372bf59d499735e995fc4b4067b747b51a0d96",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "3/3 each; startup travel, recycled handle, ground range and uniform +200 boundaries",
+  "ESPscope": "only Model.File on 3 ARTO and 1 PROJ",
+  "maintenance": "source and 5 meshes SHA-identical",
+  "ranges": {
+    "noUpgrade": [
+      900,
+      900,
+      1738.4615,
+      1250
+    ],
+    "maximumUpgrade": [
+      1110,
+      1110,
+      2200,
+      1565
+    ],
+    "mortarMinimum": 250,
+    "bonus": "fixed +200 after upgrades"
+  },
+  "profiles": "MO2 profile SHA-identical",
+  "runtime": "USER_TEST_PENDING; NO_GAME_LAUNCH",
+  "damage": "amount/credit unchanged; mortar initialization changed; actual result UNVERIFIED",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.9-cp038 DEV Update Candidate.zip",
+      "sha256": "14df65fa51774526da245c18d572a2fb2fa28248a3714085bdb6def3f6d586a0"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.9-cp038 PUBLIC Update Candidate.zip",
+      "sha256": "784fb6154ef3e784bfcb8658add5c3781e3345ace0abfcf5c868628823bf6bd3"
+    }
+  ]
+}

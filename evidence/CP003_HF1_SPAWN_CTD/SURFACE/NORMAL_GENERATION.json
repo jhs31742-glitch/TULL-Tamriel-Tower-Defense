@@ -1,0 +1,81 @@
+{
+  "resolution": 1024,
+  "materials": [
+    {
+      "material": "Armor",
+      "tile": [
+        0,
+        0
+      ],
+      "normal_xy_rms": 0.0602634031124303,
+      "spec_alpha_mean": 0.3363992054657739
+    },
+    {
+      "material": "Steel",
+      "tile": [
+        1,
+        0
+      ],
+      "normal_xy_rms": 0.05824639424239084,
+      "spec_alpha_mean": 0.6572936544842081
+    },
+    {
+      "material": "Dark",
+      "tile": [
+        2,
+        0
+      ],
+      "normal_xy_rms": 0.050160327841305134,
+      "spec_alpha_mean": 0.39731061377696564
+    },
+    {
+      "material": "Brass",
+      "tile": [
+        3,
+        0
+      ],
+      "normal_xy_rms": 0.04547264917319731,
+      "spec_alpha_mean": 0.5569396564605346
+    },
+    {
+      "material": "Light",
+      "tile": [
+        0,
+        1
+      ],
+      "normal_xy_rms": 0.0645819999339146,
+      "spec_alpha_mean": 0.5972677706935285
+    },
+    {
+      "material": "Glow",
+      "tile": [
+        1,
+        1
+      ],
+      "normal_xy_rms": 0.0,
+      "spec_alpha_mean": 0.12000000000000008
+    },
+    {
+      "material": "Rubber",
+      "tile": [
+        2,
+        1
+      ],
+      "normal_xy_rms": 0.08165015133670733,
+      "spec_alpha_mean": 0.08000870123417168
+    },
+    {
+      "material": "Hot",
+      "tile": [
+        3,
+        1
+      ],
+      "normal_xy_rms": 0.06691444249210811,
+      "spec_alpha_mean": 0.4771326775418981
+    }
+  ],
+  "alpha": "material-specific specular mask",
+  "method": "unit tangent-space normals derived from procedural height gradients; DirectX green convention",
+  "silhouette_changes": false,
+  "game_validation": "PENDING"
+}

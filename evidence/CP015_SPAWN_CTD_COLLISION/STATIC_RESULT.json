@@ -1,0 +1,47 @@
+{
+  "builds": [
+    "DEV Release",
+    "PUBLIC Release"
+  ],
+  "ctest": "1/1 each",
+  "papyrus": [
+    "TTTDController.pex",
+    "TTTDNative.pex"
+  ],
+  "png": [
+    {
+      "file": "Rapid_Blueprint.png",
+      "size": [
+        1100,
+        1100
+      ],
+      "sha256": "1507cd3eba7bc413afff87f244f11d509f1c5085ef3479c2b138d7e3027a31ff"
+    },
+    {
+      "file": "Heavy_Blueprint.png",
+      "size": [
+        1100,
+        1100
+      ],
+      "sha256": "204a53e1f53483b9c85c5ce665e59726d221ff5d02b588cc83208962e3c76603"
+    },
+    {
+      "file": "LongRange_Blueprint.png",
+      "size": [
+        1100,
+        1100
+      ],
+      "sha256": "e3a0e31479b854e594f8f9bdee25448293a8dfcc8389190063b1479e2536ae19"
+    },
+    {
+      "file": "Howitzer_Blueprint.png",
+      "size": [
+        1100,
+        1100
+      ],
+      "sha256": "de25b831bafc80b2bbb4f4809edb7800137c0d884fe22e63a76700ab48b58eb1"
+    }
+  ],
+  "game": "USER_QA_PENDING",
+  "publicDeveloperCommandsAbsent": 7
+}

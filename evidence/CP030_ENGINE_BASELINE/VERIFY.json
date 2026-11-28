@@ -1,0 +1,13 @@
+{
+  "controlNIFs": "2 byte-identical TOAM controls, bundled identical original textures",
+  "singleChangedAsset": "one controlled Fire rebuild, not a regenerated four-tower release",
+  "aura": "own SVG/DDS, four valid UV lanes, 1.7x root scale; 228/241 donor blocks identical; controllers/geometry intact",
+  "existingRecords": "46 identical, 1 changed / 2 fields",
+  "newRecords": [
+    "00082F:TULL Tamriel Tower Defense.esp",
+    "000830:TULL Tamriel Tower Defense.esp",
+    "000831:TULL Tamriel Tower Defense.esp"
+  ],
+  "nativePreserved": "SE/AE, balance/economy, wrench rules, proxy/collision ABI",
+  "runtime": "NOT_RUN; all visibility and damage fixes remain QA pending"
+}

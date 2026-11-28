@@ -1,0 +1,35 @@
+{
+  "status": "CANDIDATE_INSTALLED",
+  "version": "0.6.21-cp055",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "ffa26fb564a1a94eca7d3ad90d6f3402fe475322932410fd97f5763ec9d3214a",
+  "changed": [
+    "meta.ini",
+    "RELEASE_NOTES_CP055_KO.md",
+    "SKSE/Plugins/TTTDNative.dll"
+  ],
+  "installedFiles": 242,
+  "build": "DEV/PUBLIC Release PASS",
+  "tests": "5/5 each",
+  "UI": "UNCHANGED from CP052; no new UI test claimed",
+  "protected": [
+    "TULL Tamriel Tower Defense.esp",
+    "SKSE/Plugins/TTTDSettings.ini",
+    "SKSE/Plugins/TTTD_Hologram_Layout.json",
+    "meshes/TTTD/CP031/Beam.nif",
+    "meshes/TTTD/CP031/Meteor.nif"
+  ],
+  "runtime": "NOT_LAUNCHED; FG_ALPHA_DEEPCOPY_IMPLEMENTED; NEW_RUNTIME_UNVERIFIED",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.21-cp055 DEV Local Update Candidate.zip",
+      "sha256": "5ee5d58943af8696ce6054c590c230f05f18822b722ff0dc0de61a5ecb5205a1"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.21-cp055 PUBLIC Local Update Candidate.zip",
+      "sha256": "4f38244f4c919ad50ae1015ef51414fc71252d6f68484eed238222fff5bbc9fb"
+    }
+  ]
+}

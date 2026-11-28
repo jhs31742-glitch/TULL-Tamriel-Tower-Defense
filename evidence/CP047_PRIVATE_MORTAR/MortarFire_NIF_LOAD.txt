@@ -1,0 +1,12 @@
+0 NODE MPSFireBoltFire01.nif pos=0,0,0 rot=1,0,0;0,1,0;0,0,1;
+1 NODE MPSFireBoltFire01 pos=0,0,0 rot=1,-0,0;0,-1.19209e-07,1;-0,-1,-1.19209e-07;
+3 NODE pFlameSpellBase03-Emitter pos=0,3.8147e-06,0 rot=1,0,0;0,1,0;0,0,1;
+6 PARTICLES pFlameSpellBase03 world=1
+12 SHADER textures\TTTD\CP047\mx_fireanim04loop.dds gray= gain=4 color=1,1,1,1
+16 EMITTER NiPSysCylinderEmitter:0 speed=810 var=486 decl=0 planar=0 life=0.366667 radius=25
+16 emitterNode=3
+24 NODE FireGlow01-Emitter pos=0,0,0 rot=1,0,0;0,1,0;0,0,1;
+26 PARTICLES FireGlow01 world=1
+32 SHADER textures\TTTD\CP047\mx_lightglow02.dds gray= gain=6 color=0.392,0.29,0.176,1
+38 EMITTER NiPSysBoxEmitter:0 speed=1 var=0 decl=0 planar=0 life=1 radius=100
+38 emitterNode=24

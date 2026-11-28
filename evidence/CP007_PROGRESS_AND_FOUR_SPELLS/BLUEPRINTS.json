@@ -1,0 +1,22 @@
+[
+  {
+    "kind": "Rapid",
+    "edges": 16895,
+    "source": "actual NIF"
+  },
+  {
+    "kind": "Heavy",
+    "edges": 16903,
+    "source": "actual NIF"
+  },
+  {
+    "kind": "LongRange",
+    "edges": 16589,
+    "source": "actual NIF"
+  },
+  {
+    "kind": "Howitzer",
+    "edges": 16855,
+    "source": "actual NIF"
+  }
+]

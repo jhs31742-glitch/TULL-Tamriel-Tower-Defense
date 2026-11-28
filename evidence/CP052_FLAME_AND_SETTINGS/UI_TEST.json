@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "width": 1600,
+      "duplicateRows": 0,
+      "rangeSummary": "OFF→ON",
+      "publicDevControls": 0
+    },
+    {
+      "width": 1280,
+      "duplicateRows": 0,
+      "rangeSummary": "OFF→ON",
+      "publicDevControls": 0
+    }
+  ],
+  "errors": [],
+  "wheelEditor": "shade/reset retained"
+}

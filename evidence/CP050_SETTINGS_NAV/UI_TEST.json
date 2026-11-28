@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "tabs": "general and visual rows separated",
+  "toggles": "range/preview/hologram commands change state; hologram remains off after tab switch",
+  "results": [
+    {
+      "viewport": {
+        "width": 1600,
+        "height": 900
+      },
+      "navs": [
+        {
+          "height": 105,
+          "width": 143,
+          "flow": "column"
+        },
+        {
+          "height": 105,
+          "width": 143,
+          "flow": "column"
+        },
+        {
+          "height": 105,
+          "width": 143,
+          "flow": "column"
+        },
+        {
+          "height": 90.4375,
+          "width": 143,
+          "flow": "column"
+        }
+      ]
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "navs": [
+        {
+          "height": 84.00000762939453,
+          "width": 114.39999389648438,
+          "flow": "column"
+        },
+        {
+          "height": 84.00001525878906,
+          "width": 114.39999389648438,
+          "flow": "column"
+        },
+        {
+          "height": 84,
+          "width": 114.39999389648438,
+          "flow": "column"
+        },
+        {
+          "height": 72.35000610351562,
+          "width": 114.39999389648438,
+          "flow": "column"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

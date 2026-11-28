@@ -1,0 +1,43 @@
+{
+  "assetRegression": "CP034 NiNode rejected; CP035 native TOAM BSFadeNode clones accepted structurally",
+  "models": [
+    {
+      "name": "Rapid",
+      "shapes": 2,
+      "root": "BSFadeNode",
+      "geometryStylePreserved": true,
+      "sha256": "bdf0edaff20359ab5c30ce85f1fd1cdc976e0c386e86d973eaed2248ba8b1512"
+    },
+    {
+      "name": "Ice",
+      "shapes": 3,
+      "root": "BSFadeNode",
+      "geometryStylePreserved": true,
+      "sha256": "1fc6b6fa2b6592cfb009ff6bf70dd2266e036d2997933b718cbdcb1d8102f568"
+    },
+    {
+      "name": "Meteor",
+      "shapes": 84,
+      "root": "BSFadeNode",
+      "geometryStylePreserved": true,
+      "sha256": "f2d652043c5c404632851e958e62ea40be361997b1b0d952dda06a939bda5cc6"
+    },
+    {
+      "name": "Flame",
+      "shapes": 53,
+      "root": "BSFadeNode",
+      "geometryStylePreserved": true,
+      "sha256": "1611680ef75e59d243d74d1d57670d2dfa2e6836cff27e67f6386a9d2677953b"
+    },
+    {
+      "name": "Charge",
+      "shapes": 40,
+      "root": "BSFadeNode",
+      "geometryStylePreserved": true,
+      "sha256": "ca5e5656c5e2a1cad8cfd5d5e0a7e0edb1fcdd2215944b7977b253f2ba73ac25"
+    }
+  ],
+  "runtimeSetModel": "REMOVED",
+  "damageAndMaintenanceRuntime": "unchanged from CP034",
+  "runtime": "NOT_YET_RUN"
+}

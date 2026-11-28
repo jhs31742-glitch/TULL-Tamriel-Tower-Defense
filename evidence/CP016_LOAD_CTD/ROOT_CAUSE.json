@@ -1,0 +1,19 @@
+{
+  "incident": "crash_20261120_213108_422_pid103080",
+  "verifiedExecutable": "SE 1.5.97 dump memory",
+  "originalVirtualRVA": "DD6780",
+  "callerRVA": "B27592",
+  "crashRVA": "B27595",
+  "engineRegisters": {
+    "RCX": "filter interface this",
+    "RDX": "one-byte output buffer",
+    "R8": "collidable A",
+    "R9": "collidable B",
+    "RAX": "same output buffer pointer"
+  },
+  "callerOutput": "0x67330fea20",
+  "oldThunkReturn": "movzx eax,bl",
+  "crashRAX": "0x20",
+  "cause": "Pointer return truncated to low byte by wrong bool-return hook ABI; original arguments also not fully represented",
+  "gameVerification": "PENDING_USER"
+}

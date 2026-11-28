@@ -1,0 +1,197 @@
+--- before/art_materials.inl
++++ after/art_materials.inl
+@@ -0,0 +1,36 @@
++// TOAM CircleTint ownership rules, restricted to owned effect-shader geometry.
++// Never recolor a model database prototype or another instance's material.
++namespace artMaterials {
++struct Entry {RE::BSGeometry* geometry{};RE::NiPointer<RE::BSShaderProperty> original,replacement;float gain{};};
++struct State {bool attempted{};std::vector<Entry> entries;};
++bool collect(RE::NiAVObject* object,std::vector<Entry>& plan,RE::NiColor color,float gain,unsigned depth=0){
++ if(!object||depth>24||plan.size()>128)return false;
++ if(depth&&object->GetRefCount()!=1)return false;
++ if(auto* g=object->AsGeometry()){
++  auto* p=g->GetGeometryRuntimeData().shaderProperty.get();if(!p||!p->GetRTTI()||std::strcmp(p->GetRTTI()->GetName(),"BSEffectShaderProperty"))return true;
++  auto* source=static_cast<RE::BSEffectShaderProperty*>(p);auto* m=source->GetMaterial();if(!m)return false;
++  RE::NiPointer<RE::NiObject> raw(p->Clone());if(!raw||raw.get()==p||!raw->GetRTTI()||std::strcmp(raw->GetRTTI()->GetName(),"BSEffectShaderProperty"))return false;
++  auto* copy=static_cast<RE::BSEffectShaderProperty*>(raw.get());copy->SetMaterial(m,true);auto* cm=copy->GetMaterial();if(!cm||cm==m||!cm->DoIsCopy(m)||copy->flags!=p->flags)return false;
++  auto* a=p->controllers.get();auto* b=copy->controllers.get();unsigned count=0;
++  while(a&&b){if(++count>32||a==b||b->target!=copy)return false;a=a->GetNext();b=b->GetNext();}if(a||b)return false;
++  float high=std::max({m->baseColor.red,m->baseColor.green,m->baseColor.blue,.35f});cm->baseColor.red=high*color.red;cm->baseColor.green=high*color.green;cm->baseColor.blue=high*color.blue;
++  plan.push_back({g,RE::NiPointer<RE::BSShaderProperty>(p),RE::NiPointer<RE::BSShaderProperty>(copy),m->baseColorScale*gain});
++ }
++ if(auto* n=object->AsNode())for(auto& c:n->GetChildren())if(c&&!collect(c.get(),plan,color,gain,depth+1))return false;
++ return true;
++}
++void apply(State& state,RE::ModelReferenceEffect* effect,RE::NiColor color,float gain){
++ if(!state.attempted){state.attempted=true;auto* root=effect?effect->Get3D():nullptr;if(!root)return;
++  unsigned edges=0;if(root->parent)for(auto& c:root->parent->GetChildren())if(c.get()==root)++edges;
++  unsigned expected=1u+unsigned(root->parent!=nullptr)+unsigned(effect->hitEffectArtData.attachedArt.get()==root)+unsigned(effect->hitEffectArtData.current3DRoot.get()==root);
++  std::vector<Entry> plan;
++  if(effect->artObject3D.get()!=root||edges!=unsigned(root->parent!=nullptr)||root->GetRefCount()!=expected||!collect(root,plan,color,gain)||plan.empty()){SKSE::log::warn("ART_MATERIAL_PRIVATE_REJECT original_retained=true");return;}
++  for(auto& e:plan)if(e.geometry->GetGeometryRuntimeData().shaderProperty.get()!=e.original.get())return;
++  std::size_t assigned=0;bool ok=true;
++  for(auto& e:plan){e.geometry->GetGeometryRuntimeData().shaderProperty=e.replacement;++assigned;if(!e.replacement->SetupGeometry(e.geometry)){ok=false;break;}}
++  if(!ok){for(std::size_t i=0;i<assigned;++i)plan[i].geometry->GetGeometryRuntimeData().shaderProperty=plan[i].original;return;}
++  state.entries=std::move(plan);SKSE::log::info("ART_MATERIAL_PRIVATE_READY properties={} pixels=UNVERIFIED",state.entries.size());
++ }
++ for(auto& e:state.entries)if(e.geometry->GetGeometryRuntimeData().shaderProperty.get()==e.replacement.get())static_cast<RE::BSEffectShaderProperty*>(e.replacement.get())->GetMaterial()->baseColorScale=e.gain;
++}
++}
+--- before/attack_presentation.hpp
++++ after/attack_presentation.hpp
+@@ -0,0 +1,11 @@
++#pragma once
++#include <algorithm>
++#include <cmath>
++namespace tttd {
++struct PulsePose {float length{},travel{},opacity{};};
++inline PulsePose pulsePose(float span,float age,float duration,bool cold){
++ if(!std::isfinite(span)||span<=0||!std::isfinite(age)||age<0||!std::isfinite(duration)||duration<=0)return {};
++ const float size=std::min(span,cold?70.f:22.f),phase=std::clamp(age/duration,0.f,1.f);
++ return {size,std::max(0.f,span-size)*phase,age<=duration?1.f:0.f};
++}
++}
+--- before/CMakeLists.txt
++++ after/CMakeLists.txt
+@@ -1,5 +1,5 @@
+ cmake_minimum_required(VERSION 3.24)
+-project(TTTDNative VERSION 0.6.7 LANGUAGES CXX)
++project(TTTDNative VERSION 0.6.8 LANGUAGES CXX)
+ set(CMAKE_CXX_STANDARD 23)
+ set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreadedDLL")
+ set(SDK "G:/SkyrimDev/BasicAttackMagic/lib/commonlibsse-ng" CACHE PATH "Read-only alandtse NG SDK")
+--- before/engine_art_vfx.inl
++++ after/engine_art_vfx.inl
+@@ -1,4 +1,4 @@
+-// CP036: actual ARTO requests are authoritative; prototype probes never block them.
++// CP037: use the exact CP031 TOAM/vanilla models proven ready in the user's log.
+ // Presentation never applies damage or changes native projectile timing.
+ namespace approvedVfx {
+ RE::TESEffectShader* buffShader{};RE::TESObjectLIGH *warmLight{},*coldLight{};
+@@ -9,7 +9,7 @@
+  RE::BGSArtObject* form{};Mode mode{};RE::NiPoint3 position{},direction{0,1,0},from{},to{};
+  float wait{},visibleAge{},refresh{},span{1},progress{},tailAge{},duration{.12f};
+  bool active{},cancelled{},posed{},cold{},released{},ended{};
+- std::unordered_map<std::string,RE::NiAVObject*> nodes;tttd::VisualTrail trail;
++ std::unordered_map<std::string,RE::NiAVObject*> nodes;tttd::VisualTrail trail;artMaterials::State materials;
+ };
+ std::array<Lease,33> leases{};
+ struct LightLease {RE::ObjectRefHandle owner,reference;float left{},retry{};bool cold{};};std::array<LightLease,3> lights{};
+@@ -66,24 +66,21 @@
+ void history(Lease& s,RE::NiPoint3 point){s.trail.push(point,s.wait);}
+ std::optional<RE::NiPoint3> past(const Lease& s,float age){return s.trail.at(s.wait-age);}
+ bool pose(Lease& s,RE::NiCamera* cam){
+- auto* root=s.effect?s.effect->Get3D():nullptr;if(!root)return false;RE::NiUpdateData update{};update.flags.set(RE::NiUpdateData::Flag::kDirty);root->Update(update);auto* axis=node(s,"AS_CirclePose");if(!axis||!axis->parent)return false;
+- RE::NiTransform desired;desired.translate=s.position;desired.rotate.MakeZRotation(0.f);desired.scale=s.mode==Mode::Aura?1.7f:1.f;auto local=tttd::artLocalPose(axis->parent->world,desired);if(!local)return false;axis->local=*local;root->Update(update);
+- if(s.mode==Mode::Round){float f=std::clamp(s.visibleAge/s.duration,0.f,1.f);part(s,"Core",s.from+(s.to-s.from)*f,s.direction,s.cold?1.05f:.8f,1,1,cam,false);
+-  if(s.cold)part(s,"Release",s.from,{0,0,1},70,70,std::max(0.f,1-s.visibleAge/.06f),cam);
+- }else if(s.mode==Mode::Charge){float p=s.progress,release=s.released?std::max(0.f,1-s.tailAge/.12f):0;
+-  const std::string prefix=s.cold?"":"Warm",other=s.cold?"Warm":"";
+-  alpha(node(s,other+"Core"),0);alpha(node(s,other+"Release"),0);
+-  part(s,prefix+"Core",s.position,{0,0,1},10+48*p*p,10+48*p*p,s.released?release:.45f+.55f*p,cam);part(s,prefix+"Release",s.position,{0,0,1},70+100*(1-release),70+100*(1-release),release,cam);
+-  for(unsigned i=0;i<18;++i){alpha(node(s,other+label("Gather",i)),0);float f=std::fmod(i/18.f+s.wait*1.7f,1.f),a=i*2.399963f+s.wait*5,r=55*(1-f)+3;auto point=s.position+RE::NiPoint3{std::cos(a)*r,std::sin(a)*r*.3f,std::sin(a+.5f)*r};part(s,prefix+label("Gather",i),point,{0,0,1},7+9*p,7+9*p,s.released?0:.85f,cam);}
+- }else if(s.mode==Mode::Flame){auto right=unit(cross(s.direction,{0,0,1}),{1,0,0});part(s,"Core",s.position+s.direction*18,{0,0,1},65,65,1,cam);
+-  for(unsigned i=0;i<40;++i){float f=std::fmod(i/40.f+s.visibleAge/.34f,1.f),a=i*2.399963f+s.visibleAge*9;auto point=s.position+s.direction*(s.span*f)+right*(std::sin(a)*(5+42*f))+RE::NiPoint3{0,0,24*f+std::cos(a)*23*f};float fade=s.visibleAge>=f*.34f?std::min(1.f,f*12)*std::min(1.f,(1-f)*6):0,size=22+38*f;part(s,label("Fire",i),point,unit(s.direction+RE::NiPoint3{0,0,.3f}),size,size*2.1f,fade,cam);}
+-  for(unsigned i=0;i<12;++i){float f=std::fmod(i/12.f+s.visibleAge/.45f,1.f),a=i*2.399963f;part(s,label("Spark",i),s.position+s.direction*(s.span*f)+right*(std::sin(a)*f*50)+RE::NiPoint3{0,0,50*f},unit(s.direction+RE::NiPoint3{0,0,.4f}),3,12,1-f,cam);}
+- }else if(s.mode==Mode::Meteor){part(s,"Core",s.position,s.direction,85,1,s.ended?0:1,cam,false);
+-  for(unsigned i=0;i<14;++i){float a=i*2.399963f+s.visibleAge*9;part(s,label("Head",i),s.position+RE::NiPoint3{std::cos(a)*12,0,std::sin(a)*12},s.direction*(-1),24,44,s.ended?0:.95f,cam);}
+-  for(unsigned i=0;i<32;++i){float age=.025f+i/31.f*.35f;auto p=past(s,age);float a=i*2.399963f+s.visibleAge*4;part(s,label("Wake",i),p.value_or(s.position)+RE::NiPoint3{std::cos(a)*age*28,0,std::sin(a)*age*28},s.direction*(-1),30-age*32,50-age*50,p?(1-age/.43f)*std::max(0.f,1-s.tailAge/.43f):0,cam);}
+-  for(unsigned i=0;i<12;++i){float age=.1f+i/11.f*.4f;auto p=past(s,age);part(s,label("Smoke",i),p.value_or(s.position)+RE::NiPoint3{std::sin(i*2.4f)*age*60,0,age*60},{0,0,1},35+age*100,40+age*90,p?.5f*(1-age/.6f)*std::max(0.f,1-s.tailAge/.5f):0,cam);}
+-  for(unsigned i=0;i<14;++i){float age=.02f+i/13.f*.38f;auto p=past(s,age);part(s,label("Spark",i),p.value_or(s.position)+RE::NiPoint3{std::sin(i*2.4f)*age*90,0,std::cos(i*2.4f)*age*90},s.direction*(-1),3,10,p?(1-age/.45f)*std::max(0.f,1-s.tailAge/.45f):0,cam);}
+- }
++ auto* root=s.effect?s.effect->Get3D():nullptr;if(!root)return false;RE::NiUpdateData update{};update.flags.set(RE::NiUpdateData::Flag::kDirty);root->Update(update);auto* axis=node(s,s.mode==Mode::Round||s.mode==Mode::Flame?"AS_BeamAxis":"AS_CirclePose");if(!axis||!axis->parent)return false;
++ RE::NiTransform desired;desired.translate=s.position;desired.rotate=frame(s.direction);desired.scale=1.f;
++ if(s.mode==Mode::Round){auto pulse=tttd::pulsePose(s.span,s.visibleAge,s.duration,s.cold);desired.translate=s.from+s.direction*pulse.travel;
++  for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=s.cold?1.f:.45f;desired.rotate.entry[r][1]*=pulse.length/512.f;desired.rotate.entry[r][2]*=s.cold?1.f:.45f;}
++ }else if(s.mode==Mode::Charge){desired.rotate.MakeZRotation(0.f);desired.scale=.18f+.65f*s.progress;}
++ else if(s.mode==Mode::Flame){for(int r=0;r<3;r++){desired.rotate.entry[r][0]*=1.45f;desired.rotate.entry[r][1]*=s.span/512.f;desired.rotate.entry[r][2]*=1.45f;}}
++ else if(s.mode==Mode::Meteor){desired.scale=.9f;}
++ auto local=tttd::artLocalPose(axis->parent->world,desired);if(!local)return false;axis->local=*local;
++ float opacity=1.f;if(s.mode==Mode::Charge&&s.released)opacity=std::max(0.f,1-s.tailAge/.12f);if(s.mode==Mode::Meteor&&s.ended)opacity=std::max(0.f,1-s.tailAge/.5f);
++ alpha(root,opacity);
++ // Suppress the original fireball's long authored strips, not its native particles.
++ // The compact frost glow is used for both charges: no fireball tail at the muzzle.
++ if(s.mode==Mode::Meteor){alpha(node(s,"FlameSide:0"),0);alpha(node(s,"Cylinder02:0"),0);}
++ RE::NiColor color=s.cold?RE::NiColor{.24f,.72f,1.f}:RE::NiColor{1.f,.52f,.09f};
++ artMaterials::apply(s.materials,s.effect.get(),color,s.mode==Mode::Flame?2.8f:s.mode==Mode::Meteor?2.5f:1.5f);
+  root->Update(update);root->UpdateWorldBound();return true;
+ }
+ void tick(float dt,RE::NiCamera* cam){
+@@ -102,13 +99,13 @@
+ void resolve(RE::TESDataHandler* data){
+  std::unordered_map<std::string,bool> checked;
+  for(unsigned i=0;i<attackArts.size();++i){auto* form=data->LookupForm<RE::BGSArtObject>(0x832+i,plugin);attackArts[i]=form;if(!form)continue;
+-  const std::string expected=i<8?"TTTD\\CP035\\Rapid.nif":i<16?"TTTD\\CP035\\Ice.nif":i<24?"TTTD\\CP035\\Meteor.nif":i<27?"TTTD\\CP035\\Flame.nif":"TTTD\\CP035\\Charge.nif";
++  const std::string expected=i<16?"TTTD\\CP031\\Beam.nif":i<24?"TTTD\\CP031\\Meteor.nif":i<27?"TTTD\\CP031\\Flame.nif":"TTTD\\CP031\\Charge.nif";
+   const char* model=form->GetModel();if(!model||expected!=model){SKSE::log::error("ART_MODEL_RECORD_MISMATCH slot={} expected={} actual={}",i,expected,model?model:"null");continue;}
+   const std::string path=std::string("meshes\\")+model;if(checked.contains(path))continue;checked.emplace(path,true);
+   RE::BSResourceNiBinaryStream stream(path.c_str());std::uint64_t hash=14695981039346656037ull;unsigned bytes=0;std::array<unsigned char,4096> buffer{};
+   for(unsigned block=0;block<128;++block){auto prior=stream.tell();bool full=stream.read(buffer.data(),unsigned(buffer.size()));unsigned count=std::min<unsigned>(stream.tell()-prior,unsigned(buffer.size()));for(unsigned k=0;k<count;++k){hash^=buffer[k];hash*=1099511628211ull;}bytes+=count;if(!full)break;}
+   SKSE::log::info("ART_RESOURCE_BYTES path={} bytes={} fnv64={:016X} streamError={} modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED",path,bytes,hash,int(stream.lastError));
+  }
+- SKSE::log::info("ART_FORMS_CP036 forms={} probeBlocking=false actualRequestAndGet3D=AUTHORITY runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));
++ SKSE::log::info("ART_FORMS_CP037 forms={} carrier=CP031_USER_PROVEN probeBlocking=false actualRequestAndGet3D=AUTHORITY runtime=UNVERIFIED",std::all_of(attackArts.begin(),attackArts.end(),[](auto* f){return f!=nullptr;}));
+ }
+ }
+--- before/math_tests.cpp
++++ after/math_tests.cpp
+@@ -3,6 +3,7 @@
+ #include "ballistic_budget.hpp"
+ #include "art_pose.hpp"
+ #include "visual_trail.hpp"
++#include "attack_presentation.hpp"
+ #include "engine_adapters.hpp"
+ #include "turret_profiles.hpp"
+ #include "runtime_policy.hpp"
+@@ -233,6 +234,12 @@
+   if(std::abs(actualX-d)>.02f||std::abs(actualZ-z)>.05f)return 8;++arcs;
+  }
+  if(tttd::highArc(100000,0,2200,980)||tttd::highArc(100,0,0,980))return 9;
++ for(bool cold:{false,true})for(float distance:{10.f,700.f,1538.f}){
++  auto start=tttd::pulsePose(distance,0,.12f,cold),end=tttd::pulsePose(distance,.12f,.12f,cold);
++  if(start.travel!=0||start.length>(cold?70.f:22.f)||std::abs(end.travel+end.length-distance)>.001f||tttd::pulsePose(distance,.13f,.12f,cold).opacity!=0)return 40;
++ }
++ if(tttd::pulsePose(100,0,0,false).length!=0||tttd::pulsePose(NAN,0,.1f,true).length!=0)return 41;
++ std::cout<<"PASS short moving pulse length/endpoint/lifetime regression; no full-distance beam\n";
+  std::cout<<"PASS "<<arcs<<" ballistic endpoint cases and unreachable target guards\n";
+  std::cout<<"PASS "<<cases<<" SE/AE SDK matrix aim cases; elevation limits; skill multipliers; ActorValueOwner receiver and null/NaN guards; scalar audio ABI\n";
+ }
+--- before/plugin.cpp
++++ after/plugin.cpp
+@@ -17,6 +17,7 @@
+ #include "ballistic_budget.hpp"
+ #include "art_pose.hpp"
+ #include "visual_trail.hpp"
++#include "attack_presentation.hpp"
+ #include "runtime_policy.hpp"
+ #include "progression.hpp"
+ #include "core_forms.hpp"
+@@ -209,6 +210,7 @@
+ }
+ #include "transport_runtime.inl"
+ #include "maintenance_a.inl"
++#include "art_materials.inl"
+ #include "engine_art_vfx.inl"
+ void publish() {
+  publishProxyInterfaces();
+@@ -534,9 +536,9 @@
+ }
+ bool supported(REL::Version v){return tttd::supportsRuntime(v);}
+ }
+-extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,7,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
++extern "C" __declspec(dllexport) constinit SKSE::PluginDeclaration SKSEPlugin_Version({.Version={0,6,8,0},.Name="TTTDNative",.StructCompatibility=SKSE::StructCompatibility::Independent,.RuntimeCompatibility=SKSE::VersionIndependence::AddressLibrary});
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Query(const SKSE::QueryInterface* s,SKSE::PluginInfo* i) {
+- i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,7,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
++ i->infoVersion=SKSE::PluginInfo::kVersion;i->name="TTTDNative";i->version=REL::Version{0,6,8,0}.pack();return !s->IsEditor()&&supported(s->RuntimeVersion());
+ }
+ extern "C" __declspec(dllexport) bool SKSEPlugin_Load(const SKSE::LoadInterface* s) {
+  if(s->IsEditor()||!supported(s->RuntimeVersion()))return false;
+@@ -549,7 +551,7 @@
+   else if(!ec){auto owner=panelSettingsPath;panelSettingsPath=path->parent_path()/"TTTDSettings.ini";loadPanelSettings();panelSettingsPath=owner;if(!savePanelSettings())SKSE::log::error("PANEL_SETTINGS initial write failed");}
+   const auto utf8=panelSettingsPath.u8string();SKSE::log::info("PANEL_SETTINGS file={}",std::string_view(reinterpret_cast<const char*>(utf8.data()),utf8.size()));
+  }
+- SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.7-cp036 runtime={}",s->RuntimeVersion().string());
++ SKSE::Init(s,false);SKSE::log::info("TTTDNative 0.6.8-cp037 runtime={}",s->RuntimeVersion().string());
+  if(!SKSE::GetTaskInterface()||!SKSE::GetMessagingInterface()||!SKSE::GetPapyrusInterface())return false;
+  SKSE::GetMessagingInterface()->RegisterListener(message);SKSE::GetPapyrusInterface()->Register(bind);
+  if(auto* serialization=SKSE::GetSerializationInterface()){

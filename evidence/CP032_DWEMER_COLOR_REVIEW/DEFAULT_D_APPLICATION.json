@@ -1,0 +1,30 @@
+{
+  "userAccepted": "D default; A/B preserved",
+  "date": "2026-11-27",
+  "sourceAndInstalled": "D diffuse SHA match approved candidate",
+  "Dsha256": "31b7810daff0e3b3c80072c3c41a64f9d653bc7621cd4f0cb297f6c3f5414c94",
+  "options": {
+    "A_Original": "01_Original",
+    "B_Bronze_Preserved": "02_Researcher_Bronze"
+  },
+  "preservedOptionHashes": {
+    "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\OPTIONS\\TextureSets\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_d.dds": "724e32f8b1eae6277fdbf1fe7457cd723f7663b016a7a6361274a4909853559c",
+    "G:\\SkyrimDev\\TTTD\\assets\\Data\\OPTIONS\\TextureSets\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_d.dds": "724e32f8b1eae6277fdbf1fe7457cd723f7663b016a7a6361274a4909853559c",
+    "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\OPTIONS\\TextureSets\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_g.dds": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+    "G:\\SkyrimDev\\TTTD\\assets\\Data\\OPTIONS\\TextureSets\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_g.dds": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+    "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\OPTIONS\\TextureSets\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_n.dds": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075",
+    "G:\\SkyrimDev\\TTTD\\assets\\Data\\OPTIONS\\TextureSets\\01_Original\\Data\\textures\\TTTD\\DW_Atlas_n.dds": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075",
+    "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\OPTIONS\\TextureSets\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_d.dds": "4f9bf48e6f8949765a7306a08e8702085f84d75b7c9985ed44c32c1dd57f1838",
+    "G:\\SkyrimDev\\TTTD\\assets\\Data\\OPTIONS\\TextureSets\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_d.dds": "4f9bf48e6f8949765a7306a08e8702085f84d75b7c9985ed44c32c1dd57f1838",
+    "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\OPTIONS\\TextureSets\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_g.dds": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+    "G:\\SkyrimDev\\TTTD\\assets\\Data\\OPTIONS\\TextureSets\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_g.dds": "313e7e2b9612e572b7ae8a28161775645a2cc5b8594181478dfe28e525c96c9f",
+    "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV\\OPTIONS\\TextureSets\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_n.dds": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075",
+    "G:\\SkyrimDev\\TTTD\\assets\\Data\\OPTIONS\\TextureSets\\02_Researcher_Bronze\\Data\\textures\\TTTD\\DW_Atlas_n.dds": "fe33ae7179637f7563384519a973298cf11414cd9b6962007703d22762e8b075"
+  },
+  "nonTargetInstalledFiles": 133,
+  "DLL_ESP_Gameplay": "unchanged",
+  "runtime": "NOT_RUN",
+  "profile": "unchanged; TTTD currently disabled",
+  "package": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - CP032 D Default Textures.zip",
+  "packageSHA256": "f2edeb976a9955c9053ac16064008799d31afd8ff68cbac41346c35a1da84da4"
+}

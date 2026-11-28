@@ -1,0 +1,28 @@
+{
+  "version": "0.6.14-cp046",
+  "install": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "DLL": "43bb23e5a8634fb6a5c67a6f8d5a56bfbe84894720eff9259ad0d474cd744d83",
+  "ESP": "14ba973a1267d427778680160483bddf6edb4f66298141fc77e2005e52b3a7fc",
+  "build": "DEV/PUBLIC PASS",
+  "tests": "4/4 each",
+  "ui": "PASS",
+  "assetCount": 14,
+  "chargeResource": "same CP031 Beam path and original geometry; private DDS strings only",
+  "hologram": "same CP031 Beam path; private branches+materials and folded textures",
+  "preserved": "ESP only7 Model.File; settings/layout/wrench/maintenance/balance/PEX/non-target files SHA-identical; bundled sources synced; identical shared namespace alias removed",
+  "game": "NOT_LAUNCHED_OR_OPERATED; VISUAL_RECOVERY_UNVERIFIED",
+  "packages": [
+    {
+      "flavor": "DEV",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.14-cp046 DEV Update Candidate.zip",
+      "sha256": "5a5893be4478202666680f1dace8c32647841b961c52d228b85dcb75c7e3109d"
+    },
+    {
+      "flavor": "PUBLIC",
+      "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.6.14-cp046 PUBLIC Update Candidate.zip",
+      "sha256": "60fb299a4a0fa6958819bd89230c68460008127f5d6a14249c1441c1b0b6d5d5"
+    }
+  ],
+  "audit": "completed static review; required/conditional dependencies distinguished; no in-game verification",
+  "flightVisual": "20 ascent/apex/descent frame tests + vertical/invalid guards PASS; scene transform only"
+}

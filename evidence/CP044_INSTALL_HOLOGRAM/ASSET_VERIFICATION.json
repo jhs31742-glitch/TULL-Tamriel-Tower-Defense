@@ -1,0 +1,110 @@
+{
+  "models": [
+    {
+      "kind": "Rapid",
+      "path": "meshes/TTTD/CP044/Hologram_Rapid.nif",
+      "changed": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        14,
+        15
+      ],
+      "originalGraphOtherBlocks": "byte-identical",
+      "sha256": "347435beaa3b384d703db6cc37e833a0840da0cc8c9fe1422defb2a851b4ca02"
+    },
+    {
+      "kind": "Heavy",
+      "path": "meshes/TTTD/CP044/Hologram_Heavy.nif",
+      "changed": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        14,
+        15
+      ],
+      "originalGraphOtherBlocks": "byte-identical",
+      "sha256": "325134eac9568e7983798b76042f8c29ae7173568dc4e26e6ad87912b96bd37c"
+    },
+    {
+      "kind": "LongRange",
+      "path": "meshes/TTTD/CP044/Hologram_LongRange.nif",
+      "changed": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        14,
+        15
+      ],
+      "originalGraphOtherBlocks": "byte-identical",
+      "sha256": "3e2bbffb8c5c44795284645bb2075f4dbac105944161e5ff07172da68322cfab"
+    },
+    {
+      "kind": "Howitzer",
+      "path": "meshes/TTTD/CP044/Hologram_Howitzer.nif",
+      "changed": [
+        3,
+        4,
+        7,
+        8,
+        10,
+        11,
+        14,
+        15
+      ],
+      "originalGraphOtherBlocks": "byte-identical",
+      "sha256": "16234049728afeab708ede4fa653af435ee9804da356938261b410c17da73d3f"
+    }
+  ],
+  "textures": [
+    {
+      "path": "textures/TTTD/CP044/Blueprint_Heavy.dds",
+      "sha256": "a2e2a6205c272f5ef3a4e4dc6d66b08785a3c3efaf0dcee5efbe5f6d1441f9f7"
+    },
+    {
+      "path": "textures/TTTD/CP044/Blueprint_Heavy_Glow.dds",
+      "sha256": "301a6273b729c556badaf8c424111f12251312d951a9a8771b44cfb5aa67e75e"
+    },
+    {
+      "path": "textures/TTTD/CP044/Blueprint_Howitzer.dds",
+      "sha256": "40e55a5668f44f3aec53a3b0810469b4bb6e20b984b6eab67d809835ab6dd68a"
+    },
+    {
+      "path": "textures/TTTD/CP044/Blueprint_Howitzer_Glow.dds",
+      "sha256": "4f41ec031807d8d1dadb4989dac301b937230faceda50a7118b129ac05cdd9e1"
+    },
+    {
+      "path": "textures/TTTD/CP044/Blueprint_LongRange.dds",
+      "sha256": "bab59ce1166741405a12628e969903d08cfeda5df7d90d7cadc94490928634b0"
+    },
+    {
+      "path": "textures/TTTD/CP044/Blueprint_LongRange_Glow.dds",
+      "sha256": "e9809a3f03ce301a14a301741989defa9af4b8884fcb93a2d282fb479569589c"
+    },
+    {
+      "path": "textures/TTTD/CP044/Blueprint_Rapid.dds",
+      "sha256": "d8572cc58d2cacafa73eb208e1431ddafd9486a5c9f3a23d412115c666506917"
+    },
+    {
+      "path": "textures/TTTD/CP044/Blueprint_Rapid_Glow.dds",
+      "sha256": "43b173da26e9a67daf39a7c1d5671e05866d9179c6a4aa80155530c6931d5034"
+    },
+    {
+      "path": "textures/TTTD/CP044/Frame.dds",
+      "sha256": "f9d4984e89a74a00d5ce40cd6bcce0d3f71360e30c06af0b15f6845260132c9a"
+    },
+    {
+      "path": "textures/TTTD/CP044/Scan.dds",
+      "sha256": "1cf794e9c00b682483abbcd8bc5349ee4f2bbbcef696b9dab083357dc62a92d0"
+    }
+  ]
+}

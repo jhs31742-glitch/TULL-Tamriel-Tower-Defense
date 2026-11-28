@@ -1,0 +1,12 @@
+INFO:pynifly:PyNifly 27.0.0 registered
+Blender 4.5.1 LTS (hash b0a72b245dcf built 2025-07-29 06:36:07)
+Traceback (most recent call last):
+RNA_float_set: NodeSocket.default_value not found.
+Error: Cannot read 'G:\SkyrimDev\TTTD\evidence\CP026_NATIVE_VFX\TEXTURE_OPTIONS\01_Original\Data\textures\TTTD\DW_Atlas_d.dds': No such file or directory
+  File "G:\SkyrimDev\TTTD\evidence\CP031_ARCANA_REPLACEMENT\render_color.py", line 10, in <module>
+    atlas=bpy.data.images.load(str(e/'TEXTURE_OPTIONS'/folder/'Data/textures/TTTD/DW_Atlas_d.dds'),check_existing=False)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Error: Cannot read 'G:\SkyrimDev\TTTD\evidence\CP026_NATIVE_VFX\TEXTURE_OPTIONS\01_Original\Data\textures\TTTD\DW_Atlas_d.dds': No such file or directory
+
+
+Blender quit

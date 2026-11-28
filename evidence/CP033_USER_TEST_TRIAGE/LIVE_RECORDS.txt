@@ -1,0 +1,39 @@
+records  form=fields  source=winner
+batch: 3 records  epoch=e2-57f51a4402bf4cdf · 1 plugin(s) excluded (load failure): Haze_Arsenal_Marksmanship.esp — reason in housecarl_load_order_status
+
+type=Projectile  formid=000805:TULL Tamriel Tower Defense.esp  runtime=FE4EB805  editorid=TTTD_BulletProjectile  winner=TULL Tamriel Tower Defense.esp  override_depth=1
+fields (from TULL Tamriel Tower Defense.esp):
+  EditorID = TTTD_BulletProjectile
+  Type = Arrow
+  Speed = 25000
+  Range = 2700
+  Gravity = 0
+  Lifetime = 2
+  Flags = Supersonic, DisableCombatAimCorrection
+  Model.File = TTTD\TTTD_Bullet.nif
+  Explosion = (null link)
+
+type=Projectile  formid=00080C:TULL Tamriel Tower Defense.esp  runtime=FE4EB80C  editorid=TTTD_LongRangeProjectile  winner=TULL Tamriel Tower Defense.esp  override_depth=1
+fields (from TULL Tamriel Tower Defense.esp):
+  EditorID = TTTD_LongRangeProjectile
+  Type = Missile
+  Speed = 40000
+  Range = 2000
+  Gravity = 0
+  Lifetime = 3
+  Flags = Supersonic, DisableCombatAimCorrection
+  Model.File = TTTD\TTTD_Bullet.nif
+  Explosion = (null link)
+
+type=Projectile  formid=00080D:TULL Tamriel Tower Defense.esp  runtime=FE4EB80D  editorid=TTTD_HowitzerProjectile  winner=TULL Tamriel Tower Defense.esp  override_depth=1
+fields (from TULL Tamriel Tower Defense.esp):
+  EditorID = TTTD_HowitzerProjectile
+  Type = Missile
+  Speed = 2200
+  Range = 15000
+  Gravity = 1
+  Lifetime = 16
+  Flags = DisableCombatAimCorrection
+  Model.File = TTTD\TTTD_Bullet.nif
+  Explosion = (null link)
+read 3 record bodies in 66 ms

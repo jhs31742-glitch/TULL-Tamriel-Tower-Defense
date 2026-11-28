@@ -1,0 +1,22 @@
+Start testing: Nov 20 10:59 대한민국 표준시
+----------------------------------------------------------
+1/1 Testing: ArticulationAndDamage
+1/1 Test: ArticulationAndDamage
+Command: "G:/SkyrimDev/TTTD/build/native-public/Release/TTTDMathTests.exe"
+Directory: G:/SkyrimDev/TTTD/build/native-public
+"ArticulationAndDamage" start time: Nov 20 10:59 대한민국 표준시
+Output:
+----------------------------------------------------------
+PASS wrench first-contact sweep, miss/zero-length guards, cooldown first-hit consumption
+PASS progression: point high-water cap 50, initial 1/30, capacity 1/2/3, shared/type isolation, locked/capped/corrupt state guards, independent buff cooldown overwrite; 19 limited-lob endpoints; SE/AE runtime policy
+PASS 15 ballistic endpoint cases and unreachable target guards
+PASS 4200 SE/AE SDK matrix aim cases; elevation limits; skill multipliers; ActorValueOwner receiver and null/NaN guards; scalar audio ABI
+<end of output>
+Test time =   0.05 sec
+----------------------------------------------------------
+Test Passed.
+"ArticulationAndDamage" end time: Nov 20 10:59 대한민국 표준시
+"ArticulationAndDamage" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 20 10:59 대한민국 표준시

@@ -1,0 +1,38 @@
+[2026-11-28 14:52:07.004] [TTTD] [info] [plugin.cpp:556] PANEL_SETTINGS file=H:\Modding 2\File Mod Skyrim SE\mods\TULL Tamriel Tower Defense - DEV\SKSE\Plugins\TTTDSettings.ini
+[2026-11-28 14:52:07.004] [TTTD] [info] [plugin.cpp:558] TTTDNative 0.6.15-cp048 runtime=1-5-97-0
+[2026-11-28 14:55:17.047] [TTTD] [info] [plugin.cpp:520] AURA_ART_FORMS ready=true
+[2026-11-28 14:55:17.048] [TTTD] [info] [engine_art_vfx.inl:134] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Beam.nif bytes=174873 fnv64=65BE9C4481A56759 streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-28 14:55:17.049] [TTTD] [info] [engine_art_vfx.inl:134] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Meteor.nif bytes=17770 fnv64=C16CFE8DBA39ED05 streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-28 14:55:17.050] [TTTD] [info] [engine_art_vfx.inl:134] ART_RESOURCE_BYTES path=meshes\TTTD\CP031\Flame.nif bytes=16908 fnv64=1C31159AF46D567C streamError=0 modelDemand=NOT_CALLED blocking=false pixels=UNVERIFIED
+[2026-11-28 14:55:17.051] [TTTD] [info] [engine_art_vfx.inl:136] ART_FORMS_CP046 forms=true charge=PROVEN_PATH_INSTANCE_RING meteor=NATIVE_PROJECTILE probeBlocking=false runtime=UNVERIFIED
+[2026-11-28 14:55:17.051] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=0 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-28 14:55:17.051] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=1 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-28 14:55:17.051] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=2 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-28 14:55:17.051] [TTTD] [info] [hologram_runtime.inl:14] HOLO_FORM kind=3 ready=true path=TTTD\CP031\Beam.nif gate=HOLOGRAM_ONLY
+[2026-11-28 14:55:17.052] [TTTD] [info] [hologram_runtime.inl:11] HOLO_LAYOUT_ACCEPT first=-28,45,105 third=-19,26,109 width=44 height=62
+[2026-11-28 14:55:17.052] [TTTD] [info] [plugin.cpp:529] DATA_PROFILE kind=0 shot=true base=true deployProjectile=true
+[2026-11-28 14:55:17.052] [TTTD] [info] [plugin.cpp:529] DATA_PROFILE kind=1 shot=true base=true deployProjectile=true
+[2026-11-28 14:55:17.052] [TTTD] [info] [plugin.cpp:529] DATA_PROFILE kind=2 shot=true base=true deployProjectile=true
+[2026-11-28 14:55:17.052] [TTTD] [info] [plugin.cpp:529] DATA_PROFILE kind=3 shot=true base=true deployProjectile=true
+[2026-11-28 14:55:17.052] [TTTD] [info] [placement_hook.hpp:37] ARROW_SAFETY AddImpact slot=BD ABI=ImpactData*; prior=true
+[2026-11-28 14:55:17.052] [TTTD] [info] [wrench_runtime.inl:86] WRENCH_DAMAGE_GUARD Character slot=104 ABI=void(actor,attacker,float) SE/AE prior=true
+[2026-11-28 14:55:17.052] [TTTD] [info] [wrench_hit_scope.inl:37] WRENCH_HIT_SCOPE SE37633+16A/AE38586+FA runtimeAE=false predecessor=7FF65A7F50FA
+[2026-11-28 14:55:17.052] [TTTD] [info] [collision_runtime.hpp:57] COLLISION_HOOK ABI=result-buffer/4-registers; loading=pass-through; SE/AE prior=true
+[2026-11-28 14:55:17.052] [TTTD] [info] [placement_hook.hpp:129] DEPLOY_HOOK installed missile AddImpact slot=BD; chained previous=true
+[2026-11-28 14:55:17.052] [TTTD] [info] [placement_hook.hpp:68] CONTACT_SAFETY slot=BE ABI=bool(projectile,collector*); scoped all own shots/deploy; prior chains preserved
+[2026-11-28 14:55:17.052] [TTTD] [info] [plugin.cpp:532] DATA_LOADED sound=true prisma=true
+[2026-11-28 14:55:20.542] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 14:55:20.542] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=193.53934 paused=true uiPending=false
+[2026-11-28 14:58:46.459] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=1.7433121 paused=true uiPending=false
+[2026-11-28 14:59:11.731] [TTTD] [info] [plugin.cpp:142] SKILL_HISTORY_LOAD restored=false smithing=0 enchanting=0
+[2026-11-28 14:59:11.731] [TTTD] [info] [plugin.cpp:143] GROWTH_LOAD restored=false earned=0 spent=0 capacity=1
+[2026-11-28 14:59:15.037] [TTTD] [info] [selection_wheel.inl:17] WHEEL_RESET selected=0 session-only
+[2026-11-28 14:59:15.037] [TTTD] [info] [plugin.cpp:311] WORLD_RESET epoch=3 resumed=true collisionActive=false
+[2026-11-28 14:59:15.147] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 14:59:15.147] [TTTD] [info] [plugin.cpp:333] CORE_BOOTSTRAP workshop=true level=46 capacity=1
+[2026-11-28 14:59:17.829] [TTTD] [info] [plugin.cpp:326] TICK_GAP elapsed=0.485464 paused=false uiPending=false
+[2026-11-28 14:59:21.032] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 14:59:23.038] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 14:59:37.286] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false
+[2026-11-28 14:59:40.476] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=false panel=false
+[2026-11-28 14:59:50.178] [TTTD] [info] [plugin.cpp:325] TICK_PAUSE paused=true panel=false

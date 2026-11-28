@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0-candidate",
+  "installed_folder": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TULL Tamriel Tower Defense - DEV",
+  "payload_files": 25,
+  "all_installed_payload_hashes_match": true,
+  "release": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.2.0 Combat Candidate.zip",
+  "release_sha256": "901f608d3de9f5f658bcae0056b60f499debf8ff199179b6df982ac6e8a07f21",
+  "cpp_release_build": "PASS",
+  "papyrus_controller_and_native_compile": "PASS",
+  "sdk_math_cases": 4200,
+  "timer_dom": "PASS; not Prisma rendering",
+  "nif_and_texture_dependencies": "PASS",
+  "exports": "Query, Version, Load",
+  "native_pairing": "4 matching declarations; static manifest only",
+  "live_esp_records": 8,
+  "runtime_game_validation": {
+    "SE1597": "NOT_RUN",
+    "AE1170": "NOT_RUN",
+    "combat_damage": "NOT_RUN",
+    "kill_credit": "NOT_RUN",
+    "character_XP_change": "NOT_RUN",
+    "Prisma_render_and_position": "NOT_RUN"
+  },
+  "elemental_hit_and_conversion": "FUTURE_CP004_NOT_IMPLEMENTED",
+  "dependencies_read_only": {
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\README.md": "d4ef86c88d9032b86821680acb41392e366d87d480cb8ecd0c8935a223c32646",
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\include\\RE\\P\\Projectile.h": "fc7a4f4887114c55c596999333ca95f61896a092a9a868fdae15f14b7d9eceae",
+    "G:\\SkyrimDev\\BasicAttackMagic\\lib\\commonlibsse-ng\\include\\RE\\P\\PlayerCharacter.h": "0e11e9791df7f50559dc1b4b9935fed56772a4a88f48e6a466fac55d935ea89f",
+    "G:\\SkyrimDev\\BasicAttackMagic\\build\\msvc\\commonlibsse-ng\\CommonLibSSE.lib": "86078c09f8cbe4748f85efb4f3d6154e2a5e5b90f13a0b81dee199048d6f9233",
+    "G:\\SkyrimDev\\TTTD\\Source\\Native\\PrismaUI_API.h": "073d8ef2ce374297ccf6d822956296609cc15db598b018df27f0840c98f33cff"
+  }
+}

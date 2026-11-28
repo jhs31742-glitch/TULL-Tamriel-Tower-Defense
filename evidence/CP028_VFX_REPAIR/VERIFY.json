@@ -1,0 +1,1540 @@
+{
+  "comparison": [
+    {
+      "before": {
+        "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP028_VFX_REPAIR\\DATA_BEFORE\\meshes\\TTTD\\CP026_Fire.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_Fire",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x50",
+            "alphaFlags": "0x12ed",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "b75180f0751cb27360f7de4af39f9f28ecc6354d6863f233b1a930e5089a954e"
+      },
+      "after": {
+        "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Fire.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_Fire",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\FireRibbon_C.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "ffb31e467e2cceaa590f04a044ee3a5dc7babfb968a1d15c11a7e53780617bb4"
+      }
+    },
+    {
+      "before": {
+        "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP028_VFX_REPAIR\\DATA_BEFORE\\meshes\\TTTD\\CP026_ColdCharge.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_ColdCharge",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x50",
+            "alphaFlags": "0x12ed",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\NeutralGlow.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "f5cce516c6533e9d8742f6b7bdc992c0a48788026a83efbb5ac92aa98162dfa7"
+      },
+      "after": {
+        "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_ColdCharge.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_ColdCharge",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\NeutralGlow.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "f4f8b11d702d1a0365ca4440afc3baafaae9a9b5febc512c709a7f93151ed1db"
+      }
+    },
+    {
+      "before": {
+        "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP028_VFX_REPAIR\\DATA_BEFORE\\meshes\\TTTD\\CP026_WarmCharge.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_WarmCharge",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x50",
+            "alphaFlags": "0x12ed",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\NeutralGlow.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "a693964b10b6625a56e7547f544d2e08f3ed38b16bf2f8367dab173a4d63d0a3"
+      },
+      "after": {
+        "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_WarmCharge.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_WarmCharge",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\NeutralGlow.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "51a5e278427ca32ee6177994c64fb3dabd9082c35830ea0fe01a2bca6a691d8b"
+      }
+    },
+    {
+      "before": {
+        "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP028_VFX_REPAIR\\DATA_BEFORE\\meshes\\TTTD\\CP026_Muzzle.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_Muzzle",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x50",
+            "alphaFlags": "0x12ed",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\MuzzleRibbon_C.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "b736657a84db281bcaaf42f62a25d8e367eff2b7bfca0a3e4187cc57f56e0b1c"
+      },
+      "after": {
+        "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Muzzle.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_Muzzle",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\MuzzleRibbon_C.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "6fce42782757aaf82218dbf8a3597cb946f867a266c0bf7ffffc4f0a956abdd4"
+      }
+    },
+    {
+      "before": {
+        "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP028_VFX_REPAIR\\DATA_BEFORE\\meshes\\TTTD\\CP026_Smoke.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_Smoke",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x50",
+            "alphaFlags": "0x12ed",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\Smoke.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "0b4181655c4859681f1b2b9aaaef2dbbb6c25b42f0ffcda63106dcefb3408761"
+      },
+      "after": {
+        "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Smoke.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "CP026_Smoke",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x12ed",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\Smoke.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 6,
+            "triangles": 2,
+            "boundsCenter": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "boundsRadius": 0.7071067690849304,
+            "controller": false
+          }
+        ],
+        "sha256": "66fdce36aee05da9024a382ce898f88a3ad219b719e7ccdcc0a50036990cd84a"
+      }
+    },
+    {
+      "before": {
+        "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP028_VFX_REPAIR\\DATA_BEFORE\\meshes\\TTTD\\CP026_Rapid.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "Rapid_AmberEnvelope",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": "0x12ed",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 672,
+            "triangles": 224,
+            "boundsCenter": [
+              -2.0246757310233297e-32,
+              0.0,
+              -1.1021821011522021e-16
+            ],
+            "boundsRadius": 52.0,
+            "controller": false
+          },
+          {
+            "name": "Rapid_WhiteCore",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 672,
+            "triangles": 224,
+            "boundsCenter": [
+              -7.311328742984925e-33,
+              8.0,
+              -3.9801019400295505e-17
+            ],
+            "boundsRadius": 26.0,
+            "controller": false
+          }
+        ],
+        "sha256": "312125e8d4aae342abc64c90327de8516ba3f2df6f6a1e94af0eabf9e1535183"
+      },
+      "after": {
+        "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Rapid.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "Rapid_AmberEnvelope",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 672,
+            "triangles": 224,
+            "boundsCenter": [
+              -2.0246757310233297e-32,
+              0.0,
+              -1.1021821011522021e-16
+            ],
+            "boundsRadius": 52.0,
+            "controller": false
+          },
+          {
+            "name": "Rapid_WhiteCore",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 672,
+            "triangles": 224,
+            "boundsCenter": [
+              -7.311328742984925e-33,
+              8.0,
+              -3.9801019400295505e-17
+            ],
+            "boundsRadius": 26.0,
+            "controller": false
+          }
+        ],
+        "sha256": "b235560530322a2ce082225561b8d7fc6b7bbee360361f8a1790b9c97f9fb36d"
+      }
+    },
+    {
+      "before": {
+        "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP028_VFX_REPAIR\\DATA_BEFORE\\meshes\\TTTD\\CP026_Ice.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "Ice_Crystal",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": "0x12ed",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 24,
+            "triangles": 8,
+            "boundsCenter": [
+              0.0,
+              11.0,
+              0.0
+            ],
+            "boundsRadius": 43.0,
+            "controller": false
+          },
+          {
+            "name": "Ice_WhiteSpine",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 672,
+            "triangles": 224,
+            "boundsCenter": [
+              -8.998558396390371e-33,
+              0.0,
+              -4.8985870794684264e-17
+            ],
+            "boundsRadius": 39.0,
+            "controller": false
+          }
+        ],
+        "sha256": "a75f7c0626426bffb35cf10b390a8eafda2719a4b52fca4f4f85b9af86f01e1a"
+      },
+      "after": {
+        "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Ice.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "Ice_Crystal",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 24,
+            "triangles": 8,
+            "boundsCenter": [
+              0.0,
+              11.0,
+              0.0
+            ],
+            "boundsRadius": 43.0,
+            "controller": false
+          },
+          {
+            "name": "Ice_WhiteSpine",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 672,
+            "triangles": 224,
+            "boundsCenter": [
+              -8.998558396390371e-33,
+              0.0,
+              -4.8985870794684264e-17
+            ],
+            "boundsRadius": 39.0,
+            "controller": false
+          }
+        ],
+        "sha256": "53fcff758b41d333f36ee4e8067d173aaa3d2f4530303af6627adc5b5c991bbc"
+      }
+    },
+    {
+      "before": {
+        "file": "G:\\SkyrimDev\\TTTD\\evidence\\CP028_VFX_REPAIR\\DATA_BEFORE\\meshes\\TTTD\\CP026_Meteor.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "Meteor_MoltenInterior",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 432,
+            "triangles": 144,
+            "boundsCenter": [
+              -1.7997117894806697e-33,
+              0.0,
+              -8.878689515806344e-18
+            ],
+            "boundsRadius": 0.20000000298023224,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_0",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.0583236888051033,
+              0.0,
+              0.12727272510528564
+            ],
+            "boundsRadius": 0.11999999731779099,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_1",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.07085287570953369,
+              0.08345194905996323,
+              0.10181818157434464
+            ],
+            "boundsRadius": 0.11999999731779099,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_2",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.010258451104164124,
+              -0.15028762817382812,
+              0.07636363804340363
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_3",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.0793500766158104,
+              0.13306882977485657,
+              0.05090909078717232
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_4",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.13556207716464996,
+              -0.030830010771751404,
+              0.02545454539358616
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_5",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.11812565475702286,
+              -0.09661122411489487,
+              0.0
+            ],
+            "boundsRadius": 0.11999999731779099,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_6",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.03573863208293915,
+              0.17093142867088318,
+              -0.02545454539358616
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_7",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.06010971590876579,
+              -0.1488049030303955,
+              -0.05090909078717232
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_8",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.11021970957517624,
+              0.05175235867500305,
+              -0.07636363804340363
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_9",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.08881918340921402,
+              0.0471387580037117,
+              -0.10181818157434464
+            ],
+            "boundsRadius": 0.11999999731779099,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_10",
+            "shader": "BSLightingShaderProperty",
+            "flags1": "0x80400000",
+            "flags2": "0x51",
+            "alphaFlags": null,
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Normal": "textures\\TTTD\\CP026\\FlatNormal.dds",
+              "Glow": "textures\\TTTD\\CP026\\White.dds"
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.024720141664147377,
+              -0.06791891157627106,
+              -0.12727272510528564
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          }
+        ],
+        "sha256": "f564e32967ab3e16eb4c84c7d3b50818a896d1ecdcd60c5d20e8617c0d4e0754"
+      },
+      "after": {
+        "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\meshes\\TTTD\\CP026_Meteor.nif",
+        "root": "NiNode",
+        "rootFlags": "0x8000e",
+        "shapes": [
+          {
+            "name": "Meteor_MoltenInterior",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 432,
+            "triangles": 144,
+            "boundsCenter": [
+              -1.7997117894806697e-33,
+              0.0,
+              -8.878689515806344e-18
+            ],
+            "boundsRadius": 0.20000000298023224,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_0",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.0583236888051033,
+              0.0,
+              0.12727272510528564
+            ],
+            "boundsRadius": 0.11999999731779099,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_1",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.07085287570953369,
+              0.08345194905996323,
+              0.10181818157434464
+            ],
+            "boundsRadius": 0.11999999731779099,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_2",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.010258451104164124,
+              -0.15028762817382812,
+              0.07636363804340363
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_3",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.0793500766158104,
+              0.13306882977485657,
+              0.05090909078717232
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_4",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.13556207716464996,
+              -0.030830010771751404,
+              0.02545454539358616
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_5",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.11812565475702286,
+              -0.09661122411489487,
+              0.0
+            ],
+            "boundsRadius": 0.11999999731779099,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_6",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.03573863208293915,
+              0.17093142867088318,
+              -0.02545454539358616
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_7",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.06010971590876579,
+              -0.1488049030303955,
+              -0.05090909078717232
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_8",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.11021970957517624,
+              0.05175235867500305,
+              -0.07636363804340363
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_9",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              -0.08881918340921402,
+              0.0471387580037117,
+              -0.10181818157434464
+            ],
+            "boundsRadius": 0.11999999731779099,
+            "controller": false
+          },
+          {
+            "name": "Meteor_Crust_10",
+            "shader": "BSEffectShaderProperty",
+            "flags1": "0x80000000",
+            "flags2": "0x10",
+            "alphaFlags": "0x100d",
+            "textures": {
+              "Diffuse": "textures\\TTTD\\CP026\\White.dds",
+              "Greyscale": "",
+              "EnvMap": "",
+              "Normal": "",
+              "EnvMapMask": "",
+              "EmitGradient": ""
+            },
+            "vertices": 168,
+            "triangles": 56,
+            "boundsCenter": [
+              0.024720141664147377,
+              -0.06791891157627106,
+              -0.12727272510528564
+            ],
+            "boundsRadius": 0.12000000476837158,
+            "controller": false
+          }
+        ],
+        "sha256": "d305a8e920951cc3f149dae4f7131e586ea8b313f58df69488d04348d79d448f"
+      }
+    }
+  ],
+  "references": [
+    {
+      "file": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\TOAM_1.0.6_SE_AE_Main\\meshes\\TOAM\\VFX\\Beams\\Beam_Body_Unit_Static.nif",
+      "root": "NiNode",
+      "rootFlags": "0x8000e",
+      "shapes": [
+        {
+          "name": "BEAM_Core_Mesh",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80000000",
+          "flags2": "0x10",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\TOAM\\VFX\\TOAM_Beam_Streak.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 34,
+          "triangles": 32,
+          "boundsCenter": [
+            2.4557113647460938e-05,
+            256.0,
+            -5.8650970458984375e-05
+          ],
+          "boundsRadius": 256.211181640625,
+          "controller": false
+        },
+        {
+          "name": "BEAM_GlowIn_Mesh",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80000040",
+          "flags2": "0x10",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\TOAM\\VFX\\TOAM_Beam_Streak.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 34,
+          "triangles": 32,
+          "boundsCenter": [
+            3.814697265625e-06,
+            256.0,
+            -5.7220458984375e-06
+          ],
+          "boundsRadius": 257.3169250488281,
+          "controller": false
+        },
+        {
+          "name": "BEAM_GlowShell_Mesh",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80000040",
+          "flags2": "0x10",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\TOAM\\VFX\\TOAM_Beam_Streak.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 34,
+          "triangles": 32,
+          "boundsCenter": [
+            -3.814697265625e-06,
+            256.0,
+            -2.384185791015625e-06
+          ],
+          "boundsRadius": 259.1061706542969,
+          "controller": false
+        },
+        {
+          "name": "BEAM_Halo_Mesh",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80000040",
+          "flags2": "0x10",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\TOAM\\VFX\\TOAM_Beam_Streak.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 34,
+          "triangles": 32,
+          "boundsCenter": [
+            -3.814697265625e-06,
+            256.0,
+            -1.9073486328125e-06
+          ],
+          "boundsRadius": 260.46112060546875,
+          "controller": false
+        }
+      ],
+      "sha256": "d2c407f49affe0784d7419cb9edd8098e3d8f69ea24a9d3f99d35afb0db64163"
+    },
+    {
+      "file": "H:\\Modding 2\\File Mod Skyrim SE\\mods\\[TULL] Path of TULLBUNG 1.0.5\\meshes\\PathOfTULLBUNG\\Stage15\\Barrier\\TULL_Barrier_GlyphRise.nif",
+      "root": "BSFadeNode",
+      "rootFlags": "0x8000e",
+      "shapes": [
+        {
+          "name": "GlyphColumn_00",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 25.46075439453125,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_01",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 26.58763885498047,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_02",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 27.715700149536133,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_03",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 28.306360244750977,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_04",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 25.64961051940918,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_05",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 26.779842376708984,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_06",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 27.354158401489258,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_07",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 28.476350784301758,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_08",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 25.848791122436523,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_09",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 26.405492782592773,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_10",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 27.530029296875,
+          "controller": false
+        },
+        {
+          "name": "GlyphColumn_11",
+          "shader": "BSEffectShaderProperty",
+          "flags1": "0x80400008",
+          "flags2": "0x30",
+          "alphaFlags": "0x100d",
+          "textures": {
+            "Diffuse": "textures\\pathoftullbung\\stage15\\barrier\\barrier_glyph_columns.dds",
+            "Greyscale": "",
+            "EnvMap": "",
+            "Normal": "",
+            "EnvMapMask": "",
+            "EmitGradient": ""
+          },
+          "vertices": 4,
+          "triangles": 2,
+          "boundsCenter": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "boundsRadius": 28.6558895111084,
+          "controller": false
+        }
+      ],
+      "sha256": "edba53d0389586730b635bbc2f963459a4f6f349456707ce4fddf27d65bf6a21"
+    }
+  ],
+  "textures": [
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\textures\\TTTD\\CP026\\ChargeRibbon_C.dds",
+      "mips": 8,
+      "sha256": "cd780cb75e128a40af7112d33a7f62b9981ca771ef731fe631940e12c899acb4"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\textures\\TTTD\\CP026\\FireRibbon_C.dds",
+      "mips": 9,
+      "sha256": "641ceb2a59623703bb909053f6f2dc712aa96fb0f514ebf16b222bb5b0f93d33"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\textures\\TTTD\\CP026\\FlatNormal.dds",
+      "mips": 3,
+      "sha256": "383d4c2fcb4ae0d1551965e06c839d5c3d371bd5f6b5f19efffc0ae7a2d54a9d"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\textures\\TTTD\\CP026\\MaintenanceFlow.dds",
+      "mips": 8,
+      "sha256": "626422277e8da633121da8749820f0e702ae13fb274304bd39e335b1d8137c31"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\textures\\TTTD\\CP026\\MuzzleRibbon_C.dds",
+      "mips": 8,
+      "sha256": "b71b68956b431ce1100db782bffeb263784d0e65b1a1666bc39759c1a79b2a32"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\textures\\TTTD\\CP026\\NeutralGlow.dds",
+      "mips": 8,
+      "sha256": "5d92259486660e8c7550ea493888663f161a3ab58b3b081967bec79ae411a942"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\textures\\TTTD\\CP026\\Smoke.dds",
+      "mips": 8,
+      "sha256": "aadbc77014275d7db991f23bb27f1613655e931dc5d34b61e7ab77e7615575a7"
+    },
+    {
+      "file": "G:\\SkyrimDev\\TTTD\\assets\\Data\\textures\\TTTD\\CP026\\White.dds",
+      "mips": 3,
+      "sha256": "9408c39c0923c5a9ca61e6e8f78c9479187d4fe93f74eadbf0d25ab94294b88a"
+    }
+  ],
+  "nativeTransportAliasBytesIdentical": true,
+  "preserved": "SE/AE policy, economy, balance, wrench, proxy guards, collision ABI",
+  "runtime": "USER_QA_PENDING"
+}

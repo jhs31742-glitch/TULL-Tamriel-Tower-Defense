@@ -1,0 +1,30 @@
+[
+  {
+    "model": "Beam",
+    "sha256": "47c3fbeb6592c2a787377d9457665863535b052b935ab703486269e1178f2068",
+    "source": "CP031 actual user-tested candidate",
+    "priorReadyPoses": 985,
+    "bytesUnchanged": true
+  },
+  {
+    "model": "Meteor",
+    "sha256": "08b26c51d352c5d2bb7a3d060627d2b4a0700a32d423334c934f214bfaa90a74",
+    "source": "CP031 actual user-tested candidate",
+    "priorReadyPoses": 67,
+    "bytesUnchanged": true
+  },
+  {
+    "model": "Flame",
+    "sha256": "fc425c703ea1e97449684b7c9f5e85e5d6731cf292b4269d633d6bb93cc7802c",
+    "source": "CP031 actual user-tested candidate",
+    "priorReadyPoses": 42,
+    "bytesUnchanged": true
+  },
+  {
+    "model": "Charge",
+    "sha256": "55f8c000f6f34b4b6987acfc0cadff5adfa1f25efda35753750c626e16aa2ba6",
+    "source": "CP031 actual user-tested candidate",
+    "priorReadyPoses": 153,
+    "bytesUnchanged": true
+  }
+]

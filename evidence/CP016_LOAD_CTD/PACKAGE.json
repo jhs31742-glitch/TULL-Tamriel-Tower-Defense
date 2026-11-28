@@ -1,0 +1,13 @@
+{
+  "path": "G:\\SkyrimDev\\TTTD\\releases\\TULL Tamriel Tower Defense - 0.5.2-cp016 DEV Candidate.zip",
+  "bytes": 41644826,
+  "sha256": "ed57d7476053a6066ec2e45665fe36f22713061c8bec5cfa28bdfec8fe77ca20",
+  "payloadAuthority": "actual installed CP016 mod, meta.ini excluded",
+  "reopenReadback": "PASS",
+  "sourceOnlyAssetsExcluded": [
+    "meshes/TTTD/DW_Heavy.nif",
+    "meshes/TTTD/DW_Howitzer.nif",
+    "meshes/TTTD/DW_LongRange.nif",
+    "meshes/TTTD/DW_Rapid.nif"
+  ]
+}
