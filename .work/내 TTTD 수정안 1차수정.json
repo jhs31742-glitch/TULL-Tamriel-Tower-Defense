@@ -1,0 +1,116 @@
+{
+  "format": "TTTD_LAYOUT",
+  "schemaVersion": 1,
+  "editorVersion": "0.1.0",
+  "name": "내 TTTD 수정안",
+  "viewport": {
+    "width": 1600,
+    "height": 900
+  },
+  "blocks": {
+    "root": {
+      "x": 140,
+      "y": 35,
+      "w": 1320,
+      "h": 830,
+      "visible": true
+    },
+    "header": {
+      "x": 0,
+      "y": 0,
+      "w": 1304,
+      "h": 90,
+      "visible": true
+    },
+    "navigation": {
+      "x": 0,
+      "y": 88,
+      "w": 158,
+      "h": 656,
+      "visible": true
+    },
+    "section": {
+      "x": 184,
+      "y": 112,
+      "w": 1096,
+      "h": 64,
+      "visible": true
+    },
+    "picker": {
+      "x": 368,
+      "y": 136,
+      "w": 504,
+      "h": 48,
+      "visible": true
+    },
+    "image": {
+      "x": 184,
+      "y": 304,
+      "w": 440,
+      "h": 432,
+      "visible": true
+    },
+    "name": {
+      "x": 184,
+      "y": 184,
+      "w": 408,
+      "h": 64,
+      "visible": true
+    },
+    "description": {
+      "x": 184,
+      "y": 256,
+      "w": 1088,
+      "h": 40,
+      "visible": true
+    },
+    "stats": {
+      "x": 632,
+      "y": 304,
+      "w": 656,
+      "h": 104,
+      "visible": true
+    },
+    "scaling": {
+      "x": 544,
+      "y": 608,
+      "w": 344,
+      "h": 48,
+      "visible": false
+    },
+    "management": {
+      "x": 544,
+      "y": 680,
+      "w": 344,
+      "h": 56,
+      "visible": false
+    },
+    "upgrades": {
+      "x": 632,
+      "y": 416,
+      "w": 656,
+      "h": 320,
+      "visible": true
+    },
+    "footer": {
+      "x": 0,
+      "y": 746,
+      "w": 1304,
+      "h": 68,
+      "visible": true
+    }
+  },
+  "typography": {
+    "body": 17,
+    "title": 30,
+    "stat": 36
+  },
+  "imageZoom": 120,
+  "notes": "",
+  "savedAt": "2026-11-20T05:27:40.243Z",
+  "review": {
+    "tab": "towers",
+    "tower": 1,
+    "fixture": "max"
+  }
+}

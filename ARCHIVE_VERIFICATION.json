@@ -1,9 +1,10 @@
 {
   "status": "PASS",
-  "sourcePaths": 9600,
-  "uniqueReferencedPaths": 7499,
+  "sourcePaths": 9645,
+  "uniqueReferencedPaths": 7544,
   "caseCollisions": 0,
   "filesOver100MiB": 0,
   "secretPatternScan": "no supported GitHub token or private-key patterns found",
-  "runtime": "USER_REPORTED_CP057_SUCCESS; no additional game operation"
+  "runtime": "USER_REPORTED_CP057_SUCCESS; no additional game operation",
+  "diagnosticScriptsAndNotes": 45
 }
