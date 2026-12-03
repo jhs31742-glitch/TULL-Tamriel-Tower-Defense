@@ -1,0 +1,98 @@
+[
+  {
+    "lang": "ko",
+    "theme": "dwemer",
+    "width": 1280,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "ko",
+    "theme": "dwemer",
+    "width": 1600,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "ko",
+    "theme": "navy",
+    "width": 1280,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "ko",
+    "theme": "navy",
+    "width": 1600,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "ko",
+    "theme": "red",
+    "width": 1280,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "ko",
+    "theme": "red",
+    "width": 1600,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "en",
+    "theme": "dwemer",
+    "width": 1280,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "en",
+    "theme": "dwemer",
+    "width": 1600,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "en",
+    "theme": "navy",
+    "width": 1280,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "en",
+    "theme": "navy",
+    "width": 1600,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "en",
+    "theme": "red",
+    "width": 1280,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  },
+  {
+    "lang": "en",
+    "theme": "red",
+    "width": 1600,
+    "frameAlignment": "PASS",
+    "publicDeveloperHidden": "PASS",
+    "developerSettingAbsent": true
+  }
+]

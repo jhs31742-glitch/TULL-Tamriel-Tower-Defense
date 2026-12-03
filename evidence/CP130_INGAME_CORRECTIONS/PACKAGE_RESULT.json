@@ -1,0 +1,11 @@
+{
+  "archive": "[TULL] Tamriel Tower Defense - 0.6.41.zip",
+  "sha256": "9564391a3a295f41b8a4824e4f6d872eea8ddd55030e08d036378112d5d199fa",
+  "files": 877,
+  "selections": 6,
+  "developerDefault": "ON",
+  "developerIni": false,
+  "author": "OBBO",
+  "runtime": "USER_RETEST_REQUIRED",
+  "installedFilesChanged": false
+}

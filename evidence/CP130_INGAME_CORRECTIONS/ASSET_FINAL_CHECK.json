@@ -1,0 +1,23 @@
+[
+  {
+    "theme": "dwemer",
+    "worldGeometryPreserved": true,
+    "texturePathsResolved": true,
+    "havokBSX": 3,
+    "mass": 1
+  },
+  {
+    "theme": "navy",
+    "worldGeometryPreserved": true,
+    "texturePathsResolved": true,
+    "havokBSX": 3,
+    "mass": 1
+  },
+  {
+    "theme": "red",
+    "worldGeometryPreserved": true,
+    "texturePathsResolved": true,
+    "havokBSX": 3,
+    "mass": 1
+  }
+]

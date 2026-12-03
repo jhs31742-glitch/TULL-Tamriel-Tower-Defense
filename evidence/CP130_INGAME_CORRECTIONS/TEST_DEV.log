@@ -1,0 +1,23 @@
+Test project <LOCAL_PROJECT>/build/native
+    Start 1: ArticulationAndDamage
+1/9 Test #1: ArticulationAndDamage ............   Passed    0.05 sec
+    Start 2: SettingsRoundtrip
+2/9 Test #2: SettingsRoundtrip ................   Passed    2.36 sec
+    Start 3: ConfirmedEconomy57Stages
+3/9 Test #3: ConfirmedEconomy57Stages .........   Passed    0.05 sec
+    Start 4: HologramLayoutAndBaseRepair
+4/9 Test #4: HologramLayoutAndBaseRepair ......   Passed    2.28 sec
+    Start 5: FGFlameMotionAndBounds
+5/9 Test #5: FGFlameMotionAndBounds ...........   Passed    0.04 sec
+    Start 6: IndependentSummonCharges
+6/9 Test #6: IndependentSummonCharges .........   Passed    0.04 sec
+    Start 7: PlacementAndRedeploymentLimits
+7/9 Test #7: PlacementAndRedeploymentLimits ...   Passed    0.04 sec
+    Start 8: HudVisibilityAndSaveSettings
+8/9 Test #8: HudVisibilityAndSaveSettings .....   Passed    2.18 sec
+    Start 9: DetonationRedeployRecallPolicy
+9/9 Test #9: DetonationRedeployRecallPolicy ...   Passed    0.04 sec
+
+100% tests passed, 0 tests failed out of 9
+
+Total Test time (real) =   7.30 sec

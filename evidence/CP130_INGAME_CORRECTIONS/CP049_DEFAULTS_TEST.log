@@ -1,0 +1,2 @@
+PASS CP049 approved layout matches compiled defaults
+PASS user library + normalized layout agreement; preview yaw excluded; actor yaw/width/height preserved; malformed/duplicate/oversized units rejected; Unicode; maintenance 10/40/70/100 and max-HP cap

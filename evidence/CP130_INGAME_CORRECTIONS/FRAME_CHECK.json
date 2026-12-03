@@ -1,0 +1,60 @@
+{
+  "host": {
+    ".screen": {
+      "x": 140,
+      "y": 35,
+      "width": 1320,
+      "height": 830,
+      "top": 35,
+      "right": 1460,
+      "bottom": 865,
+      "left": 140
+    },
+    ".production-ui": {
+      "x": 0,
+      "y": 0,
+      "width": 1600,
+      "height": 900,
+      "top": 0,
+      "right": 1600,
+      "bottom": 900,
+      "left": 0
+    },
+    ".slim-frame": {
+      "x": 126,
+      "y": 21,
+      "width": 1348,
+      "height": 858,
+      "top": 21,
+      "right": 1474,
+      "bottom": 879,
+      "left": 126
+    },
+    ".chassis": {
+      "x": 140,
+      "y": 35,
+      "width": 1320,
+      "height": 830,
+      "top": 35,
+      "right": 1460,
+      "bottom": 865,
+      "left": 140
+    }
+  },
+  "child": {
+    "rect": {
+      "x": 140,
+      "y": 35,
+      "width": 1320,
+      "height": 830,
+      "top": 35,
+      "right": 1460,
+      "bottom": 865,
+      "left": 140
+    },
+    "border": "0px none rgb(233, 224, 204)",
+    "padding": "0px",
+    "hosted": true,
+    "developerSwitch": false
+  }
+}
