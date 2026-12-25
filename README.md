@@ -1,8 +1,16 @@
-# TULL Tamriel Tower Defense — private implementation archive
+# TULL Tamriel Tower Defense (TTTD)
 
-비공개 개발·시행착오 보관소. 문서 갱신: 2026-12-04 / 최신 로컬 준비 후보: **0.6.41-cp130, 게임 재시험 필요**.
+**[1.0 SF18 · Development notes / 개발 연구록과 시행착오](docs/SF18-development-notes.md)**
 
-- [최신 개발 경과·시행착오·FOMOD 시안 상태](handoff/DEVELOPMENT_PROGRESS_20261204_KO.md)
+This public archive contains early source snapshots and later engineering notes. The source tree reflects CP057. For the 1.0 build, see the notes above for gameplay changes, regression tests and runtime limitations.
+
+초기 소스와 후속 개발 기록을 공개한 저장소입니다. 1.0의 충전 HUD, 소환 연출, 유성 타격, 원정 밸런스와 검증 범위는 위 연구록에 정리했습니다.
+
+## Historical archive / 이전 기록
+
+문서 갱신: 2026-12-04 / 당시 로컬 준비 후보: **0.6.41-cp130, 게임 재시험 필요**.
+
+- [CP130 개발 경과·시행착오·FOMOD 시안 상태](handoff/DEVELOPMENT_PROGRESS_20261204_KO.md)
 - [CP130 항목별 수정·검증](evidence/CP130_INGAME_CORRECTIONS/AUDIT_KO.md) / [재시험 안내](evidence/CP130_INGAME_CORRECTIONS/TEST_GUIDE_KO.md)
 - **보관 범위:** 아래 기존 소스/자산은 0.6.23-cp057 스냅샷이다. 이번에는 문서와 선별 검증 근거를 추가했으며 `Source/`·`assets/` 전체를 CP130으로 동기화하지 않았다. CP130 전체 재현 소스나 배포 ZIP이 이번 커밋에 포함됐다는 뜻이 아니다.
 - 사용자 후속 플레이에서 유물 모드창고 노출·부팅·재보급·업그레이드가 확인되었다. 리사드 거래·유물 물리·폭발 지속 및 새 CP130 UI/메뉴는 재시험 대상이다.
