@@ -6,7 +6,8 @@
 using namespace tttd::hologram;
 bool near(float a,float b){return std::abs(a-b)<.001f;}
 int main(int argc,char** argv){try{
- if(argc!=3)return 1;auto load=[](const char* path){std::ifstream f(path,std::ios::binary);if(!f)throw std::runtime_error("fixture open failed");return std::string(std::istreambuf_iterator<char>(f),{});};auto source=load(argv[1]),normalized=load(argv[2]);auto a=parseLayout(source),b=parseLayout(normalized);
+ if(argc!=3&&argc!=4)return 1;auto load=[](const char* path){std::ifstream f(path,std::ios::binary);if(!f)throw std::runtime_error("fixture open failed");return std::string(std::istreambuf_iterator<char>(f),{});};auto source=load(argv[1]),normalized=load(argv[2]);auto a=parseLayout(source),b=parseLayout(normalized);
+ if(argc==4){const auto approved=parseLayout(load(argv[3])),builtIn=defaults();for(unsigned i=0;i<2;++i){const auto& x=approved.views[i];const auto& y=builtIn.views[i];if(x.position!=y.position||x.rotation!=y.rotation||x.size!=y.size||!near(x.scale,y.scale))return 13;for(unsigned j=0;j<3;++j)for(unsigned k=0;k<3;++k)if(!near(x.axes[j][k],y.axes[j][k]))return 14;}std::cout<<"PASS CP049 approved layout matches compiled defaults\n";}
  if(a.views[0].position!=Vec{-28,45,105}||a.views[1].position!=Vec{-4,26,87})return 2;
  for(unsigned i=0;i<2;++i){if(a.views[i].position!=b.views[i].position||a.views[i].size!=Vec{44,1,62})return 3;for(float angle:{0.f,1.57079632679f,-.453785606f}){auto pose=worldPose(a.views[i],{100,200,30},angle);auto expected=add(Vec{100,200,30},yaw(a.views[i].position,angle));for(unsigned k=0;k<3;++k)if(!near(pose.position[k],expected[k]))return 4;for(unsigned k=0;k<3;++k)if(!near(std::hypot(pose.axes[k][0],pose.axes[k][1],pose.axes[k][2]),a.views[i].size[k]))return 5;}}
  if(!near(worldPose(a.views[1],{0,0,0},1.57079632679f).position[0],26)||!near(worldPose(a.views[1],{0,0,0},1.57079632679f).position[1],4))return 6;

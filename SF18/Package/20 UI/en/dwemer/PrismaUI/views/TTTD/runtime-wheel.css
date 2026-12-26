@@ -1,0 +1,18 @@
+/* Constant editor geometry avoids stale clipped backing layers in the game WebKit. */
+#editor{width:370px!important;height:478px!important;max-height:calc(100vh - 32px)!important;display:flex;flex-direction:column;gap:10px;padding:18px!important;overflow:auto!important;box-sizing:border-box;z-index:200}
+#editor h3,#editor p{margin:0}#editor h3{font-size:17px}#editor label{min-height:24px;flex-shrink:0}#editor input[type=range]{flex:1;min-width:60px;width:140px}#editor output{width:42px;text-align:right}
+#editor>div{margin:0!important}#editor .segments{display:flex;gap:3px;padding:3px;border:1px solid #7b8f9c77;border-radius:7px;background:#667c8c22}
+#editor .segments button{flex:1;padding:8px 5px;font-size:12px;border:0!important;background:transparent!important;border-radius:5px;color:#233039!important;white-space:nowrap}
+#editor .segments button[aria-pressed=true]{background:#26333e!important;color:#f7d875!important;box-shadow:0 1px 4px #0004!important}
+#editor .target-options{position:relative;height:120px;min-height:120px}
+#editor #hud-options,#editor #ability-options{position:absolute;inset:0;display:flex!important;flex-direction:column;gap:9px;margin:0!important}
+#editor .editor-actions{display:flex;gap:6px;margin-top:auto!important;min-height:34px}#editor .editor-actions button{padding:7px!important;white-space:nowrap;font-size:12px}#editor .editor-actions #save{background:#efc95b!important;color:#232b30!important;font-weight:bold}#editor small{font-size:11px!important}
+
+/* Reviewed CP075: inward WASD, upper Q/R, lower Z/F, separate diamonds. */
+#wheel{height:480px!important}
+.center .action-cd{position:absolute;inset:0;width:100%;height:100%;fill:none;stroke:#f5d175;stroke-width:4;transform:rotate(-90deg);z-index:4;pointer-events:none}
+.center.cooling small{font:900 25px 'Segoe UI',sans-serif!important;color:white!important;inset:0!important;display:flex!important;align-items:center;justify-content:center;text-shadow:-1px -1px #16212a,1px 1px #16212a!important;z-index:5}
+.center.cooling img{opacity:.25}.center:disabled{opacity:.55}
+#editor .segments button[aria-pressed=true]:hover{background:#26333e!important;color:#f7d875!important}
+
+#editor{background:#bdc9ce!important;color:#273137!important}#editor p,#editor small{color:#4b5f69!important}

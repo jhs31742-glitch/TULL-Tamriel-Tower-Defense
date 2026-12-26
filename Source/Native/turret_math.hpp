@@ -34,6 +34,17 @@ inline std::optional<Lob> limitedLob(float horizontal,float vertical,float gravi
  if(!std::isfinite(speed)||speed>3000||time>10)return {};
  return Lob{float(angle),float(time),float(speed)};
 }
+// Bounded lower arc for overhead cover; caller must still validate the whole path.
+inline std::optional<Lob> coveredLob(float horizontal,float vertical,float gravity){
+ constexpr double rad=std::numbers::pi/180;
+ if(!std::isfinite(horizontal)||!std::isfinite(vertical)||!std::isfinite(gravity)||horizontal<80||gravity<=0)return {};
+ const double angle=std::clamp(30*rad+std::atan2(vertical,horizontal)*.5,20*rad,45*rad);
+ const double c=std::cos(angle),denominator=2*c*c*(horizontal*std::tan(angle)-vertical);
+ if(denominator<=0)return {};
+ const double speed=std::sqrt(gravity*double(horizontal)*horizontal/denominator),time=horizontal/(speed*c);
+ if(!std::isfinite(speed)||speed>3000||time>10)return {};
+ return Lob{float(angle),float(time),float(speed)};
+}
 inline std::optional<Ballistic> highArc(float horizontal,float vertical,float speed,float gravity){
  if(horizontal<1||!std::isfinite(horizontal)||!std::isfinite(vertical)||!std::isfinite(speed)||!std::isfinite(gravity)||speed<=0||gravity<=0)return {};
  const double v2=double(speed)*speed,d=v2*v2-gravity*(gravity*double(horizontal)*horizontal+2*vertical*v2);

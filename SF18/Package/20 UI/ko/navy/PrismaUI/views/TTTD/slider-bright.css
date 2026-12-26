@@ -1,0 +1,11 @@
+/* CP115: brighter drag affordance, preserving all rail/handle geometry. */
+#relic-first-boot .play-scene .device-stage .unlock-fill{
+ background:linear-gradient(90deg,color-mix(in srgb,var(--t-accent) 58%,transparent),color-mix(in srgb,var(--t-accent) 32%,transparent));
+ box-shadow:inset 0 1px 0 color-mix(in srgb,var(--t-bright) 55%,transparent),0 0 15px color-mix(in srgb,var(--t-accent) 20%,transparent);
+}
+#relic-first-boot .play-scene .device-stage .unlock-handle{
+ background:linear-gradient(145deg,var(--t-bright),color-mix(in srgb,var(--t-accent) 86%,var(--t-bright)));
+ border-color:var(--t-bright);color:var(--t-ink);
+ box-shadow:0 0 15px color-mix(in srgb,var(--t-accent) 48%,transparent),inset 0 1px 0 #fff9;
+}
+#relic-first-boot .play-scene .device-stage .rail-target{color:var(--t-bright)}

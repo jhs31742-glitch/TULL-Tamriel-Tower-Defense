@@ -1,0 +1,3 @@
+/* CP100: number colour is shared across Dwemer, RED and NAVY. */
+html:root body #stats>.stat strong,html:root body #upgrades .upgrade-card .applied-value,html:root body #upgrades .upgrade-card .rank{color:#f5d36b!important;background:transparent!important;background-image:none!important;box-shadow:none!important;text-shadow:none!important;border:0!important;border-radius:0!important;padding:0!important}
+html:root .upgrade-card .applied-value{text-decoration-color:#f5d36b!important}

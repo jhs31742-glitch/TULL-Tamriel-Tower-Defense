@@ -8,3 +8,5 @@ Function BuffAll() Global Native
 Function SyncProgress() Global Native
 
 Function AcceptCombatProxy(ObjectReference turretRef, Actor combatActor) Global Native
+
+Bool Function CanExecuteTaunt(Actor enemyRef, Actor turretRef, Int requestID) Global Native

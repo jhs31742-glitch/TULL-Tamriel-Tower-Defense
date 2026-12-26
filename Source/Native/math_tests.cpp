@@ -47,7 +47,7 @@ bool adapterTests(){
   auto radius=tttd::groundRangeRadius(700,420);if(!radius||std::abs(*radius-560)>.001f)return false;
   if(!tttd::inAttackRange(*radius-.05f,0,420,700)||tttd::inAttackRange(*radius+.05f,0,420,700))return false;
   if(tttd::inAttackRange(249,0,0,1250,tttd::mortarMinimumRange)||!tttd::inAttackRange(250,0,0,1250,tttd::mortarMinimumRange)||tttd::inAttackRange(1251,0,0,1250,tttd::mortarMinimumRange))return false;
-  for(unsigned kind=0;kind<4;++kind)for(unsigned rank=0;rank<=3;++rank){tttd::growth::State state;state.ranks[tttd::growth::typeRank(kind,tttd::growth::Range)]=rank;auto type=static_cast<tttd::TurretKind>(kind);const float before=tttd::profile(type).range*(1+.1f*rank);if(std::abs(tttd::growth::profile(state,type).range-before-200.f)>.001f)return false;}
+  for(unsigned kind=0;kind<4;++kind)for(unsigned rank=0;rank<=2;++rank){tttd::growth::State state;state.ranks[tttd::growth::typeRank(kind,tttd::growth::Range)]=rank;auto type=static_cast<tttd::TurretKind>(kind);const float before=tttd::profile(type).range*(1+.15f*rank);if(std::abs(tttd::growth::profile(state,type).range-before-200.f)>.001f)return false;}
   if(tttd::groundRangeRadius(700,701)||tttd::groundRangeRadius(NAN,0)||tttd::inAttackRange(NAN,0,0,700))return false;
   std::cout<<"PASS recycled placement RefID/new-handle admission; same-cast dedup; 3D range/ground footprint and mortar minimum boundary\n";
  }
@@ -85,6 +85,17 @@ bool adapterTests(){
 }
 }
 int main(){
+ // Dragon-like simultaneous XYZ motion: preserve constant-velocity intercept
+ // across ascent, descent and lateral approach. This is math, not flight AI QA.
+ {
+ unsigned cases=0;
+ for(float y:{600.f,1600.f})for(float z:{-300.f,0.f,800.f})for(float vx:{-700.f,0.f,700.f})for(float vy:{-600.f,0.f,600.f})for(float vz:{-500.f,0.f,500.f}){
+  RE::NiPoint3 origin{400,y,z},velocity{vx,vy,vz};const float t=tttd::interceptTime(origin,velocity,2500.f);
+  const auto point=origin+velocity*t;const float distance=std::sqrt(point.x*point.x+point.y*point.y+point.z*point.z);
+  if(t<=0||std::abs(distance-2500.f*t)>.05f)return 160;++cases;
+ }
+ std::cout<<"PASS "<<cases<<" simultaneous XYZ moving-target intercept cases; unchanged aiming model\n";
+ }
  {
   unsigned cases=0;
   for(float yaw:{0.f,.7f,2.4f,-1.9f})for(float pitch:{-.8f,0.f,.4f}){
@@ -230,31 +241,31 @@ int main(){
  if(!commit(state,Capacity)||!commit(state,Capacity)||capacity(state)!=3||commit(state,Capacity))return 26;
  if(!commit(state,AllLife)||lifetime(state,tttd::TurretKind::Heavy)!=35||lifetime(state,tttd::TurretKind::Rapid)!=35)return 27;
  if(!commit(state,AllDurability)||std::abs(durability(state,tttd::TurretKind::Rapid)-385)>.01f||std::abs(durability(state,tttd::TurretKind::Heavy)-1375)>.01f)return 28;
- if(isOffer(9)||isOffer(13)||isOffer(17)||isOffer(21)||isOffer(25)||commit(state,9))return 29;
- if(!commit(state,typeRank(0,Damage))||std::abs(tttd::growth::profile(state,tttd::TurretKind::Rapid).baseDamage-7.7f)>.01f||commit(state,typeRank(1,Damage)))return 30;
- if(!commit(state,22)||!commit(state,typeRank(1,Rate))||tttd::growth::profile(state,tttd::TurretKind::Heavy).shotsPerSecond!=4||std::abs(tauntRange(state)-990)>.01f)return 31;
+ if(isOffer(9)||isOffer(13)||isOffer(17)||isOffer(21)||isOffer(28)||commit(state,9))return 29;
+ if(!commit(state,typeRank(0,Damage))||std::abs(tttd::growth::profile(state,tttd::TurretKind::Rapid).baseDamage-(40.f/6.f*1.1f))>.01f||commit(state,typeRank(1,Damage)))return 30;
+ if(!commit(state,25)||!commit(state,typeRank(1,Rate))||tttd::growth::profile(state,tttd::TurretKind::Heavy).shotsPerSecond!=4||std::abs(tauntRange(state)-990)>.01f)return 31;
  if(!commit(state,Repair)||!commit(state,Repair)||!commit(state,Repair)||std::abs(repairFraction(state)-1.f)>.0001f||commit(state,Repair))return 32;
  if(!commit(state,MaintenanceStrength)||!commit(state,MaintenanceTime)||buffAmount(state,false)!=buffAmount(state,true)||buffTime(state,false)!=buffTime(state,true))return 33;
  std::array<std::uint32_t,5> inventory;inventory.fill(10000);auto o=offer(state,MaintenanceStrength);if(!canBuy(state,o,100,100,true,inventory))return 34;inventory[4]=0;if(canBuy(state,o,100,100,true,inventory))return 35;
  State corrupt=state;corrupt.spent++;if(valid(corrupt))return 36;corrupt=state;corrupt.ranks[9]=1;corrupt.spent++;if(valid(corrupt))return 37;
- State legacy;legacy.earned=50;legacy.starter=1;legacy.unlocked=3;legacy.toolClaimed=legacy.power=1;legacy.ranks[2]=1;legacy.ranks[4]=2;legacy.ranks[5]=1;legacy.ranks[13]=3;legacy.spent=9;auto converted=migrateV1(legacy);if(!converted||converted->ranks[2]!=2||converted->ranks[3]!=1||converted->ranks[13]||converted->ranks[4]||converted->spent!=3||!valid(*converted))return 38;
+ legacy::State legacy;legacy.earned=50;legacy.starter=1;legacy.unlocked=3;legacy.toolClaimed=legacy.power=1;legacy.ranks[2]=1;legacy.ranks[4]=2;legacy.ranks[5]=1;legacy.ranks[13]=3;legacy.spent=9;auto converted=migrateLegacy(legacy,1);if(!converted||converted->ranks[2]!=2||converted->ranks[3]!=1||converted->ranks[13]||converted->ranks[4]||converted->spent!=3||!valid(*converted))return 38;
  {
   State full;claim(full,false);claim(full,true);syncLevel(full,50);std::array<std::uint32_t,5> materials;materials.fill(100000);
   auto buy=[&](unsigned index){auto o=offer(full,index);if(!canBuy(full,o,100,100,true,materials)||!commit(full,index))return false;for(unsigned m=0;m<5;++m)materials[m]-=o.cost[m];return true;};
-  for(unsigned i=22;i<25;++i)if(!buy(i))return 96;
+  for(unsigned i:{25u,27u,26u})if(!buy(i))return 96;
   for(unsigned i=0;i<rankCount;++i)if(i!=AllLife&&isOffer(i))for(unsigned rank=0;rank<maxima[i];++rank)if(!buy(i))return 97;
   if(full.spent!=50||available(full)!=0)return 98;
   for(unsigned rank=0;rank<4;++rank)if(!buy(AllLife))return 99; // resource-only stages still buyable with 0 points
   if(full.ranks!=maxima||full.unlocked!=15||full.spent!=50||!valid(full)||fullInvestmentCost!=50)return 100;
-  if(std::abs(tttd::growth::profile(full,tttd::TurretKind::LongRange).range-2200.f)>.01f)return 112;
-  auto old=full;old.ranks[typeRank(0,Damage)]=0;old.ranks[typeRank(1,Damage)]=0;old.ranks[typeRank(2,Damage)]=2;old.spent=legacyInvestment(old);if(old.spent!=50)return 101;
-  auto migrated=migrateV2(old);if(!migrated||migrated->ranks!=old.ranks||migrated->unlocked!=old.unlocked||migrated->spent!=43||available(*migrated)!=7)return 102;
-  auto corrupt=old;--corrupt.spent;if(migrateV2(corrupt))return 103;
-  State resource;claim(resource,false);auto free=offer(resource,22);if(!canBuy(resource,free,100,100,true,materials)||free.points)return 104;
+  if(std::abs(tttd::growth::profile(full,tttd::TurretKind::LongRange).range-2670.f)>.01f)return 112;
+  legacy::State old;old.earned=50;old.starter=old.toolClaimed=old.power=1;old.unlocked=15;old.ranks=legacy::maxima;old.spent=50;
+  auto migrated=migrateLegacy(old,3);if(!migrated||migrated->spent!=44||available(*migrated)!=6)return 102;
+  auto corrupt=old;--corrupt.spent;if(migrateLegacy(corrupt,3))return 103;
+  State resource;claim(resource,false);auto free=offer(resource,25);if(!canBuy(resource,free,100,100,true,materials)||free.points)return 104;
   materials.fill(0);if(canBuy(resource,free,100,100,true,materials))return 105;
   std::cout<<"PASS all 57 purchase stages cost exactly 50 points; zero-point resource gates; v1/v2 refunds preserve every rank and unlock; corrupt ledger rejected\n";
  }
- Buff buff;if(!buff.apply(state,false)||buff.wrenchCD!=60||buff.left!=25)return 39;buff.tick(10);if(buff.apply(state,false)||!buff.apply(state,true)||buff.left!=25||buff.wrenchCD!=50)return 40;
+ Buff buff;if(!buff.apply(state,false)||buff.wrenchCD!=60||buff.left!=30)return 39;buff.tick(10);if(buff.apply(state,false)||!buff.apply(state,true)||buff.left!=30||buff.wrenchCD!=50)return 40;
  if(!flameActive(0)||!flameActive(2.999f)||flameActive(3)||flameActive(3.49f)||!flameActive(3.5f))return 41;
  std::cout<<"PASS shared-only HP/lifetime; free maintenance entitlement; unified buff; 30/60/90 repair; 5-material gold gate; obsolete-rank rejection/refund; flame3/.5 cycle\n";
  unsigned lobCases=0;

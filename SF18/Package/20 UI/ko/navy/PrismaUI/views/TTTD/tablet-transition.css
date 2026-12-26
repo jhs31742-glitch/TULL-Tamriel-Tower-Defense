@@ -1,0 +1,10 @@
+html:root body #relic-first-boot .screen::before,html:root body #relic-first-boot .ui-backing{display:none!important}
+html:root body #relic-first-boot .cp156-boot .physical-frame{opacity:1!important;visibility:visible!important;transition:none!important}
+html:root body #relic-first-boot .cp156-boot :is(.slim-frame,.production-ui){opacity:0!important;transition:none!important;animation:none!important}
+html:root body #relic-first-boot .cp156-transition :is(.auth-view,.boot-view,.welcome-view,.link-overlay,.connection-scan){display:none!important}
+html:root body #relic-first-boot .cp156-transition :is(.physical-frame,.slim-frame){visibility:visible!important;transition:none!important;animation:none!important}
+html:root body #relic-first-boot .cp156-transition .workshop{opacity:1!important;visibility:visible!important;animation:none!important;transition:none!important;clip-path:none!important;transform:none!important}
+html:root body #relic-first-boot .cp156-transition .production-ui{visibility:visible!important;animation:none!important;transition:none!important}
+#cp156-tablet{position:absolute;inset:36px;z-index:0;pointer-events:none;clip-path:polygon(4% 0,96% 0,100% 7%,100% 93%,96% 100%,4% 100%,0 93%,0 7%);background-color:var(--t-ink,#0b1421);background-image:repeating-linear-gradient(0deg,transparent 0 31px,#ffffff03 31px 32px),repeating-linear-gradient(90deg,transparent 0 31px,#ffffff03 31px 32px),radial-gradient(ellipse at 50% 40%,var(--t-surface,#132235),var(--t-ink,#0b1421) 78%)}
+#cp156-loader{position:absolute;inset:0;z-index:14;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:24px;pointer-events:none;color:var(--t-accent,#88d9ed);opacity:0;font-family:system-ui,sans-serif}
+#cp156-loader span{font-size:13px;letter-spacing:2px}#cp156-ring{width:80px;height:80px;border-radius:50%;border:1px solid color-mix(in srgb,var(--t-accent,#88d9ed) 22%,transparent);border-top:2px solid var(--t-accent,#88d9ed)}

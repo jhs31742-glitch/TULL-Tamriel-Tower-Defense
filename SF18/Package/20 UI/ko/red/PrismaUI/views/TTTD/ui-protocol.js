@@ -1,0 +1,2 @@
+/* Each view owns its stream gate. Old-save or out-of-order packets cannot repaint it. */
+(()=>{'use strict';window.TTTDProtocol={gate(){let epoch=-1,sequence=-1;return packet=>{if(packet?.epoch===undefined&&packet?.sequence===undefined)return true;const e=packet?.epoch,s=packet?.sequence;if(!Number.isSafeInteger(e)||!Number.isSafeInteger(s)||e<0||s<0||e<epoch||e===epoch&&s<=sequence)return false;epoch=e;sequence=s;return true;};}};})();

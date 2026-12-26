@@ -1,0 +1,5 @@
+/* CP118: NAVY greeting is white; only its glow breathes. */
+html:root body #relic-first-boot .play-scene[data-theme=navy] .welcome-message{color:#ffffff!important;opacity:1!important;text-shadow:0 0 12px #d9f3ff80,0 0 28px #7dd7ff40}
+html:root body #relic-first-boot .play-scene[data-theme=navy].welcome-ready .welcome-message{animation:navyWelcomeGlow 3.6s ease-in-out infinite!important}
+@keyframes navyWelcomeGlow{0%,100%{filter:brightness(1);text-shadow:0 0 12px #e9f8ff99,0 0 28px #a2ddff66,0 0 48px #63c8ff33}50%{filter:brightness(1.2);text-shadow:0 0 18px #ffffffcc,0 0 38px #b4e8ff99,0 0 68px #63c8ff66}}
+@media(prefers-reduced-motion:reduce){html:root body #relic-first-boot .play-scene[data-theme=navy].welcome-ready .welcome-message{animation:none!important}}

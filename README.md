@@ -4,9 +4,11 @@
 
 **[1.0 SF18 · Development notes / 개발 연구록과 시행착오](docs/SF18-development-notes.md)**
 
-This public archive contains early source snapshots and later engineering notes. The source tree reflects CP057. For the 1.0 build, see the notes above for gameplay changes, regression tests and runtime limitations.
+**[SF18 source, build instructions and FOMOD inputs / 최신 소스와 재빌드 안내](SF18/README.md)**
 
-초기 소스와 후속 개발 기록을 공개한 저장소입니다. 1.0의 충전 HUD, 소환 연출, 유성 타격, 원정 밸런스와 검증 범위는 위 연구록에 정리했습니다.
+Native and Papyrus sources are at SF18. Use SF18/Package for the current UI, plugins and assets. Earlier development snapshots below refer to the old CP057 tree, available at [e578a35](https://github.com/jhs31742-glitch/TULL-Tamriel-Tower-Defense/tree/e578a357210b50d761dd45f546ca839a67d1e8ac).
+
+현재 개발 기준은 SF18입니다. 이전 버전의 assets, 복원 스크립트 및 아카이브 명세는 초기 기록용입니다. SF18은 위 재빌드 안내를 이용하세요.
 
 ## Historical archive / 이전 기록
 

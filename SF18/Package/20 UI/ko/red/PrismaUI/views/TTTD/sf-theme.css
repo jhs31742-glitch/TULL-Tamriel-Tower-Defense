@@ -1,0 +1,13 @@
+/* SF red armour: neutral dark panels, red controls, limited yellow accents. */
+.tablet{background:linear-gradient(135deg,#171d26f5,#111820f5)!important;border-color:#9d514c!important;box-shadow:0 0 0 1px #262b35,0 0 0 5px #a94f3d44,0 18px 70px #0008!important}
+.topbar,.bottom-bar{background:linear-gradient(100deg,#211d24f0,#131c27f0)!important;border-color:#9d514c88!important}
+.sidebar{background:linear-gradient(180deg,#241f27,#111b28)!important;border-color:#9d514c55!important}
+.nav.active,.tower-choice.active{background:linear-gradient(110deg,#722c3055,#251e2644)!important;border-color:#de9c69!important;color:#ffdf9a!important}
+.image-stage{background:radial-gradient(ellipse at 50% 60%,#4a2e2b33,#111c2644)!important;border-color:#98594b66!important}
+.upgrade-card{background:linear-gradient(110deg,#42262f40,#14213188)!important;border-color:#9a5b5655!important}
+.upgrade-card h4,.stat strong,.topbar h1{color:#f1d4ae!important}
+.buy{background:linear-gradient(#8a3f392a,#4b292d55)!important;border-color:#c6785f88!important;color:#f5d7a1!important}
+.buy:hover:not(:disabled){border-color:#ffd58c!important;background:#8c443955!important}
+.stage-ring,.stage-cross{border-color:#ba655d44!important}
+.petal,.center{background:linear-gradient(135deg,#322025f5,#131820f5)!important;border-color:#9c6051!important}
+.petal.selected{border-color:#ffdf8b!important;box-shadow:0 0 12px #ffd36c88,inset 0 0 17px #e49b4533!important}

@@ -1,0 +1,8 @@
+/* CP096: selection is a persistent badge; only pointer hover emits light. */
+html{--wheel-rest-border:#5a7895}
+html[data-tttd-theme="sf-red"]{--wheel-rest-border:#9c6051}
+html body #wheel .petal{border:2px solid var(--wheel-rest-border);box-shadow:inset 0 0 16px #07120e,0 3px 12px #0007}
+html body #wheel .petal.selected>span:after{content:'✓';position:absolute;right:26px;top:24px;width:22px;height:22px;line-height:20px;text-align:center;border:1px solid #f5d36b;border-radius:50%;background:#20282f;color:#f5d36b;font:bold 17px/20px 'Segoe UI',sans-serif;box-shadow:none;text-shadow:none;z-index:6;pointer-events:none}
+html body:not(.editing) #wheel .petal.selected:not(:disabled):hover,
+html body:not(.editing) #wheel .petal:not(:disabled):hover,
+html body:not(.editing) #wheel .center:not(:disabled):hover{border:3px solid #fff0b5;background:linear-gradient(135deg,#49362d,#22252a);box-shadow:0 0 13px #ffe199cc,0 0 24px #e8b84877,inset 0 0 13px #f5cf6d44;outline:none}

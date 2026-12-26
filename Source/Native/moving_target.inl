@@ -10,9 +10,9 @@ void sampleTargetMotion(Slot& slot,RE::Actor* actor,float elapsed){
  slot.previousTargetPosition=position;slot.motionTarget=handle;slot.motionSampled=true;
 }
 RE::NiPoint3 predictedTarget(const Slot& slot,RE::Actor* actor,const tttd::TurretProfile& profile,const RE::NiPoint3& origin,float g){
- const auto point=targetPoint(actor,profile);if(slot.kind==tttd::TurretKind::Heavy)return point;
+ const auto point=profile.trajectory==tttd::Trajectory::HighArc?targetPoint(actor,profile):slot.aimPoint;if(slot.kind==tttd::TurretKind::Heavy)return point;
  if(profile.trajectory==tttd::Trajectory::HighArc){
-  auto predicted=point;for(unsigned i=0;i<3;++i){auto d=predicted-origin;auto arc=tttd::limitedLob(std::hypot(d.x,d.y),d.z,g);if(!arc)return point;predicted=point+slot.targetVelocity*std::min(arc->time,2.5f);}return predicted;
+  auto predicted=point;for(unsigned i=0;i<3;++i){auto d=predicted-origin;auto arc=slot.lowArc?tttd::coveredLob(std::hypot(d.x,d.y),d.z,g):tttd::limitedLob(std::hypot(d.x,d.y),d.z,g);if(!arc)return point;predicted=point+slot.targetVelocity*std::min(arc->time,2.5f);}return predicted;
  }
  auto* projectile=shotProjectiles[static_cast<unsigned>(slot.kind)];const float speed=projectile?projectile->data.speed:profile.projectileSpeed;
  return point+slot.targetVelocity*tttd::interceptTime(point-origin,slot.targetVelocity,speed);

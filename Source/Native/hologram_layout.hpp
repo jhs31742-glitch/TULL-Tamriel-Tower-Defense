@@ -50,7 +50,7 @@ inline Basis basis(Vec normal,Vec angles){const auto n=unit(normal),x=unit(cross
  for(unsigned i=0;i<3;++i){Vec v{};v[i]=1;float xx=v[0],yy=v[1]*std::cos(a)-v[2]*std::sin(a),zz=v[1]*std::sin(a)+v[2]*std::cos(a);float u=xx*std::cos(b)+zz*std::sin(b);zz=-xx*std::sin(b)+zz*std::cos(b);xx=u*std::cos(c)-yy*std::sin(c);yy=u*std::sin(c)+yy*std::cos(c);result[i]=add(add(mul(x,xx),mul(n,yy)),mul(z,zz));}return result;}
 struct View {Vec position{},normal{0,1,0},rotation{},size{44,1,62};float scale{1};Basis axes{{{1,0,0},{0,1,0},{0,0,1}}};};
 struct Layout {std::array<View,2> views;};
-inline Layout defaults(){Layout l;l.views[0].position={-28,45,105};l.views[1].position={-4,26,87};return l;}
+inline Layout defaults(){Layout l;l.views[0].position={-28,45,105};l.views[0].rotation={0,0,17};l.views[0].scale=.76f;l.views[1].position={-19,26,109};l.views[1].rotation={0,0,8};l.views[1].scale=.61f;for(auto& v:l.views)v.axes=basis(v.normal,v.rotation);return l;}
 inline float scalar(const Json& j){const auto n=j.number();if(std::abs(n)>10000)throw std::runtime_error("value out of range");return float(n);}
 inline Vec vec(const Json& j){const auto& a=j.array();if(a.size()!=3)throw std::runtime_error("three components required");return {scalar(a[0]),scalar(a[1]),scalar(a[2])};}
 inline View readView(const Json& j){View v;v.position=vec(j.at("position"));v.normal=vec(j.at("normal"));v.rotation=vec(j.at("rotation"));v.size=vec(j.at("size"));v.scale=scalar(j.at("scale"));if(v.scale<.001f||v.scale>100||std::any_of(v.size.begin(),v.size.end(),[](float n){return n<=0;}))throw std::runtime_error("invalid dimensions");v.axes=basis(v.normal,v.rotation);return v;}

@@ -1,0 +1,74 @@
+/* Reference-led layout palette. Original colors chosen for TTTD, not sampled brand colors.
+   Siemens: semantic color roles / stable application regions.
+   Valve Engineer Update: neutral metal planes with localized warm highlights.
+   Torbjorn gallery: equipment paint and interface navigation are separate systems. */
+:root[data-tttd-theme="sf-red"]{
+ --shell:#262c31;--shell-text:#f1f3f3;--shell-muted:#bac2c7;
+ --paper:#cbd1d3;--surface:#e5e9ea;--surface-inset:#b9c3c7;--line:#a6b1b7;
+ --ink:#273138;--ink-muted:#59676f;--selection:#b6382a;--selection-soft:#b6382a0d;
+ --action:#e8b947;--action-hover:#f2c85d;--action-ink:#282c30;
+ --sf-base:var(--paper);--sf-screen:var(--surface-inset);--sf-raised:var(--surface);--sf-line:var(--line);
+ --sf-accent:var(--selection);--sf-bright:var(--ink);--sf-text:var(--ink);--sf-muted:var(--ink-muted);
+ --sf-soft:var(--selection-soft);--sf-button:var(--action);--sf-shadow:var(--shell);
+ --text:var(--ink);--muted:var(--ink-muted);--gold:var(--ink);--cyan:var(--selection);--bronze:#929da3;--dim:var(--ink-muted);
+}
+html[data-tttd-theme="sf-red"] .tablet{border-color:#879399!important;background:var(--paper)!important;box-shadow:0 0 0 7px var(--shell),0 0 0 8px #7d878d,0 24px 70px #0007,inset 0 0 0 2px #fff9!important}
+html[data-tttd-theme="sf-red"] .tablet:before{display:none!important}
+/* Frame: always dark. Not a selectable or actionable region. */
+html[data-tttd-theme="sf-red"] .topbar{background:var(--shell)!important;border-bottom:1px solid #151a1e!important;box-shadow:none!important}
+html[data-tttd-theme="sf-red"] .topbar:after{display:none!important}
+html[data-tttd-theme="sf-red"] .brand h1,html[data-tttd-theme="sf-red"] .skills b,html[data-tttd-theme="sf-red"] .points b{color:var(--shell-text)!important}
+html[data-tttd-theme="sf-red"] .brand small,html[data-tttd-theme="sf-red"] .skills span,html[data-tttd-theme="sf-red"] .points span,html[data-tttd-theme="sf-red"] .points small{color:var(--shell-muted)!important}
+html[data-tttd-theme="sf-red"] .crest{background:#ffffff08!important;border:1px solid #68747c!important;border-radius:6px!important;color:var(--action)!important;box-shadow:none!important}
+html[data-tttd-theme="sf-red"] .skills .sum{border-color:#68747c!important}
+html[data-tttd-theme="sf-red"] .close{background:#ffffff08!important;color:var(--shell-text)!important;border-color:#68747c!important}
+/* Yellow navigation rail; selected item reverses to graphite with yellow content, including hover. */
+html[data-tttd-theme="sf-red"] .sidebar{background:#ddba54!important;border-right:1px solid #a68a36!important}
+html[data-tttd-theme="sf-red"] .nav{color:#252820!important;border-radius:6px!important}
+html[data-tttd-theme="sf-red"] .nav>span{color:#252820!important}
+html[data-tttd-theme="sf-red"] .nav.active,html[data-tttd-theme="sf-red"] .nav.active:hover{color:#f5d46a!important;background:#252b2f!important;border-color:#171d20!important;box-shadow:inset 3px 0 #f5d46a!important}
+html[data-tttd-theme="sf-red"] .nav.active>span{color:#f5d46a!important}
+html[data-tttd-theme="sf-red"] .nav:hover{background:#eacc77!important}
+html[data-tttd-theme="sf-red"] .nav-divider{background:#ae903b!important}
+html[data-tttd-theme="sf-red"] .side-bottom,html[data-tttd-theme="sf-red"] .side-bottom small{color:#3d3825!important}
+html[data-tttd-theme="sf-red"] .sidebar .crystal-dot{background:#3d3825!important}
+html[data-tttd-theme="sf-red"] .crystal-dot{background:#6f7e85!important;box-shadow:none!important}
+html[data-tttd-theme="sf-red"] .tower-choice{background:#b8c3c9!important;color:var(--ink-muted)!important;border-color:var(--line)!important;border-radius:5px!important}
+html[data-tttd-theme="sf-red"] .tower-choice.active{background:var(--surface)!important;color:var(--selection)!important;border-color:#ba827a!important;box-shadow:inset 0 -3px var(--selection)!important}
+/* Main content: neutral paper, one quiet model recess, neutral upgrade cards. */
+html[data-tttd-theme="sf-red"] .section-title small,html[data-tttd-theme="sf-red"] #role{color:var(--ink-muted)!important}
+html[data-tttd-theme="sf-red"] .image-stage{background:radial-gradient(ellipse at 50% 45%,#5a6970,transparent 82%),#303b42!important;box-shadow:inset 0 0 45px #111b2444!important;border-color:#788b96!important;border-radius:7px!important}
+html[data-tttd-theme="sf-red"] .image-stage:before,html[data-tttd-theme="sf-red"] .image-stage:after{border-color:#899ba4!important;opacity:.35!important}
+html[data-tttd-theme="sf-red"] .plate-code,html[data-tttd-theme="sf-red"] .image-caption{color:#c3cdd3!important}
+html[data-tttd-theme="sf-red"] .upgrade-card{background:var(--surface)!important;border-color:var(--line)!important;border-radius:7px!important;box-shadow:0 2px 5px #26333c0b!important}
+html[data-tttd-theme="sf-red"] .upgrade-card .rank,html[data-tttd-theme="sf-red"] .applied-value{color:var(--ink)!important;text-decoration-color:#929fa6!important}
+/* Warm filled surfaces are reserved for available execution actions. */
+html[data-tttd-theme="sf-red"] .buy,html[data-tttd-theme="sf-red"] .debug-action{background:var(--action)!important;color:var(--action-ink)!important;border:1px solid #ac8c3d!important;border-radius:5px!important;box-shadow:none!important;letter-spacing:0!important}
+html[data-tttd-theme="sf-red"] .buy:hover,html[data-tttd-theme="sf-red"] .debug-action:hover{background:var(--action-hover)!important;filter:none!important}
+html[data-tttd-theme="sf-red"] .buy[aria-disabled=true]{background:#e6eaec!important;color:#69757d!important;border-color:#c6ced2!important;opacity:1!important}
+html[data-tttd-theme="sf-red"] .setting-row button,html[data-tttd-theme="sf-red"] #editor button{background:#e2e7e9!important;border:1px solid #abb8bf!important;color:var(--ink)!important;box-shadow:none!important}
+html[data-tttd-theme="sf-red"] .setting-row button:hover,html[data-tttd-theme="sf-red"] #editor button:hover{background:#f9fafb!important;filter:none!important}
+html[data-tttd-theme="sf-red"] .setting-row,html[data-tttd-theme="sf-red"] .settings-card{color:var(--ink)!important;border-color:var(--line)!important}
+html[data-tttd-theme="sf-red"] .setting-row label,html[data-tttd-theme="sf-red"] .setting-row output{color:var(--ink)!important}
+html[data-tttd-theme="sf-red"] .setting-row small,html[data-tttd-theme="sf-red"] .settings-caption,html[data-tttd-theme="sf-red"] .debug-active{color:var(--ink-muted)!important}
+html[data-tttd-theme="sf-red"] .setting-note,html[data-tttd-theme="sf-red"] .dev-warning{background:#dde4e8!important;color:var(--ink-muted)!important;border-color:var(--line)!important}
+/* Footer: an inventory readout, not an action or warning. */
+html[data-tttd-theme="sf-red"] .bottom-bar{background:#46535d!important;border-top:1px solid #6b7b85!important}
+html[data-tttd-theme="sf-red"] #build-version,html[data-tttd-theme="sf-red"] .material{color:#d0d9df!important}
+html[data-tttd-theme="sf-red"] .material b{color:#f1f3f3!important}
+html[data-tttd-theme="sf-red"] .upgrade-tooltip,html[data-tttd-theme="sf-red"] .number-tooltip{background:var(--surface)!important;color:var(--ink)!important;border-color:#96a5ae!important;box-shadow:0 9px 25px #26333c44!important}
+html[data-tttd-theme="sf-red"] .upgrade-tooltip h4{color:var(--ink)!important}
+html[data-tttd-theme="sf-red"] .upgrade-tooltip .bad{color:#9b332a!important}
+html[data-tttd-theme="sf-red"] .upgrade-tooltip .good{color:#3c613a!important}
+/* Wheel/HUD repeat the same roles: neutral surfaces, red selection, readable counts. */
+html[data-tttd-theme="sf-red"] .petal,html[data-tttd-theme="sf-red"] .center{color:var(--ink)!important;background:var(--surface)!important;box-shadow:0 3px 12px #0005!important}
+html[data-tttd-theme="sf-red"] .petal.selected{border:2px solid var(--selection)!important;background:#f0e7e4!important;box-shadow:inset 0 0 0 2px #fff,0 3px 12px #0005!important}
+html[data-tttd-theme="sf-red"] .petal kbd,html[data-tttd-theme="sf-red"] .center kbd{color:var(--ink)!important;background:#fafbfb!important;border:1px solid #a4b1b8!important;text-shadow:none!important;border-radius:3px!important;padding:0 3px}
+html[data-tttd-theme="sf-red"] .center:not(.cooling) small{color:var(--ink)!important;background:#fafbfb!important;text-shadow:none!important;-webkit-text-stroke:0!important}
+html[data-tttd-theme="sf-red"] #editor p,html[data-tttd-theme="sf-red"] #editor small{color:var(--ink-muted)!important}
+html[data-tttd-theme="sf-red"] #tttd-mini-review .slot{background:var(--paper)!important;box-shadow:inset 0 0 0 1px #91a2ac!important}
+html[data-tttd-theme="sf-red"] #tttd-mini-review .weapon{color:#626f77!important}
+html[data-tttd-theme="sf-red"] #tttd-mini-review .slot[aria-pressed=true] .weapon{color:var(--selection)!important}
+html[data-tttd-theme="sf-red"] #tttd-mini-review .count{background:#fff!important;color:var(--ink)!important;box-shadow:0 0 0 1px #8a9ba5!important;text-shadow:none!important;-webkit-text-stroke:0!important}
+html[data-tttd-theme="sf-red"] #tttd-mini-review .slot.charging:after{background:conic-gradient(from -90deg,transparent var(--progress),#38434b55 0)!important}
+html[data-tttd-theme="sf-red"] .teleport-icon{color:#6a8899!important}

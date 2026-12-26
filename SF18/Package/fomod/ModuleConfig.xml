@@ -1,0 +1,246 @@
+<?xml version='1.0' encoding='utf-8'?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>[TULL] Tamriel Tower Defense</moduleName>
+  <moduleImage path="fomod/images/cover.png" />
+  <requiredInstallFiles>
+    <folder source="00 Core" destination="" priority="0" />
+  </requiredInstallFiles>
+  <installSteps order="Explicit">
+    <installStep name="1. 설치 전 안내 / Requirements">
+      <optionalFileGroups order="Explicit">
+        <group name="필수 안내 / Installation requirements" type="SelectAll">
+          <plugins order="Explicit">
+            <plugin name="설치 전 필수 안내 / Read before installing">
+              <description>지원 대상 / Supported runtimes: Skyrim SE 1.5.97 and AE 1.6.1170.
+
+아래 선행 모드를 게임 버전에 맞게 먼저 설치하세요.
+Install the following requirements matching your game runtime:
+
+SKSE64: https://skse.silverlock.org/
+Address Library for SKSE Plugins: https://www.nexusmods.com/skyrimspecialedition/mods/32444
+Prisma UI: https://www.nexusmods.com/skyrimspecialedition/mods/148718
+Visual C++ Redistributable x64: https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist/
+
+언어와 외형은 각각 1개 필수 선택이며 동시 선택할 수 없습니다.
+드웨머: 전용 외형과 UI를 자동 적용하며 색상 단계를 생략합니다.
+SF: 다음 단계에서 네이비 또는 레드 1개를 선택합니다. 선택한 외형과 UI가 함께 설치됩니다.
+Language and appearance each require exactly one selection.
+Dwemer installs its matching UI automatically and skips the color page.
+SF offers Navy or Red only; appearance and UI are installed as a matched set.
+
+폭발 연출은 기본안 A가 공통 포함됩니다. 별도 폭발 선택 단계는 없습니다.
+Default blast variant A is included for every installation.
+
+이 안내는 선행 모드 설치를 자동 검사하지 않습니다.
+This guide does not automatically detect installed requirements.</description>
+              <image path="fomod/images/cover.png" />
+              <conditionFlags>
+                <flag name="tttd_requirements_ack">yes</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Required" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="2. 언어 / Language">
+      <optionalFileGroups order="Explicit">
+        <group name="언어 1개 필수 / Select exactly one language" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="한국어 / Korean">
+              <description>아이템·능력·설명과 작업대·부팅·HUD를 한국어로 설치합니다. 성능과 FormID는 영어판과 같습니다.
+
+----------------------------------------
+[English]
+Installs Korean items, powers, descriptions, workshop, boot sequence and HUD. Gameplay and FormIDs match the English edition.</description>
+              <image path="fomod/images/ko.png" />
+              <conditionFlags>
+                <flag name="tttd_lang">ko</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="English / 영어">
+              <description>아이템·능력·설명과 작업대·부팅·HUD를 영어로 설치합니다. 성능과 FormID는 한국어판과 같습니다.
+
+----------------------------------------
+[English]
+Installs English items, powers, descriptions, workshop, boot sequence and HUD. Gameplay and FormIDs match the Korean edition.</description>
+              <image path="fomod/images/en.png" />
+              <conditionFlags>
+                <flag name="tttd_lang">en</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="3. 외형 / Appearance">
+      <optionalFileGroups order="Explicit">
+        <group name="외형 1개 필수 / Select exactly one appearance" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="드웨머 / Dwemer">
+              <description>낡은 청동과 금빛 회로의 드웨머 공학 테마입니다. 포탑·드웨머 공학 스패너·유물·작업대·HUD 외형을 함께 설치합니다.
+예시는 실제 UI의 시험 데이터 화면이며 인게임 촬영은 아닙니다.
+
+----------------------------------------
+[English]
+Aged bronze and golden circuits. Installs matching towers, Dwemer Engineering Wrench, relic, workshop and HUD.
+The example is an actual UI capture with test data, not an in-game screenshot.</description>
+              <image path="fomod/images/dwemer.png" />
+              <conditionFlags>
+                <flag name="tttd_family">dwemer</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="SF / Science Fiction">
+              <description>EX 함선과 해금·대기 영상, 선택휠도 선택한 색상에 맞춰 설치됩니다. 현대적 장갑과 발광 회로의 SF 테마입니다. 다음 단계에서 네이비 또는 레드를 선택합니다. 테마에 따른 성능 차이는 없습니다.
+
+----------------------------------------
+[English]
+The EX ship, unlock film, idle loop and wheel follow the selected palette. Armored panels and luminous circuits. Choose Navy or Red on the next page. Themes do not alter gameplay values.</description>
+              <image path="fomod/images/sf.png" />
+              <conditionFlags>
+                <flag name="tttd_family">sf</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+    <installStep name="4. SF 색상 / SF Color">
+      <visible>
+        <flagDependency flag="tttd_family" value="sf" />
+      </visible>
+      <optionalFileGroups order="Explicit">
+        <group name="SF 색상 1개 필수 / Select exactly one SF color" type="SelectExactlyOne">
+          <plugins order="Explicit">
+            <plugin name="SF 네이비 / SF Navy">
+              <description>짙은 네이비 장갑과 구리색 테두리, 살구색 발광을 조합했습니다. 전술 정비 스패너와 유물, UI, HUD가 같은 테마를 사용합니다.
+예시는 실제 UI의 시험 데이터 화면입니다.
+
+----------------------------------------
+[English]
+Deep navy armor with copper trim and a warm peach glow. The Tactical Maintenance Wrench, relic, UI and HUD use matching colors.
+The example shows the actual UI with test data.</description>
+              <image path="fomod/images/navy.png" />
+              <conditionFlags>
+                <flag name="tttd_color">navy</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+            <plugin name="SF 레드 / SF Red">
+              <description>묵직한 붉은 장갑·검은 몸체·황금빛 발광입니다. 전술 정비 스패너와 유물, UI, HUD가 같은 테마를 사용합니다.
+예시는 실제 UI의 시험 데이터 화면입니다.
+
+----------------------------------------
+[English]
+Heavy red armor, dark bodies and amber glow. The Tactical Maintenance Wrench, relic, UI and HUD use matching colors.
+The example shows the actual UI with test data.</description>
+              <image path="fomod/images/red.png" />
+              <conditionFlags>
+                <flag name="tttd_color">red</flag>
+              </conditionFlags>
+              <typeDescriptor>
+                <type name="Optional" />
+              </typeDescriptor>
+            </plugin>
+          </plugins>
+        </group>
+      </optionalFileGroups>
+    </installStep>
+  </installSteps>
+  <conditionalFileInstalls>
+    <patterns>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="tttd_lang" value="ko" />
+          <flagDependency flag="tttd_family" value="dwemer" />
+        </dependencies>
+        <files>
+          <folder source="10 Appearance\dwemer" destination="" priority="10" />
+          <folder source="20 UI\ko\dwemer" destination="" priority="20" />
+          <folder source="30 Plugin\ko\dwemer" destination="" priority="30" />
+          <folder source="40 Language\ko" destination="" priority="40" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="tttd_lang" value="ko" />
+          <flagDependency flag="tttd_family" value="sf" />
+          <flagDependency flag="tttd_color" value="navy" />
+        </dependencies>
+        <files>
+          <folder source="10 Appearance\navy" destination="" priority="10" />
+          <folder source="20 UI\ko\navy" destination="" priority="20" />
+          <folder source="30 Plugin\ko\sf" destination="" priority="30" />
+          <folder source="40 Language\ko" destination="" priority="40" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="tttd_lang" value="ko" />
+          <flagDependency flag="tttd_family" value="sf" />
+          <flagDependency flag="tttd_color" value="red" />
+        </dependencies>
+        <files>
+          <folder source="10 Appearance\red" destination="" priority="10" />
+          <folder source="20 UI\ko\red" destination="" priority="20" />
+          <folder source="30 Plugin\ko\sf" destination="" priority="30" />
+          <folder source="40 Language\ko" destination="" priority="40" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="tttd_lang" value="en" />
+          <flagDependency flag="tttd_family" value="dwemer" />
+        </dependencies>
+        <files>
+          <folder source="10 Appearance\dwemer" destination="" priority="10" />
+          <folder source="20 UI\en\dwemer" destination="" priority="20" />
+          <folder source="30 Plugin\en\dwemer" destination="" priority="30" />
+          <folder source="40 Language\en" destination="" priority="40" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="tttd_lang" value="en" />
+          <flagDependency flag="tttd_family" value="sf" />
+          <flagDependency flag="tttd_color" value="navy" />
+        </dependencies>
+        <files>
+          <folder source="10 Appearance\navy" destination="" priority="10" />
+          <folder source="20 UI\en\navy" destination="" priority="20" />
+          <folder source="30 Plugin\en\sf" destination="" priority="30" />
+          <folder source="40 Language\en" destination="" priority="40" />
+        </files>
+      </pattern>
+      <pattern>
+        <dependencies operator="And">
+          <flagDependency flag="tttd_lang" value="en" />
+          <flagDependency flag="tttd_family" value="sf" />
+          <flagDependency flag="tttd_color" value="red" />
+        </dependencies>
+        <files>
+          <folder source="10 Appearance\red" destination="" priority="10" />
+          <folder source="20 UI\en\red" destination="" priority="20" />
+          <folder source="30 Plugin\en\sf" destination="" priority="30" />
+          <folder source="40 Language\en" destination="" priority="40" />
+        </files>
+      </pattern>
+    </patterns>
+  </conditionalFileInstalls>
+</config>

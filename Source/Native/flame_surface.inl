@@ -42,7 +42,9 @@ bool prepare(State& state,RE::ModelReferenceEffect* effect){
   if(prop->controllers)return reject("controller");mat->sourceTexture=smoke?haze:fireFrames[0];mat->sourceTexturePath=mat->sourceTexture->name;
   mat->greyscaleTexture.reset();mat->greyscaleTexturePath="";
   for(unsigned channel=0;channel<2;++channel){mat->texCoordScale[channel]={1,1};mat->texCoordOffset[channel]={0,0};}
-  mat->baseColor=smoke?RE::NiColorA{.22f,.2f,.18f,0}:RE::NiColorA{1,1,1,0};mat->baseColorScale=smoke?.6f:1.1f;mat->softFalloffDepth=0;
+  // Mortar highlights are emissive/additive. Preserve the accepted F-G alpha
+  // silhouette and haze, raising only fire emissive gain for bright environments.
+  mat->baseColor=smoke?RE::NiColorA{.22f,.2f,.18f,0}:RE::NiColorA{1,1,1,0};mat->baseColorScale=smoke?.6f:1.4f;mat->softFalloffDepth=0;
   prop->SetFlags(RE::BSShaderProperty::EShaderPropertyFlag8::kSoftEffect,false);prop->SetFlags(RE::BSShaderProperty::EShaderPropertyFlag8::kGrayscaleToPaletteColor,false);prop->SetFlags(RE::BSShaderProperty::EShaderPropertyFlag8::kGrayscaleToPaletteAlpha,false);
   copy->name=std::format("TTTD_FG_{}",i).c_str();copy->GetGeometryRuntimeData().alphaProperty=blend[smoke?1:0];copy->GetGeometryRuntimeData().shaderProperty=plan[0].replacement;
   if(!prop->SetupGeometry(copy))return reject("setup_geometry");holder->AttachChild(copy,true);cards.push_back({RE::NiPointer<RE::BSGeometry>(copy),plan[0].replacement});

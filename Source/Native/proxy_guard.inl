@@ -10,6 +10,10 @@ bool ownsMagicTarget(RE::MagicTarget* target){auto state=ownedProxyInterfaces.lo
 bool ownsValueOwner(RE::ActorValueOwner* target){auto state=ownedProxyInterfaces.load(std::memory_order_acquire);return target&&state&&std::any_of(state->begin(),state->end(),[&](auto p){return p.values==target;});}
 bool blocksProxyEffect(const RE::Effect* effect){
  if(!effect||!effect->baseEffect)return false;auto* base=effect->baseEffect;
+ // Mechanical proxies do not accept movement/paralysis controls, even when a
+ // mod omits Hostile/Detrimental. Scope remains the three owned MagicTargets.
+ using AV=RE::ActorValue;using Archetype=RE::EffectArchetype;
+ if(base->data.primaryAV==AV::kSpeedMult||base->data.secondaryAV==AV::kSpeedMult||base->data.primaryAV==AV::kParalysis||base->data.secondaryAV==AV::kParalysis||base->data.archetype==Archetype::kParalysis)return true;
  if(!base->IsHostile()&&!base->IsDetrimental())return false;
  // An instantaneous Health hit remains damageable. Lasting damage and status
  // effects (including dual Health/SpeedMult frost effects) are rejected as a unit.
@@ -36,6 +40,7 @@ bool installProxyEffectGuard(RE::Actor* actor){
  SKSE::log::info("PROXY_MAGIC_GUARD Character MagicTarget[4] slot=1 SE/AE verified");return true;
 }
 void publishProxyInterfaces(){
- auto state=std::make_shared<ProxyInterfaces>();for(unsigned i=0;i<slots.size();++i)if(auto actor=slots[i].proxy.get())(*state)[i]={actor->GetMagicTarget(),actor->AsActorValueOwner()};
- ownedProxyInterfaces.store(std::move(state),std::memory_order_release);
+ ProxyInterfaces next{};for(unsigned i=0;i<slots.size();++i)if(auto actor=slots[i].proxy.get())next[i]={actor->GetMagicTarget(),actor->AsActorValueOwner()};
+ auto prior=ownedProxyInterfaces.load(std::memory_order_acquire);if(prior&&std::equal(prior->begin(),prior->end(),next.begin(),[](auto a,auto b){return a.magic==b.magic&&a.values==b.values;}))return;
+ ownedProxyInterfaces.store(std::make_shared<const ProxyInterfaces>(next),std::memory_order_release);
 }

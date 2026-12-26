@@ -25,13 +25,13 @@ void tick(float dt){
    if(!d.flags.all(RE::Projectile::Flags::kMoved))continue;
    const float before=d.distanceMoved;auto corrected=tttd::initialTravelAccounting(before,length(p->GetPosition()-s.origin),std::hypot(s.velocity.x,s.velocity.y),s.velocity.z,s.gravity,d.livingTime);
    if(corrected)d.distanceMoved=*corrected;
-   SKSE::log::info("MORTAR_INITIAL_TRAVEL ref={:08X} life={} movedBefore={} movedAfter={} corrected={} range={} physical=({},{},{}) once=true",p->GetFormID(),d.livingTime,before,d.distanceMoved,bool(corrected),d.range,p->GetPositionX(),p->GetPositionY(),p->GetPositionZ());s.age=2;continue;
+   SKSE::log::debug("MORTAR_INITIAL_TRAVEL ref={:08X} life={} movedBefore={} movedAfter={} corrected={} range={} physical=({},{},{}) once=true",p->GetFormID(),d.livingTime,before,d.distanceMoved,bool(corrected),d.range,p->GetPositionX(),p->GetPositionY(),p->GetPositionZ());s.age=2;continue;
   }
   const float before=d.range,beforeSpeed=p->GetSpeed(),beforeDamage=d.weaponDamage;
   // User traces prove pre-ready range changes. Restore the recorded budget once
   // after model preparation; retain distance already consumed by the engine.
   if(!tttd::restoreFlightState(p.get(),s.velocity,s.budget,s.gravity,s.damage,s.kind==tttd::TurretKind::Rapid)){SKSE::log::warn("TRANSPORT_READY invalid flight state ref={:08X}",p->GetFormID());s.age=2;continue;}
-  SKSE::log::info("TRANSPORT_READY ref={:08X} handle={:08X} kind={} age={} life={} rangeBefore={} rangeAfter={} moved={} speedBefore={} speedAfter={} damageBefore={} damageAfter={} once=true",p->GetFormID(),s.handle.native_handle(),unsigned(s.kind),s.age,d.livingTime,before,d.range,d.distanceMoved,beforeSpeed,p->GetSpeed(),beforeDamage,d.weaponDamage);
+  SKSE::log::debug("TRANSPORT_READY ref={:08X} handle={:08X} kind={} age={} life={} rangeBefore={} rangeAfter={} moved={} speedBefore={} speedAfter={} damageBefore={} damageAfter={} once=true",p->GetFormID(),s.handle.native_handle(),unsigned(s.kind),s.age,d.livingTime,before,d.range,d.distanceMoved,beforeSpeed,p->GetSpeed(),beforeDamage,d.weaponDamage);
   if(s.kind==tttd::TurretKind::Howitzer)s.ready=true;else s.age=2;
  }
  std::erase_if(pending,[](const auto& s){return s.age>=1.5f;});

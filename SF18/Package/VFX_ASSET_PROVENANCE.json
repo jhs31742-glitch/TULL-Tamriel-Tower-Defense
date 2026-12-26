@@ -1,0 +1,736 @@
+{
+  "version": "0.6.57-cp181",
+  "approved": "CP178 expanded-fade natural-art 0.9s preview; copied as APPROVED_PREVIEW.html",
+  "method": "90 independent 512x352 BC3 DDS frames at t=0..0.89/100Hz; same CP175 minimal carrier, player-owned ARTO/Get3D readiness/deep-copy alpha; expanded size retained and in-place fade",
+  "alpha": "Volume coverage preserved for soot; emitted color coverage prevents RGB clipping; no additive-only smoke extraction",
+  "camera": "Double CP179 distance-adjusted input, clamped0..1; main.40/.48s,42%tail.26s,18%tail.32s, total.98/1.06s. Main-thread6-event max-priority mixer; no weaker tail overriding a stronger impact; reset clears pending. All other art/light/audio unchanged.",
+  "glow": "Per-instance early emissive boost up to2.5 fades to1 by.45s. Per-reference warm LIGH00082C radius240 light pulse extinguishes at.38s; no shared form mutation; Disable+SetDelete on end/reset",
+  "sound": "Existing destruction/fleet EXPL883/885 sound1+sound2 positional playback on first bound frame",
+  "ui": "CP176 silent panel close/reset and close_fx common-play rejection included; other audio retained",
+  "gameplay": "No damage, combat or runtime support-policy changes",
+  "assets": "Own procedural render; no reference Metal Slug pixels packaged",
+  "runtime": "USER_TEST_REQUIRED",
+  "textures": [
+    {
+      "frame": 0,
+      "time": 0.0,
+      "file": "BurstFrame_00.dds",
+      "sha256": "056c778e367812ccd64e01a3401b64391160440d0e784c9cce1c1aeca82282f4",
+      "mips": 10,
+      "meanCompositeError8bit": 0.18794389204545456
+    },
+    {
+      "frame": 1,
+      "time": 0.01,
+      "file": "BurstFrame_01.dds",
+      "sha256": "9aca303605dcc43bbf2abf796c6c30461432e975b3d751549488f5505cc302f4",
+      "mips": 10,
+      "meanCompositeError8bit": 0.3529348662405303
+    },
+    {
+      "frame": 2,
+      "time": 0.02,
+      "file": "BurstFrame_02.dds",
+      "sha256": "f86c2b87d37763f4e3f7b50e7c2595c43524cc2c13d7c71a6b60bbb4070ea159",
+      "mips": 10,
+      "meanCompositeError8bit": 0.44903934363162873
+    },
+    {
+      "frame": 3,
+      "time": 0.03,
+      "file": "BurstFrame_03.dds",
+      "sha256": "cc907b5c4aeb33213cc6465053b0f17334da79364bac54441fdf87d212df90e5",
+      "mips": 10,
+      "meanCompositeError8bit": 0.49438661517518945
+    },
+    {
+      "frame": 4,
+      "time": 0.04,
+      "file": "BurstFrame_04.dds",
+      "sha256": "d4cc02a101002fe54dfbcb2fb616df8dd476c630bb0d88a0e26d16078b84db3a",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6530447295217803
+    },
+    {
+      "frame": 5,
+      "time": 0.05,
+      "file": "BurstFrame_05.dds",
+      "sha256": "9cc874cf743c36d97e7642926d611dec1a5e56a53e46e9809d78a377cbead860",
+      "mips": 10,
+      "meanCompositeError8bit": 0.8427512428977272
+    },
+    {
+      "frame": 6,
+      "time": 0.06,
+      "file": "BurstFrame_06.dds",
+      "sha256": "344325bddb99578fd9bfca9bf5c5825a1011988c14454991c05517d66a3f86bc",
+      "mips": 10,
+      "meanCompositeError8bit": 0.9653412790009469
+    },
+    {
+      "frame": 7,
+      "time": 0.07,
+      "file": "BurstFrame_07.dds",
+      "sha256": "32f013be4e057dd596e192d30ed0c3a6eabf07312b6e7f8370ad94e0cc757ca1",
+      "mips": 10,
+      "meanCompositeError8bit": 1.0507368607954546
+    },
+    {
+      "frame": 8,
+      "time": 0.08,
+      "file": "BurstFrame_08.dds",
+      "sha256": "b4c0d6d1779e319891c33b363b8a74de184c7a9fdc34b4e9bdbf8556010538fb",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1092029918323865
+    },
+    {
+      "frame": 9,
+      "time": 0.09,
+      "file": "BurstFrame_09.dds",
+      "sha256": "eecf3743dc5877327019d4ee96a75478fc1779063be6018c22432b6bc27cd152",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1534109404592803
+    },
+    {
+      "frame": 10,
+      "time": 0.1,
+      "file": "BurstFrame_10.dds",
+      "sha256": "70d333224d354c5ca38b32b42b73eba0db033b8a6706dfcaced33a63629ddb73",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1819328539299243
+    },
+    {
+      "frame": 11,
+      "time": 0.11,
+      "file": "BurstFrame_11.dds",
+      "sha256": "5c4665108be68cf8528e551b87cbf84d2a909d5e2eba24516912a1eb04c8dd09",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1960893110795456
+    },
+    {
+      "frame": 12,
+      "time": 0.12,
+      "file": "BurstFrame_12.dds",
+      "sha256": "4f2fc64d3559d909cb82e32b8ad0660ab300e02686fed832e9746c29123f1b51",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1890869140625
+    },
+    {
+      "frame": 13,
+      "time": 0.13,
+      "file": "BurstFrame_13.dds",
+      "sha256": "857927e16b1ec31837e221d461b53e782f5778ba311b189adb12a15ea2590830",
+      "mips": 10,
+      "meanCompositeError8bit": 1.177843498461174
+    },
+    {
+      "frame": 14,
+      "time": 0.14,
+      "file": "BurstFrame_14.dds",
+      "sha256": "530b4bb904cb866fef690c5dc0609a416ff70ca1c21cee3e70a7231a41576d29",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1596568714488635
+    },
+    {
+      "frame": 15,
+      "time": 0.15,
+      "file": "BurstFrame_15.dds",
+      "sha256": "bb2a546e5c3c82814b51c0265b491ea7968928bd6086381ff17175de2ce8b53a",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1586100260416667
+    },
+    {
+      "frame": 16,
+      "time": 0.16,
+      "file": "BurstFrame_16.dds",
+      "sha256": "9026310288ec9cae8c6d25499493b6b0ed4da8fcb60eb7e4b2c0edc34a9c9497",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1565052379261365
+    },
+    {
+      "frame": 17,
+      "time": 0.17,
+      "file": "BurstFrame_17.dds",
+      "sha256": "32a5d9a0635e53f8f4799fef6daabfdff2a264b4609c4ce1cb8210dd044c304e",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1675119111032197
+    },
+    {
+      "frame": 18,
+      "time": 0.18,
+      "file": "BurstFrame_18.dds",
+      "sha256": "af04ef45a0bdf31d9e7d7e76154d3f6259e5ccf4f15f7fb178e6f789b11d5ea5",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1737337979403408
+    },
+    {
+      "frame": 19,
+      "time": 0.19,
+      "file": "BurstFrame_19.dds",
+      "sha256": "e099dcc7f1d1aed59ae8966ade5c4e54b8db5ddce46488d03bbeb458273fb189",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1726703065814394
+    },
+    {
+      "frame": 20,
+      "time": 0.2,
+      "file": "BurstFrame_20.dds",
+      "sha256": "183c19150f700cc905e20167295af3e8bade004140df50521306078344edb31a",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1619392163825757
+    },
+    {
+      "frame": 21,
+      "time": 0.21,
+      "file": "BurstFrame_21.dds",
+      "sha256": "a6a6e3220aa5923253c39c53e2d56f10dc01ef43aa2a995961db29202a268589",
+      "mips": 10,
+      "meanCompositeError8bit": 1.155957771070076
+    },
+    {
+      "frame": 22,
+      "time": 0.22,
+      "file": "BurstFrame_22.dds",
+      "sha256": "edcc66011573f463df1894f23643ef99bc546dc27bccbd5c6629ae60ccf04b0a",
+      "mips": 10,
+      "meanCompositeError8bit": 1.1150290749289773
+    },
+    {
+      "frame": 23,
+      "time": 0.23,
+      "file": "BurstFrame_23.dds",
+      "sha256": "41c3e98c62b5f49379e1b88985d0f0cc097c743741ca26871752e8b2d21453b6",
+      "mips": 10,
+      "meanCompositeError8bit": 1.0586621833570076
+    },
+    {
+      "frame": 24,
+      "time": 0.24,
+      "file": "BurstFrame_24.dds",
+      "sha256": "b7a73fe14bb933feac9b610bb1796575ec4973833219f851b20b7f04964c824d",
+      "mips": 10,
+      "meanCompositeError8bit": 0.9886973987926136
+    },
+    {
+      "frame": 25,
+      "time": 0.25,
+      "file": "BurstFrame_25.dds",
+      "sha256": "b2621c3cfc72308a199601f67708a13c78aa1d91b52be587cec6c1f7648485e5",
+      "mips": 10,
+      "meanCompositeError8bit": 0.9194909298058711
+    },
+    {
+      "frame": 26,
+      "time": 0.26,
+      "file": "BurstFrame_26.dds",
+      "sha256": "ba34995103ef56c979e3a53fb6499a36699a707a72c491f766e18501afc657e9",
+      "mips": 10,
+      "meanCompositeError8bit": 0.8665845466382577
+    },
+    {
+      "frame": 27,
+      "time": 0.27,
+      "file": "BurstFrame_27.dds",
+      "sha256": "25c88177decdec8e50af359975dc112740b6af1d8a3db489ebd97848a543ae8f",
+      "mips": 10,
+      "meanCompositeError8bit": 0.8181411280776515
+    },
+    {
+      "frame": 28,
+      "time": 0.28,
+      "file": "BurstFrame_28.dds",
+      "sha256": "9a181a15aa0d853af8467beb5f8345955962c72ad0c20578ff0ff87ac71fe700",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7524894945549242
+    },
+    {
+      "frame": 29,
+      "time": 0.29,
+      "file": "BurstFrame_29.dds",
+      "sha256": "f247f66b106e12eb3ae09ababc974d9a71a5f1e08a1dcf4b83c26a5378ce8348",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7019523851799242
+    },
+    {
+      "frame": 30,
+      "time": 0.3,
+      "file": "BurstFrame_30.dds",
+      "sha256": "134190fcb0b4f766d791ba09ae3d336fb47245e603fa822741dc8ad87f4a3ddb",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6600785688920454
+    },
+    {
+      "frame": 31,
+      "time": 0.31,
+      "file": "BurstFrame_31.dds",
+      "sha256": "5a6c4278607b2d96530c368a1fbdd5d3ebaa7174db890b406a1a77014e476334",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6544041489109849
+    },
+    {
+      "frame": 32,
+      "time": 0.32,
+      "file": "BurstFrame_32.dds",
+      "sha256": "025f703a6a21be9ef451729040a5f48442cd2b6f728bab9daee733388937fb3c",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6529448538115531
+    },
+    {
+      "frame": 33,
+      "time": 0.33,
+      "file": "BurstFrame_33.dds",
+      "sha256": "b1db80bd57f40c5f9f9312dedcd3e6389c9c9bcc29a8147bf51fee32e41136e0",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6743681936553031
+    },
+    {
+      "frame": 34,
+      "time": 0.34,
+      "file": "BurstFrame_34.dds",
+      "sha256": "b73875c18d8ef794da06903670625d6ed8633aea05cb8108c1bb0b45bbd2e143",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6918057528409092
+    },
+    {
+      "frame": 35,
+      "time": 0.35,
+      "file": "BurstFrame_35.dds",
+      "sha256": "6b535dd3644f5267d06a1900138cc0399efb5e44d46a6e7c1ee432b0d37b8c9f",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7001509232954546
+    },
+    {
+      "frame": 36,
+      "time": 0.36,
+      "file": "BurstFrame_36.dds",
+      "sha256": "dc9c16aa2a44b854ff80206df267ebcfabc765f92efcd075a06979275dfbc094",
+      "mips": 10,
+      "meanCompositeError8bit": 0.709753787878788
+    },
+    {
+      "frame": 37,
+      "time": 0.37,
+      "file": "BurstFrame_37.dds",
+      "sha256": "0477cb0b32245df747fbd0f58521b11f21aa2bc3571016da50ad501addeb3851",
+      "mips": 10,
+      "meanCompositeError8bit": 0.71112060546875
+    },
+    {
+      "frame": 38,
+      "time": 0.38,
+      "file": "BurstFrame_38.dds",
+      "sha256": "1de64f6155f0a22404ad866d0509c87a9bd484ef8287e0e0f2a1c51d55211329",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7139929569128788
+    },
+    {
+      "frame": 39,
+      "time": 0.39,
+      "file": "BurstFrame_39.dds",
+      "sha256": "2a197408b835bdccab12c0f734d56a7b8fc9dc65b1c12e8fff6b2b953f229726",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7188924153645834
+    },
+    {
+      "frame": 40,
+      "time": 0.4,
+      "file": "BurstFrame_40.dds",
+      "sha256": "6efaddb1ba76f36acbe1550d6a00693943f6d760cb1797f8d233634f8bc395f5",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7192567767518939
+    },
+    {
+      "frame": 41,
+      "time": 0.41,
+      "file": "BurstFrame_41.dds",
+      "sha256": "57c38c582bd7bbdf4574682e79add22aae9f24d76aaae914c1327aa16a4c4244",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7185317530776515
+    },
+    {
+      "frame": 42,
+      "time": 0.42,
+      "file": "BurstFrame_42.dds",
+      "sha256": "6a6edd81f375dc63e0aa26427593dca4f463fb52255c85725375d436d62bd514",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7136729847301136
+    },
+    {
+      "frame": 43,
+      "time": 0.43,
+      "file": "BurstFrame_43.dds",
+      "sha256": "974f0a6097f238f57f584dcb932f6a85b0c5f09b4ba9f0d02f8d0f7122c96304",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7151655717329546
+    },
+    {
+      "frame": 44,
+      "time": 0.44,
+      "file": "BurstFrame_44.dds",
+      "sha256": "13796aa99a963b46f5d8c72636100aabb07259a8eee85cec218f2b53da22d1e6",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7142278497869318
+    },
+    {
+      "frame": 45,
+      "time": 0.45,
+      "file": "BurstFrame_45.dds",
+      "sha256": "9fffd64fa761236ebea8a6bf5aff3439bbd8e85febd1a1bc26717f0f76603158",
+      "mips": 10,
+      "meanCompositeError8bit": 0.7015713778409092
+    },
+    {
+      "frame": 46,
+      "time": 0.46,
+      "file": "BurstFrame_46.dds",
+      "sha256": "318f01d55da3c47250cc1adca8d3da910664807ee14856dcc023957d9e095135",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6875166459517046
+    },
+    {
+      "frame": 47,
+      "time": 0.47,
+      "file": "BurstFrame_47.dds",
+      "sha256": "b7764d058d92f683ee6c789349e376c11418e3791b8f4055c3ae1cd2a199d382",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6661376953125
+    },
+    {
+      "frame": 48,
+      "time": 0.48,
+      "file": "BurstFrame_48.dds",
+      "sha256": "934e1e4ea4849588d267683c6efdfcffdb0aa9c564405607e690656c7e13660a",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6685495087594697
+    },
+    {
+      "frame": 49,
+      "time": 0.49,
+      "file": "BurstFrame_49.dds",
+      "sha256": "2c8f475996cc8e70ab0189250be2d9d48295ec598f920c44dd947a6087d15fd1",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6649983723958334
+    },
+    {
+      "frame": 50,
+      "time": 0.5,
+      "file": "BurstFrame_50.dds",
+      "sha256": "556fe4dc366ffc5f9aa21ea0769ada4654febc9f0ac43061e15cc354a22d9a21",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6407489198626893
+    },
+    {
+      "frame": 51,
+      "time": 0.51,
+      "file": "BurstFrame_51.dds",
+      "sha256": "bceb2b41fede88167a8b2a4d4ab7f788bdf7aae46b4dee45b467f0b6472d3949",
+      "mips": 10,
+      "meanCompositeError8bit": 0.6325517134232954
+    },
+    {
+      "frame": 52,
+      "time": 0.52,
+      "file": "BurstFrame_52.dds",
+      "sha256": "d15355b9cec195d5715061e2e0eef7b04d13ee7dd375abe816692e48b3ea28ef",
+      "mips": 10,
+      "meanCompositeError8bit": 0.602257930871212
+    },
+    {
+      "frame": 53,
+      "time": 0.53,
+      "file": "BurstFrame_53.dds",
+      "sha256": "57462bfd15da167f48c885bcdee500f4da1f2651b483c74e6be88d971fe768b6",
+      "mips": 10,
+      "meanCompositeError8bit": 0.5633563417376893
+    },
+    {
+      "frame": 54,
+      "time": 0.54,
+      "file": "BurstFrame_54.dds",
+      "sha256": "2ffb7c0d034b69adfdcd4ebcb344302a37fb69dede90e1d8e2a390303ce29da5",
+      "mips": 10,
+      "meanCompositeError8bit": 0.5853105024857955
+    },
+    {
+      "frame": 55,
+      "time": 0.55,
+      "file": "BurstFrame_55.dds",
+      "sha256": "c1307972607d15bc887fd1e8f959de04b609e63941d920f5f09ee7901dac507a",
+      "mips": 10,
+      "meanCompositeError8bit": 0.5456598455255682
+    },
+    {
+      "frame": 56,
+      "time": 0.56,
+      "file": "BurstFrame_56.dds",
+      "sha256": "19a33fea0af298d6d18f747346d9deb73b8dac061c0c7aa4b900acfa20154a14",
+      "mips": 10,
+      "meanCompositeError8bit": 0.5198290275804924
+    },
+    {
+      "frame": 57,
+      "time": 0.57,
+      "file": "BurstFrame_57.dds",
+      "sha256": "9b7f3d6fcf2ff81175ce3758ecb622c6a59a76de7b48e90a4dcf641579ef8c0c",
+      "mips": 10,
+      "meanCompositeError8bit": 0.5190170750473485
+    },
+    {
+      "frame": 58,
+      "time": 0.58,
+      "file": "BurstFrame_58.dds",
+      "sha256": "c55313c404643fc30ec01480d279fed3b286f6c5e47aa6bbbd60614ded9f5949",
+      "mips": 10,
+      "meanCompositeError8bit": 0.492840391216856
+    },
+    {
+      "frame": 59,
+      "time": 0.59,
+      "file": "BurstFrame_59.dds",
+      "sha256": "ef1a461261eb0b9f10800438badbeffae7db896f229e2db2327193fa741ee67d",
+      "mips": 10,
+      "meanCompositeError8bit": 0.4841475053267046
+    },
+    {
+      "frame": 60,
+      "time": 0.6,
+      "file": "BurstFrame_60.dds",
+      "sha256": "8f56dc42f0aaec9036bc1867cdefb68ae0edb7d08a46439b018e9256bba72a9e",
+      "mips": 10,
+      "meanCompositeError8bit": 0.4436664003314394
+    },
+    {
+      "frame": 61,
+      "time": 0.61,
+      "file": "BurstFrame_61.dds",
+      "sha256": "92ec2a1d5c9f46af95655586cec767fb6876cfaf4c346fd6d8a2d31af58dab3d",
+      "mips": 10,
+      "meanCompositeError8bit": 0.4086803089488636
+    },
+    {
+      "frame": 62,
+      "time": 0.62,
+      "file": "BurstFrame_62.dds",
+      "sha256": "1f301077973d58ef63208e695c0cd04eeef2b9108af5a75c3a9695545b5a4728",
+      "mips": 10,
+      "meanCompositeError8bit": 0.3978252988873106
+    },
+    {
+      "frame": 63,
+      "time": 0.63,
+      "file": "BurstFrame_63.dds",
+      "sha256": "7c0a1c51d14b6ebdf6a8395bf75caf9b401ef040c1771ebe94a2204726f8f91f",
+      "mips": 10,
+      "meanCompositeError8bit": 0.4045632102272727
+    },
+    {
+      "frame": 64,
+      "time": 0.64,
+      "file": "BurstFrame_64.dds",
+      "sha256": "05bcbd3e5ae4edf39018867d8417d9a548eee875e0cd8ae57b571f815906ed1f",
+      "mips": 10,
+      "meanCompositeError8bit": 0.39355098839962116
+    },
+    {
+      "frame": 65,
+      "time": 0.65,
+      "file": "BurstFrame_65.dds",
+      "sha256": "d666889fb1b3272d75e13e263bf2be69470912350918a9ab20378ce671cb517b",
+      "mips": 10,
+      "meanCompositeError8bit": 0.3575051047585227
+    },
+    {
+      "frame": 66,
+      "time": 0.66,
+      "file": "BurstFrame_66.dds",
+      "sha256": "39e0a24c9213d8d02f9b2dcfb74406ce557a11ab710fccbc444095b3e1d09e50",
+      "mips": 10,
+      "meanCompositeError8bit": 0.35051750414299243
+    },
+    {
+      "frame": 67,
+      "time": 0.67,
+      "file": "BurstFrame_67.dds",
+      "sha256": "e23c95df9805e53c16125e5a8f319b68d77689a0aaf27840e62ea2108cfbd4b5",
+      "mips": 10,
+      "meanCompositeError8bit": 0.33560643051609845
+    },
+    {
+      "frame": 68,
+      "time": 0.68,
+      "file": "BurstFrame_68.dds",
+      "sha256": "c2d67eb46ccd9a662e9df6a174d1ce923f4e749187f0a20e69b60cbaa6c8c144",
+      "mips": 10,
+      "meanCompositeError8bit": 0.341937440814394
+    },
+    {
+      "frame": 69,
+      "time": 0.69,
+      "file": "BurstFrame_69.dds",
+      "sha256": "6a9065c0607ab5210917aecd96c0b4466dc8675b8c51ae8d57d0b48a71693616",
+      "mips": 10,
+      "meanCompositeError8bit": 0.32750725023674243
+    },
+    {
+      "frame": 70,
+      "time": 0.7,
+      "file": "BurstFrame_70.dds",
+      "sha256": "84e3b22dce4687bf0e23adbf39db206f1d7ba60907bb1a91e3c1c5c8c441915c",
+      "mips": 10,
+      "meanCompositeError8bit": 0.27419951467803033
+    },
+    {
+      "frame": 71,
+      "time": 0.71,
+      "file": "BurstFrame_71.dds",
+      "sha256": "04fd6e20c110743f451663c90193a51023187695e10b46040c65436783b959f3",
+      "mips": 10,
+      "meanCompositeError8bit": 0.2460290157433712
+    },
+    {
+      "frame": 72,
+      "time": 0.72,
+      "file": "BurstFrame_72.dds",
+      "sha256": "9494717a439ced28e7db49cc0005b7e122cde01c6241e5866bc05f59791448d6",
+      "mips": 10,
+      "meanCompositeError8bit": 0.23857347892992423
+    },
+    {
+      "frame": 73,
+      "time": 0.73,
+      "file": "BurstFrame_73.dds",
+      "sha256": "bf581df71d8ee0d99e58bdf49ffb07743fbe34b44f97848f6b8b09b4e6907328",
+      "mips": 10,
+      "meanCompositeError8bit": 0.20880126953125
+    },
+    {
+      "frame": 74,
+      "time": 0.74,
+      "file": "BurstFrame_74.dds",
+      "sha256": "004853042bd15d6c3550c939f635ac73622738bb719b3e7c117c30a9b64c6983",
+      "mips": 10,
+      "meanCompositeError8bit": 0.21314586292613638
+    },
+    {
+      "frame": 75,
+      "time": 0.75,
+      "file": "BurstFrame_75.dds",
+      "sha256": "d0f9d7afd296d34d2ee892480383a5d3cdb6bbd880861c9749ae9c43a1479988",
+      "mips": 10,
+      "meanCompositeError8bit": 0.17499149206912878
+    },
+    {
+      "frame": 76,
+      "time": 0.76,
+      "file": "BurstFrame_76.dds",
+      "sha256": "5e9685488368f33c09e89d4fbda327536c5b691136e097ffdef025d4aff8ab70",
+      "mips": 10,
+      "meanCompositeError8bit": 0.140817353219697
+    },
+    {
+      "frame": 77,
+      "time": 0.77,
+      "file": "BurstFrame_77.dds",
+      "sha256": "bc340635cf47f76809b5707f71958817cd6db4c1105197d992eb040e0d98776f",
+      "mips": 10,
+      "meanCompositeError8bit": 0.1650668057528409
+    },
+    {
+      "frame": 78,
+      "time": 0.78,
+      "file": "BurstFrame_78.dds",
+      "sha256": "a94aec10fdec14c152d365979598448fab9456a0b294ae93b88fe9a42d7ec7ef",
+      "mips": 10,
+      "meanCompositeError8bit": 0.11181640625
+    },
+    {
+      "frame": 79,
+      "time": 0.79,
+      "file": "BurstFrame_79.dds",
+      "sha256": "b65fbbd0938531cb3548f8724e2ba9ab9ba738ddfcba4741a0e9bcf843b1228f",
+      "mips": 10,
+      "meanCompositeError8bit": 0.08418967507102272
+    },
+    {
+      "frame": 80,
+      "time": 0.8,
+      "file": "BurstFrame_80.dds",
+      "sha256": "5b9c72d6c40822549de8df7ac86538a13fc459553efc29b3b0fce49965178efc",
+      "mips": 10,
+      "meanCompositeError8bit": 0.08806818181818182
+    },
+    {
+      "frame": 81,
+      "time": 0.81,
+      "file": "BurstFrame_81.dds",
+      "sha256": "e0c67d2f2f118a6bff87566d704fa1a612e858e3d6b59b973a706faea29902ee",
+      "mips": 10,
+      "meanCompositeError8bit": 0.05551424893465909
+    },
+    {
+      "frame": 82,
+      "time": 0.82,
+      "file": "BurstFrame_82.dds",
+      "sha256": "3dc4e2a1ae453cdcb173e7e714da0e2a6c002f5ec9c021fe456d80b50a2f66a0",
+      "mips": 10,
+      "meanCompositeError8bit": 0.04337195194128788
+    },
+    {
+      "frame": 83,
+      "time": 0.83,
+      "file": "BurstFrame_83.dds",
+      "sha256": "5120724652ceb86975b587d9afc8f204cbe772940ab4e1e1cfe7114fd771b8a5",
+      "mips": 10,
+      "meanCompositeError8bit": 0.05346494732481061
+    },
+    {
+      "frame": 84,
+      "time": 0.84,
+      "file": "BurstFrame_84.dds",
+      "sha256": "0902907ac6b0fe2d5eff61169e99d2a3d1ae4b346e8513cfe831d41d57d79e6b",
+      "mips": 10,
+      "meanCompositeError8bit": 0.027443625710227276
+    },
+    {
+      "frame": 85,
+      "time": 0.85,
+      "file": "BurstFrame_85.dds",
+      "sha256": "95b2416e1f82cb6d9f9213fdb24ff389dbcd8d6d6a9643bd640139e17dd43581",
+      "mips": 10,
+      "meanCompositeError8bit": 0.010117039535984848
+    },
+    {
+      "frame": 86,
+      "time": 0.86,
+      "file": "BurstFrame_86.dds",
+      "sha256": "9ce4b5b27ce0ccb6073cbe3af12934d9d069ea3d2f65ef3fb7d0a5a43d38fb10",
+      "mips": 10,
+      "meanCompositeError8bit": 0.0002496892755681818
+    },
+    {
+      "frame": 87,
+      "time": 0.87,
+      "file": "BurstFrame_87.dds",
+      "sha256": "1e4e7236e74cbd75abc7fb0fe14994806f640f38dce3b5d731b9021005ce1202",
+      "mips": 10,
+      "meanCompositeError8bit": 0.0
+    },
+    {
+      "frame": 88,
+      "time": 0.88,
+      "file": "BurstFrame_88.dds",
+      "sha256": "b08776dce9cd4ad6af855ec45b2e0cb1c22dc4cc4b865ee40a6b4aeaf707c47b",
+      "mips": 10,
+      "meanCompositeError8bit": 0.0
+    },
+    {
+      "frame": 89,
+      "time": 0.89,
+      "file": "BurstFrame_89.dds",
+      "sha256": "c9f91491d623c77f1dbfac7a9ec789e7177a6018da60462c62e78e29d4fab43c",
+      "mips": 10,
+      "meanCompositeError8bit": 0.0
+    }
+  ],
+  "cleanup": "CP181: active art/motion/camera/light/audio preserved. Required beam DDS isolated under TTTD/Shared. Unreachable legacy asset files and identical appearance overrides omitted; records/FormIDs retained. Developer features and UI shipped ON."
+}

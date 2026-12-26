@@ -1,0 +1,37 @@
+<!doctype html>
+<html data-tttd-theme="sf-red" lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TTTD — Engineering Workshop</title><link rel="stylesheet" href="panel.css?sha=341600007da21cdd"><link rel="stylesheet" href="panel-points.css?sha=3743e04dbf31555c"><link rel="stylesheet" href="panel-claims.css?sha=20e26e863ca0b81e"><link rel="stylesheet" href="panel-rework.css?sha=165cfc9c1c254ce6"><link rel="stylesheet" href="sf-tablet.css?sha=0d20f6af1638604f"><link rel="stylesheet" href="red-industrial.css?sha=c237242538de37e0"><link rel="stylesheet" href="instrument-surface.css?sha=10ebc1d125e0e0a5"><link rel="stylesheet" href="cp111-ui.css?cp133=7bcc6c3277be"><style>html:root .sidebar .nav{padding-block:8px!important;gap:6px!important;min-height:105px!important;height:105px!important}html:root body .tablet .sidebar{gap:8px!important} html:root body .sidebar .nav-divider{margin:6px 3px!important}</style></head>
+<body>
+<main class="tablet" aria-label="TTTD progression panel">
+ <div class="corner tl"></div><div class="corner tr"></div><div class="corner bl"></div><div class="corner br"></div>
+ <header class="topbar"><div class="crest" aria-hidden="true"><span>⌘</span></div><div class="brand"><small>TULL · TAMRIEL TOWER DEFENSE</small><h1>Tactical Engineering Workshop</h1></div><div class="skills"><div><span>Smithing</span><b id="smith">—</b></div><i>+</i><div><span>Enchanting</span><b id="enchant">—</b></div><div class="sum"><span>Combined skills</span><b id="sum">—</b></div></div><div class="points"><span id="player-level">Character Lv. —</span><div><b id="points-left">—</b><small>Growth points</small></div><small id="points-ledger">Spent — / earned —</small></div><button class="close" id="close" aria-label="Close workshop">×</button></header>
+ <nav class="sidebar" aria-label="Workshop navigation">
+  <button data-tab="towers" class="nav active"><span>▱</span>Tower designs</button>
+  <button data-tab="community" class="nav"><span>⌬</span>Upgrades / Maintenance</button>
+  
+  <button data-tab="settings" class="nav settings-nav"><span>⚙</span>Settings</button>
+  <div class="side-bottom"><span class="crystal-dot"></span>Arcane circuit online<br><small id="connection">Connecting</small></div>
+ </nav>
+ <section class="work-area">
+  <div class="section-title"><div><small id="section-eyebrow">AUTOMATON SCHEMATICS</small><h2 id="section-title">Tower designs</h2></div><span class="preview-tag" id="preview-tag" hidden>Preview / sample values</span></div>
+  <div id="tower-picker" class="tower-picker" aria-label="Tower selection"></div>
+  <div class="columns">
+   <section class="showcase" aria-label="Selected design and current performance"><div class="image-stage" id="image-stage"><div class="stage-ring one"></div><div class="stage-ring two"></div><div class="stage-cross"></div><span class="plate-code" id="plate-code">TT · 01</span><img id="model" src="images/Rapid.png?sha=75888e804eaff7e1" alt="Rapid tower"><span class="stage-status" id="stage-status"></span><button class="image-action" id="image-action" hidden><span id="image-action-label"></span></button><div class="image-caption" id="model-caption-wrap"><span class="crystal-dot"></span><span id="model-caption">Floating chassis · Rotating mount</span></div></div>
+    <div class="model-heading"><div><small id="role">STANDARD AUTOMATON</small><h3 id="model-name">Rapid tower</h3></div><span class="badge" id="unlock-badge">Base design</span></div>
+    <p class="model-description" id="model-description"></p><div class="stats" id="stats"></div><p class="scaling" id="scaling">Skill damage bonus</p><div class="management-note" id="management-note">Wrench attack: Refresh and boost / Power attack: Dismantle selected tower</div>
+   </section>
+   <section class="upgrade-pane" aria-label="Upgrade"><div id="upgrades" class="upgrade-list"></div></section>
+  </div>
+ </section>
+ <footer class="bottom-bar"><div class="materials" id="materials"></div></footer>
+ <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</main><script>
+document.documentElement.classList.add('artifact-hosted');
+window.tttdCommand=token=>parent.postMessage({type:'tttd-runtime-command',token},'*');
+window.addEventListener('load',()=>{parent.postMessage({type:'tttd-runtime-ready'},'*')});
+let arrivalTimer;window.addEventListener('message',e=>{if(e.source!==parent||e.data?.type!=='ui-reveal')return;clearTimeout(arrivalTimer);document.body.classList.remove('panel-arriving');void document.body.offsetWidth;document.body.classList.add('panel-arriving');arrivalTimer=setTimeout(()=>document.body.classList.remove('panel-arriving'),1600)});
+
+</script><script src="panel-runtime.js?sha=749d1df7fa8bd068" data-theme="red"></script><script>document.addEventListener('click',e=>{if(e.target.closest('button,[role="button"]'))parent.postMessage({type:'tttd-audio-click'},location.origin)},true);</script></body></html>
+
+
+
+

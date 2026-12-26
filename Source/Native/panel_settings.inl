@@ -1,5 +1,11 @@
 // Startup before the worker, then main-thread access only. Never use UI JSON as game authority.
-struct PanelSettings{unsigned wheelX{5000},wheelY{5000},wheelScale{100};unsigned language{},damagePercent{100},durabilityPercent{100};bool rangeDisplay{false};bool wheelShade{true};bool placementPreview{true};bool hologramDisplay{true};bool developer{bool(TTTD_DEVELOPER_FEATURES)};} panelSettings;
+using PanelSettings=tttd::settings::State;
+PanelSettings panelSettings=tttd::settings::defaults(bool(TTTD_DEVELOPER_FEATURES));
+PanelSettings panelSettingsBaseline=panelSettings;
+bool developerToolsAllowed=false;
+
+unsigned installationLanguage{};
+
 std::filesystem::path panelSettingsPath;
 // Resolve the mapped DLL owner, not a virtual Data path which MO2 may redirect to Overwrite.
 std::filesystem::path settingsOwnerPath(){
@@ -23,20 +29,32 @@ void loadPanelSettings(){
   if(key=="hologramDisplay"&&value<=1)panelSettings.hologramDisplay=bool(value);
   if(key=="rangeDisplay"&&value<=1)panelSettings.rangeDisplay=bool(value);
   if(key=="wheelShade"&&value<=1)panelSettings.wheelShade=bool(value);
+  if(key=="hudX"&&value<=10000)panelSettings.hudX=value;
+  if(key=="hudY"&&value<=10000)panelSettings.hudY=value;
+  if(key=="hudScale"&&value>=50&&value<=200)panelSettings.hudScale=value;
+  if(key=="hudOpacity"&&value>=20&&value<=100)panelSettings.hudOpacity=value;
+  if(key=="hudStyle"&&value<=1)panelSettings.hudStyle=value;
+  if(key=="abilityOpacity"&&value>=20&&value<=100)panelSettings.abilityOpacity=value;
+  if(key=="hudVertical"&&value<=1)panelSettings.hudVertical=bool(value);
+  if(key=="hudDisplay"&&value<=1)panelSettings.hudDisplay=bool(value);
   if(key=="wheelX"&&value<=10000)panelSettings.wheelX=value;
   if(key=="wheelY"&&value<=10000)panelSettings.wheelY=value;
   if(key=="wheelScale"&&value>=40&&value<=180)panelSettings.wheelScale=value;
   if(key=="placementPreview"&&value<=1)panelSettings.placementPreview=bool(value);
+  if(key=="interfaceVolume"&&value<=100)panelSettings.interfaceVolume=value;
   if(key=="language"&&value<=1)panelSettings.language=value;
   if(key=="damagePercent"&&value>=25&&value<=500)panelSettings.damagePercent=value;
   if(key=="durabilityPercent"&&value>=25&&value<=500)panelSettings.durabilityPercent=value;
   if(key=="developer"&&value<=1)panelSettings.developer=bool(TTTD_DEVELOPER_FEATURES)&&value;
  }
 }
-bool savePanelSettings(){
+bool saveDefaultPanelSettings(){
  if(panelSettingsPath.empty())return false;
  auto temporary=panelSettingsPath;temporary+=L".tmp";
- {std::ofstream out(temporary,std::ios::trunc);out<<"hologramDisplay="<<unsigned(panelSettings.hologramDisplay)<<"\n";out<<"rangeDisplay="<<unsigned(panelSettings.rangeDisplay)<<"\n";out<<"wheelShade="<<unsigned(panelSettings.wheelShade)<<"\n";out<<"wheelX="<<panelSettings.wheelX<<"\nwheelY="<<panelSettings.wheelY<<"\nwheelScale="<<panelSettings.wheelScale<<"\n";out<<"placementPreview="<<unsigned(panelSettings.placementPreview)<<"\n"<<"language="<<panelSettings.language<<"\ndamagePercent="<<panelSettings.damagePercent<<"\ndurabilityPercent="<<panelSettings.durabilityPercent<<"\ndeveloper="<<unsigned(panelSettings.developer)<<"\n";out.flush();if(!out.good())return false;}
+ {std::ofstream out(temporary,std::ios::trunc);out<<"interfaceVolume="<<panelSettings.interfaceVolume<<"\n";out<<"abilityOpacity="<<panelSettings.abilityOpacity<<"\n";out<<"hudVertical="<<unsigned(panelSettings.hudVertical)<<"\n";out<<"hudX="<<panelSettings.hudX<<"\nhudY="<<panelSettings.hudY<<"\nhudScale="<<panelSettings.hudScale<<"\nhudOpacity="<<panelSettings.hudOpacity<<"\nhudStyle="<<panelSettings.hudStyle<<"\nhudDisplay="<<unsigned(panelSettings.hudDisplay)<<"\n";out<<"hologramDisplay="<<unsigned(panelSettings.hologramDisplay)<<"\n";out<<"rangeDisplay="<<unsigned(panelSettings.rangeDisplay)<<"\n";out<<"wheelShade="<<unsigned(panelSettings.wheelShade)<<"\n";out<<"wheelX="<<panelSettings.wheelX<<"\nwheelY="<<panelSettings.wheelY<<"\nwheelScale="<<panelSettings.wheelScale<<"\n";out<<"placementPreview="<<unsigned(panelSettings.placementPreview)<<"\n"<<"language="<<panelSettings.language<<"\ndamagePercent="<<panelSettings.damagePercent<<"\ndurabilityPercent="<<panelSettings.durabilityPercent<<"\n";out.flush();if(!out.good())return false;}
  return MoveFileExW(temporary.c_str(),panelSettingsPath.c_str(),MOVEFILE_REPLACE_EXISTING|MOVEFILE_WRITE_THROUGH)!=0;
 }
 
+
+// UI changes are owned by the current save and committed by SKSE's save callback.
+bool savePanelSettings(){return tttd::settings::valid(panelSettings);}

@@ -1,0 +1,11 @@
+/* CP121: backing follows the device aperture; no rectangular plate behind armor corners. */
+html:root body #relic-first-boot .device-stage .chassis,
+html:root body #relic-first-boot .device-stage .screen{
+ background:transparent!important;box-shadow:none!important;border-color:transparent!important;
+}
+html:root body #relic-first-boot .device-stage .screen::before{
+ content:"";position:absolute;inset:36px;z-index:0;pointer-events:none;
+ background:radial-gradient(ellipse at 50% 20%,var(--t-surface),var(--t-ink) 75%);
+ clip-path:polygon(4% 0,96% 0,100% 7%,100% 93%,96% 100%,4% 100%,0 93%,0 7%);
+}
+html:root body #relic-first-boot .play-scene:is([data-phase=open],.ui-visible) .screen::before{opacity:0}

@@ -43,7 +43,7 @@ Bool Function EnsurePower()
     If !workshop
         Return False
     EndIf
-    If !playerRef.HasSpell(workshop)
+    If !Game.GetFormFromFile(2176, "TULL Tamriel Tower Defense.esp") && !playerRef.HasSpell(workshop)
         playerRef.AddSpell(workshop, False)
     EndIf
     TTTDNative.SyncProgress()
@@ -168,8 +168,8 @@ Function SpawnCombatProxy(ObjectReference turretRef, ActorBase proxyBase)
     EndIf
 EndFunction
 
-Function TauntCombatProxy(Actor enemyRef, Actor turretRef)
-    If enemyRef && turretRef && enemyRef.GetCombatTarget() != turretRef
+Function TauntCombatProxy(Actor enemyRef, Actor turretRef, Int requestID = 0)
+    If TTTDNative.CanExecuteTaunt(enemyRef, turretRef, requestID) && enemyRef.GetCombatTarget() != turretRef
         ; StartCombat alone can retain a target from an existing fight.
         enemyRef.StopCombat()
         enemyRef.StartCombat(turretRef)

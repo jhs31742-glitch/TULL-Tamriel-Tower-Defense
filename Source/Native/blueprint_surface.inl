@@ -48,7 +48,8 @@ bool prepare(State& state,RE::ModelReferenceEffect* effect,unsigned kind){
  for(auto& entry:plan){unsigned k=0;for(;k<4;++k)if(entry.geometry->name==layers[k])break;if(k==4)return reject("layer_name");
   auto* property=static_cast<RE::BSEffectShaderProperty*>(entry.replacement.get());auto* m=property->GetMaterial();
   m->sourceTexture=textures[kind][k];m->sourceTexturePath=m->sourceTexture->name;m->greyscaleTexture.reset();m->greyscaleTexturePath="";
-  m->baseColor.red=.4f;m->baseColor.green=.88f;m->baseColor.blue=1;m->baseColor.alpha=std::array{.83f,.16f,.4f,.17f}[k];m->baseColorScale=std::array{1.3f,1.1f,1.2f,1.4f}[k];m->softFalloffDepth=0;
+  // Raise line emission without making the transparent blueprint plane opaque.
+  m->baseColor.red=.4f;m->baseColor.green=.88f;m->baseColor.blue=1;m->baseColor.alpha=std::array{.83f,.16f,.4f,.17f}[k];m->baseColorScale=std::array{1.55f,1.3f,1.4f,1.6f}[k];m->softFalloffDepth=0;
   property->SetFlags(RE::BSShaderProperty::EShaderPropertyFlag8::kSoftEffect,false);
   entry.geometry->GetGeometryRuntimeData().shaderProperty=entry.replacement;
   if(!entry.replacement->SetupGeometry(entry.geometry))return reject("setup_geometry");

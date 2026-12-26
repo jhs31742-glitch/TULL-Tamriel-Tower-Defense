@@ -1,4 +1,5 @@
 #pragma once
+#include "placement_limits.hpp"
 #include <RE/Skyrim.h>
 #include <SKSE/SKSE.h>
 #include <mutex>
@@ -13,6 +14,18 @@ using Callback=std::function<void(TurretKind,const RE::NiPoint3&,RE::FormID)>;
 inline Callback accepted;
 using CombatSafety=bool(*)(RE::MissileProjectile*,RE::TESObjectREFR*);
 inline CombatSafety ignoreFriendlyImpact{};
+inline std::atomic<RE::FormID> shipHull{};
+inline std::atomic<float> hullLoss{};
+inline void hullHit(RE::Projectile* shot,RE::TESObjectREFR* ref){
+ if(!shot||!ref||!shipHull.load()||ref->GetFormID()!=shipHull.load())return;
+ auto& r=shot->GetProjectileRuntimeData();
+ auto owner=r.shooter.get();if(!owner||owner->GetFormID()==0x14)return;
+ auto* actor=owner->As<RE::Actor>();if(!actor||actor->IsPlayerTeammate())return;
+ float dmg=0;
+ if(r.spell)for(auto* e:r.spell->effects)if(e&&e->baseEffect&&e->baseEffect->IsDetrimental()&&e->baseEffect->data.primaryAV==RE::ActorValue::kHealth)dmg+=std::abs(e->effectItem.magnitude);
+ if(r.weaponSource)dmg+=r.weaponSource->GetAttackDamage();
+ if(std::isfinite(dmg)&&dmg>0)hullLoss.fetch_add(dmg);
+}
 using ContactScope=bool(*)(RE::MissileProjectile*);
 inline ContactScope filterContactsFor{};
 inline std::array<RE::BGSProjectile*,4> forms{};
@@ -26,6 +39,7 @@ inline Function original{};
 using ArrowFunction=Impact*(*)(RE::ArrowProjectile*,RE::TESObjectREFR*,const RE::NiPoint3&,const RE::NiPoint3&,RE::hkpCollidable*,std::int32_t,bool);
 inline ArrowFunction originalArrow{};
 inline Impact* arrowThunk(RE::ArrowProjectile* arrow,RE::TESObjectREFR* ref,const RE::NiPoint3& point,const RE::NiPoint3& velocity,RE::hkpCollidable* contact,std::int32_t a,bool b){
+ hullHit(arrow,ref);
  if(ignoreFriendlyImpact&&ignoreFriendlyImpact(arrow,ref))return nullptr;
  if(arrow&&filterContactsFor&&filterContactsFor(arrow))tttd::trace::enqueue({0,arrow->GetFormID(),ref?ref->GetFormID():0,point,0,arrow->CreateRefHandle().native_handle()});
  return originalArrow?originalArrow(arrow,ref,point,velocity,contact,a,b):nullptr;
@@ -88,11 +102,12 @@ inline bool ground(RE::MissileProjectile* missile,RE::NiPoint3 point,RE::NiPoint
  reason="ground_collider_mismatch";if(out.rootCollidable!=contact)return false;
  alignas(16)float normal[4];_mm_storeu_ps(normal,out.normal.quad);
  const auto hit=from+(to-from)*out.hitFraction,delta=hit-point;
- reason="ground_slope";if(!std::isfinite(normal[2])||normal[2]<.70710678f)return false;
+ reason="ground_slope";if(!tttd::placementLimits::slopeAllowed(normal[2]))return false;
  reason="ground_hit_offset";if(delta.x*delta.x+delta.y*delta.y+delta.z*delta.z>64.f)return false;
  reason="OK";return true;
 }
 inline Impact* thunk(RE::MissileProjectile* missile,RE::TESObjectREFR* ref,const RE::NiPoint3& point,const RE::NiPoint3& velocity,RE::hkpCollidable* contact,std::int32_t a,bool b){
+ hullHit(missile,ref);
  if(ignoreFriendlyImpact&&ignoreFriendlyImpact(missile,ref))return nullptr;
  if(missile&&filterContactsFor&&filterContactsFor(missile)){
   tttd::trace::enqueue({0,missile->GetFormID(),ref?ref->GetFormID():0,point,0,missile->CreateRefHandle().native_handle()});

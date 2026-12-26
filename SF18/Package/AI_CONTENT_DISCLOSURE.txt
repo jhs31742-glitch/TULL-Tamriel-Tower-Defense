@@ -1,0 +1,1 @@
+AI-generated content: English system voice clips synthesized with Kokoro Isabella, edited for descending endings, calm cadence and mechanical processing. UI switch and boot sounds are procedural assets. No voice model or TTS runtime is bundled. Voice source/license review: AUDIO_PROVENANCE.json and KOKORO_MODEL_LICENSE.txt.

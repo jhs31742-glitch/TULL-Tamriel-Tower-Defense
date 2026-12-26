@@ -1,0 +1,99 @@
+/* CP111: keep CP093 geometry and colors; no tooltip shadow over the frame. */
+html:root[data-tttd-theme] body #upgrade-tooltip,html:root[data-tttd-theme] body #number-tooltip,html:root body #upgrade-tooltip,html:root body #number-tooltip{box-shadow:none!important;filter:none!important}
+html:root.artifact-hosted body .tablet{border-color:transparent!important;box-shadow:none!important;border-radius:0!important}
+html:root.artifact-hosted body .corner{display:none!important}
+html:root[data-tttd-theme] body #model.wrench{filter:drop-shadow(0 6px 8px #0005)!important;opacity:1!important}
+html:root[data-tttd-theme] body .center[data-kind=z] .icon{filter:drop-shadow(0 2px 3px #0008)!important;opacity:1!important}
+html:root body #editor .editor-actions button{color:#273137!important;background:#e4eaed!important;border:1px solid #9baeb7!important}
+html:root body #editor .editor-actions #save{background:#f0cb63!important;border-color:#ac8736!important}
+
+html:root body .showcase #model.wrench{position:absolute!important;left:50%!important;top:46%!important;width:auto!important;height:64%!important;max-width:78%!important;max-height:64%!important;object-fit:contain!important;transform:translate(-50%,-50%)!important;margin:0!important}
+html:root body #tower-picker{gap:10px!important;padding:7px 0!important;align-items:stretch!important;box-sizing:border-box!important}
+html:root body #tower-picker .tower-choice{min-height:0!important;height:auto!important;margin:0!important;border-radius:5px!important}
+html:root body #tower-picker:has([data-category]){gap:10px!important}
+
+/* CP112 editor: immediate application, compact target-specific controls. */
+html:root body #editor{height:auto!important;min-height:0!important;max-height:calc(100vh - 40px)!important;gap:14px!important;padding:20px!important;width:380px!important}
+html:root body #editor [hidden]{display:none!important}
+html:root body #editor .target-options{position:static!important;height:auto!important;min-height:0!important;display:block!important}
+html:root body #editor #hud-options,html:root body #editor #ability-options{position:static!important;inset:auto!important;display:flex!important;gap:12px!important;visibility:visible!important;pointer-events:auto!important}
+html:root body #editor #hud-options[hidden],html:root body #editor #ability-options[hidden]{display:none!important}
+html:root body #editor .option-row{display:flex;align-items:center;justify-content:space-between;gap:14px;font-size:13px}
+html:root body #editor .option-row .segments{min-width:155px;flex:0 0 155px}
+html:root body #editor .editor-actions{margin-top:5px!important;gap:12px}
+html:root body #editor .editor-actions button{flex:1}
+#tttd-mini-review .hud.vertical{flex-direction:column}
+/* Fixed hit-target and image boxes: selecting/hovering cannot nudge art. */
+html:root body #wheel .petal,html:root body #wheel .petal.selected,html:root body:not(.editing) #wheel .petal:not(:disabled):hover{border-width:2px!important}
+html:root body #wheel .petal.selected:after{content:'✓';position:absolute;right:12px;top:12px;transform:rotate(-45deg);color:#ffe28e;font:19px sans-serif;pointer-events:none;z-index:6}
+html:root body #wheel .petal img{position:absolute!important;margin:0!important;max-width:none!important;max-height:none!important;transform:none!important;object-fit:fill!important}
+
+/* Mouse selectors must stay separate from optional keyboard pseudo-classes.
+   Place after selected/theme rules so an already selected turret also reacts. */
+body:not(.editing) #wheel .petal:not(:disabled):hover,
+body:not(.editing) #wheel .center:not(:disabled):hover{border:3px solid #fff0b5;background:linear-gradient(135deg,#49362d,#22252a);box-shadow:0 0 13px #ffe199cc,0 0 24px #e8b84877,inset 0 0 13px #f5cf6d44;outline:none}
+body:not(.editing) #wheel .petal.selected:not(:disabled):hover{border-width:4px;border-color:#fff0b5;box-shadow:0 0 13px #ffe199cc,0 0 24px #e8b84877,inset 0 0 13px #f5cf6d44}
+/* Unsupported :focus-visible invalidates only this independent rule. */
+#wheel .petal:focus-visible,#wheel .center:focus-visible{outline:2px solid #fff0b5;outline-offset:3px}
+
+/* CP113 workshop switches and stat-style tooltip heading. */
+html:root body .setting-segments{display:flex!important;gap:4px;padding:4px;border:1px solid #8d9fa877;border-radius:6px;background:#7c929f22}
+html:root body .setting-segments button{flex:1;min-height:34px;padding:6px 12px!important;border:0!important;border-radius:4px;background:transparent!important;color:#34434b!important;box-shadow:none!important}
+html:root body .setting-segments button[aria-pressed=true]{background:#252d32!important;color:#f4ce61!important;box-shadow:0 1px 3px #0004!important}
+html:root body .setting-segments button[aria-pressed=false]:hover{background:#ffffff33!important}
+html:root body #upgrade-tooltip h4,html:root body #number-tooltip h4{display:table!important;background:#252d32!important;color:#f4ce61!important;padding:6px 9px!important;border-radius:3px!important;font-weight:600!important;max-width:100%;box-sizing:border-box;margin:0 0 10px!important}
+
+/* CP114 retained CP097 reissue action and condition semantics. */
+html:root body #stage-status.resupply{pointer-events:auto!important;cursor:pointer!important;z-index:12!important;text-align:center;user-select:none}
+html:root body #stage-status.resupply[aria-disabled=true]{opacity:.55!important;cursor:default!important}
+html:root body #stage-status.resupply:focus{outline:2px solid #e9c75c;outline-offset:2px}
+html:root body #upgrade-tooltip .good{color:#315e96!important;font-weight:600!important}html:root body #upgrade-tooltip .bad{color:#b5241d!important}
+
+/* CP117: content stays inside its original boxes. */
+html:root body #stage-status{height:auto!important;min-height:30px!important;line-height:1.25!important;white-space:normal!important;padding:5px 8px!important;overflow-wrap:anywhere;max-width:55%!important}
+html:root body #upgrade-tooltip{max-height:calc(100vh - 32px)!important;overflow-y:auto!important;pointer-events:none!important;overflow-wrap:anywhere;box-sizing:border-box}
+html:root body #upgrade-tooltip h4,html:root body .upgrade-card h4{overflow-wrap:anywhere;white-space:normal}
+html:root[data-tttd-theme] body .crest{display:grid!important;place-items:center!important;padding:5px!important;line-height:0!important}html:root[data-tttd-theme] body .crest>span{display:grid!important;place-items:center!important;width:100%!important;height:100%!important;line-height:0!important;transform:none!important}html:root[data-tttd-theme] body .crest svg{display:block;width:100%;height:100%;overflow:visible}
+html:root body .upgrade-card .applied-value{color:#315e96!important;text-decoration-color:#315e96!important}
+
+/* CP118: preserve card emphasis; change only RED condition success text. */
+html:root body .upgrade-card .applied-value{color:#b12f25!important;text-decoration-color:#b12f25!important}html:root body #upgrade-tooltip .good{color:#183e78!important;font-weight:600!important}
+
+/* CP119: layout hoists these overlays outside the image-stage; reveal them together. */
+@keyframes tttdOverlayArrive{from{visibility:hidden;filter:opacity(0) blur(2px);transform:translateY(9px)}to{visibility:visible;filter:opacity(1) blur(0);transform:none}}
+html:root body.panel-arriving :is(#stage-status,#image-action,#model-caption-wrap,#plate-code,#unlock-badge){animation:tttdOverlayArrive .85s .38s ease-out both}
+html:root body.panel-arriving #tower-picker{animation:tttdOverlayArrive .7s .45s ease-out both}
+@media(prefers-reduced-motion:reduce){html:root body.panel-arriving :is(#stage-status,#image-action,#model-caption-wrap,#plate-code,#unlock-badge,#tower-picker){animation:none!important}}
+
+/* Keep red card figures; the rank popover has its own neutral/green/blue palette. */
+html:root body #number-tooltip{border-color:#96a5ae!important}
+html:root body #number-tooltip :is(.number-stage-values,.future-stage){color:#273137!important;text-decoration-color:currentColor!important}
+html:root body #number-tooltip :is(.completed-stage,.current-stage){color:#237143!important;text-decoration-color:currentColor!important}
+html:root body #number-tooltip .next-stage{color:#183e78!important;text-decoration-color:currentColor!important}
+html:root body #number-tooltip small{color:#52616b!important;text-decoration-color:currentColor!important}
+
+html:root.artifact-hosted body .tablet{border:0!important;border-radius:0!important}
+/* CP130: detached controls; do not resize a single opaque backing layer on tab changes. */
+html:root body #editor{background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;overflow:visible!important;gap:14px!important;height:auto!important}
+html:root body #editor .editor-tabs,html:root body #editor .editor-controls{background:#bdc9ce;color:#273137;border:1px solid #879ba5;border-radius:6px;padding:18px;box-shadow:0 4px 18px #0006}
+html:root body #editor .editor-tabs{display:flex;flex-direction:column;gap:12px}
+html:root body #editor .editor-controls{display:flex;flex-direction:column;gap:14px;height:390px;min-height:390px;overflow:auto;isolation:isolate}
+html:root body #editor .segments{display:flex;gap:3px;padding:3px;border:1px solid #7b8f9c77;border-radius:7px}
+html:root body #editor .segments button{flex:1;padding:8px 5px;font-size:12px;border:0!important;background:transparent!important;border-radius:5px;color:#233039!important;white-space:nowrap}
+html:root body #editor .segments button[aria-pressed=true]{background:#26333e!important;color:#f7d875!important}
+html:root body #editor label{display:flex;align-items:center;gap:8px;min-height:26px}
+html:root body #editor .editor-actions{display:flex;margin-top:auto!important}
+html:root body #editor .editor-controls p{font-size:11px}
+.snap-guide{pointer-events:none;background:#d9b65c!important;z-index:90}.snap-guide[hidden]{display:none!important}
+
+/* CP133: artifact shell owns the frame; content must reach its inner edges.
+   Old layout snapshots reserve 8px borders on each side (1304 x 814).
+   Keep content coordinates, anchor structural bars to the actual hosted box. */
+html:root.artifact-hosted body .tablet>.topbar,
+html:root.artifact-hosted body .tablet>.bottom-bar{left:0!important;width:100%!important;border-radius:0!important}
+html:root.artifact-hosted body .tablet>.bottom-bar{top:auto!important;bottom:0!important}
+html:root.artifact-hosted body .tablet>.sidebar{height:auto!important;bottom:68px!important}
+html:root.artifact-hosted body .tablet:before{display:none!important}
+
+/* CP133: applied/current rank uses red; future/next ranks keep their roles. */
+html:root[data-tttd-theme="sf-red"] body #number-tooltip .current-stage{color:#b12f25!important;text-decoration-color:currentColor!important}

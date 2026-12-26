@@ -15,10 +15,10 @@ struct TurretProfile {
  bool ready; // A prototype profile is not an implemented in-game weapon.
 };
 inline constexpr std::array<TurretProfile,4> profiles{{
- {TurretKind::Rapid,"Rapid",Trajectory::Direct,700,7,6,28,15,2,25000,0,0x807,"TTTD/Towers/TTTD_Rapid.nif",true},
- {TurretKind::Heavy,"Heavy",Trajectory::Direct,700,18,4.f,0,0,5,18000,0,0x811,"TTTD/Towers/TTTD_Heavy.nif",true},
- {TurretKind::LongRange,"LongRange",Trajectory::Direct,(2000.f/1.3f),90,.35f,0,0,4,40000,0,0x812,"TTTD/Towers/TTTD_LongRange.nif",true},
- {TurretKind::Howitzer,"Mortar",Trajectory::HighArc,1050,44,.6f,0,0,0,2200,180,0x813,"TTTD/Towers/TTTD_Howitzer.nif",true}
+ {TurretKind::Rapid,"Rapid",Trajectory::Direct,700,(40.f/6.f),6,28,15,2,25000,0,0x807,"TTTD/Towers/TTTD_Rapid.nif",true},
+ {TurretKind::Heavy,"Heavy",Trajectory::Direct,800,(70.f/3.f),4.f,0,0,5,18000,0,0x811,"TTTD/Towers/TTTD_Heavy.nif",true},
+ {TurretKind::LongRange,"LongRange",Trajectory::Direct,1900,160,.5f,0,0,4,40000,0,0x812,"TTTD/Towers/TTTD_LongRange.nif",true},
+ {TurretKind::Howitzer,"Mortar",Trajectory::HighArc,1300,100,.8f,0,0,0,2200,180,0x813,"TTTD/Towers/TTTD_Howitzer.nif",true}
 }};
 constexpr const TurretProfile& profile(TurretKind kind){return profiles[static_cast<std::size_t>(kind)];}
 }

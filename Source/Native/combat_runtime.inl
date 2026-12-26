@@ -2,18 +2,31 @@
 bool proxyActor(RE::Actor* a){return a&&proxyBase&&a->GetActorBase()==proxyBase;}
 // Actor creation goes through the engine's Papyrus PlaceAtMe path. The generic
 // CreateReferenceAtLocation helper used in CP014 did not complete this actor safely.
-template<class... Args> bool controllerCall(const char* name,Args... arguments){
+template<class... Args> bool controllerDispatch(RE::BSTSmartPointer<RE::BSScript::IStackCallbackFunctor> callback,const char* name,Args... arguments){
  auto* vm=RE::BSScript::Internal::VirtualMachine::GetSingleton();auto* data=RE::TESDataHandler::GetSingleton();auto* quest=data?data->LookupForm<RE::TESQuest>(0x803,plugin):nullptr;if(!vm||!quest)return false;
  auto* policy=vm->GetObjectHandlePolicy();if(!policy)return false;const auto handle=policy->GetHandleForObject(static_cast<RE::VMTypeID>(RE::FormType::Quest),quest);RE::BSTSmartPointer<RE::BSScript::Object> object;
- if(!vm->FindBoundObject(handle,"TTTDController",object)||!object)return false;RE::BSTSmartPointer<RE::BSScript::IStackCallbackFunctor> callback;
+ if(!vm->FindBoundObject(handle,"TTTDController",object)||!object)return false;
  return vm->DispatchMethodCall(object,name,RE::MakeFunctionArguments(std::move(arguments)...),callback);
 }
+template<class... Args> bool controllerCall(const char* name,Args... arguments){return controllerDispatch({},name,std::move(arguments)...);}
+tttd::budget::TauntGate tauntGate;
+double tauntNow(){return std::chrono::duration<double>(Clock::now().time_since_epoch()).count();}
+bool canExecuteTaunt(RE::StaticFunctionTag*,RE::Actor* enemy,RE::Actor* proxy,std::int32_t ticket){return ready&&enemy&&proxy&&tauntGate.accepts(ticket,enemy->GetFormID(),proxy->GetFormID(),epoch.load(),tauntNow());}
+class TauntCompletion final:public RE::BSScript::IStackCallbackFunctor {
+ std::int32_t ticket;
+public:
+ explicit TauntCompletion(std::int32_t value):ticket(value){}
+ ~TauntCompletion() override{tauntGate.complete(ticket);}
+ void operator()(RE::BSScript::Variable) override{tauntGate.complete(ticket);}
+ void SetObject(const RE::BSTSmartPointer<RE::BSScript::Object>&) override{}
+};
 float health(const Slot& s){auto a=s.proxy.get();auto* values=a?a->AsActorValueOwner():nullptr;return values?std::max(0.f,values->GetActorValue(RE::ActorValue::kHealth)):0;}
 bool setupProxy(Slot& s,RE::PlayerCharacter*){auto visual=s.turret.get();if(!proxyBase||!visual)return false;s.proxyPending=true;s.proxyWait=0;const bool queued=controllerCall("SpawnCombatProxy",visual.get(),proxyBase);SKSE::log::info("PROXY_REQUEST visual={:08X} queued={}",visual->GetFormID(),queued);return queued;}
 void acceptCombatProxy(RE::StaticFunctionTag*,RE::TESObjectREFR* visual,RE::Actor* actor){
  if(!visual||!actor||!actor->GetFormID()){SKSE::log::error("PROXY_ACCEPT rejected incomplete actor");return;}auto vh=visual->CreateRefHandle();auto ah=actor->GetHandle();const auto generation=epoch.load();
  SKSE::GetTaskInterface()->AddTask([vh,ah,generation]{auto actor=ah.get();if(!actor)return;auto found=std::find_if(slots.begin(),slots.end(),[&](const Slot& s){return s.turret==vh&&s.proxyPending;});
  if(!proxyActor(actor.get())){SKSE::log::error("PROXY_ACCEPT rejected foreign actor={:08X}; actor untouched",actor->GetFormID());return;}
+ if(generation==epoch&&ex::accept(vh,actor.get()))return;
  if(generation!=epoch||found==slots.end()){quarantineProxy(actor.get());return;}actor->SetActivationBlocked(true);actor->SetScale(.75f);found->proxy=ah;found->proxyPending=false;found->proxyWait=0;publishProxyInterfaces();installProxyEffectGuard(actor.get());SKSE::log::info("PROXY_ACCEPT actor={:08X} visual={:08X}",actor->GetFormID(),vh.get()?vh.get()->GetFormID():0);
  });
 }
@@ -46,15 +59,25 @@ void tickFlameTaunt(Slot& slot,const tttd::growth::State& progress,float dt){
  slot.tauntTick-=dt;if(slot.tauntTick>0)return;slot.tauntTick=.5f;
  auto visual=slot.turret.get();auto proxy=slot.proxy.get();if(!visual||!proxy||!slot.proxyFiltered)return;
  auto radius=tttd::growth::profile(progress,slot.kind);radius.range=tttd::growth::tauntRange(progress);unsigned requests=0;
+ std::vector<RE::ActorHandle> candidates;
  if(auto* list=RE::ProcessLists::GetSingleton())list->ForEachHighActor([&](RE::Actor* candidate){
-  if(valid(candidate,visual.get(),radius)&&candidate->GetActorRuntimeData().currentCombatTarget!=slot.proxy&&!tauntRequests.contains(candidate->GetFormID()))if(controllerCall("TauntCombatProxy",candidate,proxy.get())){tauntRequests[candidate->GetFormID()]={candidate->GetHandle(),slot.proxy};++requests;}
+  if(valid(candidate,visual.get(),radius)&&candidate->GetActorRuntimeData().currentCombatTarget!=slot.proxy&&!tauntRequests.contains(candidate->GetFormID()))candidates.push_back(candidate->GetHandle());
   return RE::BSContainer::ForEachResult::kContinue;
- });if(requests)SKSE::log::info("TAUNT_REQUEST count={} radius={} independentOfFireCone=true",requests,radius.range);
+ });
+ // Rotate admission order when the VM cap is reached, rather than starving late actors.
+ static std::size_t cursor{};const auto start=candidates.empty()?0:cursor%candidates.size();
+ for(std::size_t offset=0;offset<candidates.size();++offset){const auto i=(start+offset)%candidates.size();auto candidate=candidates[i].get();if(!candidate)continue;
+  auto ticket=tauntGate.reserve(candidate->GetFormID(),proxy->GetFormID(),epoch.load(),tauntNow());if(!ticket)continue;
+  RE::BSTSmartPointer<RE::BSScript::IStackCallbackFunctor> done(new TauntCompletion(*ticket));
+  if(controllerDispatch(done,"TauntCombatProxy",candidate.get(),proxy.get(),*ticket)){tauntRequests[candidate->GetFormID()]={candidate->GetHandle(),slot.proxy};++requests;cursor=i+1;}
+  else tauntGate.complete(*ticket);
+ }
+ if(requests)SKSE::log::info("TAUNT_REQUEST count={} outstanding={} radius={} independentOfFireCone=true",requests,tauntGate.outstanding(),radius.range);
 }
 void flamePulse(Slot& s,const tttd::growth::State& progress,RE::PlayerCharacter* p,const RE::NiPoint3& origin,RE::NiPoint3 direction,float power){
  auto visual=s.turret.get();auto proxy=s.proxy.get();if(!visual||!proxy||!flameDamage)return;auto* caster=proxy->GetMagicCaster(RE::MagicSystem::CastingSource::kInstant);if(!caster)return;const float norm=length(direction);if(norm<1)return;direction=direction*(1/norm);const auto profile=tttd::growth::profile(progress,s.kind);unsigned hits=0;
  if(auto* list=RE::ProcessLists::GetSingleton())list->ForEachHighActor([&](RE::Actor* candidate){
-  if(!valid(candidate,visual.get(),profile))return RE::BSContainer::ForEachResult::kContinue;auto point=aimpoint(candidate),delta=point-origin;const float distance=length(delta);if(distance<=profile.range&&distance>0&&(delta.x*direction.x+delta.y*direction.y+delta.z*direction.z)/distance>=.9238795f&&clear(visual.get(),origin,point)){const float magnitude=profile.baseDamage/profile.shotsPerSecond*power;caster->CastSpellImmediate(flameDamage,true,candidate,1.f,false,magnitude,p);victims[candidate->GetFormID()]={Clock::now(),xp()};++hits;}
+  if(!valid(candidate,visual.get(),profile))return RE::BSContainer::ForEachResult::kContinue;RE::NiPoint3 point{};if(!visiblePoint(candidate,visual.get(),origin,profile,point))return RE::BSContainer::ForEachResult::kContinue;auto delta=point-origin;const float distance=length(delta);if(distance<=profile.range&&distance>0&&(delta.x*direction.x+delta.y*direction.y+delta.z*direction.z)/distance>=.9238795f){const float magnitude=profile.baseDamage/profile.shotsPerSecond*power;caster->CastSpellImmediate(flameDamage,true,candidate,1.f,false,magnitude,p);victims[candidate->GetFormID()]={Clock::now(),xp()};++hits;}
   return RE::BSContainer::ForEachResult::kContinue;
  });if(s.shot%12==0)SKSE::log::info("FLAME_PULSE hits={} phase={} damageRange={}",hits,s.flamePhase,profile.range);
 }

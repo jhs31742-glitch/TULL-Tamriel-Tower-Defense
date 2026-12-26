@@ -1,0 +1,6 @@
+/* CP101: compact visual switches; HUD settings are a separate centre tab. */
+html:root .work-area[data-section=settings] #upgrades .setting-row{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(100px,auto);align-items:center;gap:7px 10px!important;padding:10px 12px!important;margin-bottom:8px!important}
+html:root .work-area[data-section=settings] #upgrades .setting-row>label{margin:0;min-width:0}
+html:root .work-area[data-section=settings] #upgrades .setting-row>button{width:auto!important;min-height:34px;padding:6px 10px!important;margin:0!important}
+html:root .work-area[data-section=settings] #upgrades .setting-note,html:root .work-area[data-section=settings] #upgrades .setting-row>input{grid-column:1/-1}
+html:root .work-area[data-section=settings] #upgrades .setting-note{line-height:1.45;font-size:12px}

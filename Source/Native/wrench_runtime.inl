@@ -46,7 +46,7 @@ void applyWrenchHit(RE::ActorHandle target,bool power){
  if(!ready||!wrenchSwing.active||wrenchSwing.consumed)return;
  auto it=std::find_if(slots.begin(),slots.end(),[&](const Slot& s){return s.proxy==target&&s.left>0;});if(it==slots.end())return;
  wrenchSwing.consumed=true;auto ref=it->turret.get();const auto id=ref?ref->GetFormID():0;
- if(power){retire(*it);publish();SKSE::log::info("WRENCH_DISMANTLE turret={:08X} engineHit=true",id);return;}
+ if(power){detonateTower(*it,"wrench_power");retire(*it);publish();SKSE::log::info("WRENCH_DISMANTLE turret={:08X} engineHit=true",id);return;}
  // One point per accepted normal swing, outside ordinary weapon scaling/resistance.
  // Leave a living maintenance target at >=1 HP so repairing it cannot kill it first.
  if(auto actor=it->proxy.get())if(auto* values=actor->AsActorValueOwner()){ApprovedProxyDamage allow;const float applied=std::min(1.f,std::max(0.f,health(*it)-1.f));if(applied>0)values->ModActorValue(RE::ACTOR_VALUE_MODIFIER::kDamage,RE::ActorValue::kHealth,-applied);SKSE::log::info("WRENCH_FIXED_DAMAGE actor={:08X} applied={}",actor->GetFormID(),applied);}
