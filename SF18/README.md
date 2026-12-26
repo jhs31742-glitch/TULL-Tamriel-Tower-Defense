@@ -31,3 +31,11 @@ SDK-source.zip includes only build inputs. License notices are inside the archiv
 | DirectXTK and rapidcsv headers | 24.2.0 and 8.92 |
 
 Headers follow the original x64-windows-static-md dependency set. See also [release notices](Package/THIRD_PARTY_NOTICES.txt) and [AI disclosure](Package/AI_CONTENT_DISCLOSURE.txt).
+
+## Authoring projects / 제작 도구와 프로젝트
+
+- [Projects](Projects) contains editable Blender 4.5 scenes for the Dwemer and SF towers, wrenches, actions, carrier, miniature and SF hangar. These are working stages. Use the shipped NIF and DDS files in Package as the final appearance reference. Textures were packed into recovery copies where needed. Original local paths and render destinations were normalized.
+- [Workshop-tools.zip](Workshop-tools.zip) · [File index](Workshop-index.txt) · [SHA-256](Production.sha256). Extract into a separate scratch directory. Includes the hologram and layout editors, Python and Blender scripts, record tools, UI experiments, assembly data and earlier packaging scripts. The adapter test uses the included editor engine.
+- 제작 도구는 별도 작업 폴더에서 압축을 풀어 사용합니다. 두 편집기는 각각 Source/Tools/HologramEditor/index.html 및 Source/Tools/LayoutEditor/index.html에 있습니다. Node.js에서 HologramEditor/adapter.test.cjs를 실행하면 좌표 변환과 내보내기·불러오기를 점검할 수 있습니다.
+- **Historical scripts are for reference.** Inspect each script before running. Many reference old working directories or overwrite their targets. Do not batch-run these files or point them at a live installation. Some require Blender, PyNifly, NumPy, Pillow, Nifly, Mutagen, Node or earlier project files. Machine-specific paths are examples. Legacy intermediate files, third-party tools, game data, external references and voice models are not a complete part of this archive.
+- SF18 재빌드에는 위 제작 도구 묶음이 필요하지 않습니다. 과거 버전별 제작 과정을 처음부터 반복하는 용도와 구별하세요. 장면과 도구는 선별본이며 외부 자료를 사용하는 원본 장면 일부는 제외했습니다. 현재 기준은 Package의 게임용 에셋입니다.
