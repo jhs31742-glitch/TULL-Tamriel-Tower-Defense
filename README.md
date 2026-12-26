@@ -1,5 +1,7 @@
 # TULL Tamriel Tower Defense (TTTD)
 
+**[Visual development and comic / 개발 레퍼런스와 만화 제작 자료](docs/visual-development/README.md)**
+
 **[1.0 SF18 · Development notes / 개발 연구록과 시행착오](docs/SF18-development-notes.md)**
 
 This public archive contains early source snapshots and later engineering notes. The source tree reflects CP057. For the 1.0 build, see the notes above for gameplay changes, regression tests and runtime limitations.
